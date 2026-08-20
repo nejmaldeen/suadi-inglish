@@ -1,0 +1,14 @@
+{
+  "source": "elevenlabs",
+  "voiceId": "7yywI7NarzKGLfzjGy6M",
+  "voiceName": "Sawalif Hook Coach WS-01.2",
+  "voiceDescription": "A Saudi male coach in his early thirties with a strong, energetic and commanding chest voice. He speaks natural conversational Saudi Arabic with a broadly understandable neutral Saudi accent. His personality is impatient, sarcastic, cocky and theatrically angry, with sharp comedic timing, forceful shouting, dismissive scoffs and short arrogant laughs. He must remain clear and intelligible even while angry. When switching to English, he speaks in a clean, confident General American accent with native-like pronunciation, strong articulation and no exaggerated Arabic accent. The voice should sound like a real confrontational coach, not a radio announcer, cartoon villain or emotionless AI voice.",
+  "design": {
+    "modelId": "eleven_ttv_v3",
+    "seed": 20260820
+  },
+  "previewCandidatesReturned": 3,
+  "selectedPreviewIndex": 0,
+  "designElapsedMs": 27304,
+  "createElapsedMs": 2918
+}

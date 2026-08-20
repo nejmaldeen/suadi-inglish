@@ -77,16 +77,22 @@ export function createTtsPostHandler(dependencies: TtsHandlerDependencies = {}) 
     try {
       const voiceEnvironment = await environment();
       const { voiceId, modelId } = resolveElevenLabsConfig(voiceEnvironment);
-      const cacheKey = `${scriptId}\u0000${voiceId}\u0000${modelId}`;
+      const cacheKey = JSON.stringify([
+        scriptId,
+        voiceId,
+        modelId,
+        script.generation ?? null,
+      ]);
       const cached = cache.get(cacheKey);
       const profile = { voiceId, modelId };
 
       if (cached) return audioResponse(cached, profile, "hit");
 
       const audio = await generateElevenLabsSpeech(
-        script,
+        script.text,
         voiceEnvironment,
         dependencies.fetcher,
+        script.generation,
       );
       cache.set(cacheKey, audio);
       return audioResponse(audio, profile, "miss");

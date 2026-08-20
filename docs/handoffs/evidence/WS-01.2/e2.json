@@ -1,0 +1,27 @@
+{
+  "label": "e2",
+  "scriptId": "hook-coach-v1-v3",
+  "source": "elevenlabs",
+  "firstRequestCache": "miss",
+  "secondRequestCache": "hit",
+  "modelId": "eleven_v3",
+  "voiceId": "t9akNmCDhz230CEXOYmn",
+  "generation": {
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0,
+      "use_speaker_boost": true,
+      "speed": 1
+    },
+    "seed": 20260820
+  },
+  "localTimeoutMs": 20000,
+  "firstRequestElapsedMs": 14599,
+  "secondRequestElapsedMs": 17,
+  "textSha256": "3b08ab999d755d106301aa569f49bc65c4d91f69852305f7c9bc7ab7b6d953de",
+  "textCharacters": 507,
+  "contentType": "audio/mpeg",
+  "bytes": 602741,
+  "sha256": "fe50802c1c99a27b07b47d4fd97d9380989e1a090039f491acc1bfdbee4f83ce"
+}

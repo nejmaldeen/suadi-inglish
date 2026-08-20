@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { createTtsPostHandler } from "../app/api/tts/route.ts";
+import { HOOK_COACH_SEED, HOOK_COACH_VOICE_SETTINGS } from "../lib/voice/scripts.ts";
 
 function request(handler, scriptId) {
   return handler(
@@ -99,5 +100,15 @@ test("POST /api/tts validates, generates, and caches coffee-v1", async (t) => {
     assert.equal(upstreamBodies[0].model_id, "test-model");
     assert.equal(upstreamBodies[1].model_id, "comparison-model");
     assert.equal(upstreamBodies[0].text, upstreamBodies[1].text);
+
+    environment = {
+      ...environment,
+      ELEVENLABS_MODEL_ID: "eleven_v3",
+    };
+    const hook = await request(handler, "hook-coach-v1-v3");
+    assert.equal(hook.status, 200);
+    assert.equal(hook.headers.get("x-voice-model"), "eleven_v3");
+    assert.deepEqual(upstreamBodies[2].voice_settings, HOOK_COACH_VOICE_SETTINGS);
+    assert.equal(upstreamBodies[2].seed, HOOK_COACH_SEED);
   });
 });

@@ -1,0 +1,12 @@
+{
+  "label": "flash-v2-5",
+  "scriptId": "coffee-v1",
+  "source": "elevenlabs",
+  "firstRequestCache": "miss",
+  "secondRequestCache": "hit",
+  "modelId": "eleven_flash_v2_5",
+  "voiceId": "t9akNmCDhz230CEXOYmn",
+  "contentType": "audio/mpeg",
+  "bytes": 188125,
+  "sha256": "c22ef01da8fb8e581e1c5bc6670bacbd13456154d5113815dd6088f31e0a58b5"
+}

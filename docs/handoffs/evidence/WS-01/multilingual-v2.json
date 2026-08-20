@@ -1,0 +1,12 @@
+{
+  "label": "multilingual-v2",
+  "scriptId": "coffee-v1",
+  "source": "elevenlabs",
+  "firstRequestCache": "miss",
+  "secondRequestCache": "hit",
+  "modelId": "eleven_multilingual_v2",
+  "voiceId": "t9akNmCDhz230CEXOYmn",
+  "contentType": "audio/mpeg",
+  "bytes": 167645,
+  "sha256": "db24fed3755ad291ba89633f60473d84ed8effc9fc1b1a6d181047856e315a7c"
+}

@@ -13,18 +13,30 @@ function request(handler, scriptId) {
   );
 }
 
+function rawRequest(handler, body) {
+  return handler(
+    new Request("http://localhost/api/tts", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    }),
+  );
+}
+
 test("POST /api/tts validates, generates, and caches coffee-v1", async (t) => {
   let upstreamCalls = 0;
   let environment = {};
+  const upstreamBodies = [];
   const handler = createTtsPostHandler({
     cache: new Map(),
     environment: async () => environment,
-    fetcher: async () => {
-    upstreamCalls += 1;
-    return new Response(new Uint8Array([73, 68, 51]), {
-      status: 200,
-      headers: { "Content-Type": "audio/mpeg" },
-    });
+    fetcher: async (_input, init) => {
+      upstreamCalls += 1;
+      upstreamBodies.push(JSON.parse(init.body));
+      return new Response(new Uint8Array([73, 68, 51]), {
+        status: 200,
+        headers: { "Content-Type": "audio/mpeg" },
+      });
     },
   });
 
@@ -36,6 +48,13 @@ test("POST /api/tts validates, generates, and caches coffee-v1", async (t) => {
     };
     const response = await request(handler, "unknown-script");
     assert.equal(response.status, 400);
+    assert.equal(upstreamCalls, 0);
+  });
+
+  await t.test("rejects free text before contacting ElevenLabs", async () => {
+    const response = await rawRequest(handler, { text: "say anything" });
+    assert.equal(response.status, 400);
+    assert.deepEqual(await response.json(), { error: "Invalid voice request." });
     assert.equal(upstreamCalls, 0);
   });
 
@@ -57,10 +76,28 @@ test("POST /api/tts validates, generates, and caches coffee-v1", async (t) => {
     const first = await request(handler, "coffee-v1");
     assert.equal(first.status, 200);
     assert.match(first.headers.get("content-type") ?? "", /^audio\/mpeg\b/i);
+    assert.equal(first.headers.get("x-voice-source"), "elevenlabs");
+    assert.equal(first.headers.get("x-voice-cache"), "miss");
+    assert.equal(first.headers.get("x-voice-id"), "test-voice");
+    assert.equal(first.headers.get("x-voice-model"), "test-model");
     assert.deepEqual(new Uint8Array(await first.arrayBuffer()), new Uint8Array([73, 68, 51]));
 
     const second = await request(handler, "coffee-v1");
     assert.equal(second.status, 200);
+    assert.equal(second.headers.get("x-voice-cache"), "hit");
     assert.equal(upstreamCalls, 1);
+
+    environment = {
+      ...environment,
+      ELEVENLABS_MODEL_ID: "comparison-model",
+    };
+    const comparison = await request(handler, "coffee-v1");
+    assert.equal(comparison.status, 200);
+    assert.equal(comparison.headers.get("x-voice-cache"), "miss");
+    assert.equal(comparison.headers.get("x-voice-model"), "comparison-model");
+    assert.equal(upstreamCalls, 2);
+    assert.equal(upstreamBodies[0].model_id, "test-model");
+    assert.equal(upstreamBodies[1].model_id, "comparison-model");
+    assert.equal(upstreamBodies[0].text, upstreamBodies[1].text);
   });
 });

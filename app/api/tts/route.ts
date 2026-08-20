@@ -1,5 +1,6 @@
 import {
   generateElevenLabsSpeech,
+  resolveElevenLabsConfig,
   type ElevenLabsEnvironment,
   type Fetcher,
   VoiceConfigurationError,
@@ -21,13 +22,21 @@ function errorResponse(status: number, message: string) {
   return Response.json({ error: message }, { status });
 }
 
-function audioResponse(audio: Uint8Array) {
+function audioResponse(
+  audio: Uint8Array,
+  profile: { voiceId: string; modelId: string },
+  cacheStatus: "hit" | "miss",
+) {
   const body = audio.slice().buffer;
   return new Response(body, {
     status: 200,
     headers: {
       "Content-Type": "audio/mpeg",
       "Cache-Control": "no-store",
+      "X-Voice-Source": "elevenlabs",
+      "X-Voice-Cache": cacheStatus,
+      "X-Voice-Id": profile.voiceId,
+      "X-Voice-Model": profile.modelId,
     },
   });
 }
@@ -65,13 +74,22 @@ export function createTtsPostHandler(dependencies: TtsHandlerDependencies = {}) 
     const script = getVoiceScript(scriptId);
     if (!script) return errorResponse(400, "Unknown voice script.");
 
-    const cached = cache.get(scriptId);
-    if (cached) return audioResponse(cached);
-
     try {
-      const audio = await generateElevenLabsSpeech(script, await environment(), dependencies.fetcher);
-      cache.set(scriptId, audio);
-      return audioResponse(audio);
+      const voiceEnvironment = await environment();
+      const { voiceId, modelId } = resolveElevenLabsConfig(voiceEnvironment);
+      const cacheKey = `${scriptId}\u0000${voiceId}\u0000${modelId}`;
+      const cached = cache.get(cacheKey);
+      const profile = { voiceId, modelId };
+
+      if (cached) return audioResponse(cached, profile, "hit");
+
+      const audio = await generateElevenLabsSpeech(
+        script,
+        voiceEnvironment,
+        dependencies.fetcher,
+      );
+      cache.set(cacheKey, audio);
+      return audioResponse(audio, profile, "miss");
     } catch (error) {
       if (error instanceof VoiceConfigurationError) {
         return errorResponse(503, "Voice service is unavailable.");

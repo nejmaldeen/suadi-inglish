@@ -20,16 +20,22 @@ export class VoiceProviderError extends Error {
   }
 }
 
-export async function generateElevenLabsSpeech(
-  text: string,
-  environment: ElevenLabsEnvironment,
-  fetcher: Fetcher = fetch,
-) {
+export function resolveElevenLabsConfig(environment: ElevenLabsEnvironment) {
   const apiKey = environment.ELEVENLABS_API_KEY?.trim();
   const voiceId = environment.ELEVENLABS_VOICE_ID?.trim();
   const modelId = environment.ELEVENLABS_MODEL_ID?.trim();
 
   if (!apiKey || !voiceId || !modelId) throw new VoiceConfigurationError();
+
+  return { apiKey, voiceId, modelId };
+}
+
+export async function generateElevenLabsSpeech(
+  text: string,
+  environment: ElevenLabsEnvironment,
+  fetcher: Fetcher = fetch,
+) {
+  const { apiKey, voiceId, modelId } = resolveElevenLabsConfig(environment);
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 20_000);

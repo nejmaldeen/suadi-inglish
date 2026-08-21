@@ -1,0 +1,13 @@
+{
+  "name": "sawalif-exp-02-text-to-dialogue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "validate": "node generate-dialogue.mjs --input scenarios/A.json --dry-run && node generate-dialogue.mjs --input scenarios/B.json --dry-run",
+    "generate:a": "node generate-dialogue.mjs --input scenarios/A.json --output-dir ../../docs/experiments/evidence/EXP-02",
+    "generate:b": "node generate-dialogue.mjs --input scenarios/B.json --output-dir ../../docs/experiments/evidence/EXP-02",
+    "verify": "node verify-evidence.mjs --evidence-dir ../../docs/experiments/evidence/EXP-02"
+  }
+}

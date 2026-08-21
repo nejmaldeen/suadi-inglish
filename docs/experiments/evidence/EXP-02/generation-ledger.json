@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "attempts": [
+    {
+      "variant": "A",
+      "startedAt": "2026-08-21T15:45:33.485Z",
+      "status": "http-error",
+      "inputCharacters": 327,
+      "httpStatus": 401,
+      "elapsedMs": 846
+    },
+    {
+      "variant": "A",
+      "startedAt": "2026-08-21T15:47:47.667Z",
+      "status": "http-error",
+      "inputCharacters": 327,
+      "httpStatus": 401,
+      "elapsedMs": 569
+    }
+  ],
+  "successfulGenerations": [],
+  "maxPaidGenerations": 2,
+  "maxTotalAttempts": 4
+}

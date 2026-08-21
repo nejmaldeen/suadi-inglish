@@ -1,0 +1,39 @@
+{
+  "variant": "A",
+  "title": "مدرب حازم وتعليمي",
+  "model": "eleven_v3",
+  "outputFormat": "mp3_44100_128",
+  "seed": 2026082102,
+  "roles": [
+    {
+      "order": 1,
+      "speaker": "coach",
+      "voiceId": "t9akNmCDhz230CEXOYmn",
+      "text": "[impressed] لحظة! تبي طلبك يطلع طبيعي من أول مرة؟ ركّز معي."
+    },
+    {
+      "order": 2,
+      "speaker": "learner",
+      "voiceId": "7yywI7NarzKGLfzjGy6M",
+      "text": "[curious] Okay... I want a coffee, and I am go to sit here."
+    },
+    {
+      "order": 3,
+      "speaker": "coach",
+      "voiceId": "t9akNmCDhz230CEXOYmn",
+      "text": "[sarcastic] I am go? [exhales] قريب، لكن الصح: I'd like a coffee, and I'm going to sit here."
+    },
+    {
+      "order": 4,
+      "speaker": "learner",
+      "voiceId": "7yywI7NarzKGLfzjGy6M",
+      "text": "[excited] I'd like a coffee, and I'm going to sit here."
+    },
+    {
+      "order": 5,
+      "speaker": "coach",
+      "voiceId": "t9akNmCDhz230CEXOYmn",
+      "text": "[warmly] ممتاز! كذا طلبك واضح وطبيعي. كررها بهدوء، وبتضبط معك."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "variant": "B",
+  "title": "مدرب Hook مسرحي ومبالغ قليلًا",
+  "model": "eleven_v3",
+  "outputFormat": "mp3_44100_128",
+  "seed": 2026082103,
+  "roles": [
+    {
+      "order": 1,
+      "speaker": "coach",
+      "voiceId": "t9akNmCDhz230CEXOYmn",
+      "text": "[dramatically] وقف! كلمة وحدة قلبت طلب القهوة كله... يا وحش، اسمع."
+    },
+    {
+      "order": 2,
+      "speaker": "learner",
+      "voiceId": "7yywI7NarzKGLfzjGy6M",
+      "text": "[curiously] I want a coffee, and I am go to sit here?"
+    },
+    {
+      "order": 3,
+      "speaker": "coach",
+      "voiceId": "t9akNmCDhz230CEXOYmn",
+      "text": "[laughs] I am go؟ لا لا... [dramatically] قل: I'm going to sit here."
+    },
+    {
+      "order": 4,
+      "speaker": "learner",
+      "voiceId": "7yywI7NarzKGLfzjGy6M",
+      "text": "[excited] I'd like a coffee, and I'm going to sit here!"
+    },
+    {
+      "order": 5,
+      "speaker": "coach",
+      "voiceId": "t9akNmCDhz230CEXOYmn",
+      "text": "[delighted] كذا! من ارتباك إلى طلب مرتب بثواني. جاهز؟ قلها مرة ثانية!"
+    }
+  ]
+}

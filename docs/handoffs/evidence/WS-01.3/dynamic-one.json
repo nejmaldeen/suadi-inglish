@@ -1,0 +1,17 @@
+{
+  "label": "dynamic-one",
+  "source": "elevenlabs",
+  "scenarioId": "coffee-v1",
+  "coachMode": "hook",
+  "modelId": "eleven_v3",
+  "voiceId": "t9akNmCDhz230CEXOYmn",
+  "firstRequestCache": "miss",
+  "secondRequestCache": "hit",
+  "firstRequestElapsedMs": 5223,
+  "secondRequestElapsedMs": 14,
+  "text": "[angry] [shouts] اسمعني زيّن! أنت قلت: I go to the market yesterday.\nI went to the market yesterday.\nقلها مرة ثانية بوضوح.",
+  "textSha256": "08ce1ac0af9185af50e208a41f5ce44e3d246ea0fefbe9781c70fddb85b653cb",
+  "contentType": "audio/mpeg",
+  "bytes": 153435,
+  "sha256": "ad82a9bec7122dc417a0a2e30188b6a545a745117dd348c6b1b5d13545a4a51b"
+}

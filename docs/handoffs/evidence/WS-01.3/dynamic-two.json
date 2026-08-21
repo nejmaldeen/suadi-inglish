@@ -1,0 +1,17 @@
+{
+  "label": "dynamic-two",
+  "source": "elevenlabs",
+  "scenarioId": "coffee-v1",
+  "coachMode": "strict",
+  "modelId": "eleven_v3",
+  "voiceId": "t9akNmCDhz230CEXOYmn",
+  "firstRequestCache": "miss",
+  "secondRequestCache": "hit",
+  "firstRequestElapsedMs": 4001,
+  "secondRequestElapsedMs": 16,
+  "text": "[scoffs] لحظة... قلت vote ولا order؟\nSay the word again: order.\nخلنا نتأكد قبل ما أصححك.",
+  "textSha256": "a0e7eb935bb4c253552665d3c556133f1f228b48fa645e77eebe6929fbb0ced2",
+  "contentType": "audio/mpeg",
+  "bytes": 118744,
+  "sha256": "7562e7982ae5b6f11159e9dc198d1404de73a5742c10f3b6454fceb34127bec8"
+}

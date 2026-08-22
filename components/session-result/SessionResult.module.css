@@ -1,0 +1,322 @@
+.result {
+  width: 100%;
+  max-width: 430px;
+  min-width: 0;
+  padding: 20px 18px max(20px, env(safe-area-inset-bottom));
+  border: 1px solid rgba(21, 37, 31, 0.08);
+  border-radius: 28px;
+  background:
+    linear-gradient(165deg, rgba(255, 255, 255, 0.72), transparent 32%),
+    var(--paper, #f8f6f0);
+  color: var(--ink, #15251f);
+  box-shadow: var(--shadow, 0 28px 80px rgba(4, 22, 17, 0.2));
+  font-family: Tahoma, "Geeza Pro", "SF Arabic", Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.heading { min-width: 0; }
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--green, #087a5b);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 7vw, 1.75rem);
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.score {
+  min-width: 82px;
+  margin: 0;
+  padding: 11px 12px;
+  border-radius: 18px;
+  background: var(--green, #087a5b);
+  color: #fff;
+  direction: ltr;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(8, 122, 91, 0.2);
+}
+
+.score strong {
+  font-family: Arial, sans-serif;
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.score > span:not(.srOnly) {
+  margin-inline-start: 2px;
+  font-family: Arial, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  opacity: 0.82;
+}
+
+.summary {
+  margin: 18px 0 0;
+  padding: 15px 16px;
+  border: 1px solid rgba(21, 37, 31, 0.07);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--muted, #6d7872);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.section { margin-top: 24px; }
+
+.section > h3,
+.strengths h3 {
+  margin: 0 0 10px;
+  font-size: 0.98rem;
+}
+
+.list,
+.vocabularyList,
+.strengths ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list,
+.vocabularyList {
+  display: grid;
+  gap: 10px;
+}
+
+.correctionCard {
+  padding: 15px;
+  border-radius: 18px;
+  background: #173d32;
+  color: #fff;
+  box-shadow: 0 9px 24px rgba(15, 42, 34, 0.1);
+}
+
+.correctionCard h4 {
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--lime, #d9f06c);
+  font-size: 0.72rem;
+}
+
+.original,
+.corrected {
+  padding: 11px 12px;
+  border-radius: 13px;
+}
+
+.original {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.11);
+}
+
+.corrected {
+  margin-top: 8px;
+  border: 2px solid rgba(217, 240, 108, 0.62);
+  background: rgba(217, 240, 108, 0.1);
+}
+
+.itemLabel,
+.correctLabel {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 6px;
+  font-size: 0.65rem;
+  font-weight: 800;
+}
+
+.itemLabel { color: #c5d0cc; }
+.correctLabel { color: var(--lime, #d9f06c); }
+
+.english {
+  display: block;
+  overflow-wrap: anywhere;
+  font-family: Arial, sans-serif;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+
+.original s {
+  color: #d3ddda;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  text-decoration-line: line-through;
+  text-decoration-thickness: 2px;
+}
+
+.corrected strong {
+  color: #fff;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.explanation {
+  margin: 11px 2px 0;
+  color: #d6e2de;
+  font-size: 0.76rem;
+  line-height: 1.75;
+}
+
+.vocabularyList { grid-template-columns: minmax(0, 1fr); }
+
+.vocabularyCard {
+  height: 100%;
+  padding: 14px;
+  border: 1px solid rgba(21, 37, 31, 0.08);
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.74);
+}
+
+.vocabularyCard h4 {
+  margin: 0;
+  color: var(--green-dark, #055e47);
+  font-size: 1rem;
+}
+
+.vocabularyCard p {
+  margin: 5px 0 0;
+  color: var(--muted, #6d7872);
+  font-size: 0.75rem;
+  line-height: 1.65;
+}
+
+.vocabularyCard .example {
+  padding-top: 7px;
+  border-top: 1px solid rgba(21, 37, 31, 0.07);
+  color: var(--ink, #15251f);
+  font-family: Arial, sans-serif;
+  text-align: left;
+}
+
+.strengths {
+  margin-top: 22px;
+  padding: 15px 16px;
+  border-radius: 18px;
+  background: var(--mint, #cdeee0);
+  color: var(--green-dark, #055e47);
+}
+
+.strengths h3 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.strengths ul {
+  display: grid;
+  gap: 7px;
+}
+
+.strengths li {
+  position: relative;
+  padding-inline-start: 18px;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.strengths li::before {
+  content: "✓";
+  position: absolute;
+  inset-inline-start: 0;
+  font-weight: 900;
+}
+
+.nextFocus {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border-inline-start: 4px solid var(--orange, #ff8359);
+  border-radius: 15px;
+  background: #fff0ea;
+}
+
+.nextFocus span {
+  color: #a4482a;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.nextFocus p {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.actions {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
+}
+
+.actions button {
+  min-height: 48px;
+  padding: 11px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 800;
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.actions button:hover { transform: translateY(-1px); }
+
+.actions button:focus-visible {
+  outline: 3px solid rgba(66, 108, 255, 0.42);
+  outline-offset: 3px;
+}
+
+.primaryAction {
+  border: 1px solid var(--green, #087a5b);
+  background: var(--green, #087a5b);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(8, 122, 91, 0.22);
+}
+
+.secondaryAction {
+  border: 1px solid rgba(21, 37, 31, 0.16);
+  background: rgba(255, 255, 255, 0.76);
+  color: var(--green-dark, #055e47);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 390px) {
+  .result { padding-inline: 22px; }
+  .vocabularyList { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .actions button { transition-duration: 0.01ms; }
+}
+
+@media (forced-colors: active) {
+  .corrected,
+  .primaryAction,
+  .secondaryAction { border: 2px solid ButtonText; }
+}

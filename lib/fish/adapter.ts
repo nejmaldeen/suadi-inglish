@@ -24,6 +24,8 @@ export type FishAsrTranscript = {
   duration?: number;
 };
 
+export type FishLanguageHint = "ar";
+
 export class FishConfigurationError extends Error {
   constructor() {
     super("Fish Audio is not configured.");
@@ -150,11 +152,13 @@ export async function transcribeWithFish(
   audio: File,
   environment: FishEnvironment,
   fetcher: FishFetcher = fetch,
+  languageHint?: FishLanguageHint,
 ): Promise<FishAsrTranscript> {
   const { apiKey } = fishConfiguration(environment);
   const formData = new FormData();
   formData.append("audio", audio, audio.name || "speech.webm");
   formData.append("ignore_timestamps", "true");
+  if (languageHint) formData.append("language", languageHint);
 
   return withFishTimeout(async (signal) => {
     const response = await fetcher(FISH_ASR_URL, {

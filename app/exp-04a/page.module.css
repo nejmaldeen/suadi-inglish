@@ -266,9 +266,164 @@
 .metrics dt { color: #6d7872; font-size: 9px; line-height: 1.4; }
 .metrics dd { margin: 5px 0 0; direction: ltr; font-family: Arial, sans-serif; font-size: 16px; font-weight: 900; }
 
+.diagnostics {
+  margin-top: 16px;
+  border: 1px solid #d9d8d2;
+  border-radius: 18px;
+  background: white;
+}
+
+.diagnostics summary {
+  padding: 15px 16px;
+  cursor: pointer;
+  color: #31433b;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.diagnosticBody {
+  padding: 0 16px 16px;
+}
+
+.diagnosticEmpty,
+.diagnosticNote,
+.trackSettings p {
+  margin: 0;
+  color: #6d7872;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.diagnosticActions,
+.abActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.diagnosticActions button,
+.abActions button {
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #d9d8d2;
+  border-radius: 11px;
+  background: #f8f6f0;
+  color: #31433b;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.diagnosticActions button:disabled,
+.abActions button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.audioFacts {
+  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+}
+
+.audioFacts > div,
+.trackSettings dl > div {
+  min-width: 0;
+  padding: 9px;
+  border-radius: 10px;
+  background: #f0eee7;
+}
+
+.audioFacts dt,
+.trackSettings dt {
+  color: #6d7872;
+  font-size: 9px;
+}
+
+.audioFacts dd,
+.trackSettings dd {
+  margin: 4px 0 0;
+  direction: ltr;
+  overflow-wrap: anywhere;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.trackSettings {
+  margin-top: 14px;
+}
+
+.trackSettings h3 {
+  margin: 0 0 8px;
+  font-size: 12px;
+}
+
+.trackSettings dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+}
+
+.abActions {
+  margin-top: 14px;
+}
+
+.abResults {
+  margin-top: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.abResults article {
+  min-height: 96px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #173d32;
+  color: white;
+}
+
+.abResults span {
+  color: #d9f06c;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 900;
+}
+
+.abResults p {
+  margin: 8px 0;
+  font-family: Arial, Tahoma, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.55;
+  unicode-bidi: plaintext;
+}
+
+.abResults small {
+  color: rgba(255, 255, 255, 0.66);
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+}
+
+.diagnosticError {
+  margin: 10px 0 0;
+  color: #a52f2f;
+  font-size: 11px;
+}
+
+.diagnosticNote {
+  margin-top: 10px;
+}
+
 .startButton:focus-visible,
 .endButton:focus-visible,
-.pushToTalk:focus-visible {
+.pushToTalk:focus-visible,
+.diagnostics summary:focus-visible,
+.diagnosticActions button:focus-visible,
+.abActions button:focus-visible {
   outline: 3px solid rgba(66, 108, 255, 0.32);
   outline-offset: 3px;
 }
@@ -286,6 +441,9 @@
   .status { align-self: flex-start; }
   .conversation { grid-template-columns: 1fr; }
   .metrics dl { grid-template-columns: repeat(2, 1fr); }
+  .audioFacts,
+  .trackSettings dl { grid-template-columns: repeat(2, 1fr); }
+  .abResults { grid-template-columns: 1fr; }
 }
 
 @media (max-height: 760px) and (min-width: 621px) {

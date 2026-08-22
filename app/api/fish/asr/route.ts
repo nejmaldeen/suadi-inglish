@@ -59,6 +59,11 @@ export function createFishAsrPostHandler(dependencies: FishAsrHandlerDependencie
   const logger = dependencies.logger ?? console;
 
   return async function post(request: Request) {
+    const requestedLanguage = request.headers.get("X-Fish-Language-Hint")?.trim().toLowerCase();
+    if (requestedLanguage && requestedLanguage !== "ar") {
+      return errorResponse(400, "invalid_language_hint", "Unsupported diagnostic language hint.");
+    }
+    const languageHint = requestedLanguage === "ar" ? "ar" : undefined;
     const rawContentType = request.headers.get("Content-Type") ?? "";
     const mimeType = rawContentType.split(";", 1)[0].trim().toLowerCase();
     if (!rawContentType) return errorResponse(400, "missing_audio", "An audio file is required.");
@@ -94,9 +99,14 @@ export function createFishAsrPostHandler(dependencies: FishAsrHandlerDependencie
         audio,
         await environment(),
         dependencies.fetcher,
+        languageHint,
       );
       return Response.json(
-        { ...transcript, serverMs: Math.round(performance.now() - startedAt) },
+        {
+          ...transcript,
+          languageMode: languageHint ?? "auto",
+          serverMs: Math.round(performance.now() - startedAt),
+        },
         { status: 200, headers: { "Cache-Control": "no-store" } },
       );
     } catch (error) {

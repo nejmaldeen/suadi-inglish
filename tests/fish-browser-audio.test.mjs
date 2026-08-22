@@ -2,9 +2,13 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import {
+  createFishAsrRequest,
+  convertRecordingToDiagnosticWav,
   convertRecordingToPcmWav,
   encodePcm16Wav,
   primeBrowserAudio,
+  retainDiagnosticWav,
+  safeMicrophoneTrackSettings,
 } from "../lib/fish/browser-audio.ts";
 
 function ascii(buffer, start, length) {
@@ -63,6 +67,114 @@ test("browser recordings are decoded and returned as actual WAV bytes", async ()
   assert.equal(converted.type, "audio/wav");
   assert.equal(ascii(await converted.arrayBuffer(), 0, 4), "RIFF");
   assert.equal(closed, true);
+});
+
+test("diagnostic WAV preserves decoded duration, rate, and boundary samples", async () => {
+  const sampleRate = 48_000;
+  const samples = new Float32Array(sampleRate);
+  samples[0] = -0.25;
+  samples[samples.length - 1] = 0.25;
+  const conversion = await convertRecordingToDiagnosticWav(
+    new Blob([new Uint8Array([1, 2, 3])], { type: "audio/webm;codecs=opus" }),
+    {
+      createAudioContext: () => ({
+        state: "running",
+        resume: async () => undefined,
+        close: async () => undefined,
+        decodeAudioData: async () => ({
+          length: samples.length,
+          numberOfChannels: 1,
+          sampleRate,
+          getChannelData: () => samples,
+        }),
+      }),
+    },
+  );
+  const bytes = await conversion.file.arrayBuffer();
+  const view = new DataView(bytes);
+
+  assert.equal(conversion.diagnostics.durationMs, 1000);
+  assert.equal(conversion.diagnostics.sampleRate, sampleRate);
+  assert.equal(conversion.diagnostics.channels, 1);
+  assert.equal(conversion.diagnostics.frames, sampleRate);
+  assert.equal(conversion.diagnostics.fileBytes, 44 + sampleRate * 2);
+  assert.equal(conversion.diagnostics.peak, 0.25);
+  assert.ok(conversion.diagnostics.rms > 0);
+  assert.equal(conversion.diagnostics.level, "weak");
+  assert.equal(view.getUint32(24, true), sampleRate);
+  assert.equal(view.getUint32(40, true), sampleRate * 2);
+  assert.equal(view.getInt16(44, true), -8192);
+  assert.equal(view.getInt16(44 + (sampleRate - 1) * 2, true), 8192);
+});
+
+test("playback URL, download artifact, and both ASR modes retain the exact same File", () => {
+  const file = new File([new Uint8Array([82, 73, 70, 70])], "speech.wav", {
+    type: "audio/wav",
+  });
+  let objectUrlInput;
+  let revokedUrl;
+  const artifact = retainDiagnosticWav(
+    {
+      file,
+      diagnostics: {
+        sourceMime: "audio/webm",
+        sourceBytes: 4,
+        mimeType: "audio/wav",
+        fileName: file.name,
+        fileBytes: file.size,
+        durationMs: 10,
+        sampleRate: 48_000,
+        channels: 1,
+        frames: 480,
+        rms: 0.1,
+        peak: 0.2,
+        clippedSamples: 0,
+        level: "healthy",
+      },
+    },
+    {
+      createObjectUrl: (value) => {
+        objectUrlInput = value;
+        return "blob:exact-wav";
+      },
+      revokeObjectUrl: (value) => {
+        revokedUrl = value;
+      },
+    },
+  );
+  const autoRequest = createFishAsrRequest(artifact.file, "auto");
+  const arRequest = createFishAsrRequest(artifact.file, "ar");
+
+  assert.strictEqual(artifact.file, file);
+  assert.strictEqual(objectUrlInput, file);
+  assert.strictEqual(autoRequest.body, file);
+  assert.strictEqual(arRequest.body, file);
+  assert.equal(new Headers(autoRequest.headers).has("X-Fish-Language-Hint"), false);
+  assert.equal(new Headers(arRequest.headers).get("X-Fish-Language-Hint"), "ar");
+  assert.equal(artifact.objectUrl, "blob:exact-wav");
+  artifact.release();
+  assert.equal(revokedUrl, "blob:exact-wav");
+});
+
+test("microphone diagnostics omit device identifiers and retain acoustic settings", () => {
+  assert.deepEqual(
+    safeMicrophoneTrackSettings({
+      deviceId: "private-device-id",
+      groupId: "private-group-id",
+      sampleRate: 48_000,
+      channelCount: 1,
+      echoCancellation: true,
+      noiseSuppression: false,
+      autoGainControl: true,
+    }),
+    {
+      sampleRate: 48_000,
+      channelCount: 1,
+      echoCancellation: true,
+      noiseSuppression: false,
+      autoGainControl: true,
+    },
+  );
 });
 
 test("audio priming resumes AudioContext and starts media synchronously", async () => {

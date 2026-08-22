@@ -4,9 +4,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { AgentSession, FishAgentError, SessionToken } from "@fishaudio/agent-client";
 import {
   AudioConversionError,
-  convertRecordingToPcmWav,
+  createFishAsrRequest,
+  convertRecordingToDiagnosticWav,
   primeBrowserAudio,
+  retainDiagnosticWav,
+  safeMicrophoneTrackSettings,
   type BrowserAudioUnlock,
+  type DiagnosticLanguageMode,
+  type DiagnosticWavArtifact,
 } from "@/lib/fish/browser-audio";
 import {
   createPushToTalkController,
@@ -51,10 +56,34 @@ type AsrDiagnostic = {
   upstreamCode?: string;
 };
 
+type DiagnosticResult = {
+  status: "idle" | "loading" | "success" | "error";
+  transcript?: string;
+  serverMs?: number;
+  error?: string;
+};
+
+type LastDiagnosticWav = DiagnosticWavArtifact & {
+  captureDurationMs?: number;
+  durationDeltaMs?: number;
+  microphoneSettings: Record<string, boolean | number | string>;
+};
+
+type DiagnosticResults = Record<DiagnosticLanguageMode, DiagnosticResult>;
+
 type FishSessionApiResponse = {
   sessionToken?: SessionToken;
   serverMs?: number;
   error?: string;
+};
+
+type FishAsrApiResponse = {
+  text?: unknown;
+  serverMs?: unknown;
+  languageMode?: unknown;
+  code?: unknown;
+  upstreamStatus?: unknown;
+  upstreamCode?: unknown;
 };
 
 const PHASE_LABELS: Record<ExperimentPhase, string> = {
@@ -126,6 +155,39 @@ function speechErrorMessage(
   return message + " رمز التشخيص: " + details.join(" · ") + ".";
 }
 
+const AUDIO_LEVEL_LABELS = {
+  weak: "الصوت ضعيف",
+  healthy: "المستوى مناسب",
+  clipping: "يوجد clipping",
+} as const;
+
+const MICROPHONE_SETTING_LABELS: Record<string, string> = {
+  sampleRate: "معدل الميكروفون",
+  sampleSize: "عمق العينة",
+  channelCount: "قنوات الميكروفون",
+  latency: "زمن المسار",
+  echoCancellation: "إلغاء الصدى",
+  noiseSuppression: "خفض الضجيج",
+  autoGainControl: "التحكم الآلي بالمستوى",
+};
+
+function formatBytes(bytes: number) {
+  if (bytes < 1024) return bytes + " B";
+  return (bytes / 1024).toFixed(bytes < 1024 * 100 ? 1 : 0) + " KB";
+}
+
+function formatDbfs(value: number) {
+  if (value <= 0) return "−∞ dBFS";
+  return (20 * Math.log10(value)).toFixed(1) + " dBFS";
+}
+
+function initialDiagnosticResults(): DiagnosticResults {
+  return {
+    auto: { status: "idle" },
+    ar: { status: "idle" },
+  };
+}
+
 export default function FishArabicEarExperiment() {
   const [phase, setPhase] = useState<ExperimentPhase>("idle");
   const [hasSession, setHasSession] = useState(false);
@@ -135,9 +197,15 @@ export default function FishArabicEarExperiment() {
   const [errorMessage, setErrorMessage] = useState("");
   const [timings, setTimings] = useState<Timings>({});
   const [agentAudioState, setAgentAudioState] = useState<AgentAudioState>("idle");
+  const [diagnosticWav, setDiagnosticWav] = useState<LastDiagnosticWav | null>(null);
+  const [diagnosticResults, setDiagnosticResults] =
+    useState<DiagnosticResults>(initialDiagnosticResults);
+  const [diagnosticError, setDiagnosticError] = useState("");
 
   const fishSession = useRef<AgentSession | null>(null);
   const recorder = useRef<PushToTalkController | null>(null);
+  const diagnosticWavRef = useRef<LastDiagnosticWav | null>(null);
+  const microphoneSettings = useRef<Record<string, boolean | number | string>>({});
   const audioUnlock = useRef<BrowserAudioUnlock | null>(null);
   const audioProbeTimers = useRef<number[]>([]);
   const agentAudioStateRef = useRef<AgentAudioState>("idle");
@@ -175,6 +243,30 @@ export default function FishArabicEarExperiment() {
     const unlock = audioUnlock.current;
     audioUnlock.current = null;
     if (unlock) void unlock.release();
+  }, []);
+
+  const storeDiagnosticWav = useCallback((conversion: Parameters<typeof retainDiagnosticWav>[0]) => {
+    const artifact = retainDiagnosticWav(conversion);
+    const captureDurationMs =
+      recordingStartedAt.current !== null && recordingEndedAt.current !== null
+        ? recordingEndedAt.current - recordingStartedAt.current
+        : undefined;
+    const next: LastDiagnosticWav = {
+      ...artifact,
+      captureDurationMs,
+      durationDeltaMs:
+        captureDurationMs === undefined
+          ? undefined
+          : artifact.diagnostics.durationMs - captureDurationMs,
+      microphoneSettings: { ...microphoneSettings.current },
+    };
+    const previous = diagnosticWavRef.current;
+    diagnosticWavRef.current = next;
+    setDiagnosticWav(next);
+    setDiagnosticResults(initialDiagnosticResults());
+    setDiagnosticError("");
+    previous?.release();
+    return next;
   }, []);
 
   const finishRecording = useCallback(() => {
@@ -245,6 +337,20 @@ export default function FishArabicEarExperiment() {
         }
       },
       {
+        ...(navigator.mediaDevices
+          ? {
+              mediaDevices: {
+                getUserMedia: async (constraints: MediaStreamConstraints) => {
+                  const stream = await navigator.mediaDevices.getUserMedia(constraints);
+                  const track = stream.getAudioTracks()[0];
+                  microphoneSettings.current = track
+                    ? safeMicrophoneTrackSettings(track.getSettings())
+                    : {};
+                  return stream;
+                },
+              },
+            }
+          : {}),
         endpoint: "/api/fish/asr",
         fetcher: async (input, init) => {
           const recording = init?.body;
@@ -253,40 +359,41 @@ export default function FishArabicEarExperiment() {
             throw new AudioConversionError();
           }
 
-          let wavRecording: File;
+          let retainedWav: LastDiagnosticWav;
           try {
-            wavRecording = await convertRecordingToPcmWav(recording);
+            const conversion = await convertRecordingToDiagnosticWav(recording);
+            retainedWav = storeDiagnosticWav(conversion);
           } catch (error) {
             asrDiagnostic.current = { code: "audio_conversion_failed" };
             throw error;
           }
 
           console.info("[EXP-04A audio]", {
-            sourceMime: recording.type || "unknown",
-            sourceBytes: recording.size,
-            uploadMime: wavRecording.type,
-            uploadName: wavRecording.name,
-            uploadBytes: wavRecording.size,
+            ...retainedWav.diagnostics,
+            captureDurationMs: retainedWav.captureDurationMs,
+            durationDeltaMs: retainedWav.durationDeltaMs,
           });
 
-          const headers = new Headers(init?.headers);
-          headers.set("Content-Type", "audio/wav");
-          headers.set("X-Audio-Filename", wavRecording.name);
+          const upload = createFishAsrRequest(retainedWav.file, "auto");
           const response = await fetch(input, {
             ...init,
-            headers,
-            body: wavRecording,
+            ...upload,
           });
-          const payload = (await response.clone().json().catch(() => null)) as {
-            serverMs?: unknown;
-            code?: unknown;
-            upstreamStatus?: unknown;
-            upstreamCode?: unknown;
-          } | null;
+          const payload = (await response
+            .clone()
+            .json()
+            .catch(() => null)) as FishAsrApiResponse | null;
           if (typeof payload?.serverMs === "number") {
             console.info(`[EXP-04A timing] fishAsrServer: ${Math.round(payload.serverMs)} ms`);
           }
           if (!response.ok) {
+            setDiagnosticResults((current) => ({
+              ...current,
+              auto: {
+                status: "error",
+                error: typeof payload?.code === "string" ? payload.code : "fish_asr_failed",
+              },
+            }));
             asrDiagnostic.current = {
               code: typeof payload?.code === "string" ? payload.code : "fish_asr_failed",
               upstreamStatus:
@@ -294,6 +401,16 @@ export default function FishArabicEarExperiment() {
               upstreamCode:
                 typeof payload?.upstreamCode === "string" ? payload.upstreamCode : undefined,
             };
+          } else {
+            setDiagnosticResults((current) => ({
+              ...current,
+              auto: {
+                status: typeof payload?.text === "string" ? "success" : "error",
+                transcript: typeof payload?.text === "string" ? payload.text : undefined,
+                serverMs: typeof payload?.serverMs === "number" ? payload.serverMs : undefined,
+                error: typeof payload?.text === "string" ? undefined : "empty_transcript",
+              },
+            }));
           }
           return response;
         },
@@ -306,13 +423,15 @@ export default function FishArabicEarExperiment() {
       activeRecorder.dispose();
       if (recorder.current === activeRecorder) recorder.current = null;
     };
-  }, [recordTiming, updateAgentAudioState]);
+  }, [recordTiming, storeDiagnosticWav, updateAgentAudioState]);
 
   useEffect(
     () => () => {
       pressHeld.current = false;
       clearAudioProbes();
       releaseAudioUnlock();
+      diagnosticWavRef.current?.release();
+      diagnosticWavRef.current = null;
       const activeSession = fishSession.current;
       fishSession.current = null;
       if (activeSession) void activeSession.end();
@@ -575,6 +694,70 @@ export default function FishArabicEarExperiment() {
     }
   };
 
+  const resendDiagnosticWav = async (languageMode: DiagnosticLanguageMode) => {
+    const active = diagnosticWavRef.current;
+    if (!active || diagnosticResults[languageMode].status === "loading") return;
+
+    setDiagnosticError("");
+    setDiagnosticResults((current) => ({
+      ...current,
+      [languageMode]: { status: "loading" },
+    }));
+    try {
+      const response = await fetch(
+        "/api/fish/asr",
+        createFishAsrRequest(active.file, languageMode),
+      );
+      const payload = (await response.json().catch(() => null)) as FishAsrApiResponse | null;
+      if (diagnosticWavRef.current !== active) return;
+      if (!response.ok || typeof payload?.text !== "string") {
+        const code = typeof payload?.code === "string" ? payload.code : "fish_asr_failed";
+        setDiagnosticResults((current) => ({
+          ...current,
+          [languageMode]: { status: "error", error: code },
+        }));
+        return;
+      }
+      setDiagnosticResults((current) => ({
+        ...current,
+        [languageMode]: {
+          status: "success",
+          transcript: payload.text as string,
+          serverMs: typeof payload.serverMs === "number" ? payload.serverMs : undefined,
+        },
+      }));
+    } catch {
+      if (diagnosticWavRef.current !== active) return;
+      setDiagnosticResults((current) => ({
+        ...current,
+        [languageMode]: { status: "error", error: "network_failed" },
+      }));
+    }
+  };
+
+  const playDiagnosticWav = async () => {
+    const active = diagnosticWavRef.current;
+    if (!active) return;
+    const player = new Audio(active.objectUrl);
+    setDiagnosticError("");
+    try {
+      await player.play();
+    } catch {
+      setDiagnosticError("تعذّر تشغيل WAV التشخيصي في هذا المتصفح.");
+    }
+  };
+
+  const downloadDiagnosticWav = () => {
+    const active = diagnosticWavRef.current;
+    if (!active) return;
+    const link = document.createElement("a");
+    link.href = active.objectUrl;
+    link.download = active.file.name;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+  };
+
   const recordingBlocked =
     !hasSession ||
     phase === "connecting" ||
@@ -691,6 +874,172 @@ export default function FishArabicEarExperiment() {
             ))}
           </dl>
         </section>
+
+        <details className={styles.diagnostics}>
+          <summary>تشخيص التسجيل A/B</summary>
+          <div className={styles.diagnosticBody}>
+            {!diagnosticWav ? (
+              <p className={styles.diagnosticEmpty}>
+                سجّل محاولة واحدة للاحتفاظ بالـWAV الفعلي الذي سيُرسل إلى Fish.
+              </p>
+            ) : (
+              <>
+                <div className={styles.diagnosticActions}>
+                  <button type="button" onClick={() => void playDiagnosticWav()}>
+                    استمع إلى تسجيلك
+                  </button>
+                  <button type="button" onClick={downloadDiagnosticWav}>
+                    تنزيل WAV التشخيصي
+                  </button>
+                </div>
+
+                <dl className={styles.audioFacts}>
+                  <div>
+                    <dt>MIME الحقيقي</dt>
+                    <dd>{diagnosticWav.diagnostics.mimeType}</dd>
+                  </div>
+                  <div>
+                    <dt>اسم الملف</dt>
+                    <dd>{diagnosticWav.diagnostics.fileName}</dd>
+                  </div>
+                  <div>
+                    <dt>حجم WAV</dt>
+                    <dd>{formatBytes(diagnosticWav.diagnostics.fileBytes)}</dd>
+                  </div>
+                  <div>
+                    <dt>صيغة المصدر</dt>
+                    <dd>{diagnosticWav.diagnostics.sourceMime}</dd>
+                  </div>
+                  <div>
+                    <dt>حجم المصدر</dt>
+                    <dd>{formatBytes(diagnosticWav.diagnostics.sourceBytes)}</dd>
+                  </div>
+                  <div>
+                    <dt>مدة WAV</dt>
+                    <dd>{diagnosticWav.diagnostics.durationMs.toFixed(0)} ms</dd>
+                  </div>
+                  <div>
+                    <dt>مدة الضغط الفعلية</dt>
+                    <dd>
+                      {diagnosticWav.captureDurationMs === undefined
+                        ? "—"
+                        : diagnosticWav.captureDurationMs.toFixed(0) + " ms"}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>فرق المدة</dt>
+                    <dd>
+                      {diagnosticWav.durationDeltaMs === undefined
+                        ? "—"
+                        : diagnosticWav.durationDeltaMs.toFixed(0) + " ms"}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Sample rate</dt>
+                    <dd>{diagnosticWav.diagnostics.sampleRate.toLocaleString("en-US")} Hz</dd>
+                  </div>
+                  <div>
+                    <dt>القنوات</dt>
+                    <dd>{diagnosticWav.diagnostics.channels} · PCM16 mono</dd>
+                  </div>
+                  <div>
+                    <dt>RMS</dt>
+                    <dd>
+                      {diagnosticWav.diagnostics.rms.toFixed(4)} ·{" "}
+                      {formatDbfs(diagnosticWav.diagnostics.rms)}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>Peak</dt>
+                    <dd>
+                      {diagnosticWav.diagnostics.peak.toFixed(4)} ·{" "}
+                      {formatDbfs(diagnosticWav.diagnostics.peak)}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt>مؤشر المستوى</dt>
+                    <dd>{AUDIO_LEVEL_LABELS[diagnosticWav.diagnostics.level]}</dd>
+                  </div>
+                  <div>
+                    <dt>عينات clipping</dt>
+                    <dd>{diagnosticWav.diagnostics.clippedSamples.toLocaleString("en-US")}</dd>
+                  </div>
+                </dl>
+
+                <div className={styles.trackSettings}>
+                  <h3>إعدادات microphone track الفعلية</h3>
+                  {Object.keys(diagnosticWav.microphoneSettings).length === 0 ? (
+                    <p>لم يُرجع المتصفح إعدادات قابلة للعرض.</p>
+                  ) : (
+                    <dl>
+                      {Object.entries(diagnosticWav.microphoneSettings).map(([key, value]) => (
+                        <div key={key}>
+                          <dt>{MICROPHONE_SETTING_LABELS[key] ?? key}</dt>
+                          <dd>{String(value)}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </div>
+
+                <div className={styles.abActions}>
+                  <button
+                    type="button"
+                    onClick={() => void resendDiagnosticWav("auto")}
+                    disabled={diagnosticResults.auto.status === "loading"}
+                  >
+                    {diagnosticResults.auto.status === "loading"
+                      ? "يفرّغ تلقائيًا…"
+                      : "إعادة التفريغ — auto"}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => void resendDiagnosticWav("ar")}
+                    disabled={diagnosticResults.ar.status === "loading"}
+                  >
+                    {diagnosticResults.ar.status === "loading"
+                      ? "يفرّغ مع ar…"
+                      : "إعادة التفريغ — ar"}
+                  </button>
+                </div>
+
+                <div className={styles.abResults}>
+                  {(["auto", "ar"] as const).map((mode) => {
+                    const result = diagnosticResults[mode];
+                    return (
+                      <article key={mode}>
+                        <span>{mode === "auto" ? "Auto detection" : "Language hint: ar"}</span>
+                        <p dir="auto">
+                          {result.status === "success"
+                            ? result.transcript
+                            : result.status === "loading"
+                              ? "جارٍ التفريغ…"
+                              : result.status === "error"
+                                ? "فشل التشخيص: " + result.error
+                                : "لم تُجر المقارنة بعد."}
+                        </p>
+                        <small>
+                          {result.serverMs === undefined
+                            ? "—"
+                            : result.serverMs.toLocaleString("en-US") + " ms"}
+                        </small>
+                      </article>
+                    );
+                  })}
+                </div>
+              </>
+            )}
+
+            {diagnosticError && (
+              <p className={styles.diagnosticError} role="alert">
+                {diagnosticError}
+              </p>
+            )}
+            <p className={styles.diagnosticNote}>
+              خيار ar تشخيصي فقط؛ المسار الأساسي يبقى على الاكتشاف التلقائي للجمل المختلطة.
+            </p>
+          </div>
+        </details>
       </section>
     </main>
   );

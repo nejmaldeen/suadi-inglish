@@ -20,13 +20,15 @@ const sessionToken = {
   token: "short-lived-browser-session-token",
 };
 
-function audioRequest(file) {
+function audioRequest(file, languageHint) {
+  const headers = {
+    "Content-Type": file.type,
+    "X-Audio-Filename": file.name,
+  };
+  if (languageHint) headers["X-Fish-Language-Hint"] = languageHint;
   return new Request("http://localhost/api/fish/asr", {
     method: "POST",
-    headers: {
-      "Content-Type": file.type,
-      "X-Audio-Filename": file.name,
-    },
+    headers,
     body: file,
   });
 }
@@ -92,6 +94,7 @@ test("POST /api/fish/asr sends multipart audio with auto language detection", as
   assert.equal(response.status, 200);
   assert.equal(payload.text, expected);
   assert.equal(payload.duration, 3.42);
+  assert.equal(payload.languageMode, "auto");
   assert.equal(typeof payload.serverMs, "number");
   assert.equal(upstreamRequest.input, "https://api.fish.audio/v1/asr");
   assert.equal(upstreamRequest.init.headers.Authorization, "Bearer server-only-fish-key");
@@ -99,6 +102,47 @@ test("POST /api/fish/asr sends multipart audio with auto language detection", as
   assert.equal(upstreamRequest.init.body.get("audio").name, "saudi-mixed.wav");
   assert.equal(upstreamRequest.init.body.get("ignore_timestamps"), "true");
   assert.equal(upstreamRequest.init.body.has("language"), false);
+});
+
+test("POST /api/fish/asr applies ar only as an explicit diagnostic hint", async () => {
+  let upstreamRequest;
+  const bytes = new Uint8Array([82, 73, 70, 70, 9, 8, 7, 6]);
+  const handler = createFishAsrPostHandler({
+    environment,
+    fetcher: async (input, init) => {
+      upstreamRequest = { input: String(input), init };
+      return Response.json({ text: "التفريغ العربي", duration: 1 });
+    },
+  });
+  const response = await handler(
+    audioRequest(new File([bytes], "same.wav", { type: "audio/wav" }), "ar"),
+  );
+  const payload = await response.json();
+  const upstreamAudio = upstreamRequest.init.body.get("audio");
+
+  assert.equal(response.status, 200);
+  assert.equal(payload.languageMode, "ar");
+  assert.equal(upstreamRequest.init.body.get("language"), "ar");
+  assert.equal(upstreamRequest.init.body.get("ignore_timestamps"), "true");
+  assert.deepEqual(new Uint8Array(await upstreamAudio.arrayBuffer()), bytes);
+});
+
+test("POST /api/fish/asr rejects non-diagnostic language hints before Fish", async () => {
+  let upstreamCalls = 0;
+  const handler = createFishAsrPostHandler({
+    environment,
+    fetcher: async () => {
+      upstreamCalls += 1;
+      return Response.json({ text: "unexpected" });
+    },
+  });
+  const response = await handler(
+    audioRequest(new File([new Uint8Array([1])], "speech.wav", { type: "audio/wav" }), "en"),
+  );
+
+  assert.equal(response.status, 400);
+  assert.equal((await response.json()).code, "invalid_language_hint");
+  assert.equal(upstreamCalls, 0);
 });
 
 test("Fish ASR route preserves all acceptance transcripts without correction", async (t) => {

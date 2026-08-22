@@ -20,4 +20,6 @@ test("voice credentials are absent from browser and public artifacts", async () 
 
   assert.doesNotMatch(joined, /ELEVENLABS_API_KEY/);
   assert.doesNotMatch(joined, /api\.elevenlabs\.io\/v1\/text-to-speech/);
+  assert.doesNotMatch(joined, /FISH_API_KEY/);
+  assert.doesNotMatch(joined, /server-only-fish-key|never-return-this-fish-key/);
 });

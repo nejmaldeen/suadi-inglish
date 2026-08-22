@@ -83,8 +83,8 @@ test("POST /api/fish/asr sends multipart audio with auto language detection", as
     },
   });
 
-  const audio = new File([new Uint8Array([26, 69, 223, 163])], "saudi-mixed.webm", {
-    type: "audio/webm",
+  const audio = new File([new Uint8Array([82, 73, 70, 70])], "saudi-mixed.wav", {
+    type: "audio/wav",
   });
   const response = await handler(audioRequest(audio));
   const payload = await response.json();
@@ -96,7 +96,7 @@ test("POST /api/fish/asr sends multipart audio with auto language detection", as
   assert.equal(upstreamRequest.input, "https://api.fish.audio/v1/asr");
   assert.equal(upstreamRequest.init.headers.Authorization, "Bearer server-only-fish-key");
   assert.equal(upstreamRequest.init.headers["Content-Type"], undefined);
-  assert.equal(upstreamRequest.init.body.get("audio").name, "saudi-mixed.webm");
+  assert.equal(upstreamRequest.init.body.get("audio").name, "saudi-mixed.wav");
   assert.equal(upstreamRequest.init.body.get("ignore_timestamps"), "true");
   assert.equal(upstreamRequest.init.body.has("language"), false);
 });
@@ -161,18 +161,32 @@ test("POST /api/fish/asr rejects invalid audio before calling Fish", async (t) =
   assert.equal(upstreamCalls, 0);
 });
 
-test("POST /api/fish/asr returns a safe provider error", async () => {
+test("POST /api/fish/asr returns safe, useful upstream diagnostics", async () => {
   const secret = "never-return-this-fish-key";
+  const warnings = [];
   const handler = createFishAsrPostHandler({
     environment: async () => ({ FISH_API_KEY: secret, FISH_AGENT_ID }),
-    fetcher: async () => Response.json({ detail: `leaked ${secret}` }, { status: 401 }),
+    fetcher: async () =>
+      Response.json(
+        { code: "unsupported_audio", message: `Unsupported container ${secret}` },
+        { status: 422 },
+      ),
+    logger: { warn: (...values) => warnings.push(values) },
   });
   const response = await handler(
-    audioRequest(new File([new Uint8Array([1])], "speech.webm", { type: "audio/webm" })),
+    audioRequest(new File([new Uint8Array([1])], "speech.wav", { type: "audio/wav" })),
   );
   const body = await response.text();
 
-  assert.equal(response.status, 502);
+  assert.equal(response.status, 422);
   assert.equal(body.includes(secret), false);
-  assert.deepEqual(JSON.parse(body), { code: "provider_failed", error: "Fish ASR failed." });
+  assert.deepEqual(JSON.parse(body), {
+    code: "fish_audio_rejected",
+    error: "Fish ASR rejected the audio file.",
+    upstreamStatus: 422,
+    upstreamCode: "unsupported_audio",
+    upstreamMessage: "Unsupported container [redacted]",
+  });
+  assert.equal(JSON.stringify(warnings).includes(secret), false);
+  assert.equal(warnings.length, 1);
 });

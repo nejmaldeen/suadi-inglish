@@ -33,11 +33,15 @@ export class FishConfigurationError extends Error {
 
 export class FishProviderError extends Error {
   readonly status?: number;
+  readonly upstreamCode?: string;
+  readonly upstreamMessage?: string;
 
-  constructor(status?: number) {
+  constructor(status?: number, upstreamCode?: string, upstreamMessage?: string) {
     super("Fish Audio request failed.");
     this.name = "FishProviderError";
     this.status = status;
+    this.upstreamCode = upstreamCode;
+    this.upstreamMessage = upstreamMessage;
   }
 }
 
@@ -65,6 +69,42 @@ function isFishSessionToken(value: unknown): value is FishSessionToken {
     typeof token.max_duration_seconds === "number" &&
     typeof token.livekit_url === "string" &&
     typeof token.token === "string"
+  );
+}
+
+function safeProviderText(value: unknown, apiKey: string, maximumLength: number) {
+  if (typeof value !== "string") return undefined;
+  const redacted = value.replaceAll(apiKey, "[redacted]").replace(/[\r\n\t]+/g, " ").trim();
+  return redacted ? redacted.slice(0, maximumLength) : undefined;
+}
+
+async function fishProviderError(response: Response, apiKey: string) {
+  let code: unknown;
+  let message: unknown;
+  try {
+    const body = (await response.json()) as {
+      code?: unknown;
+      error?: unknown;
+      message?: unknown;
+      detail?: unknown;
+    };
+    code = body.code;
+    message = body.message ?? body.error;
+    if (Array.isArray(body.detail)) {
+      const first = body.detail[0] as { type?: unknown; msg?: unknown } | undefined;
+      code ??= first?.type;
+      message ??= first?.msg;
+    } else {
+      message ??= body.detail;
+    }
+  } catch {
+    // A non-JSON provider response is intentionally not copied to the client.
+  }
+
+  return new FishProviderError(
+    response.status,
+    safeProviderText(code, apiKey, 64),
+    safeProviderText(message, apiKey, 180),
   );
 }
 
@@ -98,7 +138,7 @@ export async function createFishAgentSession(
       },
       body: JSON.stringify({ agent_id: agentId }),
     });
-    if (!response.ok) throw new FishProviderError(response.status);
+    if (!response.ok) throw await fishProviderError(response, apiKey);
 
     const payload: unknown = await response.json();
     if (!isFishSessionToken(payload)) throw new FishProviderError(response.status);
@@ -126,7 +166,7 @@ export async function transcribeWithFish(
       },
       body: formData,
     });
-    if (!response.ok) throw new FishProviderError(response.status);
+    if (!response.ok) throw await fishProviderError(response, apiKey);
 
     const payload = (await response.json()) as { text?: unknown; duration?: unknown };
     const text = typeof payload.text === "string" ? payload.text.trim() : "";

@@ -20,17 +20,43 @@ async function readFishEnvironment(): Promise<FishEnvironment> {
   }
 }
 
-function errorResponse(status: number, code: string, message: string) {
-  return Response.json({ code, error: message }, { status, headers: { "Cache-Control": "no-store" } });
+function errorResponse(
+  status: number,
+  code: string,
+  message: string,
+  diagnostics?: { upstreamStatus?: number; upstreamCode?: string; upstreamMessage?: string },
+) {
+  return Response.json(
+    { code, error: message, ...diagnostics },
+    { status, headers: { "Cache-Control": "no-store" } },
+  );
+}
+
+function providerFailure(error: FishProviderError) {
+  if (error.status === 400 || error.status === 415 || error.status === 422) {
+    return { status: 422, code: "fish_audio_rejected", message: "Fish ASR rejected the audio file." };
+  }
+  if (error.status === 401 || error.status === 403) {
+    return { status: 502, code: "fish_auth_failed", message: "Fish ASR authentication failed." };
+  }
+  if (error.status === 402) {
+    return { status: 503, code: "fish_quota_exceeded", message: "Fish ASR quota is unavailable." };
+  }
+  if (error.status === 429) {
+    return { status: 503, code: "fish_rate_limited", message: "Fish ASR is rate limited." };
+  }
+  return { status: 502, code: "provider_failed", message: "Fish ASR failed." };
 }
 
 type FishAsrHandlerDependencies = {
   environment?: () => Promise<FishEnvironment>;
   fetcher?: FishFetcher;
+  logger?: Pick<Console, "warn">;
 };
 
 export function createFishAsrPostHandler(dependencies: FishAsrHandlerDependencies = {}) {
   const environment = dependencies.environment ?? readFishEnvironment;
+  const logger = dependencies.logger ?? console;
 
   return async function post(request: Request) {
     const rawContentType = request.headers.get("Content-Type") ?? "";
@@ -81,7 +107,14 @@ export function createFishAsrPostHandler(dependencies: FishAsrHandlerDependencie
         return errorResponse(422, "no_speech", "No speech was detected.");
       }
       if (error instanceof FishProviderError) {
-        return errorResponse(502, "provider_failed", "Fish ASR failed.");
+        const failure = providerFailure(error);
+        const diagnostics = {
+          upstreamStatus: error.status,
+          ...(error.upstreamCode ? { upstreamCode: error.upstreamCode } : {}),
+          ...(error.upstreamMessage ? { upstreamMessage: error.upstreamMessage } : {}),
+        };
+        logger.warn("[EXP-04A Fish ASR] upstream request rejected", diagnostics);
+        return errorResponse(failure.status, failure.code, failure.message, diagnostics);
       }
       return errorResponse(500, "internal_error", "Fish ASR failed.");
     }

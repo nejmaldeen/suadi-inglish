@@ -3,6 +3,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { AgentSession, FishAgentError, SessionToken } from "@fishaudio/agent-client";
 import {
+  AudioConversionError,
+  convertRecordingToPcmWav,
+  primeBrowserAudio,
+  type BrowserAudioUnlock,
+} from "@/lib/fish/browser-audio";
+import {
   createPushToTalkController,
   type PushToTalkController,
 } from "@/lib/speech/recorder";
@@ -30,6 +36,21 @@ type TimingKey =
 
 type Timings = Partial<Record<TimingKey, number>>;
 
+type AgentAudioState =
+  | "idle"
+  | "unlocking"
+  | "ready"
+  | "text_received"
+  | "starting"
+  | "audible"
+  | "blocked";
+
+type AsrDiagnostic = {
+  code: string;
+  upstreamStatus?: number;
+  upstreamCode?: string;
+};
+
 type FishSessionApiResponse = {
   sessionToken?: SessionToken;
   serverMs?: number;
@@ -46,6 +67,16 @@ const PHASE_LABELS: Record<ExperimentPhase, string> = {
   ending: "ينهي الجلسة",
   ended: "انتهت الجلسة",
   error: "حدث خطأ",
+};
+
+const AGENT_AUDIO_LABELS: Record<AgentAudioState, string> = {
+  idle: "الصوت لم يبدأ",
+  unlocking: "يفتح الصوت",
+  ready: "الصوت جاهز",
+  text_received: "وصل النص — بانتظار الصوت",
+  starting: "وصل النص — يشغّل الصوت",
+  audible: "بدأ الصوت المسموع",
+  blocked: "وصل النص — الصوت محجوب",
 };
 
 const TIMING_LABELS: Array<{ key: TimingKey; label: string }> = [
@@ -78,6 +109,23 @@ function safeSessionError(error: unknown) {
   return "تعذّر بدء جلسة Fish Agent أو استمرارها. حاول مرة أخرى.";
 }
 
+function speechErrorMessage(
+  errorCode: SpeechInputErrorCode | undefined,
+  diagnostic: AsrDiagnostic | null,
+) {
+  const message = errorCode
+    ? SPEECH_ERROR_MESSAGES[errorCode]
+    : "حدث خطأ غير متوقع أثناء التسجيل.";
+  if (!diagnostic) return message;
+
+  const details = [
+    diagnostic.code,
+    diagnostic.upstreamStatus ? "HTTP " + diagnostic.upstreamStatus : "",
+    diagnostic.upstreamCode ?? "",
+  ].filter(Boolean);
+  return message + " رمز التشخيص: " + details.join(" · ") + ".";
+}
+
 export default function FishArabicEarExperiment() {
   const [phase, setPhase] = useState<ExperimentPhase>("idle");
   const [hasSession, setHasSession] = useState(false);
@@ -86,9 +134,14 @@ export default function FishArabicEarExperiment() {
   const [agentText, setAgentText] = useState("");
   const [errorMessage, setErrorMessage] = useState("");
   const [timings, setTimings] = useState<Timings>({});
+  const [agentAudioState, setAgentAudioState] = useState<AgentAudioState>("idle");
 
   const fishSession = useRef<AgentSession | null>(null);
   const recorder = useRef<PushToTalkController | null>(null);
+  const audioUnlock = useRef<BrowserAudioUnlock | null>(null);
+  const audioProbeTimers = useRef<number[]>([]);
+  const agentAudioStateRef = useRef<AgentAudioState>("idle");
+  const asrDiagnostic = useRef<AsrDiagnostic | null>(null);
   const pressHeld = useRef(false);
   const attempt = useRef(0);
   const sentAttempt = useRef(0);
@@ -97,11 +150,31 @@ export default function FishArabicEarExperiment() {
   const asrStartedAt = useRef<number | null>(null);
   const asrCompletedAt = useRef<number | null>(null);
   const replyMeasuredForAttempt = useRef(0);
+  const agentReplyArrived = useRef(false);
 
   const recordTiming = useCallback((key: TimingKey, elapsedMs: number) => {
     const rounded = Math.max(0, Math.round(elapsedMs));
     setTimings((current) => ({ ...current, [key]: rounded }));
     console.info(`[EXP-04A timing] ${key}: ${rounded} ms`);
+  }, []);
+
+  const updateAgentAudioState = useCallback((next: AgentAudioState) => {
+    agentAudioStateRef.current = next;
+    setAgentAudioState(next);
+  }, []);
+
+  const clearAudioProbes = useCallback(() => {
+    for (const timer of audioProbeTimers.current) {
+      window.clearInterval(timer);
+      window.clearTimeout(timer);
+    }
+    audioProbeTimers.current = [];
+  }, []);
+
+  const releaseAudioUnlock = useCallback(() => {
+    const unlock = audioUnlock.current;
+    audioUnlock.current = null;
+    if (unlock) void unlock.release();
   }, []);
 
   const finishRecording = useCallback(() => {
@@ -128,6 +201,8 @@ export default function FishArabicEarExperiment() {
           setPhase("listening");
           setUserText("");
           setErrorMessage("");
+          asrDiagnostic.current = null;
+          updateAgentAudioState("ready");
           return;
         }
 
@@ -166,22 +241,59 @@ export default function FishArabicEarExperiment() {
 
         if (state.status === "error") {
           setPhase("error");
-          setErrorMessage(
-            state.errorCode
-              ? SPEECH_ERROR_MESSAGES[state.errorCode]
-              : "حدث خطأ غير متوقع أثناء التسجيل.",
-          );
+          setErrorMessage(speechErrorMessage(state.errorCode, asrDiagnostic.current));
         }
       },
       {
         endpoint: "/api/fish/asr",
         fetcher: async (input, init) => {
-          const response = await fetch(input, init);
+          const recording = init?.body;
+          if (!(recording instanceof Blob)) {
+            asrDiagnostic.current = { code: "invalid_client_audio" };
+            throw new AudioConversionError();
+          }
+
+          let wavRecording: File;
+          try {
+            wavRecording = await convertRecordingToPcmWav(recording);
+          } catch (error) {
+            asrDiagnostic.current = { code: "audio_conversion_failed" };
+            throw error;
+          }
+
+          console.info("[EXP-04A audio]", {
+            sourceMime: recording.type || "unknown",
+            sourceBytes: recording.size,
+            uploadMime: wavRecording.type,
+            uploadName: wavRecording.name,
+            uploadBytes: wavRecording.size,
+          });
+
+          const headers = new Headers(init?.headers);
+          headers.set("Content-Type", "audio/wav");
+          headers.set("X-Audio-Filename", wavRecording.name);
+          const response = await fetch(input, {
+            ...init,
+            headers,
+            body: wavRecording,
+          });
           const payload = (await response.clone().json().catch(() => null)) as {
             serverMs?: unknown;
+            code?: unknown;
+            upstreamStatus?: unknown;
+            upstreamCode?: unknown;
           } | null;
           if (typeof payload?.serverMs === "number") {
             console.info(`[EXP-04A timing] fishAsrServer: ${Math.round(payload.serverMs)} ms`);
+          }
+          if (!response.ok) {
+            asrDiagnostic.current = {
+              code: typeof payload?.code === "string" ? payload.code : "fish_asr_failed",
+              upstreamStatus:
+                typeof payload?.upstreamStatus === "number" ? payload.upstreamStatus : undefined,
+              upstreamCode:
+                typeof payload?.upstreamCode === "string" ? payload.upstreamCode : undefined,
+            };
           }
           return response;
         },
@@ -194,16 +306,18 @@ export default function FishArabicEarExperiment() {
       activeRecorder.dispose();
       if (recorder.current === activeRecorder) recorder.current = null;
     };
-  }, [recordTiming]);
+  }, [recordTiming, updateAgentAudioState]);
 
   useEffect(
     () => () => {
       pressHeld.current = false;
+      clearAudioProbes();
+      releaseAudioUnlock();
       const activeSession = fishSession.current;
       fishSession.current = null;
       if (activeSession) void activeSession.end();
     },
-    [],
+    [clearAudioProbes, releaseAudioUnlock],
   );
 
   const measureReplyStart = useCallback(() => {
@@ -219,13 +333,117 @@ export default function FishArabicEarExperiment() {
     }
   }, [recordTiming]);
 
+  const startAgentAudio = useCallback(
+    (session: AgentSession) => {
+      if (agentAudioStateRef.current === "audible" || agentAudioStateRef.current === "starting") {
+        return;
+      }
+
+      clearAudioProbes();
+      session.setOutputVolume(1);
+      updateAgentAudioState("starting");
+
+      for (const delay of [0, 150, 500, 1000]) {
+        const timer = window.setTimeout(() => {
+          if (fishSession.current !== session || session.status === "ended") return;
+          session.setOutputVolume(1);
+          void session.startAudio().catch((error: unknown) => {
+            if ((error as { name?: string }).name === "NotAllowedError") {
+              clearAudioProbes();
+              updateAgentAudioState("blocked");
+              setErrorMessage(
+                "وصل نص الوكيل، لكن المتصفح حجب الصوت (audio_playback_blocked). ابدأ جلسة جديدة واضغط زر البدء مباشرة.",
+              );
+            }
+          });
+        }, delay);
+        audioProbeTimers.current.push(timer);
+      }
+
+      const probe = window.setInterval(() => {
+        if (fishSession.current !== session) {
+          clearAudioProbes();
+          return;
+        }
+        if (session.getOutputVolume() > 0.002) {
+          clearAudioProbes();
+          updateAgentAudioState("audible");
+          measureReplyStart();
+          releaseAudioUnlock();
+        }
+      }, 80);
+      const timeout = window.setTimeout(() => {
+        if (agentAudioStateRef.current !== "audible" && fishSession.current === session) {
+          clearAudioProbes();
+          updateAgentAudioState("blocked");
+          setErrorMessage(
+            "وصل نص الوكيل، لكن لم يبدأ صوت مسموع (agent_audio_silent). تحقق من إخراج الصوت ثم ابدأ جلسة جديدة.",
+          );
+        }
+      }, 4000);
+      audioProbeTimers.current.push(probe, timeout);
+    },
+    [
+      clearAudioProbes,
+      measureReplyStart,
+      releaseAudioUnlock,
+      updateAgentAudioState,
+    ],
+  );
+
+  const handleAgentText = useCallback(
+    (text: string) => {
+      agentReplyArrived.current = true;
+      setAgentText(text);
+      if (
+        agentAudioStateRef.current !== "audible" &&
+        agentAudioStateRef.current !== "starting"
+      ) {
+        updateAgentAudioState("text_received");
+      }
+      const activeSession = fishSession.current;
+      if (activeSession) startAgentAudio(activeSession);
+    },
+    [startAgentAudio, updateAgentAudioState],
+  );
+
   const startSession = async () => {
     if (fishSession.current || phase === "connecting") return;
+
+    releaseAudioUnlock();
+    let browserUnlock: BrowserAudioUnlock | null = null;
+    try {
+      browserUnlock = primeBrowserAudio();
+      audioUnlock.current = browserUnlock;
+      updateAgentAudioState("unlocking");
+      void browserUnlock.ready
+        .then(() => {
+          if (
+            audioUnlock.current === browserUnlock &&
+            agentAudioStateRef.current === "unlocking"
+          ) {
+            updateAgentAudioState("ready");
+          }
+        })
+        .catch(() => {
+          if (audioUnlock.current === browserUnlock) {
+            updateAgentAudioState("blocked");
+            setErrorMessage(
+              "تعذّر فتح تشغيل الصوت من نقرة البدء (audio_unlock_failed). تحقق من إعدادات التشغيل التلقائي.",
+            );
+          }
+        });
+    } catch {
+      updateAgentAudioState("blocked");
+    }
+
     setPhase("connecting");
     setErrorMessage("");
     setUserText("");
     setAgentText("");
     setTimings({});
+    agentReplyArrived.current = false;
+    clearAudioProbes();
 
     let startedSession: AgentSession | null = null;
     try {
@@ -250,16 +468,20 @@ export default function FishArabicEarExperiment() {
           onModeChange: (mode) => {
             if (mode === "thinking") setPhase("thinking");
             if (mode === "speaking") {
+              agentReplyArrived.current = true;
               setPhase("speaking");
-              measureReplyStart();
+              const activeSession = fishSession.current;
+              if (activeSession) startAgentAudio(activeSession);
             }
           },
-          onAgentResponseDelta: ({ text }) => setAgentText(text),
-          onAgentResponse: ({ text }) => setAgentText(text),
+          onAgentResponseDelta: ({ text }) => handleAgentText(text),
+          onAgentResponse: ({ text }) => handleAgentText(text),
           onMessage: (message) => {
-            if (message.role === "agent") setAgentText(message.text);
+            if (message.role === "agent") handleAgentText(message.text);
           },
           onDisconnect: () => {
+            clearAudioProbes();
+            releaseAudioUnlock();
             fishSession.current = null;
             setHasSession(false);
             setPhase("ended");
@@ -271,16 +493,26 @@ export default function FishArabicEarExperiment() {
         },
       });
 
-      await startedSession.setMicMuted(true);
-      await startedSession.startAudio();
       fishSession.current = startedSession;
+      startedSession.setOutputVolume(1);
+      await startedSession.setMicMuted(true);
+      await browserUnlock?.ready.catch(() => undefined);
+      void startedSession.startAudio().catch(() => {
+        updateAgentAudioState("blocked");
+      });
       setHasSession(true);
       recordTiming("realtimeConnect", performance.now() - connectStartedAt);
       setPhase(startedSession.mode === "speaking" ? "speaking" : "idle");
+      if (agentReplyArrived.current || startedSession.mode === "speaking") {
+        startAgentAudio(startedSession);
+      }
     } catch (error) {
       if (startedSession) await startedSession.end().catch(() => undefined);
       fishSession.current = null;
       setHasSession(false);
+      clearAudioProbes();
+      releaseAudioUnlock();
+      updateAgentAudioState("blocked");
       setPhase("error");
       setErrorMessage(safeSessionError(error));
     }
@@ -299,6 +531,9 @@ export default function FishArabicEarExperiment() {
 
     if (activeSession.isSpeaking) activeSession.interrupt();
 
+    clearAudioProbes();
+    updateAgentAudioState("ready");
+    agentReplyArrived.current = false;
     attempt.current += 1;
     recordingStartedAt.current = null;
     recordingEndedAt.current = null;
@@ -319,6 +554,9 @@ export default function FishArabicEarExperiment() {
 
   const endSession = async () => {
     pressHeld.current = false;
+    clearAudioProbes();
+    releaseAudioUnlock();
+    updateAgentAudioState("idle");
     recorder.current?.reset();
     const activeSession = fishSession.current;
     fishSession.current = null;
@@ -434,7 +672,7 @@ export default function FishArabicEarExperiment() {
             <p dir="auto">{userText || "سيظهر تفريغ Fish ASR هنا كما قيل، من دون تصحيح مسبق."}</p>
           </article>
           <article className={styles.agentCard}>
-            <span>رد Fish Agent</span>
+            <span>رد Fish Agent · {AGENT_AUDIO_LABELS[agentAudioState]}</span>
             <p dir="auto">{agentText || "سيظهر نص رد الوكيل هنا، ويُسمع بصوته المحدد."}</p>
           </article>
         </section>

@@ -8,7 +8,16 @@ test("EXP-04A starts a private Fish session with its internal microphone disable
   assert.match(pageSource, /fetch\("\/api\/fish\/session", \{ method: "POST" \}\)/);
   assert.match(pageSource, /microphone: false/);
   assert.match(pageSource, /await startedSession\.setMicMuted\(true\)/);
-  assert.match(pageSource, /await startedSession\.startAudio\(\)/);
+  assert.match(pageSource, /primeBrowserAudio\(\)/);
+  assert.ok(
+    pageSource.indexOf("primeBrowserAudio()") <
+      pageSource.indexOf('fetch("/api/fish/session", { method: "POST" })'),
+    "audio must be primed synchronously before the first network await",
+  );
+  assert.match(pageSource, /startedSession\.setOutputVolume\(1\)/);
+  assert.match(pageSource, /session\.setOutputVolume\(1\)/);
+  assert.match(pageSource, /session\.startAudio\(\)/);
+  assert.match(pageSource, /session\.getOutputVolume\(\) > 0\.002/);
   assert.doesNotMatch(pageSource, /FISH_API_KEY|test-fish-agent-id/);
 });
 
@@ -18,6 +27,9 @@ test("EXP-04A records on press, stops on release, and interrupts spoken replies"
   assert.match(pageSource, /onPointerCancel=\{finishRecording\}/);
   assert.match(pageSource, /if \(activeSession\.isSpeaking\) activeSession\.interrupt\(\)/);
   assert.match(pageSource, /endpoint: "\/api\/fish\/asr"/);
+  assert.match(pageSource, /convertRecordingToPcmWav\(recording\)/);
+  assert.match(pageSource, /headers\.set\("Content-Type", "audio\/wav"\)/);
+  assert.match(pageSource, /headers\.set\("X-Audio-Filename", wavRecording\.name\)/);
 });
 
 test("EXP-04A sends each final ASR transcript to Fish exactly once with audio enabled", () => {
@@ -39,4 +51,7 @@ test("EXP-04A exposes the required states, transcript cards, errors, and respons
   assert.match(pageSource, /recordTiming\("endToReply"/);
   assert.match(pageSource, /recordTiming\("agentThink"/);
   assert.match(pageSource, /\[EXP-04A timing\]/);
+  assert.match(pageSource, /وصل النص — بانتظار الصوت/);
+  assert.match(pageSource, /بدأ الصوت المسموع/);
+  assert.match(pageSource, /agent_audio_silent/);
 });

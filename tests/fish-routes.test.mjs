@@ -74,6 +74,62 @@ test("POST /api/fish/session returns safe errors without leaking Fish credential
   });
 });
 
+test("POST /api/fish/session still requires FISH_AGENT_ID", async () => {
+  let upstreamCalls = 0;
+  const handler = createFishSessionPostHandler({
+    environment: async () => ({ FISH_API_KEY: "server-only-fish-key" }),
+    fetcher: async () => {
+      upstreamCalls += 1;
+      return Response.json(sessionToken);
+    },
+  });
+
+  const response = await handler();
+  assert.equal(response.status, 503);
+  assert.equal((await response.json()).code, "service_unavailable");
+  assert.equal(upstreamCalls, 0);
+});
+
+test("POST /api/fish/asr accepts FISH_API_KEY without FISH_AGENT_ID", async () => {
+  let upstreamCalls = 0;
+  const handler = createFishAsrPostHandler({
+    environment: async () => ({ FISH_API_KEY: "server-only-fish-key" }),
+    fetcher: async () => {
+      upstreamCalls += 1;
+      return Response.json({ text: "اختبار مباشر", duration: 1 });
+    },
+  });
+  const response = await handler(
+    audioRequest(new File([new Uint8Array([82, 73, 70, 70])], "speech.wav", {
+      type: "audio/wav",
+    })),
+  );
+
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).text, "اختبار مباشر");
+  assert.equal(upstreamCalls, 1);
+});
+
+test("POST /api/fish/asr returns 503 without FISH_API_KEY", async () => {
+  let upstreamCalls = 0;
+  const handler = createFishAsrPostHandler({
+    environment: async () => ({ FISH_AGENT_ID }),
+    fetcher: async () => {
+      upstreamCalls += 1;
+      return Response.json({ text: "unexpected" });
+    },
+  });
+  const response = await handler(
+    audioRequest(new File([new Uint8Array([82, 73, 70, 70])], "speech.wav", {
+      type: "audio/wav",
+    })),
+  );
+
+  assert.equal(response.status, 503);
+  assert.equal((await response.json()).code, "service_unavailable");
+  assert.equal(upstreamCalls, 0);
+});
+
 test("POST /api/fish/asr sends multipart audio with auto language detection", async () => {
   let upstreamRequest;
   const expected = "أمم... أبي أقول للباريستا Can I get an iced latte لو سمحت.";

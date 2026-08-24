@@ -54,10 +54,16 @@ export class FishNoSpeechError extends Error {
   }
 }
 
-function fishConfiguration(environment: FishEnvironment) {
+function fishApiKey(environment: FishEnvironment) {
   const apiKey = environment.FISH_API_KEY?.trim();
+  if (!apiKey) throw new FishConfigurationError();
+  return apiKey;
+}
+
+function fishAgentConfiguration(environment: FishEnvironment) {
+  const apiKey = fishApiKey(environment);
   const agentId = environment.FISH_AGENT_ID?.trim();
-  if (!apiKey || !agentId) throw new FishConfigurationError();
+  if (!agentId) throw new FishConfigurationError();
   return { apiKey, agentId };
 }
 
@@ -127,7 +133,7 @@ export async function createFishAgentSession(
   environment: FishEnvironment,
   fetcher: FishFetcher = fetch,
 ): Promise<FishSessionToken> {
-  const { apiKey, agentId } = fishConfiguration(environment);
+  const { apiKey, agentId } = fishAgentConfiguration(environment);
 
   return withFishTimeout(async (signal) => {
     const response = await fetcher(FISH_AGENT_SESSIONS_URL, {
@@ -154,7 +160,7 @@ export async function transcribeWithFish(
   fetcher: FishFetcher = fetch,
   languageHint?: FishLanguageHint,
 ): Promise<FishAsrTranscript> {
-  const { apiKey } = fishConfiguration(environment);
+  const apiKey = fishApiKey(environment);
   const formData = new FormData();
   formData.append("audio", audio, audio.name || "speech.webm");
   formData.append("ignore_timestamps", "true");

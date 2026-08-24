@@ -29,7 +29,7 @@ test("Fish TTS sends expressive brackets unchanged to the direct production mode
   assert.equal(result.model, FISH_TTS_MODEL);
 });
 
-test("POST /api/fish/tts returns audio and its non-secret model name", async () => {
+test("POST /api/fish/tts accepts FISH_API_KEY without FISH_AGENT_ID", async () => {
   let calls = 0;
   const handler = createFishTtsPostHandler({
     environment: async () => ({ FISH_API_KEY: "unit-test-fish-key" }),
@@ -42,6 +42,28 @@ test("POST /api/fish/tts returns audio and its non-secret model name", async () 
   assert.equal(response.headers.get("X-Fish-TTS-Model"), "s2.1-pro");
   assert.equal(response.headers.get("Cache-Control"), "no-store");
   assert.equal(calls, 1);
+});
+
+test("POST /api/fish/tts returns 503 without FISH_API_KEY", async () => {
+  let calls = 0;
+  const handler = createFishTtsPostHandler({
+    environment: async () => ({}),
+    fetcher: async () => {
+      calls += 1;
+      return new Response(new Uint8Array([73, 68, 51]), {
+        headers: { "Content-Type": "audio/mpeg" },
+      });
+    },
+  });
+  const response = await handler(new Request("http://localhost/api/fish/tts", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ text: expressiveText }),
+  }));
+
+  assert.equal(response.status, 503);
+  assert.equal((await response.json()).code, "service_unavailable");
+  assert.equal(calls, 0);
 });
 
 test("POST /api/fish/tts maps Fish 402 to the required credit message", async () => {

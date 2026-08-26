@@ -640,6 +640,3 @@ writeJson("pronunciation.json", harmonizedPronunciation);
 writeJson("idioms-proverbs.json", harmonizedExpressions);
 
 console.log("Harmonized English foundations pack: 384 core items.");
-
-
-

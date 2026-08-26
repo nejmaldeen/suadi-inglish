@@ -1,0 +1,1053 @@
+# M04 — طرح الأسئلة والمتابعة
+
+> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+
+## A1
+
+### الكلمات
+
+#### `vocab-m04-001`
+
+- **id:** `vocab-m04-001`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** ask
+- **part_of_speech:** verb
+- **meaning_ar:** يسأل
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يسأل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** May I ask a question?
+- **example_ar:** مثال يوضح استعمال «يسأل» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-002`
+
+- **id:** `vocab-m04-002`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** answer
+- **part_of_speech:** verb
+- **meaning_ar:** يجيب
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يجيب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Please answer the last question.
+- **example_ar:** مثال يوضح استعمال «يجيب» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-003`
+
+- **id:** `vocab-m04-003`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** question
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** سؤال
+- **explanation_ar_saudi:** المعنى المستخدم هنا: سؤال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** That is a useful question.
+- **example_ar:** مثال يوضح استعمال «سؤال» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-004`
+
+- **id:** `vocab-m04-004`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** repeat
+- **part_of_speech:** verb
+- **meaning_ar:** يعيد
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يعيد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Could you repeat the number?
+- **example_ar:** مثال يوضح استعمال «يعيد» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-005`
+
+- **id:** `vocab-m04-005`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** explain
+- **part_of_speech:** verb
+- **meaning_ar:** يشرح
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يشرح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Can you explain this rule?
+- **example_ar:** مثال يوضح استعمال «يشرح» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-006`
+
+- **id:** `vocab-m04-006`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** mean
+- **part_of_speech:** verb
+- **meaning_ar:** يعني
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يعني. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** What does this word mean?
+- **example_ar:** مثال يوضح استعمال «يعني» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-007`
+
+- **id:** `vocab-m04-007`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** understand
+- **part_of_speech:** verb
+- **meaning_ar:** يفهم
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يفهم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** I understand the main idea.
+- **example_ar:** مثال يوضح استعمال «يفهم» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-008`
+
+- **id:** `vocab-m04-008`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** sure
+- **part_of_speech:** adjective
+- **meaning_ar:** متأكد
+- **explanation_ar_saudi:** المعنى المستخدم هنا: متأكد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Are you sure about the time?
+- **example_ar:** مثال يوضح استعمال «متأكد» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-009`
+
+- **id:** `vocab-m04-009`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** maybe
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** ربما
+- **explanation_ar_saudi:** المعنى المستخدم هنا: ربما. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Maybe the store is closed.
+- **example_ar:** مثال يوضح استعمال «ربما» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-010`
+
+- **id:** `vocab-m04-010`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** really
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** حقًا
+- **explanation_ar_saudi:** المعنى المستخدم هنا: حقًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Do you really like it?
+- **example_ar:** مثال يوضح استعمال «حقًا» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-011`
+
+- **id:** `vocab-m04-011`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** why
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** لماذا
+- **explanation_ar_saudi:** المعنى المستخدم هنا: لماذا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Why are you learning English?
+- **example_ar:** مثال يوضح استعمال «لماذا» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-012`
+
+- **id:** `vocab-m04-012`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** what
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** ماذا
+- **explanation_ar_saudi:** المعنى المستخدم هنا: ماذا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** What do you need?
+- **example_ar:** مثال يوضح استعمال «ماذا» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-013`
+
+- **id:** `vocab-m04-013`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** where
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** أين
+- **explanation_ar_saudi:** المعنى المستخدم هنا: أين. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Where does she work?
+- **example_ar:** مثال يوضح استعمال «أين» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-014`
+
+- **id:** `vocab-m04-014`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** when
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** متى
+- **explanation_ar_saudi:** المعنى المستخدم هنا: متى. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** When does the meeting start?
+- **example_ar:** مثال يوضح استعمال «متى» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-015`
+
+- **id:** `vocab-m04-015`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** who
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** من
+- **explanation_ar_saudi:** المعنى المستخدم هنا: من. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Who is your teacher?
+- **example_ar:** مثال يوضح استعمال «من» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-016`
+
+- **id:** `vocab-m04-016`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** how
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** كيف
+- **explanation_ar_saudi:** المعنى المستخدم هنا: كيف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** How do you get to work?
+- **example_ar:** مثال يوضح استعمال «كيف» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-017`
+
+- **id:** `vocab-m04-017`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** which
+- **part_of_speech:** adverb-or-question-word
+- **meaning_ar:** أيّ
+- **explanation_ar_saudi:** المعنى المستخدم هنا: أيّ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Which option do you prefer?
+- **example_ar:** مثال يوضح استعمال «أيّ» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-018`
+
+- **id:** `vocab-m04-018`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** because
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** لأن
+- **explanation_ar_saudi:** المعنى المستخدم هنا: لأن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** I asked because I was unsure.
+- **example_ar:** مثال يوضح استعمال «لأن» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m04-019`
+
+- **id:** `vocab-m04-019`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** example
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** مثال
+- **explanation_ar_saudi:** المعنى المستخدم هنا: مثال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Could you give me an example?
+- **example_ar:** مثال يوضح استعمال «مثال» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+### العبارات
+
+#### `phrase-m04-001`
+
+- **id:** `phrase-m04-001`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** questions
+- **formality:** polite
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Could I ask a question?
+- **tts_text:** Could I ask a question?
+- **meaning_ar:** هل يمكنني طرح سؤال؟
+- **explanation_ar_saudi:** هل يمكنني طرح سؤال؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-001 · vocab-m04-003
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-002`
+
+- **id:** `phrase-m04-002`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Can you answer this?
+- **tts_text:** Can you answer this?
+- **meaning_ar:** هل يمكنك الإجابة عن هذا؟
+- **explanation_ar_saudi:** هل يمكنك الإجابة عن هذا؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-002
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-003`
+
+- **id:** `phrase-m04-003`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** What does this mean?
+- **tts_text:** What does this mean?
+- **meaning_ar:** ماذا يعني هذا؟
+- **explanation_ar_saudi:** ماذا يعني هذا؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-012 · vocab-m04-006
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-004`
+
+- **id:** `phrase-m04-004`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Where can I find an example?
+- **tts_text:** Where can I find an example?
+- **meaning_ar:** أين أجد مثالًا؟
+- **explanation_ar_saudi:** أين أجد مثالًا؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-013 · vocab-m04-019
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-005`
+
+- **id:** `phrase-m04-005`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Why did it change? Because the time changed.
+- **tts_text:** Why did it change? Because the time changed.
+- **meaning_ar:** لماذا تغير؟ لأن الوقت تغير.
+- **explanation_ar_saudi:** لماذا تغير؟ لأن الوقت تغير.
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-011 · vocab-m04-018
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+### الحوارات
+
+#### `dialogue-m04-001`
+
+- **id:** `dialogue-m04-001`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** basic-clarification
+- **formality:** neutral
+- **tags:** questions · dialogue · en-US · A1
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
+- **learning_outcomes:** يؤدي المتعلم وظيفة basic-clarification بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
+- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
+- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **turns:**
+  - **1**
+    - **speaker:** teacher
+    - **display_text:** Could I ask a question?
+    - **tts_text:** Could I ask a question?
+    - **meaning_ar:** هل يمكنني طرح سؤال؟
+  - **2**
+    - **speaker:** learner
+    - **display_text:** Can you answer this?
+    - **tts_text:** Can you answer this?
+    - **meaning_ar:** هل يمكنك الإجابة عن هذا؟
+  - **3**
+    - **speaker:** teacher
+    - **display_text:** What does this mean?
+    - **tts_text:** What does this mean?
+    - **meaning_ar:** ماذا يعني هذا؟
+  - **4**
+    - **speaker:** learner
+    - **display_text:** Where can I find an example?
+    - **tts_text:** Where can I find an example?
+    - **meaning_ar:** أين أجد مثالًا؟
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** Why did it change? Because the time changed.
+    - **tts_text:** Why did it change? Because the time changed.
+    - **meaning_ar:** لماذا تغير؟ لأن الوقت تغير.
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Thanks. That helps.
+    - **tts_text:** Thanks. That helps.
+    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** You're welcome.
+    - **tts_text:** You're welcome.
+    - **meaning_ar:** استجابة ختامية طبيعية.
+- **target_item_ids:** phrase-m04-001 · vocab-m04-001 · vocab-m04-003 · phrase-m04-002 · vocab-m04-002 · phrase-m04-003 · vocab-m04-012 · vocab-m04-006 · phrase-m04-004 · vocab-m04-013 · vocab-m04-019 · phrase-m04-005 · vocab-m04-011 · vocab-m04-018
+- **follow_up:** Thanks. That helps.
+
+### الأخطاء الشائعة
+
+#### `error-m04-001`
+
+- **id:** `error-m04-001`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · common-error · grammar
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** grammar
+- **wrong:** What means this?
+- **correct:** What does this mean?
+- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: What does this mean?
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+#### `error-m04-002`
+
+- **id:** `error-m04-002`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · common-error · uncountable-noun
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** uncountable-noun
+- **wrong:** I need an information.
+- **correct:** I need some information.
+- **explanation_ar:** information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I need some information.
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+#### `error-m04-003`
+
+- **id:** `error-m04-003`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · common-error · grammar
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** grammar
+- **wrong:** Why you are late?
+- **correct:** Why are you late?
+- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Why are you late?
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+### تدريبات النطق
+
+#### `pronunciation-m04-001`
+
+- **id:** `pronunciation-m04-001`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ALYAMI-ALATHWARY-2021-CLUSTERS`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
+- **word:** question
+- **ipa_en_us:** /ˈkwes.tʃən/
+- **arpabet:** K W EH1 S CH AH0 N
+- **sound_focus:** initial cluster
+- **target_words:** question
+- **minimal_pairs:** quick / kick
+- **saudi_learner_challenge:** قد تُحذف /w/ من /kw/.
+- **coaching_tip_ar:** قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/question
+
+#### `pronunciation-m04-002`
+
+- **id:** `pronunciation-m04-002`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ALYAMI-ALATHWARY-2021-CLUSTERS`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
+- **word:** answer
+- **ipa_en_us:** /ˈæn.sɚ/
+- **arpabet:** AE1 N S ER0
+- **sound_focus:** final cluster
+- **target_words:** answer
+- **minimal_pairs:** answer / ant
+- **saudi_learner_challenge:** قد تُختزل الأصوات غير المألوفة في النهاية.
+- **coaching_tip_ar:** قسّم الكلمة إلى مقطعين ثم صلهما من دون حذف.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/answer
+
+### التعبيرات المعتمدة
+
+_لا توجد عناصر معتمدة في هذا القسم._
+
+## A2
+
+### الكلمات
+
+_لا توجد عناصر معتمدة في هذا القسم._
+
+### العبارات
+
+#### `phrase-m04-006`
+
+- **id:** `phrase-m04-006`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** questions
+- **formality:** polite
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** Could you repeat and explain that?
+- **tts_text:** Could you repeat and explain that?
+- **meaning_ar:** هل يمكنك إعادة ذلك وشرحه؟
+- **explanation_ar_saudi:** هل يمكنك إعادة ذلك وشرحه؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-004 · vocab-m04-005
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-007`
+
+- **id:** `phrase-m04-007`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** I'm not sure I understand.
+- **tts_text:** I'm not sure I understand.
+- **meaning_ar:** لست متأكدًا أنني فهمت.
+- **explanation_ar_saudi:** لست متأكدًا أنني فهمت.
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-008 · vocab-m04-007
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-008`
+
+- **id:** `phrase-m04-008`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** Who should I ask, and when?
+- **tts_text:** Who should I ask, and when?
+- **meaning_ar:** من أسأل، ومتى؟
+- **explanation_ar_saudi:** من أسأل، ومتى؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-015 · vocab-m04-001 · vocab-m04-014
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-009`
+
+- **id:** `phrase-m04-009`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** Which option is correct?
+- **tts_text:** Which option is correct?
+- **meaning_ar:** أي خيار هو الصحيح؟
+- **explanation_ar_saudi:** أي خيار هو الصحيح؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-017
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+### الحوارات
+
+#### `dialogue-m04-002`
+
+- **id:** `dialogue-m04-002`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** checking-understanding
+- **formality:** polite-neutral
+- **tags:** questions · dialogue · en-US · A2
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
+- **learning_outcomes:** يؤدي المتعلم وظيفة checking-understanding بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
+- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
+- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **turns:**
+  - **1**
+    - **speaker:** teacher
+    - **display_text:** Could you repeat and explain that?
+    - **tts_text:** Could you repeat and explain that?
+    - **meaning_ar:** هل يمكنك إعادة ذلك وشرحه؟
+  - **2**
+    - **speaker:** learner
+    - **display_text:** I'm not sure I understand.
+    - **tts_text:** I'm not sure I understand.
+    - **meaning_ar:** لست متأكدًا أنني فهمت.
+  - **3**
+    - **speaker:** teacher
+    - **display_text:** Who should I ask, and when?
+    - **tts_text:** Who should I ask, and when?
+    - **meaning_ar:** من أسأل، ومتى؟
+  - **4**
+    - **speaker:** learner
+    - **display_text:** Which option is correct?
+    - **tts_text:** Which option is correct?
+    - **meaning_ar:** أي خيار هو الصحيح؟
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** Is there anything else?
+    - **tts_text:** Is there anything else?
+    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+  - **6**
+    - **speaker:** learner
+    - **display_text:** No, that's all for now.
+    - **tts_text:** No, that's all for now.
+    - **meaning_ar:** استجابة ختامية طبيعية.
+- **target_item_ids:** phrase-m04-006 · vocab-m04-004 · vocab-m04-005 · phrase-m04-007 · vocab-m04-008 · vocab-m04-007 · phrase-m04-008 · vocab-m04-015 · vocab-m04-001 · vocab-m04-014 · phrase-m04-009 · vocab-m04-017
+- **follow_up:** Is there anything else?
+
+### الأخطاء الشائعة
+
+#### `error-m04-004`
+
+- **id:** `error-m04-004`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · common-error · grammar
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** grammar
+- **wrong:** Where you work?
+- **correct:** Where do you work?
+- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Where do you work?
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+#### `error-m04-005`
+
+- **id:** `error-m04-005`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · common-error · indirect-question
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** indirect-question
+- **wrong:** Could you tell me where is the station?
+- **correct:** Could you tell me where the station is?
+- **explanation_ar:** في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Could you tell me where the station is?
+- **evidence_scope:** both
+- **target_item_ids:** —
+
+### تدريبات النطق
+
+#### `pronunciation-m04-003`
+
+- **id:** `pronunciation-m04-003`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ALYAMI-ALATHWARY-2021-CLUSTERS`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
+- **word:** explain
+- **ipa_en_us:** /ɪkˈspleɪn/
+- **arpabet:** IH0 K S P L EY1 N
+- **sound_focus:** vowel insertion
+- **target_words:** explain
+- **minimal_pairs:** play / pay
+- **saudi_learner_challenge:** قد تُضاف حركة داخل /spl/ أو /pl/.
+- **coaching_tip_ar:** ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/explain
+
+#### `pronunciation-m04-004`
+
+- **id:** `pronunciation-m04-004`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
+- **word:** repeat
+- **ipa_en_us:** /rɪˈpiːt/
+- **arpabet:** R IH0 P IY1 T
+- **sound_focus:** /ɪ/ and /iː/
+- **target_words:** repeat
+- **minimal_pairs:** sit / seat
+- **saudi_learner_challenge:** قد يقصر /iː/ أو يطول /ɪ/.
+- **coaching_tip_ar:** قارن الطول وشكل الفم، لا الطول وحده.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/repeat
+
+### التعبيرات المعتمدة
+
+_لا توجد عناصر معتمدة في هذا القسم._
+
+## B1
+
+### الكلمات
+
+#### `vocab-m04-020`
+
+- **id:** `vocab-m04-020`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.
+- **word:** summary
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** ملخص
+- **explanation_ar_saudi:** المعنى المستخدم هنا: ملخص. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Could you give me a short summary?
+- **example_ar:** مثال يوضح استعمال «ملخص» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M04
+- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+### العبارات
+
+#### `phrase-m04-010`
+
+- **id:** `phrase-m04-010`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** questions
+- **formality:** polite
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
+- **display_text:** Could you give me a summary of how this works?
+- **tts_text:** Could you give me a summary of how this works?
+- **meaning_ar:** هل يمكنك إعطائي ملخصًا عن كيفية عمل هذا؟
+- **explanation_ar_saudi:** هل يمكنك إعطائي ملخصًا عن كيفية عمل هذا؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-020 · vocab-m04-016
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-011`
+
+- **id:** `phrase-m04-011`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
+- **display_text:** Do you really mean that?
+- **tts_text:** Do you really mean that?
+- **meaning_ar:** هل تقصد ذلك فعلًا؟
+- **explanation_ar_saudi:** هل تقصد ذلك فعلًا؟
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-010 · vocab-m04-006
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m04-012`
+
+- **id:** `phrase-m04-012`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
+- **display_text:** Maybe you could tell me what happened next.
+- **tts_text:** Maybe you could tell me what happened next.
+- **meaning_ar:** ربما يمكنك إخباري بما حدث بعد ذلك.
+- **explanation_ar_saudi:** ربما يمكنك إخباري بما حدث بعد ذلك.
+- **situation:** طرح الأسئلة والمتابعة
+- **target_item_ids:** vocab-m04-009 · vocab-m04-012
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M04
+- **recycled_in:** dialogue-m04
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+### الحوارات
+
+#### `dialogue-m04-003`
+
+- **id:** `dialogue-m04-003`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** extended-follow-up
+- **formality:** polite-neutral
+- **tags:** questions · dialogue · en-US · B1
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
+- **learning_outcomes:** يؤدي المتعلم وظيفة extended-follow-up بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
+- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
+- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **turns:**
+  - **1**
+    - **speaker:** teacher
+    - **display_text:** Could you give me a summary of how this works?
+    - **tts_text:** Could you give me a summary of how this works?
+    - **meaning_ar:** هل يمكنك إعطائي ملخصًا عن كيفية عمل هذا؟
+  - **2**
+    - **speaker:** learner
+    - **display_text:** Do you really mean that?
+    - **tts_text:** Do you really mean that?
+    - **meaning_ar:** هل تقصد ذلك فعلًا؟
+  - **3**
+    - **speaker:** teacher
+    - **display_text:** Maybe you could tell me what happened next.
+    - **tts_text:** Maybe you could tell me what happened next.
+    - **meaning_ar:** ربما يمكنك إخباري بما حدث بعد ذلك.
+  - **4**
+    - **speaker:** learner
+    - **display_text:** What would you suggest as the next step?
+    - **tts_text:** What would you suggest as the next step?
+    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** Let's continue from there.
+    - **tts_text:** Let's continue from there.
+    - **meaning_ar:** استجابة ختامية طبيعية.
+- **target_item_ids:** phrase-m04-010 · vocab-m04-020 · vocab-m04-016 · phrase-m04-011 · vocab-m04-010 · vocab-m04-006 · phrase-m04-012 · vocab-m04-009 · vocab-m04-012
+- **follow_up:** What would you suggest as the next step?
+
+### الأخطاء الشائعة
+
+#### `error-m04-006`
+
+- **id:** `error-m04-006`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · common-error · literal-translation
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** literal-translation
+- **wrong:** Explain me this.
+- **correct:** Explain this to me.
+- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Explain this to me.
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+### تدريبات النطق
+
+#### `pronunciation-m04-005`
+
+- **id:** `pronunciation-m04-005`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** questions
+- **formality:** neutral
+- **tags:** questions · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
+- **word:** understand
+- **ipa_en_us:** /ˌʌn.dɚˈstænd/
+- **arpabet:** AH2 N D ER0 S T AE1 N D
+- **sound_focus:** word stress
+- **target_words:** understand
+- **minimal_pairs:** present noun / present verb
+- **saudi_learner_challenge:** قد يقع الضغط على المقطع غير الصحيح.
+- **coaching_tip_ar:** حدد المقطع المشدد ثم خفف المقاطع الأخرى.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/understand
+
+### التعبيرات المعتمدة
+
+_لا توجد عناصر معتمدة في هذا القسم._

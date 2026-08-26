@@ -1,0 +1,167 @@
+export const MODULE_IDS = ["M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08"] as const;
+export const CEFR_LEVELS = ["A1", "A2", "B1"] as const;
+
+export type ModuleId = (typeof MODULE_IDS)[number];
+export type CefrLevel = (typeof CEFR_LEVELS)[number];
+export type RuntimeStatus = "approved" | "review_required";
+
+export interface ModuleInfo {
+  id: ModuleId;
+  slug: string;
+  title_ar: string;
+}
+
+export interface SourceInfo {
+  id: string;
+  publisher: string;
+  title: string;
+  url: string;
+  kind: string;
+  used_for: string;
+  accessed_at: string;
+}
+
+export interface KnowledgeItem {
+  id: string;
+  module: ModuleId;
+  cefr_level: CefrLevel;
+  intent: string;
+  formality: string;
+  tags: string[];
+  source_ids: string[];
+  evidence_status: string;
+  evidence_note: string;
+  needs_native_review: boolean;
+  native_review_note: string | null;
+  runtime_status: RuntimeStatus;
+  target_item_ids?: string[];
+}
+
+export interface VocabularyItem extends KnowledgeItem {
+  word: string;
+  meaning_ar: string;
+  explanation_ar_saudi: string;
+  example_en: string;
+}
+
+export interface PhraseItem extends KnowledgeItem {
+  display_text: string;
+  tts_text: string;
+  meaning_ar: string;
+  explanation_ar_saudi: string;
+  target_item_ids: string[];
+}
+
+export interface DialogueTurn {
+  speaker: "teacher" | "learner";
+  display_text: string;
+  tts_text: string;
+  meaning_ar: string;
+}
+
+export interface DialogueItem extends KnowledgeItem {
+  learning_outcomes: string[];
+  turns: DialogueTurn[];
+  target_item_ids: string[];
+  follow_up: string;
+}
+
+export interface CommonErrorItem extends KnowledgeItem {
+  error_type: string;
+  wrong: string;
+  correct: string;
+  explanation_ar: string;
+  corrective_feedback: string;
+  evidence_scope: string;
+  target_item_ids: string[];
+}
+
+export interface PronunciationItem extends KnowledgeItem {
+  word: string;
+  ipa_en_us: string;
+  arpabet: string;
+  sound_focus: string;
+  target_words: string[];
+  minimal_pairs: string[];
+  saudi_learner_challenge: string;
+  coaching_tip_ar: string;
+}
+
+export interface ExpressionItem extends KnowledgeItem {
+  expression_en: string;
+  literal_meaning_ar: string;
+  actual_meaning_ar: string;
+  approximate_equivalent_ar: string;
+}
+
+export interface ContentCounts {
+  vocabulary: number;
+  phrases: number;
+  dialogues: number;
+  common_errors: number;
+  pronunciation: number;
+  expressions: number;
+  total: number;
+}
+
+export interface LessonContext {
+  module: ModuleInfo;
+  cefr_level: CefrLevel;
+  vocabulary: VocabularyItem[];
+  phrases: PhraseItem[];
+  dialogues: DialogueItem[];
+  common_errors: CommonErrorItem[];
+  pronunciation: PronunciationItem[];
+  expressions: ExpressionItem[];
+  counts: ContentCounts;
+  linked_item_ids: string[];
+  source_ids: string[];
+  sources: SourceInfo[];
+  excluded_review_count: number;
+  excluded_review_item_ids: string[];
+  total_review_excluded_count: number;
+  total_review_excluded_item_ids: string[];
+}
+
+export interface KnowledgeRuntimeSummary {
+  pack_id: string;
+  version: string;
+  modules: ModuleInfo[];
+  levels: readonly CefrLevel[];
+  source_count: number;
+  counts: ContentCounts;
+  approved_count: number;
+  review_excluded_count: number;
+  review_excluded_item_ids: string[];
+}
+
+
+export interface FishExportFile {
+  module_id: ModuleId;
+  file: string;
+  item_count: number;
+  size_bytes: number;
+  sha256: string;
+}
+
+export interface FishExportManifest {
+  export_id: string;
+  format: string;
+  source_pack: {
+    id: string;
+    version: string;
+    stage: string;
+    source_snapshot_date: string;
+  };
+  generated_by: string;
+  total_item_count: number;
+  excluded_review_count: number;
+  files: FishExportFile[];
+}
+export function isModuleId(value: string): value is ModuleId {
+  return MODULE_IDS.includes(value as ModuleId);
+}
+
+export function isCefrLevel(value: string): value is CefrLevel {
+  return CEFR_LEVELS.includes(value as CefrLevel);
+}

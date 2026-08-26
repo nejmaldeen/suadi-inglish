@@ -1,0 +1,202 @@
+import commonErrorsJson from "../../knowledge/domain-packs/english-foundations-v1/common-errors.json";
+import dialoguesJson from "../../knowledge/domain-packs/english-foundations-v1/dialogues.json";
+import expressionsJson from "../../knowledge/domain-packs/english-foundations-v1/idioms-proverbs.json";
+import manifestJson from "../../knowledge/domain-packs/english-foundations-v1/manifest.json";
+import phrasesJson from "../../knowledge/domain-packs/english-foundations-v1/phrases.json";
+import pronunciationJson from "../../knowledge/domain-packs/english-foundations-v1/pronunciation.json";
+import vocabularyJson from "../../knowledge/domain-packs/english-foundations-v1/vocabulary.json";
+
+import {
+  CEFR_LEVELS,
+  MODULE_IDS,
+  type CefrLevel,
+  type CommonErrorItem,
+  type ContentCounts,
+  type DialogueItem,
+  type ExpressionItem,
+  type KnowledgeItem,
+  type KnowledgeRuntimeSummary,
+  type LessonContext,
+  type ModuleId,
+  type ModuleInfo,
+  type PhraseItem,
+  type PronunciationItem,
+  type SourceInfo,
+  type VocabularyItem,
+} from "./contracts";
+
+type ContentType = "vocabulary" | "phrases" | "dialogues" | "common_errors" | "pronunciation" | "expressions";
+
+interface ManifestShape {
+  id: string;
+  version: string;
+  modules: ModuleInfo[];
+  source_registry: SourceInfo[];
+}
+
+interface TypedCollections {
+  vocabulary: VocabularyItem[];
+  phrases: PhraseItem[];
+  dialogues: DialogueItem[];
+  common_errors: CommonErrorItem[];
+  pronunciation: PronunciationItem[];
+  expressions: ExpressionItem[];
+}
+
+const manifest = manifestJson as ManifestShape;
+const collections: TypedCollections = {
+  vocabulary: vocabularyJson as VocabularyItem[],
+  phrases: phrasesJson as PhraseItem[],
+  dialogues: dialoguesJson as DialogueItem[],
+  common_errors: commonErrorsJson as CommonErrorItem[],
+  pronunciation: pronunciationJson as PronunciationItem[],
+  expressions: expressionsJson as ExpressionItem[],
+};
+
+const entries = (Object.entries(collections) as [ContentType, KnowledgeItem[]][]).flatMap(([type, items]) =>
+  items.map((item) => ({ type, item })),
+);
+
+const itemById = new Map(entries.map(({ item }) => [item.id, item]));
+const sourceById = new Map(manifest.source_registry.map((source) => [source.id, source]));
+const itemsByModule = indexBy(entries, ({ item }) => item.module);
+const itemsByLevel = indexBy(entries, ({ item }) => item.cefr_level);
+const itemsByType = indexBy(entries, ({ type }) => type);
+
+validatePack();
+
+export function getKnowledgeRuntimeSummary(): KnowledgeRuntimeSummary {
+  const reviewItems = entries.filter(({ item }) => isReviewRequired(item));
+  const counts = countCollections(collections);
+
+  return {
+    pack_id: manifest.id,
+    version: manifest.version,
+    modules: [...manifest.modules],
+    levels: CEFR_LEVELS,
+    source_count: manifest.source_registry.length,
+    counts,
+    approved_count: counts.total - reviewItems.length,
+    review_excluded_count: reviewItems.length,
+    review_excluded_item_ids: reviewItems.map(({ item }) => item.id),
+  };
+}
+
+export function createLessonContext(moduleId: ModuleId, cefrLevel: CefrLevel): LessonContext {
+  const moduleInfo = manifest.modules.find((candidate) => candidate.id === moduleId);
+  if (!moduleInfo) {
+    throw new Error(`Unknown module: ${moduleId}`);
+  }
+
+  const moduleEntries = itemsByModule.get(moduleId) ?? [];
+  const levelIds = new Set((itemsByLevel.get(cefrLevel) ?? []).map(({ item }) => item.id));
+  const matching = moduleEntries.filter(({ item }) => levelIds.has(item.id));
+  const excluded = matching.filter(({ item }) => isReviewRequired(item));
+  const approved = matching.filter(({ item }) => !isReviewRequired(item));
+
+  const selected: TypedCollections = {
+    vocabulary: approvedForType<VocabularyItem>(approved, "vocabulary"),
+    phrases: approvedForType<PhraseItem>(approved, "phrases"),
+    dialogues: approvedForType<DialogueItem>(approved, "dialogues"),
+    common_errors: approvedForType<CommonErrorItem>(approved, "common_errors"),
+    pronunciation: approvedForType<PronunciationItem>(approved, "pronunciation"),
+    expressions: approvedForType<ExpressionItem>(approved, "expressions"),
+  };
+
+  const linkedItemIds = uniqueSorted(
+    approved.flatMap(({ item }) => item.target_item_ids ?? []).filter((id) => itemById.has(id)),
+  );
+  const sourceIds = uniqueSorted(approved.flatMap(({ item }) => item.source_ids));
+  const allReviewItems = entries.filter(({ item }) => isReviewRequired(item));
+
+  return {
+    module: moduleInfo,
+    cefr_level: cefrLevel,
+    ...selected,
+    counts: countCollections(selected),
+    linked_item_ids: linkedItemIds,
+    source_ids: sourceIds,
+    sources: sourceIds.map((id) => sourceById.get(id)).filter((source): source is SourceInfo => Boolean(source)),
+    excluded_review_count: excluded.length,
+    excluded_review_item_ids: excluded.map(({ item }) => item.id),
+    total_review_excluded_count: allReviewItems.length,
+    total_review_excluded_item_ids: allReviewItems.map(({ item }) => item.id),
+  };
+}
+
+export function getItemById(id: string): KnowledgeItem | undefined {
+  return itemById.get(id);
+}
+
+function approvedForType<T extends KnowledgeItem>(
+  selected: Array<{ type: ContentType; item: KnowledgeItem }>,
+  type: ContentType,
+): T[] {
+  return selected.filter((entry) => entry.type === type).map(({ item }) => item as T);
+}
+
+function isReviewRequired(item: KnowledgeItem): boolean {
+  const legacyFlag = (item as KnowledgeItem & { review_required?: boolean }).review_required === true;
+  return item.runtime_status === "review_required" || item.needs_native_review === true || legacyFlag;
+}
+
+function countCollections(value: TypedCollections): ContentCounts {
+  const counts = {
+    vocabulary: value.vocabulary.length,
+    phrases: value.phrases.length,
+    dialogues: value.dialogues.length,
+    common_errors: value.common_errors.length,
+    pronunciation: value.pronunciation.length,
+    expressions: value.expressions.length,
+  };
+  return { ...counts, total: Object.values(counts).reduce((sum, count) => sum + count, 0) };
+}
+
+function indexBy<T, K>(values: T[], key: (value: T) => K): Map<K, T[]> {
+  const index = new Map<K, T[]>();
+  for (const value of values) {
+    const bucketKey = key(value);
+    const bucket = index.get(bucketKey) ?? [];
+    bucket.push(value);
+    index.set(bucketKey, bucket);
+  }
+  return index;
+}
+
+function uniqueSorted(values: string[]): string[] {
+  return [...new Set(values)].sort((left, right) => left.localeCompare(right));
+}
+
+function validatePack(): void {
+  if (manifest.modules.length !== MODULE_IDS.length || manifest.source_registry.length !== 13) {
+    throw new Error("English foundations manifest has unexpected module or source counts.");
+  }
+  if (entries.length !== 384 || itemById.size !== entries.length) {
+    throw new Error("English foundations content must contain 384 uniquely identified items.");
+  }
+
+  const moduleIds = new Set<string>(MODULE_IDS);
+  const levelIds = new Set<string>(CEFR_LEVELS);
+  for (const { item } of entries) {
+    if (!moduleIds.has(item.module) || !levelIds.has(item.cefr_level)) {
+      throw new Error(`Invalid module or CEFR level on ${item.id}.`);
+    }
+    if (!Array.isArray(item.source_ids) || item.source_ids.some((id) => !sourceById.has(id))) {
+      throw new Error(`Unknown source reference on ${item.id}.`);
+    }
+    if ((item.target_item_ids ?? []).some((id) => !itemById.has(id))) {
+      throw new Error(`Broken target_item_ids relationship on ${item.id}.`);
+    }
+  }
+
+  const reviewCount = entries.filter(({ item }) => isReviewRequired(item)).length;
+  if (reviewCount !== 19) {
+    throw new Error(`Expected 19 review-required items, received ${reviewCount}.`);
+  }
+
+  for (const type of Object.keys(collections) as ContentType[]) {
+    if (!itemsByType.has(type)) {
+      throw new Error(`Missing content type index: ${type}.`);
+    }
+  }
+}

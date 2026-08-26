@@ -1,0 +1,71 @@
+{
+  "export_id": "fish-knowledge-english-foundations-v1",
+  "format": "fish-knowledge-base-markdown",
+  "source_pack": {
+    "id": "english-foundations-v1",
+    "version": "1.1.0",
+    "stage": "EXP-06A.1",
+    "source_snapshot_date": "2026-08-26"
+  },
+  "generated_by": "scripts/export-fish-knowledge.mjs",
+  "total_item_count": 365,
+  "excluded_review_count": 19,
+  "files": [
+    {
+      "module_id": "M01",
+      "file": "M01-greetings.md",
+      "item_count": 46,
+      "size_bytes": 54732,
+      "sha256": "fc63bb03327ec94b677ddeccb7c5f5397afb065759c2b0313a06da8a5d44cf8a"
+    },
+    {
+      "module_id": "M02",
+      "file": "M02-self-family.md",
+      "item_count": 46,
+      "size_bytes": 55172,
+      "sha256": "aeaba95c50b30038ed2a4ad48b3e0a37ecc0b28b3ac15f28c908dae3faf15069"
+    },
+    {
+      "module_id": "M03",
+      "file": "M03-routine.md",
+      "item_count": 46,
+      "size_bytes": 55066,
+      "sha256": "ba0e0299b336ba2661b0a5bc42296b834f2e32673c5cd502355ecf46a93a690b"
+    },
+    {
+      "module_id": "M04",
+      "file": "M04-questions.md",
+      "item_count": 46,
+      "size_bytes": 54967,
+      "sha256": "3e87c250ea0e6c02e7d6674f016c6b1ad86e2200b53880609c1891071ecd01f3"
+    },
+    {
+      "module_id": "M05",
+      "file": "M05-time.md",
+      "item_count": 46,
+      "size_bytes": 54971,
+      "sha256": "1b27c3c21539fa7576917ea31f4becc89b4ec4d15f38de4207abcd5d8b202a4d"
+    },
+    {
+      "module_id": "M06",
+      "file": "M06-shopping.md",
+      "item_count": 46,
+      "size_bytes": 55224,
+      "sha256": "c46f220cf38021469f8dc718c9467cccec0d4ad5c2bc7fbafaea9d8ae1b226e0"
+    },
+    {
+      "module_id": "M07",
+      "file": "M07-travel.md",
+      "item_count": 46,
+      "size_bytes": 54740,
+      "sha256": "034098ad908ca843ec867de20e4954d36e0c256f212503ee832b29cc0791acf9"
+    },
+    {
+      "module_id": "M08",
+      "file": "M08-work-study.md",
+      "item_count": 43,
+      "size_bytes": 52511,
+      "sha256": "93778d0f52daf0b0197a289814d209400d942071cfb51c2b6379bd2bb35dd0dd"
+    }
+  ]
+}

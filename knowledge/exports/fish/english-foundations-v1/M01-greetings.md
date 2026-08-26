@@ -1,0 +1,1051 @@
+# M01 — التحية والتعارف
+
+> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+
+## A1
+
+### الكلمات
+
+#### `vocab-m01-001`
+
+- **id:** `vocab-m01-001`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** hello
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** مرحبًا
+- **explanation_ar_saudi:** المعنى المستخدم هنا: مرحبًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Hello, I am Noura.
+- **example_ar:** مثال يوضح استعمال «مرحبًا» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-002`
+
+- **id:** `vocab-m01-002`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** hi
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** أهلًا
+- **explanation_ar_saudi:** المعنى المستخدم هنا: أهلًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Hi, my name is Saad.
+- **example_ar:** مثال يوضح استعمال «أهلًا» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-003`
+
+- **id:** `vocab-m01-003`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** morning
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** صباح
+- **explanation_ar_saudi:** المعنى المستخدم هنا: صباح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Good morning, Mr Lee.
+- **example_ar:** مثال يوضح استعمال «صباح» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-004`
+
+- **id:** `vocab-m01-004`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** afternoon
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** بعد الظهر
+- **explanation_ar_saudi:** المعنى المستخدم هنا: بعد الظهر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Good afternoon, everyone.
+- **example_ar:** مثال يوضح استعمال «بعد الظهر» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-005`
+
+- **id:** `vocab-m01-005`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** evening
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** مساء
+- **explanation_ar_saudi:** المعنى المستخدم هنا: مساء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Good evening, welcome to Riyadh.
+- **example_ar:** مثال يوضح استعمال «مساء» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-006`
+
+- **id:** `vocab-m01-006`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** goodbye
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** مع السلامة
+- **explanation_ar_saudi:** المعنى المستخدم هنا: مع السلامة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Goodbye, see you tomorrow.
+- **example_ar:** مثال يوضح استعمال «مع السلامة» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-007`
+
+- **id:** `vocab-m01-007`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** name
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** اسم
+- **explanation_ar_saudi:** المعنى المستخدم هنا: اسم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** What is your name?
+- **example_ar:** مثال يوضح استعمال «اسم» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-008`
+
+- **id:** `vocab-m01-008`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** meet
+- **part_of_speech:** verb
+- **meaning_ar:** يتعرّف
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يتعرّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** It is nice to meet you.
+- **example_ar:** مثال يوضح استعمال «يتعرّف» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-009`
+
+- **id:** `vocab-m01-009`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** welcome
+- **part_of_speech:** adjective
+- **meaning_ar:** أهلًا
+- **explanation_ar_saudi:** المعنى المستخدم هنا: أهلًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Welcome to our office.
+- **example_ar:** مثال يوضح استعمال «أهلًا» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-010`
+
+- **id:** `vocab-m01-010`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** from
+- **part_of_speech:** preposition
+- **meaning_ar:** من
+- **explanation_ar_saudi:** المعنى المستخدم هنا: من. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** I am from Jeddah.
+- **example_ar:** مثال يوضح استعمال «من» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-011`
+
+- **id:** `vocab-m01-011`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** live
+- **part_of_speech:** verb
+- **meaning_ar:** يسكن
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يسكن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** I live in Dammam.
+- **example_ar:** مثال يوضح استعمال «يسكن» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-012`
+
+- **id:** `vocab-m01-012`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** city
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** مدينة
+- **explanation_ar_saudi:** المعنى المستخدم هنا: مدينة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Riyadh is a large city.
+- **example_ar:** مثال يوضح استعمال «مدينة» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-013`
+
+- **id:** `vocab-m01-013`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** country
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** دولة
+- **explanation_ar_saudi:** المعنى المستخدم هنا: دولة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Which country are you from?
+- **example_ar:** مثال يوضح استعمال «دولة» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-014`
+
+- **id:** `vocab-m01-014`
+- **source_ids:** `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** Cambridge exam vocabulary supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** first name
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** الاسم الأول
+- **explanation_ar_saudi:** المعنى المستخدم هنا: الاسم الأول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** My first name is Faisal.
+- **example_ar:** مثال يوضح استعمال «الاسم الأول» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-015`
+
+- **id:** `vocab-m01-015`
+- **source_ids:** `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** Cambridge exam vocabulary supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** last name
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** اسم العائلة
+- **explanation_ar_saudi:** المعنى المستخدم هنا: اسم العائلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** My last name is Alqahtani.
+- **example_ar:** مثال يوضح استعمال «اسم العائلة» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-016`
+
+- **id:** `vocab-m01-016`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** spell
+- **part_of_speech:** verb
+- **meaning_ar:** يتهجّى
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يتهجّى. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Could you spell that, please?
+- **example_ar:** مثال يوضح استعمال «يتهجّى» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-019`
+
+- **id:** `vocab-m01-019`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** friend
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** صديق
+- **explanation_ar_saudi:** المعنى المستخدم هنا: صديق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** This is my friend Omar.
+- **example_ar:** مثال يوضح استعمال «صديق» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+#### `vocab-m01-020`
+
+- **id:** `vocab-m01-020`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.
+- **word:** introduce
+- **part_of_speech:** verb
+- **meaning_ar:** يعرّف
+- **explanation_ar_saudi:** المعنى المستخدم هنا: يعرّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Let me introduce my sister.
+- **example_ar:** مثال يوضح استعمال «يعرّف» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+### العبارات
+
+#### `phrase-m01-001`
+
+- **id:** `phrase-m01-001`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** greetings
+- **formality:** polite
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Hello, my name is Amal.
+- **tts_text:** Hello, my name is Amal.
+- **meaning_ar:** مرحبًا، اسمي أمل.
+- **explanation_ar_saudi:** مرحبًا، اسمي أمل.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-001 · vocab-m01-007
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-002`
+
+- **id:** `phrase-m01-002`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Nice to meet you.
+- **tts_text:** Nice to meet you.
+- **meaning_ar:** سعيد بمعرفتك.
+- **explanation_ar_saudi:** سعيد بمعرفتك.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-008
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-003`
+
+- **id:** `phrase-m01-003`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Where are you from?
+- **tts_text:** Where are you from?
+- **meaning_ar:** من أين أنت؟
+- **explanation_ar_saudi:** من أين أنت؟
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-010 · vocab-m01-013
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-004`
+
+- **id:** `phrase-m01-004`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Good morning. I live in Riyadh.
+- **tts_text:** Good morning. I live in Riyadh.
+- **meaning_ar:** صباح الخير. أسكن في الرياض.
+- **explanation_ar_saudi:** صباح الخير. أسكن في الرياض.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-003 · vocab-m01-011 · vocab-m01-012
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-005`
+
+- **id:** `phrase-m01-005`
+- **source_ids:** `SRC-CEFR-2020`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
+- **display_text:** Hi, what's your first name?
+- **tts_text:** Hi, what's your first name?
+- **meaning_ar:** أهلًا، ما اسمك الأول؟
+- **explanation_ar_saudi:** أهلًا، ما اسمك الأول؟
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-002 · vocab-m01-014 · vocab-m01-007
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+### الحوارات
+
+#### `dialogue-m01-001`
+
+- **id:** `dialogue-m01-001`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** first-introduction
+- **formality:** neutral
+- **tags:** greetings · dialogue · en-US · A1
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
+- **learning_outcomes:** يؤدي المتعلم وظيفة first-introduction بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
+- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
+- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **turns:**
+  - **1**
+    - **speaker:** teacher
+    - **display_text:** Hello, my name is Amal.
+    - **tts_text:** Hello, my name is Amal.
+    - **meaning_ar:** مرحبًا، اسمي أمل.
+  - **2**
+    - **speaker:** learner
+    - **display_text:** Nice to meet you.
+    - **tts_text:** Nice to meet you.
+    - **meaning_ar:** سعيد بمعرفتك.
+  - **3**
+    - **speaker:** teacher
+    - **display_text:** Where are you from?
+    - **tts_text:** Where are you from?
+    - **meaning_ar:** من أين أنت؟
+  - **4**
+    - **speaker:** learner
+    - **display_text:** Good morning. I live in Riyadh.
+    - **tts_text:** Good morning. I live in Riyadh.
+    - **meaning_ar:** صباح الخير. أسكن في الرياض.
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** Hi, what's your first name?
+    - **tts_text:** Hi, what's your first name?
+    - **meaning_ar:** أهلًا، ما اسمك الأول؟
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Thanks. That helps.
+    - **tts_text:** Thanks. That helps.
+    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** You're welcome.
+    - **tts_text:** You're welcome.
+    - **meaning_ar:** استجابة ختامية طبيعية.
+- **target_item_ids:** phrase-m01-001 · vocab-m01-001 · vocab-m01-007 · phrase-m01-002 · vocab-m01-008 · phrase-m01-003 · vocab-m01-010 · vocab-m01-013 · phrase-m01-004 · vocab-m01-003 · vocab-m01-011 · vocab-m01-012 · phrase-m01-005 · vocab-m01-002 · vocab-m01-014
+- **follow_up:** Thanks. That helps.
+
+### الأخطاء الشائعة
+
+#### `error-m01-001`
+
+- **id:** `error-m01-001`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · common-error · grammar
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** grammar
+- **wrong:** My name Ahmed.
+- **correct:** My name is Ahmed.
+- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My name is Ahmed.
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+#### `error-m01-002`
+
+- **id:** `error-m01-002`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · common-error · literal-translation
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** literal-translation
+- **wrong:** I am come from Riyadh.
+- **correct:** I come from Riyadh.
+- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I come from Riyadh.
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+#### `error-m01-003`
+
+- **id:** `error-m01-003`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · common-error · preposition
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** preposition
+- **wrong:** Nice to meet with you.
+- **correct:** Nice to meet you.
+- **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Nice to meet you.
+- **evidence_scope:** both
+- **target_item_ids:** —
+
+### تدريبات النطق
+
+#### `pronunciation-m01-001`
+
+- **id:** `pronunciation-m01-001`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
+- **word:** please
+- **ipa_en_us:** /pliːz/
+- **arpabet:** P L IY1 Z
+- **sound_focus:** /p/ and /b/
+- **target_words:** please
+- **minimal_pairs:** pack / back
+- **saudi_learner_challenge:** /p/ ليس فونيمًا أصليًا في معظم الأنظمة الصوتية العربية؛ راقب خروج الهواء.
+- **coaching_tip_ar:** ضع ورقة أمام الفم؛ يجب أن تتحرك مع /p/ أكثر من /b/.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/please
+
+#### `pronunciation-m01-002`
+
+- **id:** `pronunciation-m01-002`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
+- **word:** people
+- **ipa_en_us:** /ˈpiː.pəl/
+- **arpabet:** P IY1 P AH0 L
+- **sound_focus:** /p/ and /b/
+- **target_words:** people
+- **minimal_pairs:** pat / bat
+- **saudi_learner_challenge:** قد يتحول /p/ إلى /b/ عند بعض المتعلمين.
+- **coaching_tip_ar:** ابدأ بـ /p/ مهموسة ثم أضف بقية الكلمة.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/people
+
+### التعبيرات المعتمدة
+
+_لا توجد عناصر معتمدة في هذا القسم._
+
+## A2
+
+### الكلمات
+
+#### `vocab-m01-017`
+
+- **id:** `vocab-m01-017`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.
+- **word:** colleague
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** زميل
+- **explanation_ar_saudi:** المعنى المستخدم هنا: زميل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** Maha is my colleague.
+- **example_ar:** مثال يوضح استعمال «زميل» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+### العبارات
+
+#### `phrase-m01-006`
+
+- **id:** `phrase-m01-006`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** My last name is Alharbi.
+- **tts_text:** My last name is Alharbi.
+- **meaning_ar:** اسم عائلتي الحربي.
+- **explanation_ar_saudi:** اسم عائلتي الحربي.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-015
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-007`
+
+- **id:** `phrase-m01-007`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** greetings
+- **formality:** polite
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** Let me introduce my colleague.
+- **tts_text:** Let me introduce my colleague.
+- **meaning_ar:** دعني أعرّفك بزميلي.
+- **explanation_ar_saudi:** دعني أعرّفك بزميلي.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-020 · vocab-m01-017
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-008`
+
+- **id:** `phrase-m01-008`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** Good afternoon, my friend.
+- **tts_text:** Good afternoon, my friend.
+- **meaning_ar:** مساء الخير يا صديقي.
+- **explanation_ar_saudi:** مساء الخير يا صديقي.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-004 · vocab-m01-019
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-009`
+
+- **id:** `phrase-m01-009`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** greetings
+- **formality:** polite
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
+- **display_text:** Good evening, and welcome.
+- **tts_text:** Good evening, and welcome.
+- **meaning_ar:** مساء الخير، وأهلًا بك.
+- **explanation_ar_saudi:** مساء الخير، وأهلًا بك.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-005 · vocab-m01-009
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+### الحوارات
+
+#### `dialogue-m01-002`
+
+- **id:** `dialogue-m01-002`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-A2-KEY`
+- **intent:** introducing-others
+- **formality:** polite-neutral
+- **tags:** greetings · dialogue · en-US · A2
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
+- **learning_outcomes:** يؤدي المتعلم وظيفة introducing-others بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
+- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
+- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **turns:**
+  - **1**
+    - **speaker:** teacher
+    - **display_text:** My last name is Alharbi.
+    - **tts_text:** My last name is Alharbi.
+    - **meaning_ar:** اسم عائلتي الحربي.
+  - **2**
+    - **speaker:** learner
+    - **display_text:** Let me introduce my colleague.
+    - **tts_text:** Let me introduce my colleague.
+    - **meaning_ar:** دعني أعرّفك بزميلي.
+  - **3**
+    - **speaker:** teacher
+    - **display_text:** Good afternoon, my friend.
+    - **tts_text:** Good afternoon, my friend.
+    - **meaning_ar:** مساء الخير يا صديقي.
+  - **4**
+    - **speaker:** learner
+    - **display_text:** Good evening, and welcome.
+    - **tts_text:** Good evening, and welcome.
+    - **meaning_ar:** مساء الخير، وأهلًا بك.
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** Is there anything else?
+    - **tts_text:** Is there anything else?
+    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+  - **6**
+    - **speaker:** learner
+    - **display_text:** No, that's all for now.
+    - **tts_text:** No, that's all for now.
+    - **meaning_ar:** استجابة ختامية طبيعية.
+- **target_item_ids:** phrase-m01-006 · vocab-m01-015 · phrase-m01-007 · vocab-m01-020 · vocab-m01-017 · phrase-m01-008 · vocab-m01-004 · vocab-m01-019 · phrase-m01-009 · vocab-m01-005 · vocab-m01-009
+- **follow_up:** Is there anything else?
+
+### الأخطاء الشائعة
+
+#### `error-m01-004`
+
+- **id:** `error-m01-004`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · common-error · grammar
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** grammar
+- **wrong:** How you are?
+- **correct:** How are you?
+- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: How are you?
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+#### `error-m01-005`
+
+- **id:** `error-m01-005`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · common-error · grammar
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** grammar
+- **wrong:** What your name?
+- **correct:** What is your name?
+- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: What is your name?
+- **evidence_scope:** writing
+- **target_item_ids:** —
+
+### تدريبات النطق
+
+#### `pronunciation-m01-003`
+
+- **id:** `pronunciation-m01-003`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ALQAHTANI-2016-VF`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.
+- **word:** very
+- **ipa_en_us:** /ˈver.i/
+- **arpabet:** V EH1 R IY0
+- **sound_focus:** /v/ and /f/
+- **target_words:** very
+- **minimal_pairs:** van / fan
+- **saudi_learner_challenge:** قد يتداخل /v/ و/f/ عند بعض المتعلمين السعوديين.
+- **coaching_tip_ar:** المس الأسنان السفلى بالشفة العليا؛ شغّل الصوت في /v/ وأوقفه في /f/.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/very
+
+#### `pronunciation-m01-004`
+
+- **id:** `pronunciation-m01-004`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
+- **word:** three
+- **ipa_en_us:** /θriː/
+- **arpabet:** TH R IY1
+- **sound_focus:** /θ/
+- **target_words:** three
+- **minimal_pairs:** three / tree
+- **saudi_learner_challenge:** قد يُستبدل /θ/ بصوت أقرب في العربية أو الإنجليزية.
+- **coaching_tip_ar:** أظهر طرف اللسان قليلًا ومرر الهواء بلا اهتزاز.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/three
+
+### التعبيرات المعتمدة
+
+_لا توجد عناصر معتمدة في هذا القسم._
+
+## B1
+
+### الكلمات
+
+#### `vocab-m01-018`
+
+- **id:** `vocab-m01-018`
+- **source_ids:** `SRC-OXFORD-AMERICAN-3000`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · vocabulary · en-US
+- **evidence_status:** official_reference
+- **evidence_note:** American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.
+- **word:** impression
+- **part_of_speech:** noun-or-fixed-lexical-item
+- **meaning_ar:** انطباع
+- **explanation_ar_saudi:** المعنى المستخدم هنا: انطباع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
+- **example_en:** A good first impression helps a conversation start well.
+- **example_ar:** مثال يوضح استعمال «انطباع» في سياق الوحدة.
+- **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
+- **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
+- **introduced_in:** M01
+- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+
+### العبارات
+
+#### `phrase-m01-010`
+
+- **id:** `phrase-m01-010`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
+- **display_text:** Have we met before?
+- **tts_text:** Have we met before?
+- **meaning_ar:** هل سبق أن التقينا؟
+- **explanation_ar_saudi:** هل سبق أن التقينا؟
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-008
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-011`
+
+- **id:** `phrase-m01-011`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
+- **display_text:** You made a good first impression.
+- **tts_text:** You made a good first impression.
+- **meaning_ar:** تركت انطباعًا أوليًا جيدًا.
+- **explanation_ar_saudi:** تركت انطباعًا أوليًا جيدًا.
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-018
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+#### `phrase-m01-012`
+
+- **id:** `phrase-m01-012`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** greetings
+- **formality:** polite
+- **tags:** greetings · phrase · en-US
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
+- **display_text:** Goodbye for now. Could you spell your name?
+- **tts_text:** Goodbye for now. Could you spell your name?
+- **meaning_ar:** إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟
+- **explanation_ar_saudi:** إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟
+- **situation:** التحية والتعارف
+- **target_item_ids:** vocab-m01-006 · vocab-m01-016 · vocab-m01-007
+- **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
+- **introduced_in:** M01
+- **recycled_in:** dialogue-m01
+- **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+
+### الحوارات
+
+#### `dialogue-m01-003`
+
+- **id:** `dialogue-m01-003`
+- **source_ids:** `SRC-CEFR-2020`, `SRC-CAMBRIDGE-B1-PRELIMINARY`
+- **intent:** professional-follow-up
+- **formality:** polite-neutral
+- **tags:** greetings · dialogue · en-US · B1
+- **evidence_status:** authored_and_checked
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
+- **learning_outcomes:** يؤدي المتعلم وظيفة professional-follow-up بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
+- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
+- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **turns:**
+  - **1**
+    - **speaker:** teacher
+    - **display_text:** Have we met before?
+    - **tts_text:** Have we met before?
+    - **meaning_ar:** هل سبق أن التقينا؟
+  - **2**
+    - **speaker:** learner
+    - **display_text:** You made a good first impression.
+    - **tts_text:** You made a good first impression.
+    - **meaning_ar:** تركت انطباعًا أوليًا جيدًا.
+  - **3**
+    - **speaker:** teacher
+    - **display_text:** Goodbye for now. Could you spell your name?
+    - **tts_text:** Goodbye for now. Could you spell your name?
+    - **meaning_ar:** إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟
+  - **4**
+    - **speaker:** learner
+    - **display_text:** What would you suggest as the next step?
+    - **tts_text:** What would you suggest as the next step?
+    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** Let's continue from there.
+    - **tts_text:** Let's continue from there.
+    - **meaning_ar:** استجابة ختامية طبيعية.
+- **target_item_ids:** phrase-m01-010 · vocab-m01-008 · phrase-m01-011 · vocab-m01-018 · phrase-m01-012 · vocab-m01-006 · vocab-m01-016 · vocab-m01-007
+- **follow_up:** What would you suggest as the next step?
+
+### الأخطاء الشائعة
+
+#### `error-m01-006`
+
+- **id:** `error-m01-006`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · common-error · subject-repetition
+- **evidence_status:** peer_reviewed
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and contrastive scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** subject-repetition
+- **wrong:** My friend he lives in Jeddah.
+- **correct:** My friend lives in Jeddah.
+- **explanation_ar:** لا تكرر الفاعل باسم ثم ضمير داخل الجملة البسيطة نفسها.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My friend lives in Jeddah.
+- **evidence_scope:** contrastive
+- **target_item_ids:** —
+
+### تدريبات النطق
+
+#### `pronunciation-m01-005`
+
+- **id:** `pronunciation-m01-005`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** greetings
+- **formality:** neutral
+- **tags:** greetings · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
+- **word:** this
+- **ipa_en_us:** /ðɪs/
+- **arpabet:** DH IH1 S
+- **sound_focus:** /ð/
+- **target_words:** this
+- **minimal_pairs:** then / den
+- **saudi_learner_challenge:** قد يُستبدل /ð/ بـ /d/ أو /z/.
+- **coaching_tip_ar:** ضع اللسان كما في /θ/ لكن أضف اهتزاز الحنجرة.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/this
+
+### التعبيرات المعتمدة
+
+_لا توجد عناصر معتمدة في هذا القسم._

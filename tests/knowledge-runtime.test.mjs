@@ -92,7 +92,7 @@ test("the export preserves every approved id and source_ids and omits every revi
   for (const item of excludedItems) assert.doesNotMatch(combined, new RegExp("^#### `" + escapeRegex(item.id) + "`$", "m"));
 });
 
-test("the committed export and manifest exactly match deterministic regeneration", async () => {
+test("the committed canonical export and manifest match deterministic regeneration across Git line endings", async () => {
   const first = await buildFishKnowledgeExport(repositoryRoot);
   const second = await buildFishKnowledgeExport(repositoryRoot);
   assert.deepEqual(first, second);
@@ -104,9 +104,10 @@ test("the committed export and manifest exactly match deterministic regeneration
   assert.deepEqual(diskManifest, first.manifest);
   for (const generated of first.files) {
     const diskBytes = await readFile(path.join(exportDirectory, generated.file));
-    assert.equal(diskBytes.toString("utf8"), generated.content);
-    assert.equal(diskBytes.byteLength, generated.size_bytes);
-    assert.equal(createHash("sha256").update(diskBytes).digest("hex"), generated.sha256);
+    const canonicalBytes = Buffer.from(diskBytes.toString("utf8").replaceAll("\r\n", "\n"), "utf8");
+    assert.equal(canonicalBytes.toString("utf8"), generated.content);
+    assert.equal(canonicalBytes.byteLength, generated.size_bytes);
+    assert.equal(createHash("sha256").update(canonicalBytes).digest("hex"), generated.sha256);
   }
 });
 

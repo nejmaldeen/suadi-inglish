@@ -1,10 +1,10 @@
-import commonErrorsJson from "../../knowledge/domain-packs/english-foundations-v1/common-errors.json";
-import dialoguesJson from "../../knowledge/domain-packs/english-foundations-v1/dialogues.json";
-import expressionsJson from "../../knowledge/domain-packs/english-foundations-v1/idioms-proverbs.json";
-import manifestJson from "../../knowledge/domain-packs/english-foundations-v1/manifest.json";
-import phrasesJson from "../../knowledge/domain-packs/english-foundations-v1/phrases.json";
-import pronunciationJson from "../../knowledge/domain-packs/english-foundations-v1/pronunciation.json";
-import vocabularyJson from "../../knowledge/domain-packs/english-foundations-v1/vocabulary.json";
+import commonErrorsJson from "../../knowledge/domain-packs/english-foundations-v1/common-errors.json" with { type: "json" };
+import dialoguesJson from "../../knowledge/domain-packs/english-foundations-v1/dialogues.json" with { type: "json" };
+import expressionsJson from "../../knowledge/domain-packs/english-foundations-v1/idioms-proverbs.json" with { type: "json" };
+import manifestJson from "../../knowledge/domain-packs/english-foundations-v1/manifest.json" with { type: "json" };
+import phrasesJson from "../../knowledge/domain-packs/english-foundations-v1/phrases.json" with { type: "json" };
+import pronunciationJson from "../../knowledge/domain-packs/english-foundations-v1/pronunciation.json" with { type: "json" };
+import vocabularyJson from "../../knowledge/domain-packs/english-foundations-v1/vocabulary.json" with { type: "json" };
 
 import {
   CEFR_LEVELS,
@@ -23,7 +23,7 @@ import {
   type PronunciationItem,
   type SourceInfo,
   type VocabularyItem,
-} from "./contracts";
+} from "./contracts.ts";
 
 type ContentType = "vocabulary" | "phrases" | "dialogues" | "common_errors" | "pronunciation" | "expressions";
 

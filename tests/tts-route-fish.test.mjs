@@ -28,7 +28,10 @@ function harness(environment) {
     environment: async () => environment,
     fetcher: async (url, init) => {
       calls.push({ url: String(url), init });
-      return new Response(new Uint8Array([73, 68, 51]), { status: 200 });
+      return new Response(new Uint8Array([73, 68, 51]), {
+        status: 200,
+        headers: { "Content-Type": "audio/mpeg" },
+      });
     },
   });
   return { calls, handler };
@@ -99,6 +102,41 @@ test("Fish without a key returns the same safe 503 as ElevenLabs", async () => {
   assert.equal(calls.length, 0);
 });
 
+test("an unrecognised TTS_PROVIDER returns 503 with zero outbound calls", async () => {
+  // EXP-07A.1: a typo in server configuration must not bill a paid provider.
+  for (const value of ["fihs", "openai", "azure", "eleven labs"]) {
+    const { calls, handler } = harness({ ...ELEVEN, ...FISH, TTS_PROVIDER: value });
+    const response = await post(handler, { scriptId: "coffee-v1" });
+
+    assert.equal(response.status, 503, `${value} must fail closed`);
+
+    const payload = await response.json();
+    assert.deepEqual(payload, { error: "Voice service is unavailable." });
+    assert.doesNotMatch(JSON.stringify(payload), new RegExp(value), "the bad value is never echoed");
+    assert.doesNotMatch(JSON.stringify(payload), /eleven-key|server-only-fish-key/);
+    assert.equal(calls.length, 0, `${value} must not reach any provider`);
+  }
+});
+
+test("a 200 carrying JSON is never handed back to the caller as audio", async () => {
+  const handler = createTtsPostHandler({
+    cache: new Map(),
+    environment: async () => ({ ...ELEVEN, ...FISH, TTS_PROVIDER: "fish" }),
+    fetcher: async () =>
+      new Response(JSON.stringify({ error: "quota exceeded for server-only-fish-key" }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      }),
+  });
+
+  const response = await post(handler, { scriptId: "coffee-v1" });
+
+  assert.equal(response.status, 502);
+  const payload = await response.json();
+  assert.deepEqual(payload, { error: "Voice generation failed." });
+  assert.doesNotMatch(JSON.stringify(payload), /server-only-fish-key|quota/);
+});
+
 test("a Fish upstream failure is a 502 that leaks neither key nor upstream body", async () => {
   const handler = createTtsPostHandler({
     cache: new Map(),
@@ -119,7 +157,10 @@ test("cached audio is scoped to the provider, so switching providers re-renders"
   const calls = [];
   const fetcher = async (url) => {
     calls.push(String(url));
-    return new Response(new Uint8Array([73, 68, 51]), { status: 200 });
+    return new Response(new Uint8Array([73, 68, 51]), {
+      status: 200,
+      headers: { "Content-Type": "audio/mpeg" },
+    });
   };
 
   let environment = { ...ELEVEN, ...FISH };

@@ -155,6 +155,13 @@ export function redactFishTtsRequest(plan: FishTtsRequestPlan) {
   };
 }
 
+/** True only for an `audio/*` media type, ignoring parameters and casing. */
+export function isAudioContentType(header: string | null | undefined) {
+  if (!header) return false;
+  const mediaType = header.split(";", 1)[0].trim().toLowerCase();
+  return mediaType.startsWith("audio/") && mediaType.length > "audio/".length;
+}
+
 export async function generateFishSpeech(
   text: string,
   environment: FishTtsEnvironment,
@@ -175,6 +182,14 @@ export async function generateFishSpeech(
     });
 
     if (!response.ok) throw new FishTtsProviderError();
+
+    // A 200 is not enough. Fish reports some faults as a JSON or text body
+    // under a success status, and handing that to an <audio> element would
+    // play a rendered error — or leak the provider's message. Only audio/* is
+    // accepted, and a missing Content-Type is treated as a refusal.
+    if (!isAudioContentType(response.headers.get("Content-Type"))) {
+      throw new FishTtsProviderError();
+    }
 
     const audio = new Uint8Array(await response.arrayBuffer());
     if (audio.byteLength === 0) throw new FishTtsProviderError();

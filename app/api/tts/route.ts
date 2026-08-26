@@ -71,6 +71,11 @@ export function createTtsPostHandler(dependencies: TtsHandlerDependencies = {}) 
 
     const voiceEnvironment = await environment();
     const provider = resolveTtsProvider(voiceEnvironment);
+
+    // An unrecognised TTS_PROVIDER stops here: no cache read, no upstream call,
+    // and no echo of the offending value in the response.
+    if (provider === "invalid") return errorResponse(503, "Voice service is unavailable.");
+
     const cacheKey = buildVoiceCacheKey(scriptId, script, provider, voiceEnvironment);
 
     const cached = cache.get(cacheKey);

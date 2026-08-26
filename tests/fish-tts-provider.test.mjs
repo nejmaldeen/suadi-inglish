@@ -13,6 +13,7 @@ import {
   FishTtsProviderError,
   FishTtsRequestError,
   generateFishSpeech,
+  isAudioContentType,
   redactFishTtsRequest,
   resolveFishVoiceAlias,
 } from "../lib/voice/fish.ts";
@@ -144,9 +145,74 @@ test("upstream failures surface as a provider error without leaking the key", as
   }
 
   await assert.rejects(
-    generateFishSpeech("hello", ENV, async () => new Response(new Uint8Array(), { status: 200 })),
+    generateFishSpeech("hello", ENV, async () =>
+      new Response(new Uint8Array(), { status: 200, headers: { "Content-Type": "audio/mpeg" } }),
+    ),
+    FishTtsProviderError,
+    "an empty body is refused even when the media type is right",
+  );
+});
+
+test("only an audio media type is accepted, whatever the status says", async () => {
+  // EXP-07A.1 case 1: a well-formed audio response is the one success path.
+  const audio = await generateFishSpeech("hello", ENV, async () =>
+    new Response(new Uint8Array([73, 68, 51]), {
+      status: 200,
+      headers: { "Content-Type": "audio/mpeg" },
+    }),
+  );
+  assert.deepEqual(audio, new Uint8Array([73, 68, 51]));
+
+  const accepted = ["audio/mpeg", "audio/mpeg; charset=binary", "AUDIO/MPEG", "audio/wav", " audio/mp3 "];
+  for (const contentType of accepted) {
+    const bytes = await generateFishSpeech("hello", ENV, async () =>
+      new Response(new Uint8Array([1, 2, 3]), { status: 200, headers: { "Content-Type": contentType } }),
+    );
+    assert.deepEqual(bytes, new Uint8Array([1, 2, 3]), `${contentType} should be accepted`);
+  }
+
+  // Cases 2-4: a 200 that is not audio must never be returned as audio.
+  const refused = [
+    ["application/json", JSON.stringify({ error: `no quota for ${KEY}` })],
+    ["text/plain", `upstream said ${KEY} is invalid`],
+    ["text/html", "<html>error</html>"],
+    ["application/octet-stream", "pretending to be audio"],
+    ["audio", "a bare type is not a media type"],
+  ];
+
+  for (const [contentType, body] of refused) {
+    await assert.rejects(
+      generateFishSpeech("hello", ENV, async () =>
+        new Response(body, { status: 200, headers: { "Content-Type": contentType } }),
+      ),
+      (error) => {
+        assert.ok(error instanceof FishTtsProviderError, `${contentType} must be refused`);
+        assert.doesNotMatch(error.message, new RegExp(KEY));
+        assert.doesNotMatch(error.message, /quota|invalid|<html>/);
+        return true;
+      },
+      `${contentType} must be refused`,
+    );
+  }
+
+  // A response with no Content-Type at all is refused rather than guessed.
+  await assert.rejects(
+    generateFishSpeech("hello", ENV, async () => {
+      const response = new Response(new Uint8Array([73, 68, 51]), { status: 200 });
+      response.headers.delete("Content-Type");
+      return response;
+    }),
     FishTtsProviderError,
   );
+});
+
+test("isAudioContentType classifies media types without guessing", () => {
+  for (const value of ["audio/mpeg", "audio/wav", "audio/mpeg;charset=utf-8", "AUDIO/MP3"]) {
+    assert.equal(isAudioContentType(value), true, `${value} is audio`);
+  }
+  for (const value of ["application/json", "text/plain", "audio", "audio/", "", null, undefined, "xaudio/mpeg"]) {
+    assert.equal(isAudioContentType(value), false, `${value} is not audio`);
+  }
 });
 
 test("an aborted request is reported as a provider error and clears its timer", async () => {

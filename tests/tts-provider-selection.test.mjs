@@ -20,18 +20,46 @@ const FISH = { FISH_API_KEY: "server-only-fish-key" };
 function recordingFetcher(calls) {
   return async (url, init) => {
     calls.push({ url: String(url), init });
-    return new Response(new Uint8Array([73, 68, 51]), { status: 200 });
+    return new Response(new Uint8Array([73, 68, 51]), {
+      status: 200,
+      headers: { "Content-Type": "audio/mpeg" },
+    });
   };
 }
 
-test("ElevenLabs stays the default when TTS_PROVIDER is absent or unrecognised", () => {
+test("ElevenLabs is the default only when TTS_PROVIDER is absent or empty", () => {
   assert.equal(DEFAULT_TTS_PROVIDER, "elevenlabs");
   assert.equal(resolveTtsProvider({}), "elevenlabs");
   assert.equal(resolveTtsProvider({ TTS_PROVIDER: "" }), "elevenlabs");
   assert.equal(resolveTtsProvider({ TTS_PROVIDER: "   " }), "elevenlabs");
-  assert.equal(resolveTtsProvider({ TTS_PROVIDER: "openai" }), "elevenlabs");
   assert.equal(resolveTtsProvider({ TTS_PROVIDER: "FISH" }), "fish");
   assert.equal(resolveTtsProvider({ TTS_PROVIDER: " Mock " }), "mock");
+});
+
+test("an unrecognised TTS_PROVIDER fails closed instead of falling back", () => {
+  // EXP-07A.1: a typo must never quietly select a paid provider.
+  for (const value of ["fihs", "openai", "elevenlabs2", "eleven labs", "azure", "-", "0", "null"]) {
+    assert.equal(resolveTtsProvider({ TTS_PROVIDER: value }), "invalid", `${value} must not resolve`);
+  }
+});
+
+test("an unrecognised TTS_PROVIDER makes no outbound call at all", async () => {
+  for (const value of ["fihs", "openai", "azure"]) {
+    let fetched = false;
+    await assert.rejects(
+      generateSpeech(
+        "hello",
+        { ...ELEVEN, ...FISH, TTS_PROVIDER: value },
+        async () => {
+          fetched = true;
+          return new Response(new Uint8Array([1]), { status: 200 });
+        },
+      ),
+      (error) => error instanceof VoiceGenerationError && error.kind === "unconfigured",
+      `${value} must fail closed`,
+    );
+    assert.equal(fetched, false, `${value} must not reach any provider`);
+  }
 });
 
 test("the default configuration still calls ElevenLabs, untouched by EXP-07A", async () => {

@@ -19,6 +19,13 @@ export type TtsProvider = (typeof TTS_PROVIDERS)[number];
 /** ElevenLabs stays the production default; Fish is opt-in for EXP-07A. */
 export const DEFAULT_TTS_PROVIDER: TtsProvider = "elevenlabs";
 
+/**
+ * What `TTS_PROVIDER` resolved to. `"invalid"` means the server names a
+ * provider we do not recognise: a typo must never quietly bill a paid
+ * provider, so it is a configuration fault rather than a fallback.
+ */
+export type TtsProviderSelection = TtsProvider | "invalid";
+
 /** Deterministic bytes for `TTS_PROVIDER=mock`: an "ID3" header and nothing more. */
 export const MOCK_AUDIO = new Uint8Array([73, 68, 51]);
 
@@ -27,10 +34,14 @@ export type VoiceEnvironment = ElevenLabsEnvironment &
     TTS_PROVIDER?: string;
   };
 
-export function resolveTtsProvider(environment: VoiceEnvironment = {}): TtsProvider {
+/**
+ * Absent or empty keeps the historical ElevenLabs default. A recognised name
+ * selects that provider. Anything else fails closed — no fetch, no fallback.
+ */
+export function resolveTtsProvider(environment: VoiceEnvironment = {}): TtsProviderSelection {
   const raw = environment.TTS_PROVIDER?.trim().toLowerCase();
   if (!raw) return DEFAULT_TTS_PROVIDER;
-  return (TTS_PROVIDERS as readonly string[]).includes(raw) ? (raw as TtsProvider) : DEFAULT_TTS_PROVIDER;
+  return (TTS_PROVIDERS as readonly string[]).includes(raw) ? (raw as TtsProvider) : "invalid";
 }
 
 /**
@@ -90,6 +101,10 @@ export async function generateSpeech(
   fetcher?: Fetcher,
 ): Promise<Uint8Array> {
   const provider = resolveTtsProvider(environment);
+
+  // Fail closed before any network work: an unrecognised name is a server
+  // misconfiguration, not a licence to pick a provider on the caller's behalf.
+  if (provider === "invalid") throw new VoiceGenerationError("unconfigured");
 
   if (provider === "mock") return MOCK_AUDIO.slice();
 

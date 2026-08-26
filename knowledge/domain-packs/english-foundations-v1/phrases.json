@@ -4,2495 +4,3689 @@
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "polite",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Hello, my name is Amal.",
-    "intended_meaning_ar": "مرحبًا، اسمي أمل.",
-    "saudi_explanation": "مرحبًا، اسمي أمل.",
-    "situation": "التحية والتعارف",
-    "formality": "polite",
+    "native_review_note": null,
+    "runtime_status": "approved",
     "display_text": "Hello, my name is Amal.",
     "tts_text": "Hello, my name is Amal.",
+    "meaning_ar": "مرحبًا، اسمي أمل.",
+    "explanation_ar_saudi": "مرحبًا، اسمي أمل.",
+    "situation": "التحية والتعارف",
+    "target_item_ids": [
+      "vocab-m01-001",
+      "vocab-m01-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-002",
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Nice to meet you.",
-    "intended_meaning_ar": "سعيد بلقائك.",
-    "saudi_explanation": "سعيد بلقائك.",
-    "situation": "التحية والتعارف",
-    "formality": "neutral",
+    "native_review_note": null,
+    "runtime_status": "approved",
     "display_text": "Nice to meet you.",
     "tts_text": "Nice to meet you.",
+    "meaning_ar": "سعيد بمعرفتك.",
+    "explanation_ar_saudi": "سعيد بمعرفتك.",
+    "situation": "التحية والتعارف",
+    "target_item_ids": [
+      "vocab-m01-008"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-003",
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Where are you from?",
-    "intended_meaning_ar": "من وين أنت؟",
-    "saudi_explanation": "من وين أنت؟",
-    "situation": "التحية والتعارف",
-    "formality": "neutral",
+    "native_review_note": null,
+    "runtime_status": "approved",
     "display_text": "Where are you from?",
     "tts_text": "Where are you from?",
+    "meaning_ar": "من أين أنت؟",
+    "explanation_ar_saudi": "من أين أنت؟",
+    "situation": "التحية والتعارف",
+    "target_item_ids": [
+      "vocab-m01-010",
+      "vocab-m01-013"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-004",
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I am from Saudi Arabia.",
-    "intended_meaning_ar": "أنا من السعودية.",
-    "saudi_explanation": "أنا من السعودية.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Good morning. I live in Riyadh.",
+    "tts_text": "Good morning. I live in Riyadh.",
+    "meaning_ar": "صباح الخير. أسكن في الرياض.",
+    "explanation_ar_saudi": "صباح الخير. أسكن في الرياض.",
     "situation": "التحية والتعارف",
-    "formality": "polite",
-    "display_text": "I am from Saudi Arabia.",
-    "tts_text": "I am from Saudi Arabia.",
+    "target_item_ids": [
+      "vocab-m01-003",
+      "vocab-m01-011",
+      "vocab-m01-012"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-005",
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What should I call you?",
-    "intended_meaning_ar": "وش تحب أناديك؟",
-    "saudi_explanation": "وش تحب أناديك؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Hi, what's your first name?",
+    "tts_text": "Hi, what's your first name?",
+    "meaning_ar": "أهلًا، ما اسمك الأول؟",
+    "explanation_ar_saudi": "أهلًا، ما اسمك الأول؟",
     "situation": "التحية والتعارف",
-    "formality": "neutral",
-    "display_text": "What should I call you?",
-    "tts_text": "What should I call you?",
+    "target_item_ids": [
+      "vocab-m01-002",
+      "vocab-m01-014",
+      "vocab-m01-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-006",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "You can call me Bader.",
-    "intended_meaning_ar": "نادني بدر.",
-    "saudi_explanation": "نادني بدر.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My last name is Alharbi.",
+    "tts_text": "My last name is Alharbi.",
+    "meaning_ar": "اسم عائلتي الحربي.",
+    "explanation_ar_saudi": "اسم عائلتي الحربي.",
     "situation": "التحية والتعارف",
-    "formality": "neutral",
-    "display_text": "You can call me Bader.",
-    "tts_text": "You can call me Bader.",
+    "target_item_ids": [
+      "vocab-m01-015"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-007",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "polite",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Let me introduce my colleague.",
-    "intended_meaning_ar": "خلني أعرّفك بزميلي.",
-    "saudi_explanation": "خلني أعرّفك بزميلي.",
-    "situation": "التحية والتعارف",
-    "formality": "polite",
+    "native_review_note": null,
+    "runtime_status": "approved",
     "display_text": "Let me introduce my colleague.",
     "tts_text": "Let me introduce my colleague.",
+    "meaning_ar": "دعني أعرّفك بزميلي.",
+    "explanation_ar_saudi": "دعني أعرّفك بزميلي.",
+    "situation": "التحية والتعارف",
+    "target_item_ids": [
+      "vocab-m01-020",
+      "vocab-m01-017"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-008",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Have we met before?",
-    "intended_meaning_ar": "قد تقابلنا قبل؟",
-    "saudi_explanation": "قد تقابلنا قبل؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Good afternoon, my friend.",
+    "tts_text": "Good afternoon, my friend.",
+    "meaning_ar": "مساء الخير يا صديقي.",
+    "explanation_ar_saudi": "مساء الخير يا صديقي.",
     "situation": "التحية والتعارف",
-    "formality": "neutral",
-    "display_text": "Have we met before?",
-    "tts_text": "Have we met before?",
+    "target_item_ids": [
+      "vocab-m01-004",
+      "vocab-m01-019"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-009",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "polite",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How do you spell your name?",
-    "intended_meaning_ar": "كيف تتهجّى اسمك؟",
-    "saudi_explanation": "كيف تتهجّى اسمك؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Good evening, and welcome.",
+    "tts_text": "Good evening, and welcome.",
+    "meaning_ar": "مساء الخير، وأهلًا بك.",
+    "explanation_ar_saudi": "مساء الخير، وأهلًا بك.",
     "situation": "التحية والتعارف",
-    "formality": "neutral",
-    "display_text": "How do you spell your name?",
-    "tts_text": "How do you spell your name?",
+    "target_item_ids": [
+      "vocab-m01-005",
+      "vocab-m01-009"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-010",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "B1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Welcome to the team.",
-    "intended_meaning_ar": "أهلًا بك في الفريق.",
-    "saudi_explanation": "أهلًا بك في الفريق.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Have we met before?",
+    "tts_text": "Have we met before?",
+    "meaning_ar": "هل سبق أن التقينا؟",
+    "explanation_ar_saudi": "هل سبق أن التقينا؟",
     "situation": "التحية والتعارف",
-    "formality": "polite",
-    "display_text": "Welcome to the team.",
-    "tts_text": "Welcome to the team.",
+    "target_item_ids": [
+      "vocab-m01-008"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-011",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "B1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "It was good meeting you.",
-    "intended_meaning_ar": "سعدت بلقائك.",
-    "saudi_explanation": "سعدت بلقائك.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "You made a good first impression.",
+    "tts_text": "You made a good first impression.",
+    "meaning_ar": "تركت انطباعًا أوليًا جيدًا.",
+    "explanation_ar_saudi": "تركت انطباعًا أوليًا جيدًا.",
     "situation": "التحية والتعارف",
-    "formality": "neutral",
-    "display_text": "It was good meeting you.",
-    "tts_text": "It was good meeting you.",
+    "target_item_ids": [
+      "vocab-m01-018"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m01-012",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "B1",
     "intent": "greetings",
+    "formality": "polite",
     "tags": [
       "greetings",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "See you again soon.",
-    "intended_meaning_ar": "أشوفك قريب.",
-    "saudi_explanation": "أشوفك قريب.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Goodbye for now. Could you spell your name?",
+    "tts_text": "Goodbye for now. Could you spell your name?",
+    "meaning_ar": "إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟",
+    "explanation_ar_saudi": "إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟",
     "situation": "التحية والتعارف",
-    "formality": "neutral",
-    "display_text": "See you again soon.",
-    "tts_text": "See you again soon.",
+    "target_item_ids": [
+      "vocab-m01-006",
+      "vocab-m01-016",
+      "vocab-m01-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M01",
+    "recycled_in": [
+      "dialogue-m01"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-001",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I live with my family.",
-    "intended_meaning_ar": "أسكن مع عائلتي.",
-    "saudi_explanation": "أسكن مع عائلتي.",
-    "situation": "النفس والعائلة",
-    "formality": "polite",
+    "native_review_note": null,
+    "runtime_status": "approved",
     "display_text": "I live with my family.",
     "tts_text": "I live with my family.",
+    "meaning_ar": "أسكن مع عائلتي.",
+    "explanation_ar_saudi": "أسكن مع عائلتي.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-001"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-002",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I have two brothers.",
-    "intended_meaning_ar": "عندي أخوان.",
-    "saudi_explanation": "عندي أخوان.",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "I have two brothers.",
-    "tts_text": "I have two brothers.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My father and mother are in Jeddah.",
+    "tts_text": "My father and mother are in Jeddah.",
+    "meaning_ar": "والدي ووالدتي في جدة.",
+    "explanation_ar_saudi": "والدي ووالدتي في جدة.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-003",
+      "vocab-m02-004"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-003",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I am the oldest in my family.",
-    "intended_meaning_ar": "أنا أكبر واحد في العائلة.",
-    "saudi_explanation": "أنا أكبر واحد في العائلة.",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "I am the oldest in my family.",
-    "tts_text": "I am the oldest in my family.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I have one brother and one sister.",
+    "tts_text": "I have one brother and one sister.",
+    "meaning_ar": "لدي أخ واحد وأخت واحدة.",
+    "explanation_ar_saudi": "لدي أخ واحد وأخت واحدة.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-005",
+      "vocab-m02-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-004",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What do you do?",
-    "intended_meaning_ar": "وش تشتغل؟",
-    "saudi_explanation": "وش تشتغل؟",
-    "situation": "النفس والعائلة",
-    "formality": "polite",
-    "display_text": "What do you do?",
-    "tts_text": "What do you do?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "This is my husband, Omar.",
+    "tts_text": "This is my husband, Omar.",
+    "meaning_ar": "هذا زوجي عمر.",
+    "explanation_ar_saudi": "هذا زوجي عمر.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-005",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I work in healthcare.",
-    "intended_meaning_ar": "أشتغل في القطاع الصحي.",
-    "saudi_explanation": "أشتغل في القطاع الصحي.",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "I work in healthcare.",
-    "tts_text": "I work in healthcare.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "We have one child, a daughter.",
+    "tts_text": "We have one child, a daughter.",
+    "meaning_ar": "لدينا طفلة، وهي ابنتنا.",
+    "explanation_ar_saudi": "لدينا طفلة، وهي ابنتنا.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-009",
+      "vocab-m02-011"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-006",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What are you studying?",
-    "intended_meaning_ar": "وش تدرس؟",
-    "saudi_explanation": "وش تدرس؟",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "What are you studying?",
-    "tts_text": "What are you studying?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My wife works in healthcare.",
+    "tts_text": "My wife works in healthcare.",
+    "meaning_ar": "زوجتي تعمل في القطاع الصحي.",
+    "explanation_ar_saudi": "زوجتي تعمل في القطاع الصحي.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-008"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-007",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "My major is engineering.",
-    "intended_meaning_ar": "تخصصي هندسة.",
-    "saudi_explanation": "تخصصي هندسة.",
-    "situation": "النفس والعائلة",
-    "formality": "polite",
-    "display_text": "My major is engineering.",
-    "tts_text": "My major is engineering.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Our son is ten years old.",
+    "tts_text": "Our son is ten years old.",
+    "meaning_ar": "ابننا عمره عشر سنوات.",
+    "explanation_ar_saudi": "ابننا عمره عشر سنوات.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-010",
+      "vocab-m02-014"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-008",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What do you enjoy doing?",
-    "intended_meaning_ar": "وش تستمتع تسوي؟",
-    "saudi_explanation": "وش تستمتع تسوي؟",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "What do you enjoy doing?",
-    "tts_text": "What do you enjoy doing?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Are you married or single?",
+    "tts_text": "Are you married or single?",
+    "meaning_ar": "هل أنت متزوج أم غير متزوج؟",
+    "explanation_ar_saudi": "هل أنت متزوج أم غير متزوج؟",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-012",
+      "vocab-m02-013"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-009",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I enjoy walking and reading.",
-    "intended_meaning_ar": "أستمتع بالمشي والقراءة.",
-    "saudi_explanation": "أستمتع بالمشي والقراءة.",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "I enjoy walking and reading.",
-    "tts_text": "I enjoy walking and reading.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My favorite hobby is reading.",
+    "tts_text": "My favorite hobby is reading.",
+    "meaning_ar": "هوايتي المفضلة القراءة.",
+    "explanation_ar_saudi": "هوايتي المفضلة القراءة.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-017",
+      "vocab-m02-015"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-010",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "self-family",
+    "formality": "polite",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Where is your hometown?",
-    "intended_meaning_ar": "وين مدينة نشأتك؟",
-    "saudi_explanation": "وين مدينة نشأتك؟",
-    "situation": "النفس والعائلة",
-    "formality": "polite",
-    "display_text": "Where is your hometown?",
-    "tts_text": "Where is your hometown?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "What is your occupation?",
+    "tts_text": "What is your occupation?",
+    "meaning_ar": "ما مهنتك؟",
+    "explanation_ar_saudi": "ما مهنتك؟",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-019"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-011",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I grew up in Madinah.",
-    "intended_meaning_ar": "كبرت في المدينة المنورة.",
-    "saudi_explanation": "كبرت في المدينة المنورة.",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "I grew up in Madinah.",
-    "tts_text": "I grew up in Madinah.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I enjoy talking about my hometown.",
+    "tts_text": "I enjoy talking about my hometown.",
+    "meaning_ar": "أستمتع بالحديث عن مدينة نشأتي.",
+    "explanation_ar_saudi": "أستمتع بالحديث عن مدينة نشأتي.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-016",
+      "vocab-m02-018"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m02-012",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Tell me about yourself.",
-    "intended_meaning_ar": "كلمني شوي عن نفسك.",
-    "saudi_explanation": "كلمني شوي عن نفسك.",
-    "situation": "النفس والعائلة",
-    "formality": "neutral",
-    "display_text": "Tell me about yourself.",
-    "tts_text": "Tell me about yourself.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My parents encouraged me to choose engineering as my major.",
+    "tts_text": "My parents encouraged me to choose engineering as my major.",
+    "meaning_ar": "شجعني والداي على اختيار الهندسة تخصصًا.",
+    "explanation_ar_saudi": "شجعني والداي على اختيار الهندسة تخصصًا.",
+    "situation": "الحديث عن النفس والعائلة",
+    "target_item_ids": [
+      "vocab-m02-002",
+      "vocab-m02-020"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M02",
+    "recycled_in": [
+      "dialogue-m02"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-001",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What time do you wake up?",
-    "intended_meaning_ar": "الساعة كم تصحى؟",
-    "saudi_explanation": "الساعة كم تصحى؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I wake up at six.",
+    "tts_text": "I wake up at six.",
+    "meaning_ar": "أستيقظ الساعة السادسة.",
+    "explanation_ar_saudi": "أستيقظ الساعة السادسة.",
     "situation": "الروتين اليومي",
-    "formality": "polite",
-    "display_text": "What time do you wake up?",
-    "tts_text": "What time do you wake up?",
+    "target_item_ids": [
+      "vocab-m03-001"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-002",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I usually wake up at six.",
-    "intended_meaning_ar": "عادةً أصحى الساعة ست.",
-    "saudi_explanation": "عادةً أصحى الساعة ست.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I get up and take a shower.",
+    "tts_text": "I get up and take a shower.",
+    "meaning_ar": "أنهض وأستحم.",
+    "explanation_ar_saudi": "أنهض وأستحم.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "I usually wake up at six.",
-    "tts_text": "I usually wake up at six.",
+    "target_item_ids": [
+      "vocab-m03-002",
+      "vocab-m03-004"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-003",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I have breakfast before work.",
-    "intended_meaning_ar": "أفطر قبل الدوام.",
-    "saudi_explanation": "أفطر قبل الدوام.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I have breakfast before I leave.",
+    "tts_text": "I have breakfast before I leave.",
+    "meaning_ar": "أتناول الفطور قبل أن أغادر.",
+    "explanation_ar_saudi": "أتناول الفطور قبل أن أغادر.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "I have breakfast before work.",
-    "tts_text": "I have breakfast before work.",
+    "target_item_ids": [
+      "vocab-m03-003",
+      "vocab-m03-005"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-004",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How do you get to work?",
-    "intended_meaning_ar": "كيف تروح الدوام؟",
-    "saudi_explanation": "كيف تروح الدوام؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I drive to work.",
+    "tts_text": "I drive to work.",
+    "meaning_ar": "أقود إلى العمل.",
+    "explanation_ar_saudi": "أقود إلى العمل.",
     "situation": "الروتين اليومي",
-    "formality": "polite",
-    "display_text": "How do you get to work?",
-    "tts_text": "How do you get to work?",
+    "target_item_ids": [
+      "vocab-m03-010"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-005",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I drive to work most days.",
-    "intended_meaning_ar": "غالب الأيام أروح بالسيارة.",
-    "saudi_explanation": "غالب الأيام أروح بالسيارة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I walk home after work.",
+    "tts_text": "I walk home after work.",
+    "meaning_ar": "أمشي إلى المنزل بعد العمل.",
+    "explanation_ar_saudi": "أمشي إلى المنزل بعد العمل.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "I drive to work most days.",
-    "tts_text": "I drive to work most days.",
+    "target_item_ids": [
+      "vocab-m03-011"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-006",
     "module": "M03",
     "cefr_level": "A2",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I start work at eight.",
-    "intended_meaning_ar": "أبدأ الدوام الساعة ثمان.",
-    "saudi_explanation": "أبدأ الدوام الساعة ثمان.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I usually arrive at eight.",
+    "tts_text": "I usually arrive at eight.",
+    "meaning_ar": "أصل عادةً الساعة الثامنة.",
+    "explanation_ar_saudi": "أصل عادةً الساعة الثامنة.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "I start work at eight.",
-    "tts_text": "I start work at eight.",
+    "target_item_ids": [
+      "vocab-m03-012",
+      "vocab-m03-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-007",
     "module": "M03",
     "cefr_level": "A2",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What do you do after work?",
-    "intended_meaning_ar": "وش تسوي بعد الدوام؟",
-    "saudi_explanation": "وش تسوي بعد الدوام؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I start after breakfast and finish at four.",
+    "tts_text": "I start after breakfast and finish at four.",
+    "meaning_ar": "أبدأ بعد الفطور وأنتهي الساعة الرابعة.",
+    "explanation_ar_saudi": "أبدأ بعد الفطور وأنتهي الساعة الرابعة.",
     "situation": "الروتين اليومي",
-    "formality": "polite",
-    "display_text": "What do you do after work?",
-    "tts_text": "What do you do after work?",
+    "target_item_ids": [
+      "vocab-m03-007",
+      "vocab-m03-003",
+      "vocab-m03-008"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-008",
     "module": "M03",
     "cefr_level": "A2",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I sometimes go to the gym.",
-    "intended_meaning_ar": "أحيانًا أروح النادي.",
-    "saudi_explanation": "أحيانًا أروح النادي.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I sometimes commute by bus.",
+    "tts_text": "I sometimes commute by bus.",
+    "meaning_ar": "أتنقل أحيانًا بالحافلة.",
+    "explanation_ar_saudi": "أتنقل أحيانًا بالحافلة.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "I sometimes go to the gym.",
-    "tts_text": "I sometimes go to the gym.",
+    "target_item_ids": [
+      "vocab-m03-013",
+      "vocab-m03-009"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-009",
     "module": "M03",
     "cefr_level": "A2",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I have dinner with my family.",
-    "intended_meaning_ar": "أتعشى مع عائلتي.",
-    "saudi_explanation": "أتعشى مع عائلتي.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I always have lunch at noon.",
+    "tts_text": "I always have lunch at noon.",
+    "meaning_ar": "أتناول الغداء دائمًا عند الظهر.",
+    "explanation_ar_saudi": "أتناول الغداء دائمًا عند الظهر.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "I have dinner with my family.",
-    "tts_text": "I have dinner with my family.",
+    "target_item_ids": [
+      "vocab-m03-014",
+      "vocab-m03-018"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-010",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I usually go to bed early.",
-    "intended_meaning_ar": "عادةً أنام بدري.",
-    "saudi_explanation": "عادةً أنام بدري.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My weekday routine changes on the weekend.",
+    "tts_text": "My weekday routine changes on the weekend.",
+    "meaning_ar": "يتغير روتين أيام العمل في نهاية الأسبوع.",
+    "explanation_ar_saudi": "يتغير روتين أيام العمل في نهاية الأسبوع.",
     "situation": "الروتين اليومي",
-    "formality": "polite",
-    "display_text": "I usually go to bed early.",
-    "tts_text": "I usually go to bed early.",
+    "target_item_ids": [
+      "vocab-m03-016",
+      "vocab-m03-017"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-011",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "My routine changes on weekends.",
-    "intended_meaning_ar": "روتيني يتغير في الويكند.",
-    "saudi_explanation": "روتيني يتغير في الويكند.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I never eat dinner late.",
+    "tts_text": "I never eat dinner late.",
+    "meaning_ar": "لا أتناول العشاء متأخرًا أبدًا.",
+    "explanation_ar_saudi": "لا أتناول العشاء متأخرًا أبدًا.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "My routine changes on weekends.",
-    "tts_text": "My routine changes on weekends.",
+    "target_item_ids": [
+      "vocab-m03-015",
+      "vocab-m03-019"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m03-012",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "That is a busy day.",
-    "intended_meaning_ar": "هذا يوم مشغول.",
-    "saudi_explanation": "هذا يوم مشغول.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I need enough sleep to manage a busy routine.",
+    "tts_text": "I need enough sleep to manage a busy routine.",
+    "meaning_ar": "أحتاج نومًا كافيًا لأدير روتينًا مزدحمًا.",
+    "explanation_ar_saudi": "أحتاج نومًا كافيًا لأدير روتينًا مزدحمًا.",
     "situation": "الروتين اليومي",
-    "formality": "neutral",
-    "display_text": "That is a busy day.",
-    "tts_text": "That is a busy day.",
+    "target_item_ids": [
+      "vocab-m03-020"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M03",
+    "recycled_in": [
+      "dialogue-m03"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-001",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "polite",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could I ask you something?",
-    "intended_meaning_ar": "ممكن أسألك عن شيء؟",
-    "saudi_explanation": "ممكن أسألك عن شيء؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "polite",
-    "display_text": "Could I ask you something?",
-    "tts_text": "Could I ask you something?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Could I ask a question?",
+    "tts_text": "Could I ask a question?",
+    "meaning_ar": "هل يمكنني طرح سؤال؟",
+    "explanation_ar_saudi": "هل يمكنني طرح سؤال؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-001",
+      "vocab-m04-003"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-002",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could you say that again?",
-    "intended_meaning_ar": "ممكن تعيدها؟",
-    "saudi_explanation": "ممكن تعيدها؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "Could you say that again?",
-    "tts_text": "Could you say that again?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Can you answer this?",
+    "tts_text": "Can you answer this?",
+    "meaning_ar": "هل يمكنك الإجابة عن هذا؟",
+    "explanation_ar_saudi": "هل يمكنك الإجابة عن هذا؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-002"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-003",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could you speak more slowly?",
-    "intended_meaning_ar": "ممكن تتكلم أبطأ؟",
-    "saudi_explanation": "ممكن تتكلم أبطأ؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "Could you speak more slowly?",
-    "tts_text": "Could you speak more slowly?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "What does this mean?",
+    "tts_text": "What does this mean?",
+    "meaning_ar": "ماذا يعني هذا؟",
+    "explanation_ar_saudi": "ماذا يعني هذا؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-012",
+      "vocab-m04-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-004",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What does that mean?",
-    "intended_meaning_ar": "وش معنى هذا؟",
-    "saudi_explanation": "وش معنى هذا؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "polite",
-    "display_text": "What does that mean?",
-    "tts_text": "What does that mean?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Where can I find an example?",
+    "tts_text": "Where can I find an example?",
+    "meaning_ar": "أين أجد مثالًا؟",
+    "explanation_ar_saudi": "أين أجد مثالًا؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-013",
+      "vocab-m04-019"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-005",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How do you spell it?",
-    "intended_meaning_ar": "كيف تتهجّاها؟",
-    "saudi_explanation": "كيف تتهجّاها؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "How do you spell it?",
-    "tts_text": "How do you spell it?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Why did it change? Because the time changed.",
+    "tts_text": "Why did it change? Because the time changed.",
+    "meaning_ar": "لماذا تغير؟ لأن الوقت تغير.",
+    "explanation_ar_saudi": "لماذا تغير؟ لأن الوقت تغير.",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-011",
+      "vocab-m04-018"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-006",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "polite",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could you give me an example?",
-    "intended_meaning_ar": "ممكن تعطيني مثال؟",
-    "saudi_explanation": "ممكن تعطيني مثال؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "Could you give me an example?",
-    "tts_text": "Could you give me an example?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Could you repeat and explain that?",
+    "tts_text": "Could you repeat and explain that?",
+    "meaning_ar": "هل يمكنك إعادة ذلك وشرحه؟",
+    "explanation_ar_saudi": "هل يمكنك إعادة ذلك وشرحه؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-004",
+      "vocab-m04-005"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-007",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Do you mean this one?",
-    "intended_meaning_ar": "تقصد هذا؟",
-    "saudi_explanation": "تقصد هذا؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "polite",
-    "display_text": "Do you mean this one?",
-    "tts_text": "Do you mean this one?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I'm not sure I understand.",
+    "tts_text": "I'm not sure I understand.",
+    "meaning_ar": "لست متأكدًا أنني فهمت.",
+    "explanation_ar_saudi": "لست متأكدًا أنني فهمت.",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-008",
+      "vocab-m04-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-008",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Let me make sure I understood.",
-    "intended_meaning_ar": "خلني أتأكد إني فهمت.",
-    "saudi_explanation": "خلني أتأكد إني فهمت.",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "Let me make sure I understood.",
-    "tts_text": "Let me make sure I understood.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Who should I ask, and when?",
+    "tts_text": "Who should I ask, and when?",
+    "meaning_ar": "من أسأل، ومتى؟",
+    "explanation_ar_saudi": "من أسأل، ومتى؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-015",
+      "vocab-m04-001",
+      "vocab-m04-014"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-009",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Why do you prefer that?",
-    "intended_meaning_ar": "ليش تفضل هذا؟",
-    "saudi_explanation": "ليش تفضل هذا؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "Why do you prefer that?",
-    "tts_text": "Why do you prefer that?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Which option is correct?",
+    "tts_text": "Which option is correct?",
+    "meaning_ar": "أي خيار هو الصحيح؟",
+    "explanation_ar_saudi": "أي خيار هو الصحيح؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-017"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-010",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "questions",
+    "formality": "polite",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What happened next?",
-    "intended_meaning_ar": "وش صار بعدين؟",
-    "saudi_explanation": "وش صار بعدين؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "polite",
-    "display_text": "What happened next?",
-    "tts_text": "What happened next?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Could you clarify how this works?",
+    "tts_text": "Could you clarify how this works?",
+    "meaning_ar": "هل يمكنك توضيح كيفية عمل هذا؟",
+    "explanation_ar_saudi": "هل يمكنك توضيح كيفية عمل هذا؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-020",
+      "vocab-m04-016"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-011",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How about you?",
-    "intended_meaning_ar": "وأنت؟",
-    "saudi_explanation": "وأنت؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "How about you?",
-    "tts_text": "How about you?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Do you really mean that?",
+    "tts_text": "Do you really mean that?",
+    "meaning_ar": "هل تقصد ذلك فعلًا؟",
+    "explanation_ar_saudi": "هل تقصد ذلك فعلًا؟",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-010",
+      "vocab-m04-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m04-012",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Is there anything else?",
-    "intended_meaning_ar": "في شيء ثاني؟",
-    "saudi_explanation": "في شيء ثاني؟",
-    "situation": "الأسئلة والمتابعة",
-    "formality": "neutral",
-    "display_text": "Is there anything else?",
-    "tts_text": "Is there anything else?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Maybe you could tell me what happened next.",
+    "tts_text": "Maybe you could tell me what happened next.",
+    "meaning_ar": "ربما يمكنك إخباري بما حدث بعد ذلك.",
+    "explanation_ar_saudi": "ربما يمكنك إخباري بما حدث بعد ذلك.",
+    "situation": "طرح الأسئلة والمتابعة",
+    "target_item_ids": [
+      "vocab-m04-009",
+      "vocab-m04-012"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M04",
+    "recycled_in": [
+      "dialogue-m04"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-001",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What time works for you?",
-    "intended_meaning_ar": "أي وقت يناسبك؟",
-    "saudi_explanation": "أي وقت يناسبك؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "What time is it?",
+    "tts_text": "What time is it?",
+    "meaning_ar": "كم الساعة؟",
+    "explanation_ar_saudi": "كم الساعة؟",
     "situation": "الوقت والمواعيد",
-    "formality": "polite",
-    "display_text": "What time works for you?",
-    "tts_text": "What time works for you?",
+    "target_item_ids": [
+      "vocab-m05-001"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-002",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Are you free on Tuesday?",
-    "intended_meaning_ar": "أنت فاضي الثلاثاء؟",
-    "saudi_explanation": "أنت فاضي الثلاثاء؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The clock says ten.",
+    "tts_text": "The clock says ten.",
+    "meaning_ar": "تشير الساعة إلى العاشرة.",
+    "explanation_ar_saudi": "تشير الساعة إلى العاشرة.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "Are you free on Tuesday?",
-    "tts_text": "Are you free on Tuesday?",
+    "target_item_ids": [
+      "vocab-m05-002"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-003",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I am available after three.",
-    "intended_meaning_ar": "أنا متاح بعد ثلاث.",
-    "saudi_explanation": "أنا متاح بعد ثلاث.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The meeting lasts one hour and ten minutes.",
+    "tts_text": "The meeting lasts one hour and ten minutes.",
+    "meaning_ar": "يستمر الاجتماع ساعة وعشر دقائق.",
+    "explanation_ar_saudi": "يستمر الاجتماع ساعة وعشر دقائق.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "I am available after three.",
-    "tts_text": "I am available after three.",
+    "target_item_ids": [
+      "vocab-m05-003",
+      "vocab-m05-004",
+      "vocab-m05-019"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-004",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Can we meet at ten?",
-    "intended_meaning_ar": "نقدر نتقابل الساعة عشر؟",
-    "saudi_explanation": "نقدر نتقابل الساعة عشر؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Let's meet at noon, not midnight.",
+    "tts_text": "Let's meet at noon, not midnight.",
+    "meaning_ar": "لنلتقِ ظهرًا، لا عند منتصف الليل.",
+    "explanation_ar_saudi": "لنلتقِ ظهرًا، لا عند منتصف الليل.",
     "situation": "الوقت والمواعيد",
-    "formality": "polite",
-    "display_text": "Can we meet at ten?",
-    "tts_text": "Can we meet at ten?",
+    "target_item_ids": [
+      "vocab-m05-005",
+      "vocab-m05-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-005",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "That time works for me.",
-    "intended_meaning_ar": "هذا الوقت يناسبني.",
-    "saudi_explanation": "هذا الوقت يناسبني.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I was busy yesterday, but I am free today and tomorrow.",
+    "tts_text": "I was busy yesterday, but I am free today and tomorrow.",
+    "meaning_ar": "كنت مشغولًا أمس، لكنني متفرغ اليوم وغدًا.",
+    "explanation_ar_saudi": "كنت مشغولًا أمس، لكنني متفرغ اليوم وغدًا.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "That time works for me.",
-    "tts_text": "That time works for me.",
+    "target_item_ids": [
+      "vocab-m05-015",
+      "vocab-m05-010",
+      "vocab-m05-008",
+      "vocab-m05-009"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-006",
     "module": "M05",
     "cefr_level": "A2",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could we move the appointment?",
-    "intended_meaning_ar": "ممكن نغيّر الموعد؟",
-    "saudi_explanation": "ممكن نغيّر الموعد؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Are you available after three?",
+    "tts_text": "Are you available after three?",
+    "meaning_ar": "هل أنت متاح بعد الثالثة؟",
+    "explanation_ar_saudi": "هل أنت متاح بعد الثالثة؟",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "Could we move the appointment?",
-    "tts_text": "Could we move the appointment?",
+    "target_item_ids": [
+      "vocab-m05-014"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-007",
     "module": "M05",
     "cefr_level": "A2",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I need to cancel today's meeting.",
-    "intended_meaning_ar": "أحتاج ألغي اجتماع اليوم.",
-    "saudi_explanation": "أحتاج ألغي اجتماع اليوم.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I have an appointment on Tuesday.",
+    "tts_text": "I have an appointment on Tuesday.",
+    "meaning_ar": "لدي موعد يوم الثلاثاء.",
+    "explanation_ar_saudi": "لدي موعد يوم الثلاثاء.",
     "situation": "الوقت والمواعيد",
-    "formality": "polite",
-    "display_text": "I need to cancel today's meeting.",
-    "tts_text": "I need to cancel today's meeting.",
+    "target_item_ids": [
+      "vocab-m05-013"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-008",
     "module": "M05",
     "cefr_level": "A2",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Can you confirm the date?",
-    "intended_meaning_ar": "ممكن تأكد التاريخ؟",
-    "saudi_explanation": "ممكن تأكد التاريخ؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Check the calendar and the schedule.",
+    "tts_text": "Check the calendar and the schedule.",
+    "meaning_ar": "راجع التقويم والجدول.",
+    "explanation_ar_saudi": "راجع التقويم والجدول.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "Can you confirm the date?",
-    "tts_text": "Can you confirm the date?",
+    "target_item_ids": [
+      "vocab-m05-007",
+      "vocab-m05-016"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-009",
     "module": "M05",
     "cefr_level": "A2",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I will be ten minutes late.",
-    "intended_meaning_ar": "بتأخر عشر دقائق.",
-    "saudi_explanation": "بتأخر عشر دقائق.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The meeting starts early.",
+    "tts_text": "The meeting starts early.",
+    "meaning_ar": "يبدأ الاجتماع مبكرًا.",
+    "explanation_ar_saudi": "يبدأ الاجتماع مبكرًا.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "I will be ten minutes late.",
-    "tts_text": "I will be ten minutes late.",
+    "target_item_ids": [
+      "vocab-m05-019",
+      "vocab-m05-011"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-010",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "time",
+    "formality": "polite",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "The meeting has been delayed.",
-    "intended_meaning_ar": "تأجل الاجتماع.",
-    "saudi_explanation": "تأجل الاجتماع.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Please confirm or cancel the appointment.",
+    "tts_text": "Please confirm or cancel the appointment.",
+    "meaning_ar": "يرجى تأكيد الموعد أو إلغائه.",
+    "explanation_ar_saudi": "يرجى تأكيد الموعد أو إلغائه.",
     "situation": "الوقت والمواعيد",
-    "formality": "polite",
-    "display_text": "The meeting has been delayed.",
-    "tts_text": "The meeting has been delayed.",
+    "target_item_ids": [
+      "vocab-m05-018",
+      "vocab-m05-017",
+      "vocab-m05-013"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-011",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "See you tomorrow morning.",
-    "intended_meaning_ar": "أشوفك بكرة الصباح.",
-    "saudi_explanation": "أشوفك بكرة الصباح.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "There is a delay, so I will be late.",
+    "tts_text": "There is a delay, so I will be late.",
+    "meaning_ar": "يوجد تأخير، لذلك سأتأخر.",
+    "explanation_ar_saudi": "يوجد تأخير، لذلك سأتأخر.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "See you tomorrow morning.",
-    "tts_text": "See you tomorrow morning.",
+    "target_item_ids": [
+      "vocab-m05-020",
+      "vocab-m05-012"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m05-012",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Let us check the schedule.",
-    "intended_meaning_ar": "خلنا نراجع الجدول.",
-    "saudi_explanation": "خلنا نراجع الجدول.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "That arrangement works for me.",
+    "tts_text": "That arrangement works for me.",
+    "meaning_ar": "هذا الترتيب يناسبني.",
+    "explanation_ar_saudi": "هذا الترتيب يناسبني.",
     "situation": "الوقت والمواعيد",
-    "formality": "neutral",
-    "display_text": "Let us check the schedule.",
-    "tts_text": "Let us check the schedule.",
+    "target_item_ids": [
+      "vocab-m05-016"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M05",
+    "recycled_in": [
+      "dialogue-m05"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-001",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How much is this?",
-    "intended_meaning_ar": "بكم هذا؟",
-    "saudi_explanation": "بكم هذا؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "What is the price, and how much does it cost?",
+    "tts_text": "What is the price, and how much does it cost?",
+    "meaning_ar": "ما السعر، وكم تبلغ التكلفة؟",
+    "explanation_ar_saudi": "ما السعر، وكم تبلغ التكلفة؟",
     "situation": "التسوق والخدمات",
-    "formality": "polite",
-    "display_text": "How much is this?",
-    "tts_text": "How much is this?",
+    "target_item_ids": [
+      "vocab-m06-001",
+      "vocab-m06-002"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-002",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Do you have a smaller size?",
-    "intended_meaning_ar": "عندكم مقاس أصغر؟",
-    "saudi_explanation": "عندكم مقاس أصغر؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Do you accept cash or credit cards?",
+    "tts_text": "Do you accept cash or credit cards?",
+    "meaning_ar": "هل تقبلون النقد أو بطاقات الائتمان؟",
+    "explanation_ar_saudi": "هل تقبلون النقد أو بطاقات الائتمان؟",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "Do you have a smaller size?",
-    "tts_text": "Do you have a smaller size?",
+    "target_item_ids": [
+      "vocab-m06-003",
+      "vocab-m06-004"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-003",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "polite",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Can I try this on?",
-    "intended_meaning_ar": "أقدر أقيس هذا؟",
-    "saudi_explanation": "أقدر أقيس هذا؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Could I have a receipt?",
+    "tts_text": "Could I have a receipt?",
+    "meaning_ar": "هل يمكنني الحصول على إيصال؟",
+    "explanation_ar_saudi": "هل يمكنني الحصول على إيصال؟",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "Can I try this on?",
-    "tts_text": "Can I try this on?",
+    "target_item_ids": [
+      "vocab-m06-005"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-004",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Is this available in black?",
-    "intended_meaning_ar": "هذا متوفر بالأسود؟",
-    "saudi_explanation": "هذا متوفر بالأسود؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Do you have this size in blue?",
+    "tts_text": "Do you have this size in blue?",
+    "meaning_ar": "هل لديكم هذا المقاس باللون الأزرق؟",
+    "explanation_ar_saudi": "هل لديكم هذا المقاس باللون الأزرق؟",
     "situation": "التسوق والخدمات",
-    "formality": "polite",
-    "display_text": "Is this available in black?",
-    "tts_text": "Is this available in black?",
+    "target_item_ids": [
+      "vocab-m06-006",
+      "vocab-m06-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-005",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I am just looking, thank you.",
-    "intended_meaning_ar": "بس أتفرج، شكرًا.",
-    "saudi_explanation": "بس أتفرج، شكرًا.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "This one is cheap, but that one is expensive.",
+    "tts_text": "This one is cheap, but that one is expensive.",
+    "meaning_ar": "هذا رخيص، لكن ذاك غالٍ.",
+    "explanation_ar_saudi": "هذا رخيص، لكن ذاك غالٍ.",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "I am just looking, thank you.",
-    "tts_text": "I am just looking, thank you.",
+    "target_item_ids": [
+      "vocab-m06-008",
+      "vocab-m06-009"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-006",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I would like to order this.",
-    "intended_meaning_ar": "أبغى أطلب هذا.",
-    "saudi_explanation": "أبغى أطلب هذا.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The customer is waiting in the store.",
+    "tts_text": "The customer is waiting in the store.",
+    "meaning_ar": "العميل ينتظر في المتجر.",
+    "explanation_ar_saudi": "العميل ينتظر في المتجر.",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "I would like to order this.",
-    "tts_text": "I would like to order this.",
+    "target_item_ids": [
+      "vocab-m06-012",
+      "vocab-m06-011"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-007",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could I see the menu?",
-    "intended_meaning_ar": "ممكن أشوف القائمة؟",
-    "saudi_explanation": "ممكن أشوف القائمة؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The cashier will tell you the total.",
+    "tts_text": "The cashier will tell you the total.",
+    "meaning_ar": "سيخبرك موظف الصندوق بالمجموع.",
+    "explanation_ar_saudi": "سيخبرك موظف الصندوق بالمجموع.",
     "situation": "التسوق والخدمات",
-    "formality": "polite",
-    "display_text": "Could I see the menu?",
-    "tts_text": "Could I see the menu?",
+    "target_item_ids": [
+      "vocab-m06-013",
+      "vocab-m06-020"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-008",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "polite",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Can I pay by card?",
-    "intended_meaning_ar": "أقدر أدفع بالبطاقة؟",
-    "saudi_explanation": "أقدر أدفع بالبطاقة؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I would like to order from the menu.",
+    "tts_text": "I would like to order from the menu.",
+    "meaning_ar": "أود الطلب من القائمة.",
+    "explanation_ar_saudi": "أود الطلب من القائمة.",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "Can I pay by card?",
-    "tts_text": "Can I pay by card?",
+    "target_item_ids": [
+      "vocab-m06-014",
+      "vocab-m06-015"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-009",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could I have a receipt?",
-    "intended_meaning_ar": "ممكن الإيصال؟",
-    "saudi_explanation": "ممكن الإيصال؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The service was helpful.",
+    "tts_text": "The service was helpful.",
+    "meaning_ar": "كانت الخدمة مفيدة.",
+    "explanation_ar_saudi": "كانت الخدمة مفيدة.",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "Could I have a receipt?",
-    "tts_text": "Could I have a receipt?",
+    "target_item_ids": [
+      "vocab-m06-016"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-010",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "This item is damaged.",
-    "intended_meaning_ar": "هذه القطعة فيها عيب.",
-    "saudi_explanation": "هذه القطعة فيها عيب.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Can I return or exchange this item?",
+    "tts_text": "Can I return or exchange this item?",
+    "meaning_ar": "هل يمكنني إرجاع هذه القطعة أو استبدالها؟",
+    "explanation_ar_saudi": "هل يمكنني إرجاع هذه القطعة أو استبدالها؟",
     "situation": "التسوق والخدمات",
-    "formality": "polite",
-    "display_text": "This item is damaged.",
-    "tts_text": "This item is damaged.",
+    "target_item_ids": [
+      "vocab-m06-017",
+      "vocab-m06-018"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-011",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Can I exchange it?",
-    "intended_meaning_ar": "أقدر أستبدلها؟",
-    "saudi_explanation": "أقدر أستبدلها؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The store approved my refund.",
+    "tts_text": "The store approved my refund.",
+    "meaning_ar": "وافق المتجر على استرداد المبلغ.",
+    "explanation_ar_saudi": "وافق المتجر على استرداد المبلغ.",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "Can I exchange it?",
-    "tts_text": "Can I exchange it?",
+    "target_item_ids": [
+      "vocab-m06-011",
+      "vocab-m06-019"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m06-012",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What is the total?",
-    "intended_meaning_ar": "كم المجموع؟",
-    "saudi_explanation": "كم المجموع؟",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "You can keep the change.",
+    "tts_text": "You can keep the change.",
+    "meaning_ar": "يمكنك الاحتفاظ بالباقي.",
+    "explanation_ar_saudi": "يمكنك الاحتفاظ بالباقي.",
     "situation": "التسوق والخدمات",
-    "formality": "neutral",
-    "display_text": "What is the total?",
-    "tts_text": "What is the total?",
+    "target_item_ids": [
+      "vocab-m06-010"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M06",
+    "recycled_in": [
+      "dialogue-m06"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-001",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Excuse me, where is the station?",
-    "intended_meaning_ar": "لو سمحت، وين المحطة؟",
-    "saudi_explanation": "لو سمحت، وين المحطة؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "polite",
-    "display_text": "Excuse me, where is the station?",
-    "tts_text": "Excuse me, where is the station?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Turn left, then right.",
+    "tts_text": "Turn left, then right.",
+    "meaning_ar": "انعطف يسارًا، ثم يمينًا.",
+    "explanation_ar_saudi": "انعطف يسارًا، ثم يمينًا.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-001",
+      "vocab-m07-002",
+      "vocab-m07-020"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-002",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Is it far from here?",
-    "intended_meaning_ar": "هي بعيدة من هنا؟",
-    "saudi_explanation": "هي بعيدة من هنا؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "Is it far from here?",
-    "tts_text": "Is it far from here?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Go straight to the corner.",
+    "tts_text": "Go straight to the corner.",
+    "meaning_ar": "اذهب مباشرةً إلى الزاوية.",
+    "explanation_ar_saudi": "اذهب مباشرةً إلى الزاوية.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-003",
+      "vocab-m07-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-003",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Go straight ahead.",
-    "intended_meaning_ar": "امشِ على طول.",
-    "saudi_explanation": "امشِ على طول.",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "Go straight ahead.",
-    "tts_text": "Go straight ahead.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Is it near or far?",
+    "tts_text": "Is it near or far?",
+    "meaning_ar": "هل هو قريب أم بعيد؟",
+    "explanation_ar_saudi": "هل هو قريب أم بعيد؟",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-004",
+      "vocab-m07-005"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-004",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Turn left at the light.",
-    "intended_meaning_ar": "لف يسار عند الإشارة.",
-    "saudi_explanation": "لف يسار عند الإشارة.",
-    "situation": "الاتجاهات والسفر",
-    "formality": "polite",
-    "display_text": "Turn left at the light.",
-    "tts_text": "Turn left at the light.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Stop at the traffic light.",
+    "tts_text": "Stop at the traffic light.",
+    "meaning_ar": "توقف عند إشارة المرور.",
+    "explanation_ar_saudi": "توقف عند إشارة المرور.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-005",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "It is on your right.",
-    "intended_meaning_ar": "هي على يمينك.",
-    "saudi_explanation": "هي على يمينك.",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "It is on your right.",
-    "tts_text": "It is on your right.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The bus station is ahead.",
+    "tts_text": "The bus station is ahead.",
+    "meaning_ar": "محطة الحافلات أمامك.",
+    "explanation_ar_saudi": "محطة الحافلات أمامك.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-008",
+      "vocab-m07-014"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-006",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Which bus goes downtown?",
-    "intended_meaning_ar": "أي باص يروح وسط المدينة؟",
-    "saudi_explanation": "أي باص يروح وسط المدينة؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "Which bus goes downtown?",
-    "tts_text": "Which bus goes downtown?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I need my passport at the airport.",
+    "tts_text": "I need my passport at the airport.",
+    "meaning_ar": "أحتاج جواز سفري في المطار.",
+    "explanation_ar_saudi": "أحتاج جواز سفري في المطار.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-012",
+      "vocab-m07-009"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-007",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How long does the trip take?",
-    "intended_meaning_ar": "كم تستغرق الرحلة؟",
-    "saudi_explanation": "كم تستغرق الرحلة؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "polite",
-    "display_text": "How long does the trip take?",
-    "tts_text": "How long does the trip take?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Where is the hotel entrance?",
+    "tts_text": "Where is the hotel entrance?",
+    "meaning_ar": "أين مدخل الفندق؟",
+    "explanation_ar_saudi": "أين مدخل الفندق؟",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-010",
+      "vocab-m07-018"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-008",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I need a ticket to Jeddah.",
-    "intended_meaning_ar": "أحتاج تذكرة لجدة.",
-    "saudi_explanation": "أحتاج تذكرة لجدة.",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "I need a ticket to Jeddah.",
-    "tts_text": "I need a ticket to Jeddah.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I bought a train ticket.",
+    "tts_text": "I bought a train ticket.",
+    "meaning_ar": "اشتريت تذكرة قطار.",
+    "explanation_ar_saudi": "اشتريت تذكرة قطار.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-011",
+      "vocab-m07-015"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-009",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Where is the hotel entrance?",
-    "intended_meaning_ar": "وين مدخل الفندق؟",
-    "saudi_explanation": "وين مدخل الفندق؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "Where is the hotel entrance?",
-    "tts_text": "Where is the hotel entrance?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My luggage is on the train.",
+    "tts_text": "My luggage is on the train.",
+    "meaning_ar": "أمتعتي في القطار.",
+    "explanation_ar_saudi": "أمتعتي في القطار.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-013",
+      "vocab-m07-015"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-010",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "travel",
+    "formality": "polite",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could you show me on the map?",
-    "intended_meaning_ar": "ممكن توريني على الخريطة؟",
-    "saudi_explanation": "ممكن توريني على الخريطة؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "polite",
-    "display_text": "Could you show me on the map?",
-    "tts_text": "Could you show me on the map?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Could you mark this route on the map?",
+    "tts_text": "Could you mark this route on the map?",
+    "meaning_ar": "هل يمكنك تحديد هذا المسار على الخريطة؟",
+    "explanation_ar_saudi": "هل يمكنك تحديد هذا المسار على الخريطة؟",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-016",
+      "vocab-m07-017"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-011",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Please take me to this address.",
-    "intended_meaning_ar": "وصلني لهذا العنوان لو سمحت.",
-    "saudi_explanation": "وصلني لهذا العنوان لو سمحت.",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "Please take me to this address.",
-    "tts_text": "Please take me to this address.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Take the next exit, then turn right.",
+    "tts_text": "Take the next exit, then turn right.",
+    "meaning_ar": "خذ المخرج التالي، ثم انعطف يمينًا.",
+    "explanation_ar_saudi": "خذ المخرج التالي، ثم انعطف يمينًا.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-019",
+      "vocab-m07-020",
+      "vocab-m07-002"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m07-012",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Is this the correct platform?",
-    "intended_meaning_ar": "هل هذه المنصة الصحيحة؟",
-    "saudi_explanation": "هل هذه المنصة الصحيحة؟",
-    "situation": "الاتجاهات والسفر",
-    "formality": "neutral",
-    "display_text": "Is this the correct platform?",
-    "tts_text": "Is this the correct platform?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "This route avoids the busy station.",
+    "tts_text": "This route avoids the busy station.",
+    "meaning_ar": "هذا المسار يتجنب المحطة المزدحمة.",
+    "explanation_ar_saudi": "هذا المسار يتجنب المحطة المزدحمة.",
+    "situation": "الاتجاهات والسفر الأساسي",
+    "target_item_ids": [
+      "vocab-m07-016",
+      "vocab-m07-008"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M07",
+    "recycled_in": [
+      "dialogue-m07"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-001",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What are you working on?",
-    "intended_meaning_ar": "على وش تشتغل؟",
-    "saudi_explanation": "على وش تشتغل؟",
-    "situation": "الدراسة والعمل",
-    "formality": "polite",
-    "display_text": "What are you working on?",
-    "tts_text": "What are you working on?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The teacher starts the class.",
+    "tts_text": "The teacher starts the class.",
+    "meaning_ar": "يبدأ المعلم الحصة.",
+    "explanation_ar_saudi": "يبدأ المعلم الحصة.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-003",
+      "vocab-m08-001"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-002",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "I am finishing a project.",
-    "intended_meaning_ar": "أخلص مشروع.",
-    "saudi_explanation": "أخلص مشروع.",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "I am finishing a project.",
-    "tts_text": "I am finishing a project.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The student joined the course.",
+    "tts_text": "The student joined the course.",
+    "meaning_ar": "انضم الطالب إلى الدورة.",
+    "explanation_ar_saudi": "انضم الطالب إلى الدورة.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-004",
+      "vocab-m08-002"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-003",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "When is the deadline?",
-    "intended_meaning_ar": "متى الموعد النهائي؟",
-    "saudi_explanation": "متى الموعد النهائي؟",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "When is the deadline?",
-    "tts_text": "When is the deadline?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "My office is upstairs.",
+    "tts_text": "My office is upstairs.",
+    "meaning_ar": "مكتبي في الأعلى.",
+    "explanation_ar_saudi": "مكتبي في الأعلى.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-005"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-004",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Could you help with this task?",
-    "intended_meaning_ar": "ممكن تساعدني في هالمهمة؟",
-    "saudi_explanation": "ممكن تساعدني في هالمهمة؟",
-    "situation": "الدراسة والعمل",
-    "formality": "polite",
-    "display_text": "Could you help with this task?",
-    "tts_text": "Could you help with this task?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "I have a project and a task.",
+    "tts_text": "I have a project and a task.",
+    "meaning_ar": "لدي مشروع ومهمة.",
+    "explanation_ar_saudi": "لدي مشروع ومهمة.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-007",
+      "vocab-m08-008"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-005",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "Let us take a short break.",
-    "intended_meaning_ar": "خلنا ناخذ استراحة بسيطة.",
-    "saudi_explanation": "خلنا ناخذ استراحة بسيطة.",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "Let us take a short break.",
-    "tts_text": "Let us take a short break.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Let's take a break and talk about the weather.",
+    "tts_text": "Let's take a break and talk about the weather.",
+    "meaning_ar": "لنأخذ استراحة ونتحدث عن الطقس.",
+    "explanation_ar_saudi": "لنأخذ استراحة ونتحدث عن الطقس.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-010",
+      "vocab-m08-011"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-006",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "How is your course going?",
-    "intended_meaning_ar": "كيف ماشية دورتك؟",
-    "saudi_explanation": "كيف ماشية دورتك؟",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "How is your course going?",
-    "tts_text": "How is your course going?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The discussion starts after lunch.",
+    "tts_text": "The discussion starts after lunch.",
+    "meaning_ar": "يبدأ النقاش بعد الغداء.",
+    "explanation_ar_saudi": "يبدأ النقاش بعد الغداء.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-006"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-007",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "The lesson was interesting.",
-    "intended_meaning_ar": "الدرس كان ممتع.",
-    "saudi_explanation": "الدرس كان ممتع.",
-    "situation": "الدراسة والعمل",
-    "formality": "polite",
-    "display_text": "The lesson was interesting.",
-    "tts_text": "The lesson was interesting.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The due date is Friday.",
+    "tts_text": "The due date is Friday.",
+    "meaning_ar": "تاريخ التسليم يوم الجمعة.",
+    "explanation_ar_saudi": "تاريخ التسليم يوم الجمعة.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-009"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-008",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "What did you think of the meeting?",
-    "intended_meaning_ar": "وش رأيك في الاجتماع؟",
-    "saudi_explanation": "وش رأيك في الاجتماع؟",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "What did you think of the meeting?",
-    "tts_text": "What did you think of the meeting?",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "Your feedback was helpful and interesting.",
+    "tts_text": "Your feedback was helpful and interesting.",
+    "meaning_ar": "كانت ملاحظاتك مفيدة وممتعة.",
+    "explanation_ar_saudi": "كانت ملاحظاتك مفيدة وممتعة.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-013",
+      "vocab-m08-014"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-009",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.",
     "needs_native_review": false,
-    "text_en": "The weather is nice today.",
-    "intended_meaning_ar": "الجو حلو اليوم.",
-    "saudi_explanation": "الجو حلو اليوم.",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "The weather is nice today.",
-    "tts_text": "The weather is nice today.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "display_text": "The first task was difficult, but the second was easy.",
+    "tts_text": "The first task was difficult, but the second was easy.",
+    "meaning_ar": "كانت المهمة الأولى صعبة، والثانية سهلة.",
+    "explanation_ar_saudi": "كانت المهمة الأولى صعبة، والثانية سهلة.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-008",
+      "vocab-m08-015",
+      "vocab-m08-016"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-010",
     "module": "M08",
     "cefr_level": "B1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": true,
-    "text_en": "Plans for the weekend?",
-    "intended_meaning_ar": "عندك خطط للويكند؟",
-    "saudi_explanation": "عندك خطط للويكند؟",
-    "situation": "الدراسة والعمل",
-    "formality": "polite",
-    "display_text": "Plans for the weekend?",
-    "tts_text": "Plans for the weekend?",
+    "native_review_note": "راجع طبيعية الشرح السعودي قبل الاعتماد الافتراضي.",
+    "runtime_status": "review_required",
+    "display_text": "Our team has a practical idea.",
+    "tts_text": "Our team has a practical idea.",
+    "meaning_ar": "لدى فريقنا فكرة عملية.",
+    "explanation_ar_saudi": "لدى فريقنا فكرة عملية.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-018",
+      "vocab-m08-017"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-011",
     "module": "M08",
     "cefr_level": "B1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": true,
-    "text_en": "By the way, how is your team?",
-    "intended_meaning_ar": "على طاري الفريق، كيف أموركم؟",
-    "saudi_explanation": "على طاري الفريق، كيف أموركم؟",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "By the way, how is your team?",
-    "tts_text": "By the way, how is your team?",
+    "native_review_note": "راجع طبيعية الشرح السعودي قبل الاعتماد الافتراضي.",
+    "runtime_status": "review_required",
+    "display_text": "I want to learn and practice this skill.",
+    "tts_text": "I want to learn and practice this skill.",
+    "meaning_ar": "أريد تعلم هذه المهارة والتدرب عليها.",
+    "explanation_ar_saudi": "أريد تعلم هذه المهارة والتدرب عليها.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-019",
+      "vocab-m08-020"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   },
   {
     "id": "phrase-m08-012",
     "module": "M08",
     "cefr_level": "B1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "phrase"
+      "phrase",
+      "en-US"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.",
     "needs_native_review": true,
-    "text_en": "I look forward to working with you.",
-    "intended_meaning_ar": "أتطلع للعمل معك.",
-    "saudi_explanation": "أتطلع للعمل معك.",
-    "situation": "الدراسة والعمل",
-    "formality": "neutral",
-    "display_text": "I look forward to working with you.",
-    "tts_text": "I look forward to working with you.",
+    "native_review_note": "راجع طبيعية الشرح السعودي قبل الاعتماد الافتراضي.",
+    "runtime_status": "review_required",
+    "display_text": "Our plan is to finish the project this week.",
+    "tts_text": "Our plan is to finish the project this week.",
+    "meaning_ar": "خطتنا إنهاء المشروع هذا الأسبوع.",
+    "explanation_ar_saudi": "خطتنا إنهاء المشروع هذا الأسبوع.",
+    "situation": "الدراسة والعمل والمحادثة الخفيفة",
+    "target_item_ids": [
+      "vocab-m08-012",
+      "vocab-m08-007"
+    ],
     "errors_to_avoid": [
-      "الترجمة الحرفية من العربية.",
-      "إضافة حرف جر غير لازم."
-    ]
+      "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
+      "استخدم العبارة كاملةً مع النبرة المناسبة للموقف."
+    ],
+    "introduced_in": "M08",
+    "recycled_in": [
+      "dialogue-m08"
+    ],
+    "recycling_purpose": "تنتقل العبارة إلى حوار قصير في الوحدة نفسها."
   }
 ]

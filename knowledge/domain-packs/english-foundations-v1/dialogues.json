@@ -3,1200 +3,1927 @@
     "id": "dialogue-m01-001",
     "module": "M01",
     "cefr_level": "A1",
-    "intent": "greetings",
+    "intent": "first-introduction",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة first-introduction بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Hello, my name is Amal.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Hello, my name is Amal.",
+        "tts_text": "Hello, my name is Amal.",
+        "meaning_ar": "مرحبًا، اسمي أمل."
       },
       {
         "speaker": "learner",
-        "english": "Nice to meet you.",
-        "saudi_explanation": "رد."
+        "display_text": "Nice to meet you.",
+        "tts_text": "Nice to meet you.",
+        "meaning_ar": "سعيد بمعرفتك."
       },
       {
         "speaker": "teacher",
-        "english": "Where are you from?",
-        "saudi_explanation": "متابعة."
+        "display_text": "Where are you from?",
+        "tts_text": "Where are you from?",
+        "meaning_ar": "من أين أنت؟"
       },
       {
         "speaker": "learner",
-        "english": "I am from Saudi Arabia.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Good morning. I live in Riyadh.",
+        "tts_text": "Good morning. I live in Riyadh.",
+        "meaning_ar": "صباح الخير. أسكن في الرياض."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Hi, what's your first name?",
+        "tts_text": "Hi, what's your first name?",
+        "meaning_ar": "أهلًا، ما اسمك الأول؟"
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "hello",
-      "hi",
-      "morning",
-      "afternoon"
+    "target_item_ids": [
+      "phrase-m01-001",
+      "vocab-m01-001",
+      "vocab-m01-007",
+      "phrase-m01-002",
+      "vocab-m01-008",
+      "phrase-m01-003",
+      "vocab-m01-010",
+      "vocab-m01-013",
+      "phrase-m01-004",
+      "vocab-m01-003",
+      "vocab-m01-011",
+      "vocab-m01-012",
+      "phrase-m01-005",
+      "vocab-m01-002",
+      "vocab-m01-014"
     ],
-    "follow_up_questions": [
-      "What should I call you?",
-      "You can call me Bader."
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m01-002",
     "module": "M01",
-    "cefr_level": "A1",
-    "intent": "greetings",
+    "cefr_level": "A2",
+    "intent": "introducing-others",
+    "formality": "polite-neutral",
     "tags": [
       "greetings",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة introducing-others بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Where are you from?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "My last name is Alharbi.",
+        "tts_text": "My last name is Alharbi.",
+        "meaning_ar": "اسم عائلتي الحربي."
       },
       {
         "speaker": "learner",
-        "english": "I am from Saudi Arabia.",
-        "saudi_explanation": "رد."
+        "display_text": "Let me introduce my colleague.",
+        "tts_text": "Let me introduce my colleague.",
+        "meaning_ar": "دعني أعرّفك بزميلي."
       },
       {
         "speaker": "teacher",
-        "english": "What should I call you?",
-        "saudi_explanation": "متابعة."
+        "display_text": "Good afternoon, my friend.",
+        "tts_text": "Good afternoon, my friend.",
+        "meaning_ar": "مساء الخير يا صديقي."
       },
       {
         "speaker": "learner",
-        "english": "You can call me Bader.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Good evening, and welcome.",
+        "tts_text": "Good evening, and welcome.",
+        "meaning_ar": "مساء الخير، وأهلًا بك."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "morning",
-      "afternoon",
-      "evening",
-      "goodbye"
+    "target_item_ids": [
+      "phrase-m01-006",
+      "vocab-m01-015",
+      "phrase-m01-007",
+      "vocab-m01-020",
+      "vocab-m01-017",
+      "phrase-m01-008",
+      "vocab-m01-004",
+      "vocab-m01-019",
+      "phrase-m01-009",
+      "vocab-m01-005",
+      "vocab-m01-009"
     ],
-    "follow_up_questions": [
-      "Let me introduce my colleague.",
-      "Have we met before?"
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m01-003",
     "module": "M01",
-    "cefr_level": "A1",
-    "intent": "greetings",
+    "cefr_level": "B1",
+    "intent": "professional-follow-up",
+    "formality": "polite-neutral",
     "tags": [
       "greetings",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة professional-follow-up بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "What should I call you?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Have we met before?",
+        "tts_text": "Have we met before?",
+        "meaning_ar": "هل سبق أن التقينا؟"
       },
       {
         "speaker": "learner",
-        "english": "You can call me Bader.",
-        "saudi_explanation": "رد."
+        "display_text": "You made a good first impression.",
+        "tts_text": "You made a good first impression.",
+        "meaning_ar": "تركت انطباعًا أوليًا جيدًا."
       },
       {
         "speaker": "teacher",
-        "english": "Let me introduce my colleague.",
-        "saudi_explanation": "متابعة."
+        "display_text": "Goodbye for now. Could you spell your name?",
+        "tts_text": "Goodbye for now. Could you spell your name?",
+        "meaning_ar": "إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟"
       },
       {
         "speaker": "learner",
-        "english": "Have we met before?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "evening",
-      "goodbye",
-      "name",
-      "meet"
+    "target_item_ids": [
+      "phrase-m01-010",
+      "vocab-m01-008",
+      "phrase-m01-011",
+      "vocab-m01-018",
+      "phrase-m01-012",
+      "vocab-m01-006",
+      "vocab-m01-016",
+      "vocab-m01-007"
     ],
-    "follow_up_questions": [
-      "How do you spell your name?",
-      "Welcome to the team."
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m02-001",
     "module": "M02",
-    "cefr_level": "A2",
-    "intent": "self-family",
+    "cefr_level": "A1",
+    "intent": "basic-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة basic-family بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I live with my family.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "I live with my family.",
+        "tts_text": "I live with my family.",
+        "meaning_ar": "أسكن مع عائلتي."
       },
       {
         "speaker": "learner",
-        "english": "I have two brothers.",
-        "saudi_explanation": "رد."
+        "display_text": "My father and mother are in Jeddah.",
+        "tts_text": "My father and mother are in Jeddah.",
+        "meaning_ar": "والدي ووالدتي في جدة."
       },
       {
         "speaker": "teacher",
-        "english": "I am the oldest in my family.",
-        "saudi_explanation": "متابعة."
+        "display_text": "I have one brother and one sister.",
+        "tts_text": "I have one brother and one sister.",
+        "meaning_ar": "لدي أخ واحد وأخت واحدة."
       },
       {
         "speaker": "learner",
-        "english": "What do you do?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "This is my husband, Omar.",
+        "tts_text": "This is my husband, Omar.",
+        "meaning_ar": "هذا زوجي عمر."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "We have one child, a daughter.",
+        "tts_text": "We have one child, a daughter.",
+        "meaning_ar": "لدينا طفلة، وهي ابنتنا."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "family",
-      "parent",
-      "father",
-      "mother"
+    "target_item_ids": [
+      "phrase-m02-001",
+      "vocab-m02-001",
+      "phrase-m02-002",
+      "vocab-m02-003",
+      "vocab-m02-004",
+      "phrase-m02-003",
+      "vocab-m02-005",
+      "vocab-m02-006",
+      "phrase-m02-004",
+      "vocab-m02-007",
+      "phrase-m02-005",
+      "vocab-m02-009",
+      "vocab-m02-011"
     ],
-    "follow_up_questions": [
-      "I work in healthcare.",
-      "What are you studying?"
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m02-002",
     "module": "M02",
     "cefr_level": "A2",
-    "intent": "self-family",
+    "intent": "personal-profile",
+    "formality": "polite-neutral",
     "tags": [
       "self-family",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة personal-profile بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I am the oldest in my family.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "My wife works in healthcare.",
+        "tts_text": "My wife works in healthcare.",
+        "meaning_ar": "زوجتي تعمل في القطاع الصحي."
       },
       {
         "speaker": "learner",
-        "english": "What do you do?",
-        "saudi_explanation": "رد."
+        "display_text": "Our son is ten years old.",
+        "tts_text": "Our son is ten years old.",
+        "meaning_ar": "ابننا عمره عشر سنوات."
       },
       {
         "speaker": "teacher",
-        "english": "I work in healthcare.",
-        "saudi_explanation": "متابعة."
+        "display_text": "Are you married or single?",
+        "tts_text": "Are you married or single?",
+        "meaning_ar": "هل أنت متزوج أم غير متزوج؟"
       },
       {
         "speaker": "learner",
-        "english": "What are you studying?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "My favorite hobby is reading.",
+        "tts_text": "My favorite hobby is reading.",
+        "meaning_ar": "هوايتي المفضلة القراءة."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "father",
-      "mother",
-      "brother",
-      "sister"
+    "target_item_ids": [
+      "phrase-m02-006",
+      "vocab-m02-008",
+      "phrase-m02-007",
+      "vocab-m02-010",
+      "vocab-m02-014",
+      "phrase-m02-008",
+      "vocab-m02-012",
+      "vocab-m02-013",
+      "phrase-m02-009",
+      "vocab-m02-017",
+      "vocab-m02-015"
     ],
-    "follow_up_questions": [
-      "My major is engineering.",
-      "What do you enjoy doing?"
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m02-003",
     "module": "M02",
-    "cefr_level": "A2",
-    "intent": "self-family",
+    "cefr_level": "B1",
+    "intent": "background-discussion",
+    "formality": "polite-neutral",
     "tags": [
       "self-family",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة background-discussion بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I work in healthcare.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "What is your occupation?",
+        "tts_text": "What is your occupation?",
+        "meaning_ar": "ما مهنتك؟"
       },
       {
         "speaker": "learner",
-        "english": "What are you studying?",
-        "saudi_explanation": "رد."
+        "display_text": "I enjoy talking about my hometown.",
+        "tts_text": "I enjoy talking about my hometown.",
+        "meaning_ar": "أستمتع بالحديث عن مدينة نشأتي."
       },
       {
         "speaker": "teacher",
-        "english": "My major is engineering.",
-        "saudi_explanation": "متابعة."
+        "display_text": "My parents encouraged me to choose engineering as my major.",
+        "tts_text": "My parents encouraged me to choose engineering as my major.",
+        "meaning_ar": "شجعني والداي على اختيار الهندسة تخصصًا."
       },
       {
         "speaker": "learner",
-        "english": "What do you enjoy doing?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "brother",
-      "sister",
-      "husband",
-      "wife"
+    "target_item_ids": [
+      "phrase-m02-010",
+      "vocab-m02-019",
+      "phrase-m02-011",
+      "vocab-m02-016",
+      "vocab-m02-018",
+      "phrase-m02-012",
+      "vocab-m02-002",
+      "vocab-m02-020"
     ],
-    "follow_up_questions": [
-      "I enjoy walking and reading.",
-      "Where is your hometown?"
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m03-001",
     "module": "M03",
-    "cefr_level": "A2",
-    "intent": "routine",
+    "cefr_level": "A1",
+    "intent": "morning-routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة morning-routine بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "What time do you wake up?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "I wake up at six.",
+        "tts_text": "I wake up at six.",
+        "meaning_ar": "أستيقظ الساعة السادسة."
       },
       {
         "speaker": "learner",
-        "english": "I usually wake up at six.",
-        "saudi_explanation": "رد."
+        "display_text": "I get up and take a shower.",
+        "tts_text": "I get up and take a shower.",
+        "meaning_ar": "أنهض وأستحم."
       },
       {
         "speaker": "teacher",
-        "english": "I have breakfast before work.",
-        "saudi_explanation": "متابعة."
+        "display_text": "I have breakfast before I leave.",
+        "tts_text": "I have breakfast before I leave.",
+        "meaning_ar": "أتناول الفطور قبل أن أغادر."
       },
       {
         "speaker": "learner",
-        "english": "How do you get to work?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "I drive to work.",
+        "tts_text": "I drive to work.",
+        "meaning_ar": "أقود إلى العمل."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "I walk home after work.",
+        "tts_text": "I walk home after work.",
+        "meaning_ar": "أمشي إلى المنزل بعد العمل."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "wake up",
-      "get up",
-      "breakfast",
-      "shower"
+    "target_item_ids": [
+      "phrase-m03-001",
+      "vocab-m03-001",
+      "phrase-m03-002",
+      "vocab-m03-002",
+      "vocab-m03-004",
+      "phrase-m03-003",
+      "vocab-m03-003",
+      "vocab-m03-005",
+      "phrase-m03-004",
+      "vocab-m03-010",
+      "phrase-m03-005",
+      "vocab-m03-011"
     ],
-    "follow_up_questions": [
-      "I drive to work most days.",
-      "I start work at eight."
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m03-002",
     "module": "M03",
     "cefr_level": "A2",
-    "intent": "routine",
+    "intent": "commute-and-workday",
+    "formality": "polite-neutral",
     "tags": [
       "routine",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة commute-and-workday بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I have breakfast before work.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "I usually arrive at eight.",
+        "tts_text": "I usually arrive at eight.",
+        "meaning_ar": "أصل عادةً الساعة الثامنة."
       },
       {
         "speaker": "learner",
-        "english": "How do you get to work?",
-        "saudi_explanation": "رد."
+        "display_text": "I start after breakfast and finish at four.",
+        "tts_text": "I start after breakfast and finish at four.",
+        "meaning_ar": "أبدأ بعد الفطور وأنتهي الساعة الرابعة."
       },
       {
         "speaker": "teacher",
-        "english": "I drive to work most days.",
-        "saudi_explanation": "متابعة."
+        "display_text": "I sometimes commute by bus.",
+        "tts_text": "I sometimes commute by bus.",
+        "meaning_ar": "أتنقل أحيانًا بالحافلة."
       },
       {
         "speaker": "learner",
-        "english": "I start work at eight.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "I always have lunch at noon.",
+        "tts_text": "I always have lunch at noon.",
+        "meaning_ar": "أتناول الغداء دائمًا عند الظهر."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "breakfast",
-      "shower",
-      "leave",
-      "arrive"
+    "target_item_ids": [
+      "phrase-m03-006",
+      "vocab-m03-012",
+      "vocab-m03-006",
+      "phrase-m03-007",
+      "vocab-m03-007",
+      "vocab-m03-003",
+      "vocab-m03-008",
+      "phrase-m03-008",
+      "vocab-m03-013",
+      "vocab-m03-009",
+      "phrase-m03-009",
+      "vocab-m03-014",
+      "vocab-m03-018"
     ],
-    "follow_up_questions": [
-      "What do you do after work?",
-      "I sometimes go to the gym."
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m03-003",
     "module": "M03",
-    "cefr_level": "A2",
-    "intent": "routine",
+    "cefr_level": "B1",
+    "intent": "routine-reflection",
+    "formality": "polite-neutral",
     "tags": [
       "routine",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة routine-reflection بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I drive to work most days.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "My weekday routine changes on the weekend.",
+        "tts_text": "My weekday routine changes on the weekend.",
+        "meaning_ar": "يتغير روتين أيام العمل في نهاية الأسبوع."
       },
       {
         "speaker": "learner",
-        "english": "I start work at eight.",
-        "saudi_explanation": "رد."
+        "display_text": "I never eat dinner late.",
+        "tts_text": "I never eat dinner late.",
+        "meaning_ar": "لا أتناول العشاء متأخرًا أبدًا."
       },
       {
         "speaker": "teacher",
-        "english": "What do you do after work?",
-        "saudi_explanation": "متابعة."
+        "display_text": "I need enough sleep to manage a busy routine.",
+        "tts_text": "I need enough sleep to manage a busy routine.",
+        "meaning_ar": "أحتاج نومًا كافيًا لأدير روتينًا مزدحمًا."
       },
       {
         "speaker": "learner",
-        "english": "I sometimes go to the gym.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "leave",
-      "arrive",
-      "start",
-      "finish"
+    "target_item_ids": [
+      "phrase-m03-010",
+      "vocab-m03-016",
+      "vocab-m03-017",
+      "phrase-m03-011",
+      "vocab-m03-015",
+      "vocab-m03-019",
+      "phrase-m03-012",
+      "vocab-m03-020"
     ],
-    "follow_up_questions": [
-      "I have dinner with my family.",
-      "I usually go to bed early."
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m04-001",
     "module": "M04",
-    "cefr_level": "A2",
-    "intent": "questions",
+    "cefr_level": "A1",
+    "intent": "basic-clarification",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة basic-clarification بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Could I ask you something?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Could I ask a question?",
+        "tts_text": "Could I ask a question?",
+        "meaning_ar": "هل يمكنني طرح سؤال؟"
       },
       {
         "speaker": "learner",
-        "english": "Could you say that again?",
-        "saudi_explanation": "رد."
+        "display_text": "Can you answer this?",
+        "tts_text": "Can you answer this?",
+        "meaning_ar": "هل يمكنك الإجابة عن هذا؟"
       },
       {
         "speaker": "teacher",
-        "english": "Could you speak more slowly?",
-        "saudi_explanation": "متابعة."
+        "display_text": "What does this mean?",
+        "tts_text": "What does this mean?",
+        "meaning_ar": "ماذا يعني هذا؟"
       },
       {
         "speaker": "learner",
-        "english": "What does that mean?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Where can I find an example?",
+        "tts_text": "Where can I find an example?",
+        "meaning_ar": "أين أجد مثالًا؟"
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Why did it change? Because the time changed.",
+        "tts_text": "Why did it change? Because the time changed.",
+        "meaning_ar": "لماذا تغير؟ لأن الوقت تغير."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "ask",
-      "answer",
-      "question",
-      "repeat"
+    "target_item_ids": [
+      "phrase-m04-001",
+      "vocab-m04-001",
+      "vocab-m04-003",
+      "phrase-m04-002",
+      "vocab-m04-002",
+      "phrase-m04-003",
+      "vocab-m04-012",
+      "vocab-m04-006",
+      "phrase-m04-004",
+      "vocab-m04-013",
+      "vocab-m04-019",
+      "phrase-m04-005",
+      "vocab-m04-011",
+      "vocab-m04-018"
     ],
-    "follow_up_questions": [
-      "How do you spell it?",
-      "Could you give me an example?"
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m04-002",
     "module": "M04",
     "cefr_level": "A2",
-    "intent": "questions",
+    "intent": "checking-understanding",
+    "formality": "polite-neutral",
     "tags": [
       "questions",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة checking-understanding بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Could you speak more slowly?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Could you repeat and explain that?",
+        "tts_text": "Could you repeat and explain that?",
+        "meaning_ar": "هل يمكنك إعادة ذلك وشرحه؟"
       },
       {
         "speaker": "learner",
-        "english": "What does that mean?",
-        "saudi_explanation": "رد."
+        "display_text": "I'm not sure I understand.",
+        "tts_text": "I'm not sure I understand.",
+        "meaning_ar": "لست متأكدًا أنني فهمت."
       },
       {
         "speaker": "teacher",
-        "english": "How do you spell it?",
-        "saudi_explanation": "متابعة."
+        "display_text": "Who should I ask, and when?",
+        "tts_text": "Who should I ask, and when?",
+        "meaning_ar": "من أسأل، ومتى؟"
       },
       {
         "speaker": "learner",
-        "english": "Could you give me an example?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Which option is correct?",
+        "tts_text": "Which option is correct?",
+        "meaning_ar": "أي خيار هو الصحيح؟"
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "question",
-      "repeat",
-      "explain",
-      "mean"
+    "target_item_ids": [
+      "phrase-m04-006",
+      "vocab-m04-004",
+      "vocab-m04-005",
+      "phrase-m04-007",
+      "vocab-m04-008",
+      "vocab-m04-007",
+      "phrase-m04-008",
+      "vocab-m04-015",
+      "vocab-m04-001",
+      "vocab-m04-014",
+      "phrase-m04-009",
+      "vocab-m04-017"
     ],
-    "follow_up_questions": [
-      "Do you mean this one?",
-      "Let me make sure I understood."
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m04-003",
     "module": "M04",
-    "cefr_level": "A2",
-    "intent": "questions",
+    "cefr_level": "B1",
+    "intent": "extended-follow-up",
+    "formality": "polite-neutral",
     "tags": [
       "questions",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-QUESTIONS"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة extended-follow-up بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "How do you spell it?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Could you clarify how this works?",
+        "tts_text": "Could you clarify how this works?",
+        "meaning_ar": "هل يمكنك توضيح كيفية عمل هذا؟"
       },
       {
         "speaker": "learner",
-        "english": "Could you give me an example?",
-        "saudi_explanation": "رد."
+        "display_text": "Do you really mean that?",
+        "tts_text": "Do you really mean that?",
+        "meaning_ar": "هل تقصد ذلك فعلًا؟"
       },
       {
         "speaker": "teacher",
-        "english": "Do you mean this one?",
-        "saudi_explanation": "متابعة."
+        "display_text": "Maybe you could tell me what happened next.",
+        "tts_text": "Maybe you could tell me what happened next.",
+        "meaning_ar": "ربما يمكنك إخباري بما حدث بعد ذلك."
       },
       {
         "speaker": "learner",
-        "english": "Let me make sure I understood.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "explain",
-      "mean",
-      "understand",
-      "sure"
+    "target_item_ids": [
+      "phrase-m04-010",
+      "vocab-m04-020",
+      "vocab-m04-016",
+      "phrase-m04-011",
+      "vocab-m04-010",
+      "vocab-m04-006",
+      "phrase-m04-012",
+      "vocab-m04-009",
+      "vocab-m04-012"
     ],
-    "follow_up_questions": [
-      "Why do you prefer that?",
-      "What happened next?"
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m05-001",
     "module": "M05",
-    "cefr_level": "A2",
-    "intent": "time",
+    "cefr_level": "A1",
+    "intent": "telling-time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة telling-time بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "What time works for you?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "What time is it?",
+        "tts_text": "What time is it?",
+        "meaning_ar": "كم الساعة؟"
       },
       {
         "speaker": "learner",
-        "english": "Are you free on Tuesday?",
-        "saudi_explanation": "رد."
+        "display_text": "The clock says ten.",
+        "tts_text": "The clock says ten.",
+        "meaning_ar": "تشير الساعة إلى العاشرة."
       },
       {
         "speaker": "teacher",
-        "english": "I am available after three.",
-        "saudi_explanation": "متابعة."
+        "display_text": "The meeting lasts one hour and ten minutes.",
+        "tts_text": "The meeting lasts one hour and ten minutes.",
+        "meaning_ar": "يستمر الاجتماع ساعة وعشر دقائق."
       },
       {
         "speaker": "learner",
-        "english": "Can we meet at ten?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Let's meet at noon, not midnight.",
+        "tts_text": "Let's meet at noon, not midnight.",
+        "meaning_ar": "لنلتقِ ظهرًا، لا عند منتصف الليل."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "I was busy yesterday, but I am free today and tomorrow.",
+        "tts_text": "I was busy yesterday, but I am free today and tomorrow.",
+        "meaning_ar": "كنت مشغولًا أمس، لكنني متفرغ اليوم وغدًا."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "time",
-      "clock",
-      "hour",
-      "minute"
+    "target_item_ids": [
+      "phrase-m05-001",
+      "vocab-m05-001",
+      "phrase-m05-002",
+      "vocab-m05-002",
+      "phrase-m05-003",
+      "vocab-m05-003",
+      "vocab-m05-004",
+      "vocab-m05-019",
+      "phrase-m05-004",
+      "vocab-m05-005",
+      "vocab-m05-006",
+      "phrase-m05-005",
+      "vocab-m05-015",
+      "vocab-m05-010",
+      "vocab-m05-008",
+      "vocab-m05-009"
     ],
-    "follow_up_questions": [
-      "That time works for me.",
-      "Could we move the appointment?"
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m05-002",
     "module": "M05",
     "cefr_level": "A2",
-    "intent": "time",
+    "intent": "scheduling",
+    "formality": "polite-neutral",
     "tags": [
       "time",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة scheduling بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I am available after three.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Are you available after three?",
+        "tts_text": "Are you available after three?",
+        "meaning_ar": "هل أنت متاح بعد الثالثة؟"
       },
       {
         "speaker": "learner",
-        "english": "Can we meet at ten?",
-        "saudi_explanation": "رد."
+        "display_text": "I have an appointment on Tuesday.",
+        "tts_text": "I have an appointment on Tuesday.",
+        "meaning_ar": "لدي موعد يوم الثلاثاء."
       },
       {
         "speaker": "teacher",
-        "english": "That time works for me.",
-        "saudi_explanation": "متابعة."
+        "display_text": "Check the calendar and the schedule.",
+        "tts_text": "Check the calendar and the schedule.",
+        "meaning_ar": "راجع التقويم والجدول."
       },
       {
         "speaker": "learner",
-        "english": "Could we move the appointment?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "The meeting starts early.",
+        "tts_text": "The meeting starts early.",
+        "meaning_ar": "يبدأ الاجتماع مبكرًا."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "hour",
-      "minute",
-      "morning",
-      "afternoon"
+    "target_item_ids": [
+      "phrase-m05-006",
+      "vocab-m05-014",
+      "phrase-m05-007",
+      "vocab-m05-013",
+      "phrase-m05-008",
+      "vocab-m05-007",
+      "vocab-m05-016",
+      "phrase-m05-009",
+      "vocab-m05-019",
+      "vocab-m05-011"
     ],
-    "follow_up_questions": [
-      "I need to cancel today's meeting.",
-      "Can you confirm the date?"
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m05-003",
     "module": "M05",
-    "cefr_level": "A2",
-    "intent": "time",
+    "cefr_level": "B1",
+    "intent": "changing-plans",
+    "formality": "polite-neutral",
     "tags": [
       "time",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة changing-plans بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "That time works for me.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Please confirm or cancel the appointment.",
+        "tts_text": "Please confirm or cancel the appointment.",
+        "meaning_ar": "يرجى تأكيد الموعد أو إلغائه."
       },
       {
         "speaker": "learner",
-        "english": "Could we move the appointment?",
-        "saudi_explanation": "رد."
+        "display_text": "There is a delay, so I will be late.",
+        "tts_text": "There is a delay, so I will be late.",
+        "meaning_ar": "يوجد تأخير، لذلك سأتأخر."
       },
       {
         "speaker": "teacher",
-        "english": "I need to cancel today's meeting.",
-        "saudi_explanation": "متابعة."
+        "display_text": "That arrangement works for me.",
+        "tts_text": "That arrangement works for me.",
+        "meaning_ar": "هذا الترتيب يناسبني."
       },
       {
         "speaker": "learner",
-        "english": "Can you confirm the date?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "morning",
-      "afternoon",
-      "evening",
-      "today"
+    "target_item_ids": [
+      "phrase-m05-010",
+      "vocab-m05-018",
+      "vocab-m05-017",
+      "vocab-m05-013",
+      "phrase-m05-011",
+      "vocab-m05-020",
+      "vocab-m05-012",
+      "phrase-m05-012",
+      "vocab-m05-016"
     ],
-    "follow_up_questions": [
-      "I will be ten minutes late.",
-      "The meeting has been delayed."
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m06-001",
     "module": "M06",
-    "cefr_level": "A2",
-    "intent": "shopping",
+    "cefr_level": "A1",
+    "intent": "price-and-payment",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة price-and-payment بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "How much is this?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "What is the price, and how much does it cost?",
+        "tts_text": "What is the price, and how much does it cost?",
+        "meaning_ar": "ما السعر، وكم تبلغ التكلفة؟"
       },
       {
         "speaker": "learner",
-        "english": "Do you have a smaller size?",
-        "saudi_explanation": "رد."
+        "display_text": "Do you accept cash or credit cards?",
+        "tts_text": "Do you accept cash or credit cards?",
+        "meaning_ar": "هل تقبلون النقد أو بطاقات الائتمان؟"
       },
       {
         "speaker": "teacher",
-        "english": "Can I try this on?",
-        "saudi_explanation": "متابعة."
+        "display_text": "Could I have a receipt?",
+        "tts_text": "Could I have a receipt?",
+        "meaning_ar": "هل يمكنني الحصول على إيصال؟"
       },
       {
         "speaker": "learner",
-        "english": "Is this available in black?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Do you have this size in blue?",
+        "tts_text": "Do you have this size in blue?",
+        "meaning_ar": "هل لديكم هذا المقاس باللون الأزرق؟"
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "This one is cheap, but that one is expensive.",
+        "tts_text": "This one is cheap, but that one is expensive.",
+        "meaning_ar": "هذا رخيص، لكن ذاك غالٍ."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "price",
-      "cost",
-      "cash",
-      "card"
+    "target_item_ids": [
+      "phrase-m06-001",
+      "vocab-m06-001",
+      "vocab-m06-002",
+      "phrase-m06-002",
+      "vocab-m06-003",
+      "vocab-m06-004",
+      "phrase-m06-003",
+      "vocab-m06-005",
+      "phrase-m06-004",
+      "vocab-m06-006",
+      "vocab-m06-007",
+      "phrase-m06-005",
+      "vocab-m06-008",
+      "vocab-m06-009"
     ],
-    "follow_up_questions": [
-      "I am just looking, thank you.",
-      "I would like to order this."
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m06-002",
     "module": "M06",
     "cefr_level": "A2",
-    "intent": "shopping",
+    "intent": "ordering-service",
+    "formality": "polite-neutral",
     "tags": [
       "shopping",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة ordering-service بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Can I try this on?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "The customer is waiting in the store.",
+        "tts_text": "The customer is waiting in the store.",
+        "meaning_ar": "العميل ينتظر في المتجر."
       },
       {
         "speaker": "learner",
-        "english": "Is this available in black?",
-        "saudi_explanation": "رد."
+        "display_text": "The cashier will tell you the total.",
+        "tts_text": "The cashier will tell you the total.",
+        "meaning_ar": "سيخبرك موظف الصندوق بالمجموع."
       },
       {
         "speaker": "teacher",
-        "english": "I am just looking, thank you.",
-        "saudi_explanation": "متابعة."
+        "display_text": "I would like to order from the menu.",
+        "tts_text": "I would like to order from the menu.",
+        "meaning_ar": "أود الطلب من القائمة."
       },
       {
         "speaker": "learner",
-        "english": "I would like to order this.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "The service was helpful.",
+        "tts_text": "The service was helpful.",
+        "meaning_ar": "كانت الخدمة مفيدة."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "cash",
-      "card",
-      "receipt",
-      "size"
+    "target_item_ids": [
+      "phrase-m06-006",
+      "vocab-m06-012",
+      "vocab-m06-011",
+      "phrase-m06-007",
+      "vocab-m06-013",
+      "vocab-m06-020",
+      "phrase-m06-008",
+      "vocab-m06-014",
+      "vocab-m06-015",
+      "phrase-m06-009",
+      "vocab-m06-016"
     ],
-    "follow_up_questions": [
-      "Could I see the menu?",
-      "Can I pay by card?"
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m06-003",
     "module": "M06",
-    "cefr_level": "A2",
-    "intent": "shopping",
+    "cefr_level": "B1",
+    "intent": "returns-and-refunds",
+    "formality": "polite-neutral",
     "tags": [
       "shopping",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة returns-and-refunds بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "I am just looking, thank you.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Can I return or exchange this item?",
+        "tts_text": "Can I return or exchange this item?",
+        "meaning_ar": "هل يمكنني إرجاع هذه القطعة أو استبدالها؟"
       },
       {
         "speaker": "learner",
-        "english": "I would like to order this.",
-        "saudi_explanation": "رد."
+        "display_text": "The store approved my refund.",
+        "tts_text": "The store approved my refund.",
+        "meaning_ar": "وافق المتجر على استرداد المبلغ."
       },
       {
         "speaker": "teacher",
-        "english": "Could I see the menu?",
-        "saudi_explanation": "متابعة."
+        "display_text": "You can keep the change.",
+        "tts_text": "You can keep the change.",
+        "meaning_ar": "يمكنك الاحتفاظ بالباقي."
       },
       {
         "speaker": "learner",
-        "english": "Can I pay by card?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "receipt",
-      "size",
-      "color",
-      "cheap"
+    "target_item_ids": [
+      "phrase-m06-010",
+      "vocab-m06-017",
+      "vocab-m06-018",
+      "phrase-m06-011",
+      "vocab-m06-011",
+      "vocab-m06-019",
+      "phrase-m06-012",
+      "vocab-m06-010"
     ],
-    "follow_up_questions": [
-      "Could I have a receipt?",
-      "This item is damaged."
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m07-001",
     "module": "M07",
-    "cefr_level": "A2",
-    "intent": "travel",
+    "cefr_level": "A1",
+    "intent": "simple-directions",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة simple-directions بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Excuse me, where is the station?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Turn left, then right.",
+        "tts_text": "Turn left, then right.",
+        "meaning_ar": "انعطف يسارًا، ثم يمينًا."
       },
       {
         "speaker": "learner",
-        "english": "Is it far from here?",
-        "saudi_explanation": "رد."
+        "display_text": "Go straight to the corner.",
+        "tts_text": "Go straight to the corner.",
+        "meaning_ar": "اذهب مباشرةً إلى الزاوية."
       },
       {
         "speaker": "teacher",
-        "english": "Go straight ahead.",
-        "saudi_explanation": "متابعة."
+        "display_text": "Is it near or far?",
+        "tts_text": "Is it near or far?",
+        "meaning_ar": "هل هو قريب أم بعيد؟"
       },
       {
         "speaker": "learner",
-        "english": "Turn left at the light.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "Stop at the traffic light.",
+        "tts_text": "Stop at the traffic light.",
+        "meaning_ar": "توقف عند إشارة المرور."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "The bus station is ahead.",
+        "tts_text": "The bus station is ahead.",
+        "meaning_ar": "محطة الحافلات أمامك."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "left",
-      "right",
-      "straight",
-      "near"
+    "target_item_ids": [
+      "phrase-m07-001",
+      "vocab-m07-001",
+      "vocab-m07-002",
+      "vocab-m07-020",
+      "phrase-m07-002",
+      "vocab-m07-003",
+      "vocab-m07-006",
+      "phrase-m07-003",
+      "vocab-m07-004",
+      "vocab-m07-005",
+      "phrase-m07-004",
+      "vocab-m07-007",
+      "phrase-m07-005",
+      "vocab-m07-008",
+      "vocab-m07-014"
     ],
-    "follow_up_questions": [
-      "It is on your right.",
-      "Which bus goes downtown?"
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m07-002",
     "module": "M07",
     "cefr_level": "A2",
-    "intent": "travel",
+    "intent": "travel-check-in",
+    "formality": "polite-neutral",
     "tags": [
       "travel",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة travel-check-in بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Go straight ahead.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "I need my passport at the airport.",
+        "tts_text": "I need my passport at the airport.",
+        "meaning_ar": "أحتاج جواز سفري في المطار."
       },
       {
         "speaker": "learner",
-        "english": "Turn left at the light.",
-        "saudi_explanation": "رد."
+        "display_text": "Where is the hotel entrance?",
+        "tts_text": "Where is the hotel entrance?",
+        "meaning_ar": "أين مدخل الفندق؟"
       },
       {
         "speaker": "teacher",
-        "english": "It is on your right.",
-        "saudi_explanation": "متابعة."
+        "display_text": "I bought a train ticket.",
+        "tts_text": "I bought a train ticket.",
+        "meaning_ar": "اشتريت تذكرة قطار."
       },
       {
         "speaker": "learner",
-        "english": "Which bus goes downtown?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "My luggage is on the train.",
+        "tts_text": "My luggage is on the train.",
+        "meaning_ar": "أمتعتي في القطار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "straight",
-      "near",
-      "far",
-      "corner"
+    "target_item_ids": [
+      "phrase-m07-006",
+      "vocab-m07-012",
+      "vocab-m07-009",
+      "phrase-m07-007",
+      "vocab-m07-010",
+      "vocab-m07-018",
+      "phrase-m07-008",
+      "vocab-m07-011",
+      "vocab-m07-015",
+      "phrase-m07-009",
+      "vocab-m07-013"
     ],
-    "follow_up_questions": [
-      "How long does the trip take?",
-      "I need a ticket to Jeddah."
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m07-003",
     "module": "M07",
-    "cefr_level": "A2",
-    "intent": "travel",
+    "cefr_level": "B1",
+    "intent": "route-problem-solving",
+    "formality": "polite-neutral",
     "tags": [
       "travel",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-A1A2-VOCAB"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة route-problem-solving بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "It is on your right.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Could you mark this route on the map?",
+        "tts_text": "Could you mark this route on the map?",
+        "meaning_ar": "هل يمكنك تحديد هذا المسار على الخريطة؟"
       },
       {
         "speaker": "learner",
-        "english": "Which bus goes downtown?",
-        "saudi_explanation": "رد."
+        "display_text": "Take the next exit, then turn right.",
+        "tts_text": "Take the next exit, then turn right.",
+        "meaning_ar": "خذ المخرج التالي، ثم انعطف يمينًا."
       },
       {
         "speaker": "teacher",
-        "english": "How long does the trip take?",
-        "saudi_explanation": "متابعة."
+        "display_text": "This route avoids the busy station.",
+        "tts_text": "This route avoids the busy station.",
+        "meaning_ar": "هذا المسار يتجنب المحطة المزدحمة."
       },
       {
         "speaker": "learner",
-        "english": "I need a ticket to Jeddah.",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "far",
-      "corner",
-      "traffic light",
-      "station"
+    "target_item_ids": [
+      "phrase-m07-010",
+      "vocab-m07-016",
+      "vocab-m07-017",
+      "phrase-m07-011",
+      "vocab-m07-019",
+      "vocab-m07-020",
+      "vocab-m07-002",
+      "phrase-m07-012",
+      "vocab-m07-008"
     ],
-    "follow_up_questions": [
-      "Where is the hotel entrance?",
-      "Could you show me on the map?"
-    ]
+    "follow_up": "What would you suggest as the next step?"
   },
   {
     "id": "dialogue-m08-001",
     "module": "M08",
-    "cefr_level": "B1",
-    "intent": "work-study",
+    "cefr_level": "A1",
+    "intent": "class-and-office",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة class-and-office بمستوى A1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "What are you working on?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "The teacher starts the class.",
+        "tts_text": "The teacher starts the class.",
+        "meaning_ar": "يبدأ المعلم الحصة."
       },
       {
         "speaker": "learner",
-        "english": "I am finishing a project.",
-        "saudi_explanation": "رد."
+        "display_text": "The student joined the course.",
+        "tts_text": "The student joined the course.",
+        "meaning_ar": "انضم الطالب إلى الدورة."
       },
       {
         "speaker": "teacher",
-        "english": "When is the deadline?",
-        "saudi_explanation": "متابعة."
+        "display_text": "My office is upstairs.",
+        "tts_text": "My office is upstairs.",
+        "meaning_ar": "مكتبي في الأعلى."
       },
       {
         "speaker": "learner",
-        "english": "Could you help with this task?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "I have a project and a task.",
+        "tts_text": "I have a project and a task.",
+        "meaning_ar": "لدي مشروع ومهمة."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's take a break and talk about the weather.",
+        "tts_text": "Let's take a break and talk about the weather.",
+        "meaning_ar": "لنأخذ استراحة ونتحدث عن الطقس."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. That helps.",
+        "tts_text": "Thanks. That helps.",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "You're welcome.",
+        "tts_text": "You're welcome.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "class",
-      "course",
-      "teacher",
-      "student"
+    "target_item_ids": [
+      "phrase-m08-001",
+      "vocab-m08-003",
+      "vocab-m08-001",
+      "phrase-m08-002",
+      "vocab-m08-004",
+      "vocab-m08-002",
+      "phrase-m08-003",
+      "vocab-m08-005",
+      "phrase-m08-004",
+      "vocab-m08-007",
+      "vocab-m08-008",
+      "phrase-m08-005",
+      "vocab-m08-010",
+      "vocab-m08-011"
     ],
-    "follow_up_questions": [
-      "Let us take a short break.",
-      "How is your course going?"
-    ]
+    "follow_up": "Thanks. That helps."
   },
   {
     "id": "dialogue-m08-002",
     "module": "M08",
-    "cefr_level": "B1",
-    "intent": "work-study",
+    "cefr_level": "A2",
+    "intent": "project-coordination",
+    "formality": "polite-neutral",
     "tags": [
       "work-study",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "A2"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة project-coordination بمستوى A2.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "When is the deadline?",
-        "saudi_explanation": "افتتاح."
+        "display_text": "The discussion starts after lunch.",
+        "tts_text": "The discussion starts after lunch.",
+        "meaning_ar": "يبدأ النقاش بعد الغداء."
       },
       {
         "speaker": "learner",
-        "english": "Could you help with this task?",
-        "saudi_explanation": "رد."
+        "display_text": "The due date is Friday.",
+        "tts_text": "The due date is Friday.",
+        "meaning_ar": "تاريخ التسليم يوم الجمعة."
       },
       {
         "speaker": "teacher",
-        "english": "Let us take a short break.",
-        "saudi_explanation": "متابعة."
+        "display_text": "Your feedback was helpful and interesting.",
+        "tts_text": "Your feedback was helpful and interesting.",
+        "meaning_ar": "كانت ملاحظاتك مفيدة وممتعة."
       },
       {
         "speaker": "learner",
-        "english": "How is your course going?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "The first task was difficult, but the second was easy.",
+        "tts_text": "The first task was difficult, but the second was easy.",
+        "meaning_ar": "كانت المهمة الأولى صعبة، والثانية سهلة."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Is there anything else?",
+        "tts_text": "Is there anything else?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "No, that's all for now.",
+        "tts_text": "No, that's all for now.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "teacher",
-      "student",
-      "office",
-      "agenda"
+    "target_item_ids": [
+      "phrase-m08-006",
+      "vocab-m08-006",
+      "phrase-m08-007",
+      "vocab-m08-009",
+      "phrase-m08-008",
+      "vocab-m08-013",
+      "vocab-m08-014",
+      "phrase-m08-009",
+      "vocab-m08-008",
+      "vocab-m08-015",
+      "vocab-m08-016"
     ],
-    "follow_up_questions": [
-      "The lesson was interesting.",
-      "What did you think of the meeting?"
-    ]
+    "follow_up": "Is there anything else?"
   },
   {
     "id": "dialogue-m08-003",
     "module": "M08",
     "cefr_level": "B1",
-    "intent": "work-study",
+    "intent": "team-small-talk",
+    "formality": "polite-neutral",
     "tags": [
       "work-study",
-      "dialogue"
+      "dialogue",
+      "en-US",
+      "B1"
     ],
     "source_ids": [
-      "SRC-CEFR",
-      "SRC-BC-B1-SPEAKING"
+      "SRC-CEFR-2020",
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "authored_and_checked",
+    "evidence_note": "Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.",
     "needs_native_review": false,
-    "learning_goal": "تبادل قصير لهدف واحد.",
-    "teacher_role": "يفتح الموقف ويتابع.",
-    "learner_role": "يجيب ويضيف معلومة.",
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "learning_outcomes": [
+      "يؤدي المتعلم وظيفة team-small-talk بمستوى B1.",
+      "يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل."
+    ],
+    "teacher_role": "يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.",
+    "learner_role": "يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.",
     "turns": [
       {
         "speaker": "teacher",
-        "english": "Let us take a short break.",
-        "saudi_explanation": "افتتاح."
+        "display_text": "Our team has a practical idea.",
+        "tts_text": "Our team has a practical idea.",
+        "meaning_ar": "لدى فريقنا فكرة عملية."
       },
       {
         "speaker": "learner",
-        "english": "How is your course going?",
-        "saudi_explanation": "رد."
+        "display_text": "I want to learn and practice this skill.",
+        "tts_text": "I want to learn and practice this skill.",
+        "meaning_ar": "أريد تعلم هذه المهارة والتدرب عليها."
       },
       {
         "speaker": "teacher",
-        "english": "The lesson was interesting.",
-        "saudi_explanation": "متابعة."
+        "display_text": "Our plan is to finish the project this week.",
+        "tts_text": "Our plan is to finish the project this week.",
+        "meaning_ar": "خطتنا إنهاء المشروع هذا الأسبوع."
       },
       {
         "speaker": "learner",
-        "english": "What did you think of the meeting?",
-        "saudi_explanation": "إغلاق."
+        "display_text": "What would you suggest as the next step?",
+        "tts_text": "What would you suggest as the next step?",
+        "meaning_ar": "متابعة تحافظ على استمرار الحوار."
+      },
+      {
+        "speaker": "teacher",
+        "display_text": "Let's continue from there.",
+        "tts_text": "Let's continue from there.",
+        "meaning_ar": "استجابة ختامية طبيعية."
       }
     ],
-    "target_vocabulary": [
-      "office",
-      "agenda",
-      "project",
-      "task"
+    "target_item_ids": [
+      "phrase-m08-010",
+      "vocab-m08-018",
+      "vocab-m08-017",
+      "phrase-m08-011",
+      "vocab-m08-019",
+      "vocab-m08-020",
+      "phrase-m08-012",
+      "vocab-m08-012",
+      "vocab-m08-007"
     ],
-    "follow_up_questions": [
-      "The weather is nice today.",
-      "Plans for the weekend?"
-    ]
+    "follow_up": "What would you suggest as the next step?"
   }
 ]

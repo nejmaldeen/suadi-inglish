@@ -1,9 +1,16 @@
 {
   "id": "english-foundations-v1",
-  "version": "1.0.0",
-  "stage": "EXP-06A",
-  "scope": "research-content-only",
-  "audience": "متحدث سعودي، A1–B1",
+  "version": "1.1.0",
+  "stage": "EXP-06A.1",
+  "scope": "evidence-harmonization-content-schema-validation-only",
+  "audience": "متحدث سعودي، A1-B1",
+  "english_variant": "en-US",
+  "pronunciation_target": "General American",
+  "level_policy": {
+    "performance": "CEFR Companion Volume 2020 supplies can-do performance descriptors.",
+    "words": "American Oxford 3000 and Cambridge A2 Key/B1 Preliminary supply lexical levels; CEFR itself is not claimed to level individual words.",
+    "authored_material": "Project-authored phrases and dialogues are checked against CEFR performance complexity and official exam vocabulary ranges."
+  },
   "modules": [
     {
       "id": "M01",
@@ -13,7 +20,7 @@
     {
       "id": "M02",
       "slug": "self-family",
-      "title_ar": "النفس والعائلة"
+      "title_ar": "الحديث عن النفس والعائلة"
     },
     {
       "id": "M03",
@@ -23,7 +30,7 @@
     {
       "id": "M04",
       "slug": "questions",
-      "title_ar": "الأسئلة والمتابعة"
+      "title_ar": "طرح الأسئلة والمتابعة"
     },
     {
       "id": "M05",
@@ -38,12 +45,12 @@
     {
       "id": "M07",
       "slug": "travel",
-      "title_ar": "الاتجاهات والسفر"
+      "title_ar": "الاتجاهات والسفر الأساسي"
     },
     {
       "id": "M08",
       "slug": "work-study",
-      "title_ar": "الدراسة والعمل"
+      "title_ar": "الدراسة والعمل والمحادثة الخفيفة"
     }
   ],
   "counts": {
@@ -52,84 +59,149 @@
     "dialogues": 24,
     "common_errors": 48,
     "pronunciation": 40,
-    "idioms_proverbs": 16
-  },
-  "future_pack": {
-    "id": "job-interviews-v1",
-    "status": "not-created"
+    "idioms_proverbs": 16,
+    "core_total": 384
   },
   "source_registry": [
     {
-      "id": "SRC-CEFR",
+      "id": "SRC-CEFR-2020",
       "publisher": "Council of Europe",
-      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "title": "CEFR Companion Volume 2020",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+      "kind": "official-performance-framework",
+      "used_for": "Can-do performance and interaction complexity; not individual word levels.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-BC-A1A2-VOCAB",
-      "publisher": "British Council",
-      "url": "https://learnenglish.britishcouncil.org/free-resources/vocabulary/a1-a2",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "id": "SRC-OXFORD-AMERICAN-3000",
+      "publisher": "Oxford University Press",
+      "title": "The Oxford 3000 (American English)",
+      "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000.pdf",
+      "kind": "official-word-level-list",
+      "used_for": "American headwords and A1-B1 lexical levels.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-BC-A1-SPEAKING",
-      "publisher": "British Council",
-      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "id": "SRC-CAMBRIDGE-A2-KEY",
+      "publisher": "Cambridge University Press & Assessment",
+      "title": "A2 Key Vocabulary List",
+      "url": "https://www.cambridgeenglish.org/Images/506886-a2-key-2020-vocabulary-list.pdf",
+      "kind": "official-exam-word-and-phrase-list",
+      "used_for": "A1-A2 words, phrases, and phrasal verbs.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-BC-QUESTIONS",
-      "publisher": "British Council",
-      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "id": "SRC-CAMBRIDGE-B1-PRELIMINARY",
+      "publisher": "Cambridge University Press & Assessment",
+      "title": "B1 Preliminary Vocabulary List",
+      "url": "https://www.cambridgeenglish.org/Images/506887-b1-preliminary-vocabulary-list.pdf",
+      "kind": "official-exam-word-and-phrase-list",
+      "used_for": "B1 words, phrases, and phrasal verbs.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-BC-B1-SPEAKING",
-      "publisher": "British Council",
-      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b1/keeping-conversation-going",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "id": "SRC-EVP",
+      "publisher": "English Profile",
+      "title": "English Vocabulary Profile",
+      "url": "https://englishprofile.org/?menu=english-vocabulary-profile",
+      "kind": "official-research-reference",
+      "used_for": "Optional sense-level cross-check; never cited when an entry was not directly verified.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-CAMBRIDGE-HELP",
-      "publisher": "Cambridge Dictionary",
-      "url": "https://dictionary.cambridge.org/help.html",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
-      "accessed_at": "2026-08-26"
-    },
-    {
-      "id": "SRC-CAMBRIDGE-IPA",
-      "publisher": "Cambridge Dictionary",
+      "id": "SRC-CAMBRIDGE-US-DICTIONARY",
+      "publisher": "Cambridge University Press & Assessment",
+      "title": "Cambridge Dictionary US pronunciation",
       "url": "https://dictionary.cambridge.org/help/phonetics.html",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "kind": "official-pronunciation-reference",
+      "used_for": "General American IPA and pronunciation conventions.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-SAUDI-PRON",
-      "publisher": "University of Reading",
-      "url": "https://centaur.reading.ac.uk/79709/1/21820584_Alghamdi_thesis.pdf",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "id": "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "publisher": "Carnegie Mellon University",
+      "title": "CMU Pronouncing Dictionary",
+      "url": "https://github.com/cmusphinx/cmudict",
+      "kind": "research-pronunciation-lexicon",
+      "used_for": "Verified ARPAbet transcriptions.",
       "accessed_at": "2026-08-26"
     },
     {
-      "id": "SRC-SAUDI-VARIATION",
-      "publisher": "King Saud University",
-      "url": "https://jrlt.ksu.edu.sa/en/node/2932",
-      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "id": "SRC-ALSOFI-2022-SYNTAX",
+      "publisher": "King Saud University - Journal of Research in Language & Translation",
+      "title": "Syntactic Errors in Saudi EFL Learners' Writings",
+      "url": "https://jrlt.ksu.edu.sa/en/node/2929",
+      "kind": "peer-reviewed-study",
+      "used_for": "Writing-based verb-form, agreement, subject, and interlingual/intralingual error categories.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-ALHAISONI-2017-ARTICLES",
+      "publisher": "ERIC",
+      "title": "Article Errors in the English Writing of Saudi EFL Preparatory Year Students",
+      "url": "https://eric.ed.gov/?id=EJ1127023",
+      "kind": "peer-reviewed-study",
+      "used_for": "Writing-based definite and indefinite article errors.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-KSU-ARTICLES-PREPOSITIONS",
+      "publisher": "King Saud University - Journal of Educational Sciences",
+      "title": "Language Attrition of Saudi ESL- and EFL-Trained Teachers: Articles and Prepositions",
+      "url": "https://jes.ksu.edu.sa/en/node/4574",
+      "kind": "peer-reviewed-study",
+      "used_for": "Article and preposition deviations observed in recorded teaching speech.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-ELMAHDI-KHAN-2015-PRON",
+      "publisher": "Education and Linguistics Research",
+      "title": "The Pronunciation Problems Faced by Saudi EFL Learners at Secondary Schools",
+      "url": "https://doi.org/10.5296/elr.v1i2.7783",
+      "kind": "peer-reviewed-study",
+      "used_for": "Saudi learner consonant challenges and vowel insertion in clusters.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS",
+      "publisher": "Theory and Practice in Language Studies",
+      "title": "Phonological Analysis of Errors in the Consonant Cluster System Encountered by Saudi EFL Learners",
+      "url": "https://doi.org/10.17507/tpls.1110.11",
+      "kind": "peer-reviewed-study",
+      "used_for": "Saudi learner onset and coda consonant-cluster evidence.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-ALQAHTANI-2016-VF",
+      "publisher": "Arab World English Journal",
+      "title": "Enhancing Saudi EFL Students' Pronunciation of /v/",
+      "url": "https://doi.org/10.24093/awej/vol7no3.32",
+      "kind": "peer-reviewed-study",
+      "used_for": "Saudi learner /v/-/f/ overlap.",
       "accessed_at": "2026-08-26"
     }
   ],
+  "evidence_status_values": [
+    "official_reference",
+    "peer_reviewed",
+    "authored_and_checked",
+    "needs_expert_review"
+  ],
+  "runtime_status_values": [
+    "approved",
+    "review_required",
+    "excluded"
+  ],
+  "review_policy": "Any needs_native_review=true item must be review_required and is not approved-by-default runtime content.",
   "prohibitions": [
+    "application-changes",
     "database",
     "vector-database",
     "rag",
     "fish",
     "agent",
     "emotion-tags",
-    "voice-binding"
+    "voice-binding",
+    "external-tool-reports"
   ]
 }

@@ -4,919 +4,1439 @@
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "please",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "P-B",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice please in a complete sentence.",
-    "ipa_us": "/pliːz/"
+    "ipa_en_us": "/pliːz/",
+    "arpabet": "P L IY1 Z",
+    "sound_focus": "/p/ and /b/",
+    "target_words": [
+      "please"
+    ],
+    "minimal_pairs": [
+      "pack / back"
+    ],
+    "saudi_learner_challenge": "/p/ ليس فونيمًا أصليًا في معظم الأنظمة الصوتية العربية؛ راقب خروج الهواء.",
+    "coaching_tip_ar": "ضع ورقة أمام الفم؛ يجب أن تتحرك مع /p/ أكثر من /b/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/please"
   },
   {
     "id": "pronunciation-m01-002",
     "module": "M01",
     "cefr_level": "A1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "people",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "V-F",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice people in a complete sentence.",
-    "ipa_us": "/ˈpiː.pəl/"
+    "ipa_en_us": "/ˈpiː.pəl/",
+    "arpabet": "P IY1 P AH0 L",
+    "sound_focus": "/p/ and /b/",
+    "target_words": [
+      "people"
+    ],
+    "minimal_pairs": [
+      "pat / bat"
+    ],
+    "saudi_learner_challenge": "قد يتحول /p/ إلى /b/ عند بعض المتعلمين.",
+    "coaching_tip_ar": "ابدأ بـ /p/ مهموسة ثم أضف بقية الكلمة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/people"
   },
   {
     "id": "pronunciation-m01-003",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALQAHTANI-2016-VF"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "very",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "TH",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice very in a complete sentence.",
-    "ipa_us": "/ˈver.i/"
+    "ipa_en_us": "/ˈver.i/",
+    "arpabet": "V EH1 R IY0",
+    "sound_focus": "/v/ and /f/",
+    "target_words": [
+      "very"
+    ],
+    "minimal_pairs": [
+      "van / fan"
+    ],
+    "saudi_learner_challenge": "قد يتداخل /v/ و/f/ عند بعض المتعلمين السعوديين.",
+    "coaching_tip_ar": "المس الأسنان السفلى بالشفة العليا؛ شغّل الصوت في /v/ وأوقفه في /f/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/very"
   },
   {
     "id": "pronunciation-m01-004",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "three",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "English-R",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice three in a complete sentence.",
-    "ipa_us": "/θriː/"
+    "ipa_en_us": "/θriː/",
+    "arpabet": "TH R IY1",
+    "sound_focus": "/θ/",
+    "target_words": [
+      "three"
+    ],
+    "minimal_pairs": [
+      "three / tree"
+    ],
+    "saudi_learner_challenge": "قد يُستبدل /θ/ بصوت أقرب في العربية أو الإنجليزية.",
+    "coaching_tip_ar": "أظهر طرف اللسان قليلًا ومرر الهواء بلا اهتزاز.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/three"
   },
   {
     "id": "pronunciation-m01-005",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "B1",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "this",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "final-sound",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice this in a complete sentence.",
-    "ipa_us": "/ðɪs/"
+    "ipa_en_us": "/ðɪs/",
+    "arpabet": "DH IH1 S",
+    "sound_focus": "/ð/",
+    "target_words": [
+      "this"
+    ],
+    "minimal_pairs": [
+      "then / den"
+    ],
+    "saudi_learner_challenge": "قد يُستبدل /ð/ بـ /d/ أو /z/.",
+    "coaching_tip_ar": "ضع اللسان كما في /θ/ لكن أضف اهتزاز الحنجرة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/this"
   },
   {
     "id": "pronunciation-m02-001",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "family",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "cluster",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice family in a complete sentence.",
-    "ipa_us": "/ˈfæm.əl.i/"
+    "ipa_en_us": "/ˈfæm.əl.i/",
+    "arpabet": "F AE1 M AH0 L IY0",
+    "sound_focus": "/æ/ and /e/",
+    "target_words": [
+      "family"
+    ],
+    "minimal_pairs": [
+      "bad / bed"
+    ],
+    "saudi_learner_challenge": "قد يضيق الفرق بين /æ/ و/e/.",
+    "coaching_tip_ar": "افتح الفك أكثر في /æ/ وقارن التسجيلين.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/family"
   },
   {
     "id": "pronunciation-m02-002",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "brother",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "word-stress",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice brother in a complete sentence.",
-    "ipa_us": "/ˈbrʌð.ɚ/"
+    "ipa_en_us": "/ˈbrʌð.ɚ/",
+    "arpabet": "B R AH1 DH ER0",
+    "sound_focus": "/ð/",
+    "target_words": [
+      "brother"
+    ],
+    "minimal_pairs": [
+      "they / day"
+    ],
+    "saudi_learner_challenge": "يحتاج /ð/ إلى موضع لسان واضح وصوت مجهور.",
+    "coaching_tip_ar": "ثبت اللسان بين الأسنان ثم شغّل الصوت.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/brother"
   },
   {
     "id": "pronunciation-m02-003",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALQAHTANI-2016-VF"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "wife",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "P-B",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice wife in a complete sentence.",
-    "ipa_us": "/waɪf/"
+    "ipa_en_us": "/waɪf/",
+    "arpabet": "W AY1 F",
+    "sound_focus": "/v/ and /f/",
+    "target_words": [
+      "wife"
+    ],
+    "minimal_pairs": [
+      "save / safe"
+    ],
+    "saudi_learner_challenge": "قد يضعف الفرق بين الصوت المجهور والمهموس.",
+    "coaching_tip_ar": "المس الحنجرة؛ ستشعر بالاهتزاز في /v/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/wife"
   },
   {
     "id": "pronunciation-m02-004",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "parent",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "V-F",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice parent in a complete sentence.",
-    "ipa_us": "/ˈper.ənt/"
+    "ipa_en_us": "/ˈper.ənt/",
+    "arpabet": "P EH1 R AH0 N T",
+    "sound_focus": "/æ/ and /e/",
+    "target_words": [
+      "parent"
+    ],
+    "minimal_pairs": [
+      "pan / pen"
+    ],
+    "saudi_learner_challenge": "قد تُرفع /æ/ فتقترب من /e/.",
+    "coaching_tip_ar": "افتح الفم أكثر في /æ/ وحافظ على قصر الحركة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/parent"
   },
   {
     "id": "pronunciation-m02-005",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "children",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "TH",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice children in a complete sentence.",
-    "ipa_us": "/ˈtʃɪl.drən/"
+    "ipa_en_us": "/ˈtʃɪl.drən/",
+    "arpabet": "CH IH1 L D R AH0 N",
+    "sound_focus": "/ɪ/ and /iː/",
+    "target_words": [
+      "children"
+    ],
+    "minimal_pairs": [
+      "ship / sheep"
+    ],
+    "saudi_learner_challenge": "قد يندمج الصوتان في حركة واحدة.",
+    "coaching_tip_ar": "اجعل /iː/ أطول وأكثر شدًا من /ɪ/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/children"
   },
   {
     "id": "pronunciation-m03-001",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "breakfast",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "English-R",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice breakfast in a complete sentence.",
-    "ipa_us": "/ˈbrek.fəst/"
+    "ipa_en_us": "/ˈbrek.fəst/",
+    "arpabet": "B R EH1 K F AH0 S T",
+    "sound_focus": "consonant cluster",
+    "target_words": [
+      "breakfast"
+    ],
+    "minimal_pairs": [
+      "break / bake"
+    ],
+    "saudi_learner_challenge": "قد تُضاف حركة داخل التجمع الساكن.",
+    "coaching_tip_ar": "ابدأ ببطء ثم صِل /br/ من دون حركة بينهما.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/breakfast"
   },
   {
     "id": "pronunciation-m03-002",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "usually",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "final-sound",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice usually in a complete sentence.",
-    "ipa_us": "/ˈjuː.ʒu.ə.li/"
+    "ipa_en_us": "/ˈjuː.ʒu.ə.li/",
+    "arpabet": "Y UW1 ZH AH0 W AH0 L IY0",
+    "sound_focus": "word stress",
+    "target_words": [
+      "usually"
+    ],
+    "minimal_pairs": [
+      "record noun / record verb"
+    ],
+    "saudi_learner_challenge": "قد يتساوى ضغط المقاطع.",
+    "coaching_tip_ar": "صفّق مع المقطع المشدد فقط ثم أعد الكلمة طبيعيًا.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/usually"
   },
   {
     "id": "pronunciation-m03-003",
     "module": "M03",
     "cefr_level": "A2",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "work",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "cluster",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice work in a complete sentence.",
-    "ipa_us": "/wɝːk/"
+    "ipa_en_us": "/wɝk/",
+    "arpabet": "W ER1 K",
+    "sound_focus": "General American /r/",
+    "target_words": [
+      "work"
+    ],
+    "minimal_pairs": [
+      "work / woke"
+    ],
+    "saudi_learner_challenge": "يتطلب /r/ الأمريكي بقاء اللسان بعيدًا عن سقف الفم.",
+    "coaching_tip_ar": "لا تدحرج الراء؛ اسحب اللسان للخلف قليلًا.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/work"
   },
   {
     "id": "pronunciation-m03-004",
     "module": "M03",
     "cefr_level": "A2",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "asked",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "word-stress",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice asked in a complete sentence.",
-    "ipa_us": "/æskt/"
+    "ipa_en_us": "/æskt/",
+    "arpabet": "AE1 S K T",
+    "sound_focus": "-ed ending and final cluster",
+    "target_words": [
+      "asked"
+    ],
+    "minimal_pairs": [
+      "asked / ask"
+    ],
+    "saudi_learner_challenge": "قد تُضاف حركة قبل /t/ أو يُحذف صوت نهائي.",
+    "coaching_tip_ar": "قل /ask/ ثم أضف /t/ مباشرة بلا مقطع إضافي.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/asked"
   },
   {
     "id": "pronunciation-m03-005",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "world",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "P-B",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice world in a complete sentence.",
-    "ipa_us": "/wɝːld/"
+    "ipa_en_us": "/wɝːld/",
+    "arpabet": "W ER1 L D",
+    "sound_focus": "final consonant cluster",
+    "target_words": [
+      "world"
+    ],
+    "minimal_pairs": [
+      "world / word"
+    ],
+    "saudi_learner_challenge": "قد يُحذف صوت من نهاية التجمع.",
+    "coaching_tip_ar": "ابنِ النهاية تدريجيًا: /wɝ/ ثم /wɝl/ ثم /wɝld/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/world"
   },
   {
     "id": "pronunciation-m04-001",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "question",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "V-F",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice question in a complete sentence.",
-    "ipa_us": "/ˈkwes.tʃən/"
+    "ipa_en_us": "/ˈkwes.tʃən/",
+    "arpabet": "K W EH1 S CH AH0 N",
+    "sound_focus": "initial cluster",
+    "target_words": [
+      "question"
+    ],
+    "minimal_pairs": [
+      "quick / kick"
+    ],
+    "saudi_learner_challenge": "قد تُحذف /w/ من /kw/.",
+    "coaching_tip_ar": "قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/question"
   },
   {
     "id": "pronunciation-m04-002",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "answer",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "TH",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice answer in a complete sentence.",
-    "ipa_us": "/ˈæn.sɚ/"
+    "ipa_en_us": "/ˈæn.sɚ/",
+    "arpabet": "AE1 N S ER0",
+    "sound_focus": "final cluster",
+    "target_words": [
+      "answer"
+    ],
+    "minimal_pairs": [
+      "answer / ant"
+    ],
+    "saudi_learner_challenge": "قد تُختزل الأصوات غير المألوفة في النهاية.",
+    "coaching_tip_ar": "قسّم الكلمة إلى مقطعين ثم صلهما من دون حذف.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/answer"
   },
   {
     "id": "pronunciation-m04-003",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "explain",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "English-R",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice explain in a complete sentence.",
-    "ipa_us": "/ɪkˈspleɪn/"
+    "ipa_en_us": "/ɪkˈspleɪn/",
+    "arpabet": "IH0 K S P L EY1 N",
+    "sound_focus": "vowel insertion",
+    "target_words": [
+      "explain"
+    ],
+    "minimal_pairs": [
+      "play / pay"
+    ],
+    "saudi_learner_challenge": "قد تُضاف حركة داخل /spl/ أو /pl/.",
+    "coaching_tip_ar": "ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/explain"
   },
   {
     "id": "pronunciation-m04-004",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "repeat",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "final-sound",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice repeat in a complete sentence.",
-    "ipa_us": "/rɪˈpiːt/"
+    "ipa_en_us": "/rɪˈpiːt/",
+    "arpabet": "R IH0 P IY1 T",
+    "sound_focus": "/ɪ/ and /iː/",
+    "target_words": [
+      "repeat"
+    ],
+    "minimal_pairs": [
+      "sit / seat"
+    ],
+    "saudi_learner_challenge": "قد يقصر /iː/ أو يطول /ɪ/.",
+    "coaching_tip_ar": "قارن الطول وشكل الفم، لا الطول وحده.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/repeat"
   },
   {
     "id": "pronunciation-m04-005",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "understand",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "cluster",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice understand in a complete sentence.",
-    "ipa_us": "/ˌʌn.dɚˈstænd/"
+    "ipa_en_us": "/ˌʌn.dɚˈstænd/",
+    "arpabet": "AH2 N D ER0 S T AE1 N D",
+    "sound_focus": "word stress",
+    "target_words": [
+      "understand"
+    ],
+    "minimal_pairs": [
+      "present noun / present verb"
+    ],
+    "saudi_learner_challenge": "قد يقع الضغط على المقطع غير الصحيح.",
+    "coaching_tip_ar": "حدد المقطع المشدد ثم خفف المقاطع الأخرى.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/understand"
   },
   {
     "id": "pronunciation-m05-001",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "Wednesday",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "word-stress",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice Wednesday in a complete sentence.",
-    "ipa_us": "/ˈwenz.deɪ/"
+    "ipa_en_us": "/ˈwenz.deɪ/",
+    "arpabet": "W EH1 N Z D IY0",
+    "sound_focus": "word stress",
+    "target_words": [
+      "Wednesday"
+    ],
+    "minimal_pairs": [
+      "weekday / weekend"
+    ],
+    "saudi_learner_challenge": "قد تُنطق المقاطع بالضغط نفسه.",
+    "coaching_tip_ar": "شدد المقطع الأول وخفف الثاني.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/wednesday"
   },
   {
     "id": "pronunciation-m05-002",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "hour",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "P-B",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice hour in a complete sentence.",
-    "ipa_us": "/aʊr/"
+    "ipa_en_us": "/aʊr/",
+    "arpabet": "AW1 ER0",
+    "sound_focus": "General American /r/",
+    "target_words": [
+      "hour"
+    ],
+    "minimal_pairs": [
+      "hour / owl"
+    ],
+    "saudi_learner_challenge": "قد تُحذف /r/ النهائية في الهدف الأمريكي.",
+    "coaching_tip_ar": "حافظ على الراء الرخوة في نهاية الكلمة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/hour"
   },
   {
     "id": "pronunciation-m05-003",
     "module": "M05",
     "cefr_level": "A2",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "minute",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "V-F",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice minute in a complete sentence.",
-    "ipa_us": "/ˈmɪn.ɪt/"
+    "ipa_en_us": "/ˈmɪn.ɪt/",
+    "arpabet": "M IH1 N AH0 T",
+    "sound_focus": "/ɪ/ and /iː/",
+    "target_words": [
+      "minute"
+    ],
+    "minimal_pairs": [
+      "live / leave"
+    ],
+    "saudi_learner_challenge": "قد يطول /ɪ/ فيصبح قريبًا من /iː/.",
+    "coaching_tip_ar": "اجعل /ɪ/ أقصر والفك أكثر ارتخاءً.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/minute"
   },
   {
     "id": "pronunciation-m05-004",
     "module": "M05",
     "cefr_level": "A2",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "appointment",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "TH",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice appointment in a complete sentence.",
-    "ipa_us": "/əˈpɔɪnt.mənt/"
+    "ipa_en_us": "/əˈpɔɪnt.mənt/",
+    "arpabet": "AH0 P OY1 N T M AH0 N T",
+    "sound_focus": "word stress",
+    "target_words": [
+      "appointment"
+    ],
+    "minimal_pairs": [
+      "appointment / apartment"
+    ],
+    "saudi_learner_challenge": "قد ينتقل الضغط إلى المقطع الأول.",
+    "coaching_tip_ar": "شدد مقطع /pɔɪnt/ وخفف البداية والنهاية.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/appointment"
   },
   {
     "id": "pronunciation-m05-005",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALQAHTANI-2016-VF"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "available",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "English-R",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice available in a complete sentence.",
-    "ipa_us": "/əˈveɪ.lə.bəl/"
+    "ipa_en_us": "/əˈveɪ.lə.bəl/",
+    "arpabet": "AH0 V EY1 L AH0 B AH0 L",
+    "sound_focus": "/v/ and /f/",
+    "target_words": [
+      "available"
+    ],
+    "minimal_pairs": [
+      "veil / fail"
+    ],
+    "saudi_learner_challenge": "قد يتحول /v/ إلى /f/.",
+    "coaching_tip_ar": "شغّل اهتزاز الحنجرة طوال /v/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/available"
   },
   {
     "id": "pronunciation-m06-001",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "price",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "final-sound",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice price in a complete sentence.",
-    "ipa_us": "/praɪs/"
+    "ipa_en_us": "/praɪs/",
+    "arpabet": "P R AY1 S",
+    "sound_focus": "/p/ and /b/",
+    "target_words": [
+      "price"
+    ],
+    "minimal_pairs": [
+      "pack / back"
+    ],
+    "saudi_learner_challenge": "قد تتحول /p/ إلى /b/.",
+    "coaching_tip_ar": "أخرج دفعة هواء قصيرة مع /p/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/price"
   },
   {
     "id": "pronunciation-m06-002",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "receipt",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "cluster",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice receipt in a complete sentence.",
-    "ipa_us": "/rɪˈsiːt/"
+    "ipa_en_us": "/rɪˈsiːt/",
+    "arpabet": "R IH0 S IY1 T",
+    "sound_focus": "/ɪ/ and /iː/",
+    "target_words": [
+      "receipt"
+    ],
+    "minimal_pairs": [
+      "ship / sheep"
+    ],
+    "saudi_learner_challenge": "قد لا يظهر فرق الحركة بوضوح.",
+    "coaching_tip_ar": "درّب على الزوج ثم أدخله في جملة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/receipt"
   },
   {
     "id": "pronunciation-m06-003",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "clothes",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "word-stress",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice clothes in a complete sentence.",
-    "ipa_us": "/kloʊðz/"
+    "ipa_en_us": "/kloʊðz/",
+    "arpabet": "K L OW1 DH Z",
+    "sound_focus": "final consonant cluster",
+    "target_words": [
+      "clothes"
+    ],
+    "minimal_pairs": [
+      "clothe / clothes"
+    ],
+    "saudi_learner_challenge": "قد يُحذف /z/ أو يتغير /ð/.",
+    "coaching_tip_ar": "ابنِ النهاية /ðz/ ببطء ثم صلها بالكلمة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/clothes"
   },
   {
     "id": "pronunciation-m06-004",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "vegetable",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "P-B",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice vegetable in a complete sentence.",
-    "ipa_us": "/ˈvedʒ.tə.bəl/"
+    "ipa_en_us": "/ˈvedʒ.tə.bəl/",
+    "arpabet": "V EH1 JH T AH0 B AH0 L",
+    "sound_focus": "word stress and reduction",
+    "target_words": [
+      "vegetable"
+    ],
+    "minimal_pairs": [
+      "vegetable / table"
+    ],
+    "saudi_learner_challenge": "قد تُنطق كل المقاطع بوضوح زائد.",
+    "coaching_tip_ar": "شدد المقطع الأول واختصر المقاطع الوسطى.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/vegetable"
   },
   {
     "id": "pronunciation-m06-005",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALQAHTANI-2016-VF"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "service",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "V-F",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice service in a complete sentence.",
-    "ipa_us": "/ˈsɝː.vɪs/"
+    "ipa_en_us": "/ˈsɝ.vɪs/",
+    "arpabet": "S ER1 V AH0 S",
+    "sound_focus": "/v/ and /f/",
+    "target_words": [
+      "service"
+    ],
+    "minimal_pairs": [
+      "van / fan"
+    ],
+    "saudi_learner_challenge": "قد يتداخل /v/ و/f/.",
+    "coaching_tip_ar": "قارن الاهتزاز في /v/ مع الهواء فقط في /f/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/service"
   },
   {
     "id": "pronunciation-m07-001",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "passport",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "TH",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice passport in a complete sentence.",
-    "ipa_us": "/ˈpæs.pɔːrt/"
+    "ipa_en_us": "/ˈpæs.pɔrt/",
+    "arpabet": "P AE1 S P AO2 R T",
+    "sound_focus": "/p/ and /b/",
+    "target_words": [
+      "passport"
+    ],
+    "minimal_pairs": [
+      "cap / cab"
+    ],
+    "saudi_learner_challenge": "قد يضعف الفرق في بداية الكلمة.",
+    "coaching_tip_ar": "استخدم دفعة هواء في /p/ من دون جهر.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/passport"
   },
   {
     "id": "pronunciation-m07-002",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALQAHTANI-2016-VF"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "flight",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "English-R",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice flight in a complete sentence.",
-    "ipa_us": "/flaɪt/"
+    "ipa_en_us": "/flaɪt/",
+    "arpabet": "F L AY1 T",
+    "sound_focus": "/v/ and /f/",
+    "target_words": [
+      "flight"
+    ],
+    "minimal_pairs": [
+      "vine / fine"
+    ],
+    "saudi_learner_challenge": "قد يتغير /f/ أو /v/ في بداية الكلمة.",
+    "coaching_tip_ar": "حافظ على موضع الشفة والأسنان وبدّل الجهر فقط.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/flight"
   },
   {
     "id": "pronunciation-m07-003",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "street",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "final-sound",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice street in a complete sentence.",
-    "ipa_us": "/striːt/"
+    "ipa_en_us": "/striːt/",
+    "arpabet": "S T R IY1 T",
+    "sound_focus": "initial consonant cluster",
+    "target_words": [
+      "street"
+    ],
+    "minimal_pairs": [
+      "street / seat"
+    ],
+    "saudi_learner_challenge": "قد تُضاف حركة قبل /str/ أو داخله.",
+    "coaching_tip_ar": "ابدأ بـ /s/ ثم صِل /tr/ بلا حركة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/street"
   },
   {
     "id": "pronunciation-m07-004",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "left",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "cluster",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice left in a complete sentence.",
-    "ipa_us": "/left/"
+    "ipa_en_us": "/left/",
+    "arpabet": "L EH1 F T",
+    "sound_focus": "final consonant cluster",
+    "target_words": [
+      "left"
+    ],
+    "minimal_pairs": [
+      "left / let"
+    ],
+    "saudi_learner_challenge": "قد يُحذف /f/ من النهاية.",
+    "coaching_tip_ar": "قل /lef/ ثم أضف /t/ من دون حركة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/left"
   },
   {
     "id": "pronunciation-m07-005",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "next",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "word-stress",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice next in a complete sentence.",
-    "ipa_us": "/nekst/"
+    "ipa_en_us": "/nekst/",
+    "arpabet": "N EH1 K S T",
+    "sound_focus": "final consonant cluster",
+    "target_words": [
+      "next"
+    ],
+    "minimal_pairs": [
+      "next / nest"
+    ],
+    "saudi_learner_challenge": "قد يُحذف /k/ من التجمع.",
+    "coaching_tip_ar": "ابنِ النهاية /ks/ ثم أضف /t/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/next"
   },
   {
     "id": "pronunciation-m08-001",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "project",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "P-B",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice project in a complete sentence.",
-    "ipa_us": "/ˈprɑː.dʒekt/"
+    "ipa_en_us": "/ˈprɑ.dʒekt/",
+    "arpabet": "P R AA1 JH EH0 K T",
+    "sound_focus": "word stress",
+    "target_words": [
+      "project"
+    ],
+    "minimal_pairs": [
+      "project noun / project verb"
+    ],
+    "saudi_learner_challenge": "يختلف الضغط باختلاف الاستعمال الاسمي والفعلي.",
+    "coaching_tip_ar": "في الاسم شدد المقطع الأول كما في المثال.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/project"
   },
   {
     "id": "pronunciation-m08-002",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "colleague",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "V-F",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice colleague in a complete sentence.",
-    "ipa_us": "/ˈkɑː.liːɡ/"
+    "ipa_en_us": "/ˈkɑ.liɡ/",
+    "arpabet": "K AA1 L IY0 G",
+    "sound_focus": "word stress",
+    "target_words": [
+      "colleague"
+    ],
+    "minimal_pairs": [
+      "colleague / league"
+    ],
+    "saudi_learner_challenge": "قد يطول المقطع غير المشدد.",
+    "coaching_tip_ar": "شدد المقطع الأول واختصر الثاني.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/colleague"
   },
   {
     "id": "pronunciation-m08-003",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "comfortable",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "TH",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice comfortable in a complete sentence.",
-    "ipa_us": "/ˈkʌm.fɚ.t̬ə.bəl/"
+    "ipa_en_us": "/ˈkʌm.fɚ.t̬ə.bəl/",
+    "arpabet": "K AH1 M F ER0 T AH0 B AH0 L",
+    "sound_focus": "word stress and reduction",
+    "target_words": [
+      "comfortable"
+    ],
+    "minimal_pairs": [
+      "comfortable / comfort"
+    ],
+    "saudi_learner_challenge": "قد تُنطق الكلمة مقطعًا مقطعًا بوضوح زائد.",
+    "coaching_tip_ar": "حافظ على الضغط الأول وخفف المقاطع الوسطى.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/comfortable"
   },
   {
     "id": "pronunciation-m08-004",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ALQAHTANI-2016-VF"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "development",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "English-R",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice development in a complete sentence.",
-    "ipa_us": "/dɪˈvel.əp.mənt/"
+    "ipa_en_us": "/dɪˈvel.əp.mənt/",
+    "arpabet": "D IH0 V EH1 L AH0 P M AH0 N T",
+    "sound_focus": "/v/ and /f/",
+    "target_words": [
+      "development"
+    ],
+    "minimal_pairs": [
+      "save / safe"
+    ],
+    "saudi_learner_challenge": "قد تتحول /v/ إلى /f/.",
+    "coaching_tip_ar": "شغّل الصوت في الحنجرة مع /v/.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/development"
   },
   {
     "id": "pronunciation-m08-005",
     "module": "M08",
     "cefr_level": "B1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "pronunciation"
+      "pronunciation",
+      "General-American"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-IPA",
-      "SRC-SAUDI-PRON"
+      "SRC-CAMBRIDGE-US-DICTIONARY",
+      "SRC-CMU-PRONOUNCING-DICTIONARY",
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
     "word": "presentation",
-    "ipa": "موثق في رابط Cambridge المشار إليه",
-    "phoneme_focus": "final-sound",
-    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
-    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
-    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
-    "example_en": "Practice presentation in a complete sentence.",
-    "ipa_us": "/ˌprez.ənˈteɪ.ʃən/"
+    "ipa_en_us": "/ˌprez.ənˈteɪ.ʃən/",
+    "arpabet": "P R EH2 Z AH0 N T EY1 SH AH0 N",
+    "sound_focus": "word stress",
+    "target_words": [
+      "presentation"
+    ],
+    "minimal_pairs": [
+      "presentation / present"
+    ],
+    "saudi_learner_challenge": "قد يقع الضغط على المقطع الأول.",
+    "coaching_tip_ar": "شدد /teɪ/ وخفف المقاطع السابقة.",
+    "evidence_scope": "speech",
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/presentation"
   }
 ]

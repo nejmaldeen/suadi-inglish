@@ -2,417 +2,481 @@
   {
     "id": "idiom-m01-001",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "idiom"
+      "optional-enrichment",
+      "discourse_marker"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "break the ice",
-    "item_type": "proverb",
-    "meaning_ar": "بدء حديث يخفف الحرج بين أشخاص لا يعرف بعضهم بعضًا.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "We asked an easy question to break the ice.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "by the way",
+    "item_type": "discourse_marker",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "بالمناسبة",
+    "actual_meaning_ar": "إضافة موضوع مرتبط أو انتقال خفيف في الحديث",
+    "approximate_equivalent_ar": "على طاري الموضوع",
+    "when_to_use": "استخدمه للانتقال الطبيعي إلى نقطة جانبية.",
+    "when_not_to_use": "لا تستخدمه لقطع موضوع حساس فجأة.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "By the way, how is your new course?"
   },
   {
     "id": "idiom-m01-002",
     "module": "M01",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "greetings",
+    "formality": "neutral",
     "tags": [
       "greetings",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "it's a small world",
-    "item_type": "idiom",
-    "meaning_ar": "التعبير عن الدهشة من مصادفة تربط أشخاصًا أو أماكن.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "You know my cousin too? It's a small world.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "go out",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "الخروج إلى مكان",
+    "actual_meaning_ar": "الخروج للترفيه أو لقاء الآخرين",
+    "approximate_equivalent_ar": "نطلع",
+    "when_to_use": "استخدمه للحديث عن نشاط اجتماعي.",
+    "when_not_to_use": "لا تفسره دائمًا بالمغادرة فقط؛ المعنى يعتمد على السياق.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "We sometimes go out after work."
   },
   {
     "id": "idiom-m02-001",
     "module": "M02",
     "cefr_level": "A2",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "runs in the family",
-    "item_type": "idiom",
-    "meaning_ar": "صفة أو قدرة تظهر لدى عدة أفراد من العائلة.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "Musical talent runs in their family.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "grow up",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يكبر",
+    "actual_meaning_ar": "قضاء سنوات الطفولة والنشأة",
+    "approximate_equivalent_ar": "يكبر أو ينشأ",
+    "when_to_use": "استخدمه للحديث عن مكان أو تجربة النشأة.",
+    "when_not_to_use": "لا تستخدمه بدل become older في كل سياق رسمي.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "I grew up in Madinah."
   },
   {
     "id": "idiom-m02-002",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "self-family",
+    "formality": "neutral",
     "tags": [
       "self-family",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "like father, like son",
-    "item_type": "proverb",
-    "meaning_ar": "التعبير عن تشابه الابن مع أبيه في صفة أو سلوك.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "Both of them love numbers: like father, like son.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "get along with",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يتوافق مع",
+    "actual_meaning_ar": "تكون العلاقة جيدة وسلسة",
+    "approximate_equivalent_ar": "علاقتنا طيبة",
+    "when_to_use": "استخدمه لوصف علاقة جيدة.",
+    "when_not_to_use": "لا يدّعي قربًا شديدًا أو اتفاقًا في كل شيء.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "I get along with my cousins."
   },
   {
     "id": "idiom-m03-001",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "bright and early",
-    "item_type": "idiom",
-    "meaning_ar": "الوصول أو البدء في وقت مبكر جدًا.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "We left bright and early to avoid traffic.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "carry on",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يواصل",
+    "actual_meaning_ar": "الاستمرار في نشاط",
+    "approximate_equivalent_ar": "كمّل",
+    "when_to_use": "استخدمه لطلب الاستمرار أو وصفه.",
+    "when_not_to_use": "قد يبدو أمرًا مباشرًا؛ استخدم نبرة مناسبة.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "Please carry on with your work."
   },
   {
     "id": "idiom-m03-002",
     "module": "M03",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "routine",
+    "formality": "neutral",
     "tags": [
       "routine",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "call it a day",
-    "item_type": "idiom",
-    "meaning_ar": "إنهاء العمل أو النشاط لبقية اليوم.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "We finished the report, so let's call it a day.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "run out",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "ينفد",
+    "actual_meaning_ar": "انتهاء مورد أو وقت",
+    "approximate_equivalent_ar": "خلص",
+    "when_to_use": "استخدمه عند نفاد الوقت أو شيء محدد.",
+    "when_not_to_use": "اذكر الشيء بعد of عندما يحتاج السياق.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "We ran out of time before lunch."
   },
   {
     "id": "idiom-m04-001",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "get the ball rolling",
-    "item_type": "proverb",
-    "meaning_ar": "بدء نشاط أو نقاش عملي.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "I will introduce the topic to get the ball rolling.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "find out",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يكتشف",
+    "actual_meaning_ar": "الحصول على معلومة بعد سؤال أو بحث",
+    "approximate_equivalent_ar": "أعرف أو أكتشف",
+    "when_to_use": "استخدمه عندما تصل إلى معلومة جديدة.",
+    "when_not_to_use": "لا يساوي know؛ هو عملية الوصول إلى المعرفة.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "I will find out when the meeting starts."
   },
   {
     "id": "idiom-m04-002",
     "module": "M04",
     "cefr_level": "A2",
     "intent": "questions",
+    "formality": "neutral",
     "tags": [
       "questions",
-      "idiom"
+      "optional-enrichment",
+      "fixed_expression"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "the ball is in your court",
-    "item_type": "idiom",
-    "meaning_ar": "الدور أو القرار الآن عند الطرف الآخر.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "I sent the details; now the ball is in your court.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "make sure",
+    "item_type": "fixed_expression",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يتأكد",
+    "actual_meaning_ar": "التحقق قبل المتابعة",
+    "approximate_equivalent_ar": "أتأكد",
+    "when_to_use": "استخدمه قبل قرار أو خطوة تحتاج تحققًا.",
+    "when_not_to_use": "لا تستخدمه بوصفه ضمانًا مطلقًا لما لا تتحكم فيه.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "Let me make sure I understood."
   },
   {
     "id": "idiom-m05-001",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "idiom"
+      "optional-enrichment",
+      "fixed_expression"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "better late than never",
-    "item_type": "idiom",
-    "meaning_ar": "التأخر أفضل من عدم الحضور أو الإنجاز مطلقًا.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "He joined us late, but better late than never.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "on time",
+    "item_type": "fixed_expression",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "في الوقت المحدد",
+    "actual_meaning_ar": "الوصول أو البدء دون تأخير",
+    "approximate_equivalent_ar": "في وقته",
+    "when_to_use": "استخدمه مع المواعيد والرحلات.",
+    "when_not_to_use": "لا تخلطه مع in time الذي يعني قبل فوات الأوان.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "The meeting started on time."
   },
   {
     "id": "idiom-m05-002",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "time",
+    "formality": "neutral",
     "tags": [
       "time",
-      "idiom"
+      "optional-enrichment",
+      "fixed_expression"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "time flies",
-    "item_type": "proverb",
-    "meaning_ar": "الإحساس بأن الوقت مر بسرعة.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "Time flies when the conversation is enjoyable.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "in advance",
+    "item_type": "fixed_expression",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "مسبقًا",
+    "actual_meaning_ar": "فعل شيء قبل الوقت المطلوب",
+    "approximate_equivalent_ar": "من بدري",
+    "when_to_use": "استخدمه للحجز أو الإبلاغ المبكر.",
+    "when_not_to_use": "لا تستخدمه عندما حدث الفعل بعد الموعد.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "Please book the appointment in advance."
   },
   {
     "id": "idiom-m06-001",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "you get what you pay for",
-    "item_type": "idiom",
-    "meaning_ar": "الجودة التي تحصل عليها غالبًا تناسب السعر المدفوع.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "This bag costs more, but you get what you pay for.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "try on",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يجرّب ارتداء",
+    "actual_meaning_ar": "ارتداء قطعة للتأكد من المقاس أو الشكل",
+    "approximate_equivalent_ar": "أقيس القطعة",
+    "when_to_use": "استخدمه للملابس والأشياء التي تُرتدى.",
+    "when_not_to_use": "لا تستخدمه للأطعمة أو الأجهزة.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "Can I try this jacket on?"
   },
   {
     "id": "idiom-m06-002",
     "module": "M06",
     "cefr_level": "A2",
     "intent": "shopping",
+    "formality": "neutral",
     "tags": [
       "shopping",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "shop around",
-    "item_type": "idiom",
-    "meaning_ar": "مقارنة متاجر أو عروض قبل اتخاذ قرار الشراء.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "Shop around before you choose a phone plan.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "pick up",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يستلم",
+    "actual_meaning_ar": "الذهاب لأخذ طلب أو غرض جاهز",
+    "approximate_equivalent_ar": "أستلم",
+    "when_to_use": "استخدمه لاستلام طلب أو غرض.",
+    "when_not_to_use": "له معانٍ أخرى؛ وضّح الشيء المستلم.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "I will pick up the order at six."
   },
   {
     "id": "idiom-m07-001",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "off the beaten track",
-    "item_type": "proverb",
-    "meaning_ar": "مكان بعيد عن المسارات السياحية المعتادة.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "The guesthouse is off the beaten track.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "check in",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يسجل الوصول",
+    "actual_meaning_ar": "إتمام إجراء الوصول في فندق أو مطار",
+    "approximate_equivalent_ar": "أسجل دخول",
+    "when_to_use": "استخدمه عند الفندق أو الرحلة.",
+    "when_not_to_use": "لا تخلطه مع check on الذي يعني الاطمئنان أو الفحص.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "We need to check in two hours before the flight."
   },
   {
     "id": "idiom-m07-002",
     "module": "M07",
     "cefr_level": "A2",
     "intent": "travel",
+    "formality": "neutral",
     "tags": [
       "travel",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "on the right track",
-    "item_type": "idiom",
-    "meaning_ar": "التقدم في اتجاه أو طريقة صحيحة.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "Your pronunciation is improving; you are on the right track.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "take off",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "تقلع",
+    "actual_meaning_ar": "مغادرة الطائرة للأرض",
+    "approximate_equivalent_ar": "تقلع الطيارة",
+    "when_to_use": "استخدمه لوصف إقلاع الطائرة.",
+    "when_not_to_use": "له معنى نزع الملابس أيضًا؛ يحدده السياق.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "The plane will take off at noon."
   },
   {
     "id": "idiom-m08-001",
     "module": "M08",
     "cefr_level": "B1",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "idiom"
+      "optional-enrichment",
+      "fixed_expression"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-B1-PRELIMINARY directly lists the expression within the B1 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "learn the ropes",
-    "item_type": "idiom",
-    "meaning_ar": "تعلم أساسيات عمل أو مكان جديد.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "It took me a week to learn the ropes.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "look forward to",
+    "item_type": "fixed_expression",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يتطلع إلى",
+    "actual_meaning_ar": "الشعور الإيجابي تجاه حدث مستقبلي",
+    "approximate_equivalent_ar": "متحمس له",
+    "when_to_use": "استخدمه في الرسائل والعمل والمواعيد القادمة.",
+    "when_not_to_use": "يأتي بعده اسم أو فعل منتهي بـ-ing.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "I look forward to working with you."
   },
   {
     "id": "idiom-m08-002",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
+    "formality": "neutral",
     "tags": [
       "work-study",
-      "idiom"
+      "optional-enrichment",
+      "phrasal_verb"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-HELP"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
+    "evidence_status": "needs_expert_review",
+    "evidence_note": "SRC-CAMBRIDGE-A2-KEY directly lists the expression within the A2 exam vocabulary range; Arabic and cultural wording still requires native review.",
     "needs_native_review": true,
-    "expression_en": "get down to business",
-    "item_type": "proverb",
-    "meaning_ar": "ترك المقدمات والبدء في العمل الجاد.",
-    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
-    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
-    "formality": "informal-neutral",
-    "example_en": "Everyone is ready, so let's get down to business.",
-    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
-    "approximate_counterpart": {
-      "text": "معنى سعودي تقريبي للمراجعة.",
-      "relationship": "تقارب لا تطابق حرفي."
-    }
+    "native_review_note": "المقابل العربي تقريبي ويحتاج اعتماد مراجع سعودي قبل العرض الافتراضي.",
+    "runtime_status": "review_required",
+    "expression_en": "work out",
+    "item_type": "phrasal_verb",
+    "optional_enrichment": true,
+    "literal_meaning_ar": "يحل أو ينجح",
+    "actual_meaning_ar": "الوصول إلى حل أو نتيجة مناسبة",
+    "approximate_equivalent_ar": "نلقى لها حل",
+    "when_to_use": "استخدمه عند حل مشكلة أو نجاح ترتيب.",
+    "when_not_to_use": "له معنى ممارسة الرياضة أيضًا؛ وضّح السياق.",
+    "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
+    "example_en": "We can work out a better plan."
   }
 ]

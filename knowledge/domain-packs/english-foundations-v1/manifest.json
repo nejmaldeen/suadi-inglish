@@ -1,0 +1,135 @@
+{
+  "id": "english-foundations-v1",
+  "version": "1.0.0",
+  "stage": "EXP-06A",
+  "scope": "research-content-only",
+  "audience": "متحدث سعودي، A1–B1",
+  "modules": [
+    {
+      "id": "M01",
+      "slug": "greetings",
+      "title_ar": "التحية والتعارف"
+    },
+    {
+      "id": "M02",
+      "slug": "self-family",
+      "title_ar": "النفس والعائلة"
+    },
+    {
+      "id": "M03",
+      "slug": "routine",
+      "title_ar": "الروتين اليومي"
+    },
+    {
+      "id": "M04",
+      "slug": "questions",
+      "title_ar": "الأسئلة والمتابعة"
+    },
+    {
+      "id": "M05",
+      "slug": "time",
+      "title_ar": "الوقت والمواعيد"
+    },
+    {
+      "id": "M06",
+      "slug": "shopping",
+      "title_ar": "التسوق والخدمات"
+    },
+    {
+      "id": "M07",
+      "slug": "travel",
+      "title_ar": "الاتجاهات والسفر"
+    },
+    {
+      "id": "M08",
+      "slug": "work-study",
+      "title_ar": "الدراسة والعمل"
+    }
+  ],
+  "counts": {
+    "vocabulary": 160,
+    "phrases": 96,
+    "dialogues": 24,
+    "common_errors": 48,
+    "pronunciation": 40,
+    "idioms_proverbs": 16
+  },
+  "future_pack": {
+    "id": "job-interviews-v1",
+    "status": "not-created"
+  },
+  "source_registry": [
+    {
+      "id": "SRC-CEFR",
+      "publisher": "Council of Europe",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-BC-A1A2-VOCAB",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/vocabulary/a1-a2",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-BC-A1-SPEAKING",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-BC-QUESTIONS",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-BC-B1-SPEAKING",
+      "publisher": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b1/keeping-conversation-going",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-CAMBRIDGE-HELP",
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/help.html",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-CAMBRIDGE-IPA",
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/help/phonetics.html",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-SAUDI-PRON",
+      "publisher": "University of Reading",
+      "url": "https://centaur.reading.ac.uk/79709/1/21820584_Alghamdi_thesis.pdf",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    },
+    {
+      "id": "SRC-SAUDI-VARIATION",
+      "publisher": "King Saud University",
+      "url": "https://jrlt.ksu.edu.sa/en/node/2932",
+      "used_for": "التحقق من المستوى أو الاستعمال أو النطق أو التنوع اللهجي.",
+      "accessed_at": "2026-08-26"
+    }
+  ],
+  "prohibitions": [
+    "database",
+    "vector-database",
+    "rag",
+    "fish",
+    "agent",
+    "emotion-tags",
+    "voice-binding"
+  ]
+}

@@ -1,0 +1,418 @@
+[
+  {
+    "id": "idiom-m01-001",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "break the ice",
+    "item_type": "proverb",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'break the ice' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m01-002",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "it's a small world",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'it's a small world' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m02-001",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "runs in the family",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'runs in the family' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m02-002",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "like father, like son",
+    "item_type": "proverb",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'like father, like son' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m03-001",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "bright and early",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'bright and early' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m03-002",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "call it a day",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'call it a day' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m04-001",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "get the ball rolling",
+    "item_type": "proverb",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'get the ball rolling' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m04-002",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "the ball is in your court",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'the ball is in your court' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m05-001",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "better late than never",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'better late than never' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m05-002",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "time flies",
+    "item_type": "proverb",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'time flies' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m06-001",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "you get what you pay for",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'you get what you pay for' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m06-002",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "shop around",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'shop around' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m07-001",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "off the beaten track",
+    "item_type": "proverb",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'off the beaten track' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m07-002",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "on the right track",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'on the right track' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m08-001",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "learn the ropes",
+    "item_type": "idiom",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'learn the ropes' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  },
+  {
+    "id": "idiom-m08-002",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "idiom"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-HELP"
+    ],
+    "needs_native_review": true,
+    "expression_en": "get down to business",
+    "item_type": "proverb",
+    "meaning_ar": "معنى مجازي يُشرح بحسب السياق.",
+    "when_to_use_ar": "عندما يطابق الموقف المعنى المجازي.",
+    "when_not_to_use_ar": "لا يُستخدم كترجمة حرفية أو في موقف حساس.",
+    "formality": "informal-neutral",
+    "example_en": "The phrase 'get down to business' fits this situation.",
+    "saudi_explanation": "المقابل السعودي تقريبي ويحتاج مراجعة بشرية.",
+    "approximate_counterpart": {
+      "text": "معنى سعودي تقريبي للمراجعة.",
+      "relationship": "تقارب لا تطابق حرفي."
+    }
+  }
+]

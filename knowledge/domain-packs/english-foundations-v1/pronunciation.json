@@ -1,0 +1,922 @@
+[
+  {
+    "id": "pronunciation-m01-001",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "please",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "P-B",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice please in a complete sentence.",
+    "ipa_us": "/pliːz/"
+  },
+  {
+    "id": "pronunciation-m01-002",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "people",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "V-F",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice people in a complete sentence.",
+    "ipa_us": "/ˈpiː.pəl/"
+  },
+  {
+    "id": "pronunciation-m01-003",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "very",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "TH",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice very in a complete sentence.",
+    "ipa_us": "/ˈver.i/"
+  },
+  {
+    "id": "pronunciation-m01-004",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "three",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "English-R",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice three in a complete sentence.",
+    "ipa_us": "/θriː/"
+  },
+  {
+    "id": "pronunciation-m01-005",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "this",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "final-sound",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice this in a complete sentence.",
+    "ipa_us": "/ðɪs/"
+  },
+  {
+    "id": "pronunciation-m02-001",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "family",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "cluster",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice family in a complete sentence.",
+    "ipa_us": "/ˈfæm.əl.i/"
+  },
+  {
+    "id": "pronunciation-m02-002",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "brother",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "word-stress",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice brother in a complete sentence.",
+    "ipa_us": "/ˈbrʌð.ɚ/"
+  },
+  {
+    "id": "pronunciation-m02-003",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "wife",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "P-B",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice wife in a complete sentence.",
+    "ipa_us": "/waɪf/"
+  },
+  {
+    "id": "pronunciation-m02-004",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "parent",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "V-F",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice parent in a complete sentence.",
+    "ipa_us": "/ˈper.ənt/"
+  },
+  {
+    "id": "pronunciation-m02-005",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "children",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "TH",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice children in a complete sentence.",
+    "ipa_us": "/ˈtʃɪl.drən/"
+  },
+  {
+    "id": "pronunciation-m03-001",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "breakfast",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "English-R",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice breakfast in a complete sentence.",
+    "ipa_us": "/ˈbrek.fəst/"
+  },
+  {
+    "id": "pronunciation-m03-002",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "usually",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "final-sound",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice usually in a complete sentence.",
+    "ipa_us": "/ˈjuː.ʒu.ə.li/"
+  },
+  {
+    "id": "pronunciation-m03-003",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "work",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "cluster",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice work in a complete sentence.",
+    "ipa_us": "/wɝːk/"
+  },
+  {
+    "id": "pronunciation-m03-004",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "asked",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "word-stress",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice asked in a complete sentence.",
+    "ipa_us": "/æskt/"
+  },
+  {
+    "id": "pronunciation-m03-005",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "world",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "P-B",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice world in a complete sentence.",
+    "ipa_us": "/wɝːld/"
+  },
+  {
+    "id": "pronunciation-m04-001",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "question",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "V-F",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice question in a complete sentence.",
+    "ipa_us": "/ˈkwes.tʃən/"
+  },
+  {
+    "id": "pronunciation-m04-002",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "answer",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "TH",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice answer in a complete sentence.",
+    "ipa_us": "/ˈæn.sɚ/"
+  },
+  {
+    "id": "pronunciation-m04-003",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "explain",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "English-R",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice explain in a complete sentence.",
+    "ipa_us": "/ɪkˈspleɪn/"
+  },
+  {
+    "id": "pronunciation-m04-004",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "repeat",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "final-sound",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice repeat in a complete sentence.",
+    "ipa_us": "/rɪˈpiːt/"
+  },
+  {
+    "id": "pronunciation-m04-005",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "understand",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "cluster",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice understand in a complete sentence.",
+    "ipa_us": "/ˌʌn.dɚˈstænd/"
+  },
+  {
+    "id": "pronunciation-m05-001",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "Wednesday",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "word-stress",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice Wednesday in a complete sentence.",
+    "ipa_us": "/ˈwenz.deɪ/"
+  },
+  {
+    "id": "pronunciation-m05-002",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "hour",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "P-B",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice hour in a complete sentence.",
+    "ipa_us": "/aʊr/"
+  },
+  {
+    "id": "pronunciation-m05-003",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "minute",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "V-F",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice minute in a complete sentence.",
+    "ipa_us": "/ˈmɪn.ɪt/"
+  },
+  {
+    "id": "pronunciation-m05-004",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "appointment",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "TH",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice appointment in a complete sentence.",
+    "ipa_us": "/əˈpɔɪnt.mənt/"
+  },
+  {
+    "id": "pronunciation-m05-005",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "available",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "English-R",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice available in a complete sentence.",
+    "ipa_us": "/əˈveɪ.lə.bəl/"
+  },
+  {
+    "id": "pronunciation-m06-001",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "price",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "final-sound",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice price in a complete sentence.",
+    "ipa_us": "/praɪs/"
+  },
+  {
+    "id": "pronunciation-m06-002",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "receipt",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "cluster",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice receipt in a complete sentence.",
+    "ipa_us": "/rɪˈsiːt/"
+  },
+  {
+    "id": "pronunciation-m06-003",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "clothes",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "word-stress",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice clothes in a complete sentence.",
+    "ipa_us": "/kloʊðz/"
+  },
+  {
+    "id": "pronunciation-m06-004",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "vegetable",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "P-B",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice vegetable in a complete sentence.",
+    "ipa_us": "/ˈvedʒ.tə.bəl/"
+  },
+  {
+    "id": "pronunciation-m06-005",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "service",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "V-F",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice service in a complete sentence.",
+    "ipa_us": "/ˈsɝː.vɪs/"
+  },
+  {
+    "id": "pronunciation-m07-001",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "passport",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "TH",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice passport in a complete sentence.",
+    "ipa_us": "/ˈpæs.pɔːrt/"
+  },
+  {
+    "id": "pronunciation-m07-002",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "flight",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "English-R",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice flight in a complete sentence.",
+    "ipa_us": "/flaɪt/"
+  },
+  {
+    "id": "pronunciation-m07-003",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "street",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "final-sound",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice street in a complete sentence.",
+    "ipa_us": "/striːt/"
+  },
+  {
+    "id": "pronunciation-m07-004",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "left",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "cluster",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice left in a complete sentence.",
+    "ipa_us": "/left/"
+  },
+  {
+    "id": "pronunciation-m07-005",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "next",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "word-stress",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice next in a complete sentence.",
+    "ipa_us": "/nekst/"
+  },
+  {
+    "id": "pronunciation-m08-001",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "project",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "P-B",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice project in a complete sentence.",
+    "ipa_us": "/ˈprɑː.dʒekt/"
+  },
+  {
+    "id": "pronunciation-m08-002",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "colleague",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "V-F",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice colleague in a complete sentence.",
+    "ipa_us": "/ˈkɑː.liːɡ/"
+  },
+  {
+    "id": "pronunciation-m08-003",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "comfortable",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "TH",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice comfortable in a complete sentence.",
+    "ipa_us": "/ˈkʌm.fɚ.t̬ə.bəl/"
+  },
+  {
+    "id": "pronunciation-m08-004",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "development",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "English-R",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice development in a complete sentence.",
+    "ipa_us": "/dɪˈvel.əp.mənt/"
+  },
+  {
+    "id": "pronunciation-m08-005",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "pronunciation"
+    ],
+    "source_ids": [
+      "SRC-CAMBRIDGE-IPA",
+      "SRC-SAUDI-PRON"
+    ],
+    "needs_native_review": false,
+    "word": "presentation",
+    "ipa": "موثق في رابط Cambridge المشار إليه",
+    "phoneme_focus": "final-sound",
+    "common_issue_ar": "استبدال الصوت أو إضافة حركة أو حذف نهاية.",
+    "coaching_tip_ar": "انطق ببطء ثم صِل المقاطع وسجّل نفسك.",
+    "contrast": "قارن بالصوت القريب من دون جعله مطابقًا.",
+    "example_en": "Practice presentation in a complete sentence.",
+    "ipa_us": "/ˌprez.ənˈteɪ.ʃən/"
+  }
+]

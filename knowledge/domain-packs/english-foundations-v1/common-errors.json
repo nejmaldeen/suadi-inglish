@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "error-m01-001",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "My name Ahmed.",
+    "correct": "My name is Ahmed.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: My name Ahmed.",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m01-002",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I am come from Riyadh.",
+    "correct": "I come from Riyadh.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I am come from Riyadh.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m01-003",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Nice to meet with you.",
+    "correct": "Nice to meet you.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Nice to meet with you.",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m01-004",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "How you are?",
+    "correct": "How are you?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: How you are?",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m01-005",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "What your name?",
+    "correct": "What is your name?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: What your name?",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m01-006",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I live at Jeddah.",
+    "correct": "I live in Jeddah.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I live at Jeddah.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m02-001",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I have 25 years.",
+    "correct": "I am 25 years old.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I have 25 years.",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m02-002",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "He have brothers.",
+    "correct": "He has brothers.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: He have brothers.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m02-003",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "My family is five people.",
+    "correct": "There are five people in my family.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: My family is five people.",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m02-004",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I am married with Sara.",
+    "correct": "I am married to Sara.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I am married with Sara.",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m02-005",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "She is study.",
+    "correct": "She studies.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: She is study.",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m02-006",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I enjoy to read.",
+    "correct": "I enjoy reading.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I enjoy to read.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m03-001",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I wake up usually.",
+    "correct": "I usually wake up.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I wake up usually.",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m03-002",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "He go to work.",
+    "correct": "He goes to work.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: He go to work.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m03-003",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I am go daily.",
+    "correct": "I go daily.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I am go daily.",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m03-004",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I take breakfast.",
+    "correct": "I have breakfast.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I take breakfast.",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m03-005",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I return to home.",
+    "correct": "I return home.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I return to home.",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m03-006",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I sleep at eleven.",
+    "correct": "I go to bed at eleven.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I sleep at eleven.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m04-001",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "incorrect": "What means this?",
+    "correct": "What does this mean?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: What means this?",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m04-002",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Repeat again.",
+    "correct": "Repeat that.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Repeat again.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m04-003",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Why you are late?",
+    "correct": "Why are you late?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Why you are late?",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m04-004",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Where you work?",
+    "correct": "Where do you work?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Where you work?",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m04-005",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "incorrect": "What do you mean inside?",
+    "correct": "What you mean inside.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: What do you mean inside?",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m04-006",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Explain me this.",
+    "correct": "Explain this to me.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Explain me this.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m05-001",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "at Monday",
+    "correct": "on Monday",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: at Monday",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m05-002",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "in 3 p.m.",
+    "correct": "at 3 p.m.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: in 3 p.m.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m05-003",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "in Sunday",
+    "correct": "on Sunday",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: in Sunday",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m05-004",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I have appointment.",
+    "correct": "I have an appointment.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I have appointment.",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m05-005",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "The meeting delayed.",
+    "correct": "The meeting is delayed.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: The meeting delayed.",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m05-006",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "tomorrow at morning",
+    "correct": "tomorrow morning",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: tomorrow at morning",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m06-001",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "How much is these?",
+    "correct": "How much are these?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: How much is these?",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m06-002",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I want buy.",
+    "correct": "I want to buy.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I want buy.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m06-003",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "pay by cash",
+    "correct": "pay in cash",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: pay by cash",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m06-004",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Give me receipt.",
+    "correct": "Could I have a receipt?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Give me receipt.",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m06-005",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "too much expensive",
+    "correct": "too expensive",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: too much expensive",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m06-006",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I need return it.",
+    "correct": "I need to return it.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I need return it.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m07-001",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Where is airport?",
+    "correct": "Where is the airport?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Where is airport?",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m07-002",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Turn to left.",
+    "correct": "Turn left.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Turn to left.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m07-003",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "Go straightly.",
+    "correct": "Go straight.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: Go straightly.",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m07-004",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "near from here",
+    "correct": "near here",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: near from here",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m07-005",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "by the taxi",
+    "correct": "by taxi",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: by the taxi",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m07-006",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "incorrect": "My luggages",
+    "correct": "My luggage",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: My luggages",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m08-001",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "work in a project",
+    "correct": "work on a project",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: work in a project",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m08-002",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "I am agree.",
+    "correct": "I agree.",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: I am agree.",
+    "error_type": "literal-translation"
+  },
+  {
+    "id": "error-m08-003",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "meeting in ten",
+    "correct": "meeting at ten",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: meeting in ten",
+    "error_type": "vocabulary"
+  },
+  {
+    "id": "error-m08-004",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "How is going your course?",
+    "correct": "How is your course going?",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: How is going your course?",
+    "error_type": "pronunciation"
+  },
+  {
+    "id": "error-m08-005",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "finished already",
+    "correct": "already finished",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: finished already",
+    "error_type": "grammar"
+  },
+  {
+    "id": "error-m08-006",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "error"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "incorrect": "look forward to meet",
+    "correct": "look forward to meeting",
+    "reason_ar": "صحح ترتيب الكلمات أو حرف الجر أو صيغة الفعل.",
+    "additional_example": "Use the corrected form in a new sentence.",
+    "correction_exercise": "صحح: look forward to meet",
+    "error_type": "literal-translation"
+  }
+]

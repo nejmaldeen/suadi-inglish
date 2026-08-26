@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "dialogue-m01-001",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Hello, my name is Amal.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Nice to meet you.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Where are you from?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "I am from Saudi Arabia.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "hello",
+      "hi",
+      "morning",
+      "afternoon"
+    ],
+    "follow_up_questions": [
+      "What should I call you?",
+      "You can call me Bader."
+    ]
+  },
+  {
+    "id": "dialogue-m01-002",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Where are you from?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "I am from Saudi Arabia.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "What should I call you?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "You can call me Bader.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "morning",
+      "afternoon",
+      "evening",
+      "goodbye"
+    ],
+    "follow_up_questions": [
+      "Let me introduce my colleague.",
+      "Have we met before?"
+    ]
+  },
+  {
+    "id": "dialogue-m01-003",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "What should I call you?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "You can call me Bader.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Let me introduce my colleague.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Have we met before?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "evening",
+      "goodbye",
+      "name",
+      "meet"
+    ],
+    "follow_up_questions": [
+      "How do you spell your name?",
+      "Welcome to the team."
+    ]
+  },
+  {
+    "id": "dialogue-m02-001",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I live with my family.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "I have two brothers.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I am the oldest in my family.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "What do you do?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "family",
+      "parent",
+      "father",
+      "mother"
+    ],
+    "follow_up_questions": [
+      "I work in healthcare.",
+      "What are you studying?"
+    ]
+  },
+  {
+    "id": "dialogue-m02-002",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I am the oldest in my family.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "What do you do?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I work in healthcare.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "What are you studying?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "father",
+      "mother",
+      "brother",
+      "sister"
+    ],
+    "follow_up_questions": [
+      "My major is engineering.",
+      "What do you enjoy doing?"
+    ]
+  },
+  {
+    "id": "dialogue-m02-003",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I work in healthcare.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "What are you studying?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "My major is engineering.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "What do you enjoy doing?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "brother",
+      "sister",
+      "husband",
+      "wife"
+    ],
+    "follow_up_questions": [
+      "I enjoy walking and reading.",
+      "Where is your hometown?"
+    ]
+  },
+  {
+    "id": "dialogue-m03-001",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "What time do you wake up?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "I usually wake up at six.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I have breakfast before work.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "How do you get to work?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "wake up",
+      "get up",
+      "breakfast",
+      "shower"
+    ],
+    "follow_up_questions": [
+      "I drive to work most days.",
+      "I start work at eight."
+    ]
+  },
+  {
+    "id": "dialogue-m03-002",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I have breakfast before work.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "How do you get to work?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I drive to work most days.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "I start work at eight.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "breakfast",
+      "shower",
+      "leave",
+      "arrive"
+    ],
+    "follow_up_questions": [
+      "What do you do after work?",
+      "I sometimes go to the gym."
+    ]
+  },
+  {
+    "id": "dialogue-m03-003",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I drive to work most days.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "I start work at eight.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "What do you do after work?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "I sometimes go to the gym.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "leave",
+      "arrive",
+      "start",
+      "finish"
+    ],
+    "follow_up_questions": [
+      "I have dinner with my family.",
+      "I usually go to bed early."
+    ]
+  },
+  {
+    "id": "dialogue-m04-001",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Could I ask you something?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could you say that again?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Could you speak more slowly?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "What does that mean?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "ask",
+      "answer",
+      "question",
+      "repeat"
+    ],
+    "follow_up_questions": [
+      "How do you spell it?",
+      "Could you give me an example?"
+    ]
+  },
+  {
+    "id": "dialogue-m04-002",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Could you speak more slowly?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "What does that mean?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "How do you spell it?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could you give me an example?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "question",
+      "repeat",
+      "explain",
+      "mean"
+    ],
+    "follow_up_questions": [
+      "Do you mean this one?",
+      "Let me make sure I understood."
+    ]
+  },
+  {
+    "id": "dialogue-m04-003",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "How do you spell it?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could you give me an example?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Do you mean this one?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Let me make sure I understood.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "explain",
+      "mean",
+      "understand",
+      "sure"
+    ],
+    "follow_up_questions": [
+      "Why do you prefer that?",
+      "What happened next?"
+    ]
+  },
+  {
+    "id": "dialogue-m05-001",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "What time works for you?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Are you free on Tuesday?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I am available after three.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Can we meet at ten?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "time",
+      "clock",
+      "hour",
+      "minute"
+    ],
+    "follow_up_questions": [
+      "That time works for me.",
+      "Could we move the appointment?"
+    ]
+  },
+  {
+    "id": "dialogue-m05-002",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I am available after three.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Can we meet at ten?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "That time works for me.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could we move the appointment?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "hour",
+      "minute",
+      "morning",
+      "afternoon"
+    ],
+    "follow_up_questions": [
+      "I need to cancel today's meeting.",
+      "Can you confirm the date?"
+    ]
+  },
+  {
+    "id": "dialogue-m05-003",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "That time works for me.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could we move the appointment?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I need to cancel today's meeting.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Can you confirm the date?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "morning",
+      "afternoon",
+      "evening",
+      "today"
+    ],
+    "follow_up_questions": [
+      "I will be ten minutes late.",
+      "The meeting has been delayed."
+    ]
+  },
+  {
+    "id": "dialogue-m06-001",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "How much is this?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Do you have a smaller size?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Can I try this on?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Is this available in black?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "price",
+      "cost",
+      "cash",
+      "card"
+    ],
+    "follow_up_questions": [
+      "I am just looking, thank you.",
+      "I would like to order this."
+    ]
+  },
+  {
+    "id": "dialogue-m06-002",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Can I try this on?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Is this available in black?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "I am just looking, thank you.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "I would like to order this.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "cash",
+      "card",
+      "receipt",
+      "size"
+    ],
+    "follow_up_questions": [
+      "Could I see the menu?",
+      "Can I pay by card?"
+    ]
+  },
+  {
+    "id": "dialogue-m06-003",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "I am just looking, thank you.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "I would like to order this.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Could I see the menu?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Can I pay by card?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "receipt",
+      "size",
+      "color",
+      "cheap"
+    ],
+    "follow_up_questions": [
+      "Could I have a receipt?",
+      "This item is damaged."
+    ]
+  },
+  {
+    "id": "dialogue-m07-001",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Excuse me, where is the station?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Is it far from here?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Go straight ahead.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Turn left at the light.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "left",
+      "right",
+      "straight",
+      "near"
+    ],
+    "follow_up_questions": [
+      "It is on your right.",
+      "Which bus goes downtown?"
+    ]
+  },
+  {
+    "id": "dialogue-m07-002",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Go straight ahead.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Turn left at the light.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "It is on your right.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Which bus goes downtown?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "straight",
+      "near",
+      "far",
+      "corner"
+    ],
+    "follow_up_questions": [
+      "How long does the trip take?",
+      "I need a ticket to Jeddah."
+    ]
+  },
+  {
+    "id": "dialogue-m07-003",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "It is on your right.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Which bus goes downtown?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "How long does the trip take?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "I need a ticket to Jeddah.",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "far",
+      "corner",
+      "traffic light",
+      "station"
+    ],
+    "follow_up_questions": [
+      "Where is the hotel entrance?",
+      "Could you show me on the map?"
+    ]
+  },
+  {
+    "id": "dialogue-m08-001",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "What are you working on?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "I am finishing a project.",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "When is the deadline?",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could you help with this task?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "class",
+      "course",
+      "teacher",
+      "student"
+    ],
+    "follow_up_questions": [
+      "Let us take a short break.",
+      "How is your course going?"
+    ]
+  },
+  {
+    "id": "dialogue-m08-002",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "When is the deadline?",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "Could you help with this task?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "Let us take a short break.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "How is your course going?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "teacher",
+      "student",
+      "office",
+      "agenda"
+    ],
+    "follow_up_questions": [
+      "The lesson was interesting.",
+      "What did you think of the meeting?"
+    ]
+  },
+  {
+    "id": "dialogue-m08-003",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "dialogue"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "learning_goal": "تبادل قصير لهدف واحد.",
+    "teacher_role": "يفتح الموقف ويتابع.",
+    "learner_role": "يجيب ويضيف معلومة.",
+    "turns": [
+      {
+        "speaker": "teacher",
+        "english": "Let us take a short break.",
+        "saudi_explanation": "افتتاح."
+      },
+      {
+        "speaker": "learner",
+        "english": "How is your course going?",
+        "saudi_explanation": "رد."
+      },
+      {
+        "speaker": "teacher",
+        "english": "The lesson was interesting.",
+        "saudi_explanation": "متابعة."
+      },
+      {
+        "speaker": "learner",
+        "english": "What did you think of the meeting?",
+        "saudi_explanation": "إغلاق."
+      }
+    ],
+    "target_vocabulary": [
+      "office",
+      "agenda",
+      "project",
+      "task"
+    ],
+    "follow_up_questions": [
+      "The weather is nice today.",
+      "Plans for the weekend?"
+    ]
+  }
+]

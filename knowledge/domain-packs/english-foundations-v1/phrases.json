@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "phrase-m01-001",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Hello, my name is Amal.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "polite",
+    "display_text": "Hello, my name is Amal.",
+    "tts_text": "Hello, my name is Amal.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-002",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Nice to meet you.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "Nice to meet you.",
+    "tts_text": "Nice to meet you.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-003",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Where are you from?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "Where are you from?",
+    "tts_text": "Where are you from?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-004",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I am from Saudi Arabia.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "polite",
+    "display_text": "I am from Saudi Arabia.",
+    "tts_text": "I am from Saudi Arabia.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-005",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "What should I call you?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "What should I call you?",
+    "tts_text": "What should I call you?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-006",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "You can call me Bader.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "You can call me Bader.",
+    "tts_text": "You can call me Bader.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-007",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Let me introduce my colleague.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "polite",
+    "display_text": "Let me introduce my colleague.",
+    "tts_text": "Let me introduce my colleague.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-008",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Have we met before?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "Have we met before?",
+    "tts_text": "Have we met before?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-009",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "How do you spell your name?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "How do you spell your name?",
+    "tts_text": "How do you spell your name?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-010",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Welcome to the team.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "polite",
+    "display_text": "Welcome to the team.",
+    "tts_text": "Welcome to the team.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-011",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "It was good meeting you.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "It was good meeting you.",
+    "tts_text": "It was good meeting you.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m01-012",
+    "module": "M01",
+    "cefr_level": "A1",
+    "intent": "greetings",
+    "tags": [
+      "greetings",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "See you again soon.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التحية والتعارف",
+    "formality": "neutral",
+    "display_text": "See you again soon.",
+    "tts_text": "See you again soon.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-001",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I live with my family.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "polite",
+    "display_text": "I live with my family.",
+    "tts_text": "I live with my family.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-002",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I have two brothers.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "I have two brothers.",
+    "tts_text": "I have two brothers.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-003",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I am the oldest in my family.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "I am the oldest in my family.",
+    "tts_text": "I am the oldest in my family.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-004",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "What do you do?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "polite",
+    "display_text": "What do you do?",
+    "tts_text": "What do you do?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-005",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I work in healthcare.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "I work in healthcare.",
+    "tts_text": "I work in healthcare.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-006",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "What are you studying?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "What are you studying?",
+    "tts_text": "What are you studying?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-007",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "My major is engineering.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "polite",
+    "display_text": "My major is engineering.",
+    "tts_text": "My major is engineering.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-008",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "What do you enjoy doing?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "What do you enjoy doing?",
+    "tts_text": "What do you enjoy doing?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-009",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I enjoy walking and reading.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "I enjoy walking and reading.",
+    "tts_text": "I enjoy walking and reading.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-010",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Where is your hometown?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "polite",
+    "display_text": "Where is your hometown?",
+    "tts_text": "Where is your hometown?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-011",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I grew up in Madinah.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "I grew up in Madinah.",
+    "tts_text": "I grew up in Madinah.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m02-012",
+    "module": "M02",
+    "cefr_level": "A2",
+    "intent": "self-family",
+    "tags": [
+      "self-family",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Tell me about yourself.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "النفس والعائلة",
+    "formality": "neutral",
+    "display_text": "Tell me about yourself.",
+    "tts_text": "Tell me about yourself.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-001",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "What time do you wake up?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "polite",
+    "display_text": "What time do you wake up?",
+    "tts_text": "What time do you wake up?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-002",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I usually wake up at six.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "I usually wake up at six.",
+    "tts_text": "I usually wake up at six.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-003",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I have breakfast before work.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "I have breakfast before work.",
+    "tts_text": "I have breakfast before work.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-004",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "How do you get to work?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "polite",
+    "display_text": "How do you get to work?",
+    "tts_text": "How do you get to work?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-005",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I drive to work most days.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "I drive to work most days.",
+    "tts_text": "I drive to work most days.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-006",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I start work at eight.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "I start work at eight.",
+    "tts_text": "I start work at eight.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-007",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "What do you do after work?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "polite",
+    "display_text": "What do you do after work?",
+    "tts_text": "What do you do after work?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-008",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I sometimes go to the gym.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "I sometimes go to the gym.",
+    "tts_text": "I sometimes go to the gym.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-009",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I have dinner with my family.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "I have dinner with my family.",
+    "tts_text": "I have dinner with my family.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-010",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I usually go to bed early.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "polite",
+    "display_text": "I usually go to bed early.",
+    "tts_text": "I usually go to bed early.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-011",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "My routine changes on weekends.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "My routine changes on weekends.",
+    "tts_text": "My routine changes on weekends.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m03-012",
+    "module": "M03",
+    "cefr_level": "A2",
+    "intent": "routine",
+    "tags": [
+      "routine",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "That is a busy day.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الروتين اليومي",
+    "formality": "neutral",
+    "display_text": "That is a busy day.",
+    "tts_text": "That is a busy day.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-001",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could I ask you something?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "polite",
+    "display_text": "Could I ask you something?",
+    "tts_text": "Could I ask you something?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-002",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could you say that again?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "Could you say that again?",
+    "tts_text": "Could you say that again?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-003",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could you speak more slowly?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "Could you speak more slowly?",
+    "tts_text": "Could you speak more slowly?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-004",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "What does that mean?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "polite",
+    "display_text": "What does that mean?",
+    "tts_text": "What does that mean?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-005",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "How do you spell it?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "How do you spell it?",
+    "tts_text": "How do you spell it?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-006",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could you give me an example?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "Could you give me an example?",
+    "tts_text": "Could you give me an example?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-007",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Do you mean this one?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "polite",
+    "display_text": "Do you mean this one?",
+    "tts_text": "Do you mean this one?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-008",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Let me make sure I understood.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "Let me make sure I understood.",
+    "tts_text": "Let me make sure I understood.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-009",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Why do you prefer that?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "Why do you prefer that?",
+    "tts_text": "Why do you prefer that?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-010",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "What happened next?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "polite",
+    "display_text": "What happened next?",
+    "tts_text": "What happened next?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-011",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "How about you?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "How about you?",
+    "tts_text": "How about you?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m04-012",
+    "module": "M04",
+    "cefr_level": "A2",
+    "intent": "questions",
+    "tags": [
+      "questions",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-QUESTIONS"
+    ],
+    "needs_native_review": false,
+    "text_en": "Is there anything else?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الأسئلة والمتابعة",
+    "formality": "neutral",
+    "display_text": "Is there anything else?",
+    "tts_text": "Is there anything else?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-001",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "What time works for you?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "polite",
+    "display_text": "What time works for you?",
+    "tts_text": "What time works for you?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-002",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Are you free on Tuesday?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "Are you free on Tuesday?",
+    "tts_text": "Are you free on Tuesday?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-003",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I am available after three.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "I am available after three.",
+    "tts_text": "I am available after three.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-004",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Can we meet at ten?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "polite",
+    "display_text": "Can we meet at ten?",
+    "tts_text": "Can we meet at ten?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-005",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "That time works for me.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "That time works for me.",
+    "tts_text": "That time works for me.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-006",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could we move the appointment?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "Could we move the appointment?",
+    "tts_text": "Could we move the appointment?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-007",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I need to cancel today's meeting.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "polite",
+    "display_text": "I need to cancel today's meeting.",
+    "tts_text": "I need to cancel today's meeting.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-008",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Can you confirm the date?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "Can you confirm the date?",
+    "tts_text": "Can you confirm the date?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-009",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I will be ten minutes late.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "I will be ten minutes late.",
+    "tts_text": "I will be ten minutes late.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-010",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "The meeting has been delayed.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "polite",
+    "display_text": "The meeting has been delayed.",
+    "tts_text": "The meeting has been delayed.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-011",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "See you tomorrow morning.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "See you tomorrow morning.",
+    "tts_text": "See you tomorrow morning.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m05-012",
+    "module": "M05",
+    "cefr_level": "A2",
+    "intent": "time",
+    "tags": [
+      "time",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Let us check the schedule.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الوقت والمواعيد",
+    "formality": "neutral",
+    "display_text": "Let us check the schedule.",
+    "tts_text": "Let us check the schedule.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-001",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "How much is this?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "polite",
+    "display_text": "How much is this?",
+    "tts_text": "How much is this?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-002",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Do you have a smaller size?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "Do you have a smaller size?",
+    "tts_text": "Do you have a smaller size?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-003",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Can I try this on?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "Can I try this on?",
+    "tts_text": "Can I try this on?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-004",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Is this available in black?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "polite",
+    "display_text": "Is this available in black?",
+    "tts_text": "Is this available in black?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-005",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I am just looking, thank you.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "I am just looking, thank you.",
+    "tts_text": "I am just looking, thank you.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-006",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I would like to order this.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "I would like to order this.",
+    "tts_text": "I would like to order this.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-007",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could I see the menu?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "polite",
+    "display_text": "Could I see the menu?",
+    "tts_text": "Could I see the menu?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-008",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Can I pay by card?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "Can I pay by card?",
+    "tts_text": "Can I pay by card?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-009",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could I have a receipt?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "Could I have a receipt?",
+    "tts_text": "Could I have a receipt?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-010",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "This item is damaged.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "polite",
+    "display_text": "This item is damaged.",
+    "tts_text": "This item is damaged.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-011",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Can I exchange it?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "Can I exchange it?",
+    "tts_text": "Can I exchange it?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m06-012",
+    "module": "M06",
+    "cefr_level": "A2",
+    "intent": "shopping",
+    "tags": [
+      "shopping",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "What is the total?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "التسوق والخدمات",
+    "formality": "neutral",
+    "display_text": "What is the total?",
+    "tts_text": "What is the total?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-001",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Excuse me, where is the station?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "polite",
+    "display_text": "Excuse me, where is the station?",
+    "tts_text": "Excuse me, where is the station?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-002",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Is it far from here?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "Is it far from here?",
+    "tts_text": "Is it far from here?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-003",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Go straight ahead.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "Go straight ahead.",
+    "tts_text": "Go straight ahead.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-004",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Turn left at the light.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "polite",
+    "display_text": "Turn left at the light.",
+    "tts_text": "Turn left at the light.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-005",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "It is on your right.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "It is on your right.",
+    "tts_text": "It is on your right.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-006",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Which bus goes downtown?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "Which bus goes downtown?",
+    "tts_text": "Which bus goes downtown?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-007",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "How long does the trip take?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "polite",
+    "display_text": "How long does the trip take?",
+    "tts_text": "How long does the trip take?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-008",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "I need a ticket to Jeddah.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "I need a ticket to Jeddah.",
+    "tts_text": "I need a ticket to Jeddah.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-009",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Where is the hotel entrance?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "Where is the hotel entrance?",
+    "tts_text": "Where is the hotel entrance?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-010",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could you show me on the map?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "polite",
+    "display_text": "Could you show me on the map?",
+    "tts_text": "Could you show me on the map?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-011",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Please take me to this address.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "Please take me to this address.",
+    "tts_text": "Please take me to this address.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m07-012",
+    "module": "M07",
+    "cefr_level": "A2",
+    "intent": "travel",
+    "tags": [
+      "travel",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-A1A2-VOCAB"
+    ],
+    "needs_native_review": false,
+    "text_en": "Is this the correct platform?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الاتجاهات والسفر",
+    "formality": "neutral",
+    "display_text": "Is this the correct platform?",
+    "tts_text": "Is this the correct platform?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-001",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "What are you working on?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "polite",
+    "display_text": "What are you working on?",
+    "tts_text": "What are you working on?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-002",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "I am finishing a project.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "I am finishing a project.",
+    "tts_text": "I am finishing a project.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-003",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "When is the deadline?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "When is the deadline?",
+    "tts_text": "When is the deadline?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-004",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Could you help with this task?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "polite",
+    "display_text": "Could you help with this task?",
+    "tts_text": "Could you help with this task?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-005",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "Let us take a short break.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "Let us take a short break.",
+    "tts_text": "Let us take a short break.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-006",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "How is your course going?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "How is your course going?",
+    "tts_text": "How is your course going?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-007",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "The lesson was interesting.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "polite",
+    "display_text": "The lesson was interesting.",
+    "tts_text": "The lesson was interesting.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-008",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "What did you think of the meeting?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "What did you think of the meeting?",
+    "tts_text": "What did you think of the meeting?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-009",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": false,
+    "text_en": "The weather is nice today.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "The weather is nice today.",
+    "tts_text": "The weather is nice today.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-010",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": true,
+    "text_en": "Plans for the weekend?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "polite",
+    "display_text": "Plans for the weekend?",
+    "tts_text": "Plans for the weekend?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-011",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": true,
+    "text_en": "By the way, how is your team?",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "By the way, how is your team?",
+    "tts_text": "By the way, how is your team?",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  },
+  {
+    "id": "phrase-m08-012",
+    "module": "M08",
+    "cefr_level": "B1",
+    "intent": "work-study",
+    "tags": [
+      "work-study",
+      "phrase"
+    ],
+    "source_ids": [
+      "SRC-CEFR",
+      "SRC-BC-B1-SPEAKING"
+    ],
+    "needs_native_review": true,
+    "text_en": "I look forward to working with you.",
+    "intended_meaning_ar": "تحقيق غرض الوحدة بعبارة عملية.",
+    "saudi_explanation": "صياغة يومية مباشرة.",
+    "situation": "الدراسة والعمل",
+    "formality": "neutral",
+    "display_text": "I look forward to working with you.",
+    "tts_text": "I look forward to working with you.",
+    "errors_to_avoid": [
+      "الترجمة الحرفية من العربية.",
+      "إضافة حرف جر غير لازم."
+    ]
+  }
+]

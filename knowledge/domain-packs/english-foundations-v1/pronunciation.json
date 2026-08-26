@@ -24,12 +24,15 @@
     "ipa_en_us": "/pliːz/",
     "arpabet": "P L IY1 Z",
     "sound_focus": "/p/ and /b/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "please"
     ],
     "minimal_pairs": [
       "pack / back"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "/p/ ليس فونيمًا أصليًا في معظم الأنظمة الصوتية العربية؛ راقب خروج الهواء.",
     "coaching_tip_ar": "ضع ورقة أمام الفم؛ يجب أن تتحرك مع /p/ أكثر من /b/.",
     "evidence_scope": "speech",
@@ -60,12 +63,15 @@
     "ipa_en_us": "/ˈpiː.pəl/",
     "arpabet": "P IY1 P AH0 L",
     "sound_focus": "/p/ and /b/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "people"
     ],
     "minimal_pairs": [
       "pat / bat"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يتحول /p/ إلى /b/ عند بعض المتعلمين.",
     "coaching_tip_ar": "ابدأ بـ /p/ مهموسة ثم أضف بقية الكلمة.",
     "evidence_scope": "speech",
@@ -96,12 +102,15 @@
     "ipa_en_us": "/ˈver.i/",
     "arpabet": "V EH1 R IY0",
     "sound_focus": "/v/ and /f/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "very"
     ],
     "minimal_pairs": [
       "van / fan"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يتداخل /v/ و/f/ عند بعض المتعلمين السعوديين.",
     "coaching_tip_ar": "المس الأسنان السفلى بالشفة العليا؛ شغّل الصوت في /v/ وأوقفه في /f/.",
     "evidence_scope": "speech",
@@ -132,12 +141,15 @@
     "ipa_en_us": "/θriː/",
     "arpabet": "TH R IY1",
     "sound_focus": "/θ/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "three"
     ],
     "minimal_pairs": [
       "three / tree"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يُستبدل /θ/ بصوت أقرب في العربية أو الإنجليزية.",
     "coaching_tip_ar": "أظهر طرف اللسان قليلًا ومرر الهواء بلا اهتزاز.",
     "evidence_scope": "speech",
@@ -168,12 +180,15 @@
     "ipa_en_us": "/ðɪs/",
     "arpabet": "DH IH1 S",
     "sound_focus": "/ð/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "this"
     ],
     "minimal_pairs": [
       "then / den"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يُستبدل /ð/ بـ /d/ أو /z/.",
     "coaching_tip_ar": "ضع اللسان كما في /θ/ لكن أضف اهتزاز الحنجرة.",
     "evidence_scope": "speech",
@@ -204,12 +219,15 @@
     "ipa_en_us": "/ˈfæm.əl.i/",
     "arpabet": "F AE1 M AH0 L IY0",
     "sound_focus": "/æ/ and /e/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "family"
     ],
     "minimal_pairs": [
       "bad / bed"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يضيق الفرق بين /æ/ و/e/.",
     "coaching_tip_ar": "افتح الفك أكثر في /æ/ وقارن التسجيلين.",
     "evidence_scope": "speech",
@@ -240,12 +258,15 @@
     "ipa_en_us": "/ˈbrʌð.ɚ/",
     "arpabet": "B R AH1 DH ER0",
     "sound_focus": "/ð/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "brother"
     ],
     "minimal_pairs": [
       "they / day"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "يحتاج /ð/ إلى موضع لسان واضح وصوت مجهور.",
     "coaching_tip_ar": "ثبت اللسان بين الأسنان ثم شغّل الصوت.",
     "evidence_scope": "speech",
@@ -276,12 +297,15 @@
     "ipa_en_us": "/waɪf/",
     "arpabet": "W AY1 F",
     "sound_focus": "/v/ and /f/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "wife"
     ],
     "minimal_pairs": [
       "save / safe"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يضعف الفرق بين الصوت المجهور والمهموس.",
     "coaching_tip_ar": "المس الحنجرة؛ ستشعر بالاهتزاز في /v/.",
     "evidence_scope": "speech",
@@ -312,12 +336,15 @@
     "ipa_en_us": "/ˈper.ənt/",
     "arpabet": "P EH1 R AH0 N T",
     "sound_focus": "/æ/ and /e/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "parent"
     ],
     "minimal_pairs": [
       "pan / pen"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تُرفع /æ/ فتقترب من /e/.",
     "coaching_tip_ar": "افتح الفم أكثر في /æ/ وحافظ على قصر الحركة.",
     "evidence_scope": "speech",
@@ -348,12 +375,15 @@
     "ipa_en_us": "/ˈtʃɪl.drən/",
     "arpabet": "CH IH1 L D R AH0 N",
     "sound_focus": "/ɪ/ and /iː/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "children"
     ],
     "minimal_pairs": [
       "ship / sheep"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يندمج الصوتان في حركة واحدة.",
     "coaching_tip_ar": "اجعل /iː/ أطول وأكثر شدًا من /ɪ/.",
     "evidence_scope": "speech",
@@ -383,15 +413,19 @@
     "word": "breakfast",
     "ipa_en_us": "/ˈbrek.fəst/",
     "arpabet": "B R EH1 K F AH0 S T",
-    "sound_focus": "consonant cluster",
+    "sound_focus": "consonant clusters: /kf/ juncture and final /st/",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "breakfast"
     ],
-    "minimal_pairs": [
-      "break / bake"
+    "minimal_pairs": [],
+    "contrast_drills": [
+      "break + fast → breakfast",
+      "brek · fəst — مقطعان فقط بلا حركة زائدة"
     ],
-    "saudi_learner_challenge": "قد تُضاف حركة داخل التجمع الساكن.",
-    "coaching_tip_ar": "ابدأ ببطء ثم صِل /br/ من دون حركة بينهما.",
+    "stress_drills": [],
+    "saudi_learner_challenge": "التحدي الأساسي ليس /br/ في البداية، بل التقاء /k/ و/f/ في وسط الكلمة والتجمع النهائي /st/؛ قد تُضاف حركة داخلهما أو يُحذف صوت من النهاية.",
+    "coaching_tip_ar": "قل brek ثم fəst ببطء، ثم صِلهما بلا حركة فاصلة، وحافظ على /st/ كاملة في النهاية.",
     "evidence_scope": "speech",
     "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/breakfast"
   },
@@ -420,10 +454,13 @@
     "ipa_en_us": "/ˈjuː.ʒu.ə.li/",
     "arpabet": "Y UW1 ZH AH0 W AH0 L IY0",
     "sound_focus": "word stress",
+    "drill_type": "stress-placement",
     "target_words": [
       "usually"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "record noun / record verb"
     ],
     "saudi_learner_challenge": "قد يتساوى ضغط المقاطع.",
@@ -456,12 +493,15 @@
     "ipa_en_us": "/wɝk/",
     "arpabet": "W ER1 K",
     "sound_focus": "General American /r/",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "work"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [
       "work / woke"
     ],
+    "stress_drills": [],
     "saudi_learner_challenge": "يتطلب /r/ الأمريكي بقاء اللسان بعيدًا عن سقف الفم.",
     "coaching_tip_ar": "لا تدحرج الراء؛ اسحب اللسان للخلف قليلًا.",
     "evidence_scope": "speech",
@@ -492,12 +532,15 @@
     "ipa_en_us": "/æskt/",
     "arpabet": "AE1 S K T",
     "sound_focus": "-ed ending and final cluster",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "asked"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [
       "asked / ask"
     ],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تُضاف حركة قبل /t/ أو يُحذف صوت نهائي.",
     "coaching_tip_ar": "قل /ask/ ثم أضف /t/ مباشرة بلا مقطع إضافي.",
     "evidence_scope": "speech",
@@ -528,12 +571,15 @@
     "ipa_en_us": "/wɝːld/",
     "arpabet": "W ER1 L D",
     "sound_focus": "final consonant cluster",
+    "drill_type": "minimal-pair",
     "target_words": [
       "world"
     ],
     "minimal_pairs": [
       "world / word"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يُحذف صوت من نهاية التجمع.",
     "coaching_tip_ar": "ابنِ النهاية تدريجيًا: /wɝ/ ثم /wɝl/ ثم /wɝld/.",
     "evidence_scope": "speech",
@@ -564,12 +610,15 @@
     "ipa_en_us": "/ˈkwes.tʃən/",
     "arpabet": "K W EH1 S CH AH0 N",
     "sound_focus": "initial cluster",
+    "drill_type": "minimal-pair",
     "target_words": [
       "question"
     ],
     "minimal_pairs": [
       "quick / kick"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تُحذف /w/ من /kw/.",
     "coaching_tip_ar": "قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة.",
     "evidence_scope": "speech",
@@ -589,25 +638,29 @@
     "source_ids": [
       "SRC-CAMBRIDGE-US-DICTIONARY",
       "SRC-CMU-PRONOUNCING-DICTIONARY",
-      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "answer",
     "ipa_en_us": "/ˈæn.sɚ/",
     "arpabet": "AE1 N S ER0",
-    "sound_focus": "final cluster",
+    "sound_focus": "silent w and the medial /ns/ sequence",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "answer"
     ],
-    "minimal_pairs": [
-      "answer / ant"
+    "minimal_pairs": [],
+    "contrast_drills": [
+      "answer → /ˈæn.sɚ/ بلا صوت /w/",
+      "an · sɚ — مقطعان بلا حركة فاصلة"
     ],
-    "saudi_learner_challenge": "قد تُختزل الأصوات غير المألوفة في النهاية.",
-    "coaching_tip_ar": "قسّم الكلمة إلى مقطعين ثم صلهما من دون حذف.",
+    "stress_drills": [],
+    "saudi_learner_challenge": "الحرف w في answer لا يُنطق، وقد يُقحم صوت /w/ أو تُضاف حركة داخل تتابع /ns/ في وسط الكلمة.",
+    "coaching_tip_ar": "انطقها مقطعين: /ˈæn/ ثم /sɚ/، بلا صوت /w/ وبلا حركة بين /n/ و/s/.",
     "evidence_scope": "speech",
     "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/answer"
   },
@@ -636,12 +689,15 @@
     "ipa_en_us": "/ɪkˈspleɪn/",
     "arpabet": "IH0 K S P L EY1 N",
     "sound_focus": "vowel insertion",
+    "drill_type": "minimal-pair",
     "target_words": [
       "explain"
     ],
     "minimal_pairs": [
       "play / pay"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تُضاف حركة داخل /spl/ أو /pl/.",
     "coaching_tip_ar": "ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله.",
     "evidence_scope": "speech",
@@ -672,12 +728,15 @@
     "ipa_en_us": "/rɪˈpiːt/",
     "arpabet": "R IH0 P IY1 T",
     "sound_focus": "/ɪ/ and /iː/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "repeat"
     ],
     "minimal_pairs": [
       "sit / seat"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يقصر /iː/ أو يطول /ɪ/.",
     "coaching_tip_ar": "قارن الطول وشكل الفم، لا الطول وحده.",
     "evidence_scope": "speech",
@@ -708,10 +767,13 @@
     "ipa_en_us": "/ˌʌn.dɚˈstænd/",
     "arpabet": "AH2 N D ER0 S T AE1 N D",
     "sound_focus": "word stress",
+    "drill_type": "stress-placement",
     "target_words": [
       "understand"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "present noun / present verb"
     ],
     "saudi_learner_challenge": "قد يقع الضغط على المقطع غير الصحيح.",
@@ -744,10 +806,13 @@
     "ipa_en_us": "/ˈwenz.deɪ/",
     "arpabet": "W EH1 N Z D IY0",
     "sound_focus": "word stress",
+    "drill_type": "stress-placement",
     "target_words": [
       "Wednesday"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "weekday / weekend"
     ],
     "saudi_learner_challenge": "قد تُنطق المقاطع بالضغط نفسه.",
@@ -780,12 +845,15 @@
     "ipa_en_us": "/aʊr/",
     "arpabet": "AW1 ER0",
     "sound_focus": "General American /r/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "hour"
     ],
     "minimal_pairs": [
       "hour / owl"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تُحذف /r/ النهائية في الهدف الأمريكي.",
     "coaching_tip_ar": "حافظ على الراء الرخوة في نهاية الكلمة.",
     "evidence_scope": "speech",
@@ -816,12 +884,15 @@
     "ipa_en_us": "/ˈmɪn.ɪt/",
     "arpabet": "M IH1 N AH0 T",
     "sound_focus": "/ɪ/ and /iː/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "minute"
     ],
     "minimal_pairs": [
       "live / leave"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يطول /ɪ/ فيصبح قريبًا من /iː/.",
     "coaching_tip_ar": "اجعل /ɪ/ أقصر والفك أكثر ارتخاءً.",
     "evidence_scope": "speech",
@@ -851,15 +922,19 @@
     "word": "appointment",
     "ipa_en_us": "/əˈpɔɪnt.mənt/",
     "arpabet": "AH0 P OY1 N T M AH0 N T",
-    "sound_focus": "word stress",
+    "sound_focus": "word stress on the second syllable",
+    "drill_type": "stress-placement",
     "target_words": [
       "appointment"
     ],
-    "minimal_pairs": [
-      "appointment / apartment"
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
+      "a-POINT-ment — الضغط على المقطع الثاني",
+      "appointment / apartment — كلمتان مختلفتان تُقارنان لموضع الضغط فقط، وليستا minimal pair"
     ],
-    "saudi_learner_challenge": "قد ينتقل الضغط إلى المقطع الأول.",
-    "coaching_tip_ar": "شدد مقطع /pɔɪnt/ وخفف البداية والنهاية.",
+    "saudi_learner_challenge": "قد ينتقل الضغط إلى المقطع الأول، وقد تُخلط الكلمة بـ apartment رغم أن الفرق بينهما ليس فونيمًا واحدًا.",
+    "coaching_tip_ar": "شدد المقطع الثاني /ˈpɔɪnt/ وخفف المقطع الأول والأخير: a-POINT-ment.",
     "evidence_scope": "speech",
     "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/appointment"
   },
@@ -888,12 +963,15 @@
     "ipa_en_us": "/əˈveɪ.lə.bəl/",
     "arpabet": "AH0 V EY1 L AH0 B AH0 L",
     "sound_focus": "/v/ and /f/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "available"
     ],
     "minimal_pairs": [
       "veil / fail"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يتحول /v/ إلى /f/.",
     "coaching_tip_ar": "شغّل اهتزاز الحنجرة طوال /v/.",
     "evidence_scope": "speech",
@@ -924,12 +1002,15 @@
     "ipa_en_us": "/praɪs/",
     "arpabet": "P R AY1 S",
     "sound_focus": "/p/ and /b/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "price"
     ],
     "minimal_pairs": [
       "pack / back"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تتحول /p/ إلى /b/.",
     "coaching_tip_ar": "أخرج دفعة هواء قصيرة مع /p/.",
     "evidence_scope": "speech",
@@ -960,12 +1041,15 @@
     "ipa_en_us": "/rɪˈsiːt/",
     "arpabet": "R IH0 S IY1 T",
     "sound_focus": "/ɪ/ and /iː/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "receipt"
     ],
     "minimal_pairs": [
       "ship / sheep"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد لا يظهر فرق الحركة بوضوح.",
     "coaching_tip_ar": "درّب على الزوج ثم أدخله في جملة.",
     "evidence_scope": "speech",
@@ -996,12 +1080,15 @@
     "ipa_en_us": "/kloʊðz/",
     "arpabet": "K L OW1 DH Z",
     "sound_focus": "final consonant cluster",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "clothes"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [
       "clothe / clothes"
     ],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يُحذف /z/ أو يتغير /ð/.",
     "coaching_tip_ar": "ابنِ النهاية /ðz/ ببطء ثم صلها بالكلمة.",
     "evidence_scope": "speech",
@@ -1032,10 +1119,13 @@
     "ipa_en_us": "/ˈvedʒ.tə.bəl/",
     "arpabet": "V EH1 JH T AH0 B AH0 L",
     "sound_focus": "word stress and reduction",
+    "drill_type": "stress-placement",
     "target_words": [
       "vegetable"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "vegetable / table"
     ],
     "saudi_learner_challenge": "قد تُنطق كل المقاطع بوضوح زائد.",
@@ -1068,12 +1158,15 @@
     "ipa_en_us": "/ˈsɝ.vɪs/",
     "arpabet": "S ER1 V AH0 S",
     "sound_focus": "/v/ and /f/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "service"
     ],
     "minimal_pairs": [
       "van / fan"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يتداخل /v/ و/f/.",
     "coaching_tip_ar": "قارن الاهتزاز في /v/ مع الهواء فقط في /f/.",
     "evidence_scope": "speech",
@@ -1104,13 +1197,16 @@
     "ipa_en_us": "/ˈpæs.pɔrt/",
     "arpabet": "P AE1 S P AO2 R T",
     "sound_focus": "/p/ and /b/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "passport"
     ],
     "minimal_pairs": [
       "cap / cab"
     ],
-    "saudi_learner_challenge": "قد يضعف الفرق في بداية الكلمة.",
+    "contrast_drills": [],
+    "stress_drills": [],
+    "saudi_learner_challenge": "قد يضعف الفرق في نهاية الكلمة.",
     "coaching_tip_ar": "استخدم دفعة هواء في /p/ من دون جهر.",
     "evidence_scope": "speech",
     "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/passport"
@@ -1140,12 +1236,15 @@
     "ipa_en_us": "/flaɪt/",
     "arpabet": "F L AY1 T",
     "sound_focus": "/v/ and /f/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "flight"
     ],
     "minimal_pairs": [
       "vine / fine"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يتغير /f/ أو /v/ في بداية الكلمة.",
     "coaching_tip_ar": "حافظ على موضع الشفة والأسنان وبدّل الجهر فقط.",
     "evidence_scope": "speech",
@@ -1176,12 +1275,15 @@
     "ipa_en_us": "/striːt/",
     "arpabet": "S T R IY1 T",
     "sound_focus": "initial consonant cluster",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "street"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [
       "street / seat"
     ],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تُضاف حركة قبل /str/ أو داخله.",
     "coaching_tip_ar": "ابدأ بـ /s/ ثم صِل /tr/ بلا حركة.",
     "evidence_scope": "speech",
@@ -1212,12 +1314,15 @@
     "ipa_en_us": "/left/",
     "arpabet": "L EH1 F T",
     "sound_focus": "final consonant cluster",
+    "drill_type": "minimal-pair",
     "target_words": [
       "left"
     ],
     "minimal_pairs": [
       "left / let"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يُحذف /f/ من النهاية.",
     "coaching_tip_ar": "قل /lef/ ثم أضف /t/ من دون حركة.",
     "evidence_scope": "speech",
@@ -1248,12 +1353,15 @@
     "ipa_en_us": "/nekst/",
     "arpabet": "N EH1 K S T",
     "sound_focus": "final consonant cluster",
+    "drill_type": "minimal-pair",
     "target_words": [
       "next"
     ],
     "minimal_pairs": [
       "next / nest"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد يُحذف /k/ من التجمع.",
     "coaching_tip_ar": "ابنِ النهاية /ks/ ثم أضف /t/.",
     "evidence_scope": "speech",
@@ -1284,10 +1392,13 @@
     "ipa_en_us": "/ˈprɑ.dʒekt/",
     "arpabet": "P R AA1 JH EH0 K T",
     "sound_focus": "word stress",
+    "drill_type": "stress-placement",
     "target_words": [
       "project"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "project noun / project verb"
     ],
     "saudi_learner_challenge": "يختلف الضغط باختلاف الاستعمال الاسمي والفعلي.",
@@ -1298,7 +1409,7 @@
   {
     "id": "pronunciation-m08-002",
     "module": "M08",
-    "cefr_level": "A1",
+    "cefr_level": "A2",
     "intent": "work-study",
     "formality": "neutral",
     "tags": [
@@ -1312,22 +1423,26 @@
       "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category. مراجعة عبر الوحدات: الكلمة معجميًا vocab-m01-017 بمستوى A2 في M01، وتُستعاد هنا في سياق العمل بالمستوى نفسه.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "colleague",
     "ipa_en_us": "/ˈkɑ.liɡ/",
     "arpabet": "K AA1 L IY0 G",
-    "sound_focus": "word stress",
+    "sound_focus": "word stress and the reduced second syllable",
+    "drill_type": "stress-placement",
     "target_words": [
       "colleague"
     ],
-    "minimal_pairs": [
-      "colleague / league"
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
+      "COL-league — الضغط على المقطع الأول",
+      "colleague / league — تُقارنان لموضع الضغط وعدد المقاطع فقط، وليستا minimal pair"
     ],
-    "saudi_learner_challenge": "قد يطول المقطع غير المشدد.",
-    "coaching_tip_ar": "شدد المقطع الأول واختصر الثاني.",
+    "saudi_learner_challenge": "قد يُشدد المقطع الثاني أو يُنطق كاملًا دون تخفيف؛ الصواب تشديد الأول وتخفيف الثاني.",
+    "coaching_tip_ar": "شدد /ˈkɑ/ ثم خفف /liɡ/، ولا تطل المقطع الثاني.",
     "evidence_scope": "speech",
     "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/colleague"
   },
@@ -1356,10 +1471,13 @@
     "ipa_en_us": "/ˈkʌm.fɚ.t̬ə.bəl/",
     "arpabet": "K AH1 M F ER0 T AH0 B AH0 L",
     "sound_focus": "word stress and reduction",
+    "drill_type": "stress-placement",
     "target_words": [
       "comfortable"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "comfortable / comfort"
     ],
     "saudi_learner_challenge": "قد تُنطق الكلمة مقطعًا مقطعًا بوضوح زائد.",
@@ -1392,12 +1510,15 @@
     "ipa_en_us": "/dɪˈvel.əp.mənt/",
     "arpabet": "D IH0 V EH1 L AH0 P M AH0 N T",
     "sound_focus": "/v/ and /f/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "development"
     ],
     "minimal_pairs": [
       "save / safe"
     ],
+    "contrast_drills": [],
+    "stress_drills": [],
     "saudi_learner_challenge": "قد تتحول /v/ إلى /f/.",
     "coaching_tip_ar": "شغّل الصوت في الحنجرة مع /v/.",
     "evidence_scope": "speech",
@@ -1428,10 +1549,13 @@
     "ipa_en_us": "/ˌprez.ənˈteɪ.ʃən/",
     "arpabet": "P R EH2 Z AH0 N T EY1 SH AH0 N",
     "sound_focus": "word stress",
+    "drill_type": "stress-placement",
     "target_words": [
       "presentation"
     ],
-    "minimal_pairs": [
+    "minimal_pairs": [],
+    "contrast_drills": [],
+    "stress_drills": [
       "presentation / present"
     ],
     "saudi_learner_challenge": "قد يقع الضغط على المقطع الأول.",

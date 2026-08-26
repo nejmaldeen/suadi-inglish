@@ -24,7 +24,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: My name is Ahmed.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m01-007",
+      "phrase-m01-001"
+    ]
   },
   {
     "id": "error-m01-002",
@@ -51,7 +54,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I come from Riyadh.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m01-010",
+      "phrase-m01-003"
+    ]
   },
   {
     "id": "error-m01-003",
@@ -78,7 +84,10 @@
     "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Nice to meet you.",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m01-008",
+      "phrase-m01-002"
+    ]
   },
   {
     "id": "error-m01-004",
@@ -105,7 +114,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: How are you?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "phrase-m01-003",
+      "phrase-m01-010"
+    ]
   },
   {
     "id": "error-m01-005",
@@ -132,7 +144,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: What is your name?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m01-007",
+      "phrase-m01-005"
+    ]
   },
   {
     "id": "error-m01-006",
@@ -159,7 +174,10 @@
     "explanation_ar": "لا تكرر الفاعل باسم ثم ضمير داخل الجملة البسيطة نفسها.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: My friend lives in Jeddah.",
     "evidence_scope": "contrastive",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m01-011",
+      "vocab-m01-019"
+    ]
   },
   {
     "id": "error-m02-001",
@@ -186,7 +204,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I am 25 years old.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m02-014",
+      "phrase-m02-007"
+    ]
   },
   {
     "id": "error-m02-002",
@@ -213,7 +234,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: He has brothers.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m02-005",
+      "phrase-m02-003"
+    ]
   },
   {
     "id": "error-m02-003",
@@ -240,7 +264,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: There are five people in my family.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m02-001",
+      "phrase-m02-001"
+    ]
   },
   {
     "id": "error-m02-004",
@@ -267,7 +294,10 @@
     "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I am married to Sara.",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m02-012",
+      "phrase-m02-008"
+    ]
   },
   {
     "id": "error-m02-005",
@@ -294,7 +324,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: She studies.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m02-008",
+      "phrase-m02-006"
+    ]
   },
   {
     "id": "error-m02-006",
@@ -321,7 +354,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I enjoy reading.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m02-016",
+      "phrase-m02-011"
+    ]
   },
   {
     "id": "error-m03-001",
@@ -332,23 +368,27 @@
     "tags": [
       "routine",
       "common-error",
-      "grammar"
+      "adverb-position"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
-    "wrong": "I wake up usually.",
-    "correct": "I usually wake up.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I usually wake up.",
-    "evidence_scope": "writing",
-    "target_item_ids": []
+    "error_type": "adverb-position",
+    "wrong": "I have usually breakfast at seven.",
+    "correct": "I usually have breakfast at seven.",
+    "explanation_ar": "ظرف التكرار مثل usually يأتي قبل الفعل الرئيسي، ولا يُوضع بين الفعل ومفعوله. الموضع الأوسط هو المحايد في الجملة الخبرية العادية؛ ويبقى الموضع النهائي ممكنًا في سياق التوكيد أو المقابلة، فلا يوصف بأنه خطأ مطلق.",
+    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I usually have breakfast at seven.",
+    "evidence_scope": "both",
+    "target_item_ids": [
+      "vocab-m03-012",
+      "vocab-m03-003",
+      "phrase-m03-006"
+    ]
   },
   {
     "id": "error-m03-002",
@@ -375,7 +415,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: He goes to work.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m03-010",
+      "phrase-m03-004"
+    ]
   },
   {
     "id": "error-m03-003",
@@ -402,7 +445,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I go daily.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m03-001",
+      "phrase-m03-001"
+    ]
   },
   {
     "id": "error-m03-004",
@@ -429,7 +475,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I have breakfast.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m03-003",
+      "phrase-m03-003"
+    ]
   },
   {
     "id": "error-m03-005",
@@ -456,7 +505,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I return home.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m03-011",
+      "phrase-m03-005"
+    ]
   },
   {
     "id": "error-m03-006",
@@ -483,7 +535,10 @@
     "explanation_ar": "وجود yesterday يضع الحدث في الماضي، لذلك استخدم صيغة الماضي.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Yesterday I went to bed at eleven.",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m03-020",
+      "phrase-m03-012"
+    ]
   },
   {
     "id": "error-m04-001",
@@ -510,7 +565,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: What does this mean?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m04-006",
+      "phrase-m04-003"
+    ]
   },
   {
     "id": "error-m04-002",
@@ -534,10 +592,13 @@
     "error_type": "uncountable-noun",
     "wrong": "I need an information.",
     "correct": "I need some information.",
-    "explanation_ar": "information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية.",
+    "explanation_ar": "information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية. قارنه بـ example وهو اسم معدود يأخذ an.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I need some information.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m04-019",
+      "phrase-m04-004"
+    ]
   },
   {
     "id": "error-m04-003",
@@ -564,7 +625,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Why are you late?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m04-011",
+      "phrase-m04-005"
+    ]
   },
   {
     "id": "error-m04-004",
@@ -591,7 +655,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Where do you work?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m04-013",
+      "phrase-m04-004"
+    ]
   },
   {
     "id": "error-m04-005",
@@ -618,7 +685,10 @@
     "explanation_ar": "في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Could you tell me where the station is?",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m04-012",
+      "phrase-m04-012"
+    ]
   },
   {
     "id": "error-m04-006",
@@ -645,7 +715,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Explain this to me.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m04-005",
+      "phrase-m04-006"
+    ]
   },
   {
     "id": "error-m05-001",
@@ -672,7 +745,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: on Monday",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m05-013",
+      "phrase-m05-007"
+    ]
   },
   {
     "id": "error-m05-002",
@@ -699,7 +775,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: at 3 p.m.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m05-005",
+      "phrase-m05-004"
+    ]
   },
   {
     "id": "error-m05-003",
@@ -726,7 +805,10 @@
     "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: on Sunday",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m05-007",
+      "phrase-m05-007"
+    ]
   },
   {
     "id": "error-m05-004",
@@ -753,7 +835,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I have an appointment.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m05-013",
+      "phrase-m05-007"
+    ]
   },
   {
     "id": "error-m05-005",
@@ -780,7 +865,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: The meeting is delayed.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m05-019",
+      "phrase-m05-009"
+    ]
   },
   {
     "id": "error-m05-006",
@@ -807,7 +895,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: tomorrow morning",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m05-009",
+      "phrase-m05-005"
+    ]
   },
   {
     "id": "error-m06-001",
@@ -834,7 +925,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: How much are these?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m06-001",
+      "phrase-m06-001"
+    ]
   },
   {
     "id": "error-m06-002",
@@ -861,7 +955,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I want to buy.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m06-014",
+      "phrase-m06-008"
+    ]
   },
   {
     "id": "error-m06-003",
@@ -888,7 +985,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: pay in cash",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m06-003",
+      "phrase-m06-002"
+    ]
   },
   {
     "id": "error-m06-004",
@@ -904,11 +1004,11 @@
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
-    "evidence_status": "peer_reviewed",
+    "evidence_status": "needs_expert_review",
     "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and contrastive scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
-    "needs_native_review": false,
-    "native_review_note": null,
-    "runtime_status": "approved",
+    "needs_native_review": true,
+    "native_review_note": "لا يوجد عنصر معتمد داخل M06 يمارس الفعل المركب turn on؛ العناصر الوحيدة التي تحمل أفعالًا مركبة في الوحدة (try on / pick up) ما زالت review_required. يحتاج التصحيح إلى عنصر تعليمي مناسب أو إعادة توطين في وحدة أخرى.",
+    "runtime_status": "review_required",
     "error_type": "literal-translation",
     "wrong": "Open the light.",
     "correct": "Turn on the light.",
@@ -942,7 +1042,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: too expensive",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m06-009",
+      "phrase-m06-005"
+    ]
   },
   {
     "id": "error-m06-006",
@@ -969,7 +1072,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I need to return it.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m06-017",
+      "phrase-m06-010"
+    ]
   },
   {
     "id": "error-m07-001",
@@ -996,7 +1102,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Where is the airport?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m07-009",
+      "phrase-m07-006"
+    ]
   },
   {
     "id": "error-m07-002",
@@ -1023,7 +1132,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Turn left.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m07-001",
+      "phrase-m07-001"
+    ]
   },
   {
     "id": "error-m07-003",
@@ -1050,7 +1162,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Go straight.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m07-003",
+      "phrase-m07-002"
+    ]
   },
   {
     "id": "error-m07-004",
@@ -1077,7 +1192,10 @@
     "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: near here",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m07-004",
+      "phrase-m07-003"
+    ]
   },
   {
     "id": "error-m07-005",
@@ -1104,7 +1222,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: by taxi",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m07-014",
+      "phrase-m07-005"
+    ]
   },
   {
     "id": "error-m07-006",
@@ -1131,7 +1252,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: My luggage",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m07-013",
+      "phrase-m07-009"
+    ]
   },
   {
     "id": "error-m08-001",
@@ -1158,7 +1282,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: work on a project",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m08-007",
+      "phrase-m08-007"
+    ]
   },
   {
     "id": "error-m08-002",
@@ -1185,7 +1312,10 @@
     "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I agree.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m08-006",
+      "phrase-m08-004"
+    ]
   },
   {
     "id": "error-m08-003",
@@ -1212,7 +1342,9 @@
     "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: meeting at ten",
     "evidence_scope": "both",
-    "target_item_ids": []
+    "target_item_ids": [
+      "dialogue-m08-002"
+    ]
   },
   {
     "id": "error-m08-004",
@@ -1239,7 +1371,10 @@
     "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
     "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: How is your course going?",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [
+      "vocab-m08-002",
+      "phrase-m08-002"
+    ]
   },
   {
     "id": "error-m08-005",
@@ -1250,23 +1385,26 @@
     "tags": [
       "work-study",
       "common-error",
-      "grammar"
+      "present-perfect"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
-    "wrong": "finished already",
-    "correct": "already finished",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: already finished",
-    "evidence_scope": "writing",
-    "target_item_ids": []
+    "error_type": "present-perfect",
+    "wrong": "I already finish the task.",
+    "correct": "I've already finished the task.",
+    "explanation_ar": "للإخبار عن عمل اكتمل قبل الآن مع already استخدم المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل، لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.",
+    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I've already finished the task.",
+    "evidence_scope": "both",
+    "target_item_ids": [
+      "vocab-m08-008",
+      "dialogue-m08-002"
+    ]
   },
   {
     "id": "error-m08-006",
@@ -1282,11 +1420,11 @@
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
-    "evidence_status": "peer_reviewed",
+    "evidence_status": "needs_expert_review",
     "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
-    "needs_native_review": false,
-    "native_review_note": null,
-    "runtime_status": "approved",
+    "needs_native_review": true,
+    "native_review_note": "التركيب المصحح (look forward to + اسم/فعل بصيغة ing) لا يمثله داخل M08 إلا idiom-m08-001 وهو review_required، وربط خطأ معتمد بعنصر تحت المراجعة غير مسموح.",
+    "runtime_status": "review_required",
     "error_type": "literal-translation",
     "wrong": "look forward to meet",
     "correct": "look forward to meeting",

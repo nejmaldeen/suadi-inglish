@@ -441,13 +441,12 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "display_text": "Goodbye for now. Could you spell your name?",
-    "tts_text": "Goodbye for now. Could you spell your name?",
-    "meaning_ar": "إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟",
-    "explanation_ar_saudi": "إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟",
+    "display_text": "Before you go, could you spell your name?",
+    "tts_text": "Before you go, could you spell your name?",
+    "meaning_ar": "قبل أن تذهب، هل يمكنك تهجئة اسمك؟",
+    "explanation_ar_saudi": "قبل أن تذهب، هل يمكنك تهجئة اسمك؟",
     "situation": "التحية والتعارف",
     "target_item_ids": [
-      "vocab-m01-006",
       "vocab-m01-016",
       "vocab-m01-007"
     ],
@@ -746,10 +745,10 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "display_text": "Are you married or single?",
-    "tts_text": "Are you married or single?",
-    "meaning_ar": "هل أنت متزوج أم غير متزوج؟",
-    "explanation_ar_saudi": "هل أنت متزوج أم غير متزوج؟",
+    "display_text": "My brother is married, and my sister is single.",
+    "tts_text": "My brother is married, and my sister is single.",
+    "meaning_ar": "أخي متزوج، وأختي غير متزوجة.",
+    "explanation_ar_saudi": "أخي متزوج، وأختي غير متزوجة.",
     "situation": "الحديث عن النفس والعائلة",
     "target_item_ids": [
       "vocab-m02-012",
@@ -1206,14 +1205,13 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "display_text": "I sometimes make the journey to work by bus.",
-    "tts_text": "I sometimes make the journey to work by bus.",
-    "meaning_ar": "أذهب أحيانًا في رحلة العمل بالحافلة.",
-    "explanation_ar_saudi": "أذهب أحيانًا في رحلة العمل بالحافلة.",
+    "display_text": "I sometimes take the bus to work.",
+    "tts_text": "I sometimes take the bus to work.",
+    "meaning_ar": "أحيانًا آخذ الحافلة إلى العمل.",
+    "explanation_ar_saudi": "أحيانًا آخذ الحافلة إلى العمل.",
     "situation": "الروتين اليومي",
     "target_item_ids": [
-      "vocab-m03-013",
-      "vocab-m03-009"
+      "vocab-m03-013"
     ],
     "errors_to_avoid": [
       "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
@@ -1362,13 +1360,14 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "display_text": "I need enough sleep to manage a busy routine.",
-    "tts_text": "I need enough sleep to manage a busy routine.",
-    "meaning_ar": "أحتاج نومًا كافيًا لأدير روتينًا مزدحمًا.",
-    "explanation_ar_saudi": "أحتاج نومًا كافيًا لأدير روتينًا مزدحمًا.",
+    "display_text": "I need enough sleep before a long journey.",
+    "tts_text": "I need enough sleep before a long journey.",
+    "meaning_ar": "أحتاج نومًا كافيًا قبل رحلة طويلة.",
+    "explanation_ar_saudi": "أحتاج نومًا كافيًا قبل رحلة طويلة.",
     "situation": "الروتين اليومي",
     "target_item_ids": [
-      "vocab-m03-020"
+      "vocab-m03-020",
+      "vocab-m03-009"
     ],
     "errors_to_avoid": [
       "لا تترجم ترتيب الكلمات حرفيًا من العربية.",
@@ -1550,10 +1549,10 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "display_text": "Why did it change? Because the time changed.",
-    "tts_text": "Why did it change? Because the time changed.",
-    "meaning_ar": "لماذا تغير؟ لأن الوقت تغير.",
-    "explanation_ar_saudi": "لماذا تغير؟ لأن الوقت تغير.",
+    "display_text": "Why are you late? Because the traffic is bad.",
+    "tts_text": "Why are you late? Because the traffic is bad.",
+    "meaning_ar": "لماذا تأخرت؟ لأن الزحام شديد.",
+    "explanation_ar_saudi": "لماذا تأخرت؟ لأن الزحام شديد.",
     "situation": "طرح الأسئلة والمتابعة",
     "target_item_ids": [
       "vocab-m04-011",
@@ -2631,10 +2630,10 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "display_text": "The service was helpful.",
-    "tts_text": "The service was helpful.",
-    "meaning_ar": "كانت الخدمة مفيدة.",
-    "explanation_ar_saudi": "كانت الخدمة مفيدة.",
+    "display_text": "The service was fast and friendly.",
+    "tts_text": "The service was fast and friendly.",
+    "meaning_ar": "كانت الخدمة سريعة ولطيفة.",
+    "explanation_ar_saudi": "كانت الخدمة سريعة ولطيفة.",
     "situation": "التسوق والخدمات",
     "target_item_ids": [
       "vocab-m06-016"

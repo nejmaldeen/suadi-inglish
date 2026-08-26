@@ -471,11 +471,11 @@
     "expression_en": "work out",
     "item_type": "phrasal_verb",
     "optional_enrichment": true,
-    "literal_meaning_ar": "يحل أو ينجح",
-    "actual_meaning_ar": "الوصول إلى حل أو نتيجة مناسبة",
-    "approximate_equivalent_ar": "نلقى لها حل",
-    "when_to_use": "استخدمه عند حل مشكلة أو نجاح ترتيب.",
-    "when_not_to_use": "له معنى ممارسة الرياضة أيضًا؛ وضّح السياق.",
+    "literal_meaning_ar": "يتوصل إلى حل",
+    "actual_meaning_ar": "التوصل إلى حل أو خطة بعد تفكير أو نقاش، ويأتي بعده مفعول به",
+    "approximate_equivalent_ar": "نطلع لها حل",
+    "when_to_use": "استخدمه عندما تتوصل إلى حل أو خطة بعد تفكير أو نقاش، ويأتي بعده مفعول به مثل a plan أو the details.",
+    "when_not_to_use": "لا تستخدمه بهذا المعنى بلا مفعول به؛ فجملة It worked out تعني «انتهى الأمر على خير» وهو معنى مختلف، كما أن work out تعني ممارسة الرياضة في سياق آخر.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
     "example_en": "We can work out a better plan."
   }

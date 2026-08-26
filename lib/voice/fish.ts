@@ -162,6 +162,88 @@ export function isAudioContentType(header: string | null | undefined) {
   return mediaType.startsWith("audio/") && mediaType.length > "audio/".length;
 }
 
+/**
+ * Canonical Fish `/v1/tts` transport.
+ *
+ * INT-P01: this is the single place in the codebase that performs an HTTP
+ * request against Fish TTS. Every caller — the voice provider layer and the
+ * two legacy experiment routes — goes through here, so the timeout, the
+ * abort wiring and above all the response validation exist exactly once.
+ *
+ * Callers keep their own wire shape (model, body, timeout) because the
+ * experiments legitimately send different payloads; what they may not keep
+ * is a private copy of "is this response actually audio?".
+ */
+export type FishTtsTransportResult = { bytes: ArrayBuffer; contentType: string };
+
+/** Transport-level failure. Carries the upstream status and nothing else. */
+export class FishTtsTransportError extends Error {
+  readonly status?: number;
+
+  constructor(status?: number) {
+    // Deliberately fixed text: no upstream body, message or key is ever
+    // copied into an error that a route might surface or log.
+    super("Fish TTS request failed.");
+    this.name = "FishTtsTransportError";
+    this.status = status;
+  }
+}
+
+export type FishTtsTransportRequest = {
+  apiKey: string;
+  model: string;
+  body: unknown;
+  timeoutMs: number;
+  fetcher?: FishTtsFetcher;
+};
+
+/**
+ * Send one request to Fish TTS and return audio bytes, or throw.
+ *
+ * A 200 is not proof of success: Fish reports some faults as a JSON or text
+ * body under a success status. Only `audio/*` with a non-empty body is
+ * accepted, and a missing Content-Type is a refusal rather than a guess.
+ */
+export async function postFishTtsAudio({
+  apiKey,
+  model,
+  body,
+  timeoutMs,
+  fetcher = fetch,
+}: FishTtsTransportRequest): Promise<FishTtsTransportResult> {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), timeoutMs);
+
+  try {
+    const response = await fetcher(FISH_TTS_URL, {
+      method: "POST",
+      signal: controller.signal,
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        Accept: "audio/mpeg",
+        "Content-Type": "application/json",
+        model,
+      },
+      body: JSON.stringify(body),
+    });
+
+    if (!response.ok) throw new FishTtsTransportError(response.status);
+
+    const header = response.headers.get("Content-Type");
+    if (!isAudioContentType(header)) throw new FishTtsTransportError(response.status);
+
+    const bytes = await response.arrayBuffer();
+    if (bytes.byteLength === 0) throw new FishTtsTransportError(response.status);
+
+    return { bytes, contentType: header!.split(";", 1)[0].trim() };
+  } catch (error) {
+    if (error instanceof FishTtsTransportError) throw error;
+    throw new FishTtsTransportError();
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
 export async function generateFishSpeech(
   text: string,
   environment: FishTtsEnvironment,
@@ -170,34 +252,18 @@ export async function generateFishSpeech(
 ) {
   const plan = buildFishTtsRequest(text, environment, voiceAlias);
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), FISH_TTS_TIMEOUT_MS);
-
   try {
-    const response = await fetcher(plan.url, {
-      method: plan.method,
-      signal: controller.signal,
-      headers: plan.headers,
-      body: JSON.stringify(plan.body),
+    const { bytes } = await postFishTtsAudio({
+      apiKey: environment.FISH_API_KEY!.trim(),
+      model: plan.headers.model,
+      body: plan.body,
+      timeoutMs: FISH_TTS_TIMEOUT_MS,
+      fetcher,
     });
-
-    if (!response.ok) throw new FishTtsProviderError();
-
-    // A 200 is not enough. Fish reports some faults as a JSON or text body
-    // under a success status, and handing that to an <audio> element would
-    // play a rendered error — or leak the provider's message. Only audio/* is
-    // accepted, and a missing Content-Type is treated as a refusal.
-    if (!isAudioContentType(response.headers.get("Content-Type"))) {
-      throw new FishTtsProviderError();
-    }
-
-    const audio = new Uint8Array(await response.arrayBuffer());
-    if (audio.byteLength === 0) throw new FishTtsProviderError();
-    return audio;
-  } catch (error) {
-    if (error instanceof FishTtsProviderError) throw error;
+    return new Uint8Array(bytes);
+  } catch {
+    // The transport error is swallowed rather than re-thrown so no upstream
+    // status or text can travel further up than this connector.
     throw new FishTtsProviderError();
-  } finally {
-    clearTimeout(timeout);
   }
 }

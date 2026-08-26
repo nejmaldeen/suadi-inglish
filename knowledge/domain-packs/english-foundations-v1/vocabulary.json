@@ -1056,7 +1056,7 @@
   {
     "id": "vocab-m02-012",
     "module": "M02",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "self-family",
     "formality": "neutral",
     "tags": [
@@ -1068,7 +1068,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -1269,10 +1269,10 @@
       "en-US"
     ],
     "source_ids": [
-      "SRC-OXFORD-AMERICAN-3000"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "Cambridge exam vocabulary supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -1303,10 +1303,10 @@
       "en-US"
     ],
     "source_ids": [
-      "SRC-OXFORD-AMERICAN-3000"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "Cambridge exam vocabulary supports the headword or fixed item at B1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -1328,7 +1328,7 @@
   {
     "id": "vocab-m02-020",
     "module": "M02",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "self-family",
     "formality": "neutral",
     "tags": [
@@ -1340,16 +1340,16 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "word": "major",
+    "word": "background",
     "part_of_speech": "noun-or-fixed-lexical-item",
-    "meaning_ar": "تخصص",
-    "explanation_ar_saudi": "المعنى المستخدم هنا: تخصص. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
-    "example_en": "My major is computer science.",
-    "example_ar": "مثال يوضح استعمال «تخصص» في سياق الوحدة.",
+    "meaning_ar": "خلفية",
+    "explanation_ar_saudi": "المعنى المستخدم هنا: خلفية. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
+    "example_en": "Tell me about your educational background.",
+    "example_ar": "مثال يوضح استعمال «خلفية» في سياق الوحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
@@ -1634,7 +1634,7 @@
   {
     "id": "vocab-m03-009",
     "module": "M03",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "routine",
     "formality": "neutral",
     "tags": [
@@ -1646,16 +1646,16 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "word": "commute",
-    "part_of_speech": "verb",
-    "meaning_ar": "يتنقل",
-    "explanation_ar_saudi": "المعنى المستخدم هنا: يتنقل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
-    "example_en": "He commutes by train.",
-    "example_ar": "مثال يوضح استعمال «يتنقل» في سياق الوحدة.",
+    "word": "journey",
+    "part_of_speech": "noun-or-fixed-lexical-item",
+    "meaning_ar": "رحلة",
+    "explanation_ar_saudi": "المعنى المستخدم هنا: رحلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
+    "example_en": "My journey to work is short.",
+    "example_ar": "مثال يوضح استعمال «رحلة» في سياق الوحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
@@ -2144,7 +2144,7 @@
   {
     "id": "vocab-m04-004",
     "module": "M04",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "questions",
     "formality": "neutral",
     "tags": [
@@ -2156,7 +2156,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -2704,12 +2704,12 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "word": "clarify",
-    "part_of_speech": "verb",
-    "meaning_ar": "يوضّح",
-    "explanation_ar_saudi": "المعنى المستخدم هنا: يوضّح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
-    "example_en": "Let me clarify my question.",
-    "example_ar": "مثال يوضح استعمال «يوضّح» في سياق الوحدة.",
+    "word": "summary",
+    "part_of_speech": "noun-or-fixed-lexical-item",
+    "meaning_ar": "ملخص",
+    "explanation_ar_saudi": "المعنى المستخدم هنا: ملخص. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
+    "example_en": "Could you give me a short summary?",
+    "example_ar": "مثال يوضح استعمال «ملخص» في سياق الوحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
@@ -2892,7 +2892,7 @@
   {
     "id": "vocab-m05-006",
     "module": "M05",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "time",
     "formality": "neutral",
     "tags": [
@@ -2904,7 +2904,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -3266,7 +3266,7 @@
   {
     "id": "vocab-m05-017",
     "module": "M05",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "time",
     "formality": "neutral",
     "tags": [
@@ -3278,16 +3278,16 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "word": "cancel",
-    "part_of_speech": "verb",
-    "meaning_ar": "يلغي",
-    "explanation_ar_saudi": "المعنى المستخدم هنا: يلغي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
-    "example_en": "We need to cancel the meeting.",
-    "example_ar": "مثال يوضح استعمال «يلغي» في سياق الوحدة.",
+    "word": "arrange",
+    "part_of_speech": "noun-or-fixed-lexical-item",
+    "meaning_ar": "يرتب",
+    "explanation_ar_saudi": "المعنى المستخدم هنا: يرتب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
+    "example_en": "Let us arrange another appointment.",
+    "example_ar": "مثال يوضح استعمال «يرتب» في سياق الوحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
@@ -3384,12 +3384,12 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "word": "delay",
-    "part_of_speech": "verb",
-    "meaning_ar": "تأخير",
-    "explanation_ar_saudi": "المعنى المستخدم هنا: تأخير. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
-    "example_en": "There is a short delay.",
-    "example_ar": "مثال يوضح استعمال «تأخير» في سياق الوحدة.",
+    "word": "update",
+    "part_of_speech": "noun-or-fixed-lexical-item",
+    "meaning_ar": "تحديث",
+    "explanation_ar_saudi": "المعنى المستخدم هنا: تحديث. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
+    "example_en": "I received an update about the meeting.",
+    "example_ar": "مثال يوضح استعمال «تحديث» في سياق الوحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
@@ -3776,7 +3776,7 @@
   {
     "id": "vocab-m06-012",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "shopping",
     "formality": "neutral",
     "tags": [
@@ -3788,7 +3788,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -3819,10 +3819,10 @@
       "en-US"
     ],
     "source_ids": [
-      "SRC-OXFORD-AMERICAN-3000"
+      "SRC-CAMBRIDGE-A2-KEY"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "Cambridge exam vocabulary supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -4023,10 +4023,10 @@
       "en-US"
     ],
     "source_ids": [
-      "SRC-OXFORD-AMERICAN-3000"
+      "SRC-CAMBRIDGE-B1-PRELIMINARY"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "Cambridge exam vocabulary supports the headword or fixed item at B1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -4048,7 +4048,7 @@
   {
     "id": "vocab-m06-020",
     "module": "M06",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "shopping",
     "formality": "neutral",
     "tags": [
@@ -4060,7 +4060,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -4592,7 +4592,7 @@
   {
     "id": "vocab-m07-016",
     "module": "M07",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "travel",
     "formality": "neutral",
     "tags": [
@@ -4604,7 +4604,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -4660,7 +4660,7 @@
   {
     "id": "vocab-m07-018",
     "module": "M07",
-    "cefr_level": "A2",
+    "cefr_level": "B1",
     "intent": "travel",
     "formality": "neutral",
     "tags": [
@@ -4672,7 +4672,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -4694,7 +4694,7 @@
   {
     "id": "vocab-m07-019",
     "module": "M07",
-    "cefr_level": "A1",
+    "cefr_level": "B1",
     "intent": "travel",
     "formality": "neutral",
     "tags": [
@@ -4706,7 +4706,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -4932,7 +4932,7 @@
   {
     "id": "vocab-m08-006",
     "module": "M08",
-    "cefr_level": "B1",
+    "cefr_level": "A2",
     "intent": "work-study",
     "formality": "neutral",
     "tags": [
@@ -4944,7 +4944,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
@@ -5043,19 +5043,19 @@
       "en-US"
     ],
     "source_ids": [
-      "SRC-CAMBRIDGE-B1-PRELIMINARY"
+      "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "Cambridge exam vocabulary supports the headword or fixed item at B1; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at B1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "word": "due date",
+    "word": "due",
     "part_of_speech": "noun-or-fixed-lexical-item",
-    "meaning_ar": "تاريخ التسليم",
-    "explanation_ar_saudi": "المعنى المستخدم هنا: تاريخ التسليم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
-    "example_en": "The due date is Friday.",
-    "example_ar": "مثال يوضح استعمال «تاريخ التسليم» في سياق الوحدة.",
+    "meaning_ar": "مستحق",
+    "explanation_ar_saudi": "المعنى المستخدم هنا: مستحق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
+    "example_en": "The project is due Friday.",
+    "example_ar": "مثال يوضح استعمال «مستحق» في سياق الوحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
@@ -5340,7 +5340,7 @@
   {
     "id": "vocab-m08-018",
     "module": "M08",
-    "cefr_level": "A2",
+    "cefr_level": "A1",
     "intent": "work-study",
     "formality": "neutral",
     "tags": [
@@ -5352,7 +5352,7 @@
       "SRC-OXFORD-AMERICAN-3000"
     ],
     "evidence_status": "official_reference",
-    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A2; the gloss and example are project-authored.",
+    "evidence_note": "American Oxford 3000 supports the headword or fixed item at A1; the gloss and example are project-authored.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",

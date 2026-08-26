@@ -130,6 +130,11 @@ const sources = [
 ].map((source) => ({ ...source, accessed_at: "2026-08-26" }));
 
 const replacements = {
+  "vocab-m02-020": ["background", "خلفية", "Tell me about your educational background."],
+  "vocab-m03-009": ["journey", "رحلة", "My journey to work is short."],
+  "vocab-m04-020": ["summary", "ملخص", "Could you give me a short summary?"],
+  "vocab-m05-017": ["arrange", "يرتب", "Let us arrange another appointment."],
+  "vocab-m05-020": ["update", "تحديث", "I received an update about the meeting."],
   "vocab-m01-018": ["impression", "انطباع", "A good first impression helps a conversation start well."],
   "vocab-m05-005": ["noon", "الظهر", "Let's meet at noon."],
   "vocab-m05-006": ["midnight", "منتصف الليل", "The service ends at midnight."],
@@ -137,22 +142,22 @@ const replacements = {
   "vocab-m06-019": ["refund", "استرداد المبلغ", "The store gave me a refund."],
   "vocab-m07-016": ["route", "مسار", "This route goes to the airport."],
   "vocab-m08-006": ["discussion", "نقاش", "The discussion starts after the break."],
-  "vocab-m08-009": ["due date", "تاريخ التسليم", "The due date is Friday."],
+  "vocab-m08-009": ["due", "مستحق", "The project is due Friday."],
   "vocab-m08-012": ["plan", "خطة", "Our plan is clear."],
 };
 
 const levelsByModule = {
   M01: ["A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A2","B1","A1","A1"],
-  M02: ["A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A2","A2","A1","A1","A1","A1","A2","B1","B1"],
-  M03: ["A1","A1","A1","A1","A1","A1","A1","A1","B1","A1","A1","A1","A1","A1","A1","A2","A1","A1","A1","A1"],
-  M04: ["A1","A1","A1","A2","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","B1"],
-  M05: ["A1","A1","A1","A1","A1","A2","A1","A1","A1","A1","A1","A1","B1","A2","A1","A2","B1","B1","A1","B1"],
-  M06: ["A1","A1","A2","A1","B1","A2","A1","A1","A1","A1","A1","A2","A2","A1","A1","A2","A1","B1","B1","A2"],
-  M07: ["A1","A1","A2","A1","A1","A2","A2","A1","A1","A1","A1","A1","A2","A1","A1","B1","A1","A2","A1","A1"],
-  M08: ["A1","A1","A1","A1","A1","B1","A1","A2","B1","A1","A1","A1","A2","A1","A1","A1","A1","A2","A1","A1"],
+  M02: ["A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A2","A1","A1","A1","A1","A2","B1","A2"],
+  M03: ["A1","A1","A1","A1","A1","A1","A1","A1","A2","A1","A1","A1","A1","A1","A1","A2","A1","A1","A1","A1"],
+  M04: ["A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","B1"],
+  M05: ["A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","A1","B1","A2","A1","A2","A2","B1","A1","B1"],
+  M06: ["A1","A1","A2","A1","B1","A2","A1","A1","A1","A1","A1","A1","A2","A1","A1","A2","A1","B1","B1","B1"],
+  M07: ["A1","A1","A2","A1","A1","A2","A2","A1","A1","A1","A1","A1","A2","A1","A1","A2","A1","B1","B1","A1"],
+  M08: ["A1","A1","A1","A1","A1","A2","A1","A2","B1","A1","A1","A1","A2","A1","A1","A1","A1","A1","A1","A1"],
 };
 
-const multiwordVocabulary = new Set(["first name", "last name", "wake up", "get up", "traffic light", "due date"]);
+const multiwordVocabulary = new Set(["first name", "last name", "wake up", "get up", "traffic light", "occupation", "hometown", "refund", "cashier"]);
 const verbWords = new Set(["meet","live","spell","introduce","enjoy","wake up","get up","leave","arrive","start","finish","commute","drive","walk","sleep","ask","answer","repeat","explain","mean","understand","clarify","cancel","confirm","delay","cost","order","return","exchange","turn","learn","practice"]);
 const adjectiveWords = new Set(["welcome","married","single","favorite","sure","available","busy","cheap","expensive","straight","near","far","left","right","helpful","interesting","difficult","easy"]);
 const adverbWords = new Set(["usually","sometimes","always","never","maybe","really","why","what","where","when","who","how","which","today","tomorrow","yesterday","early","late"]);
@@ -161,7 +166,7 @@ const harmonizedVocabulary = vocabulary.map((item) => {
   const moduleIndex = Number(item.id.match(/-(\d{3})$/)[1]) - 1;
   const replacement = replacements[item.id];
   const word = replacement?.[0] ?? item.word;
-  const meaningAr = replacement?.[1] ?? item.arabic_meaning;
+  const meaningAr = replacement?.[1] ?? item.arabic_meaning ?? item.meaning_ar;
   const exampleEn = replacement?.[2] ?? item.example_en;
   const cefrLevel = levelsByModule[item.module][moduleIndex];
   const sourceId = multiwordVocabulary.has(word)
@@ -223,7 +228,7 @@ const phraseDefinitions = {
     P("A2","My favorite hobby is reading.","هوايتي المفضلة القراءة.",[17,15]),
     P("B1","What is your occupation?","ما مهنتك؟",[19],"polite"),
     P("B1","I enjoy talking about my hometown.","أستمتع بالحديث عن مدينة نشأتي.",[16,18]),
-    P("B1","My parents encouraged me to choose engineering as my major.","شجعني والداي على اختيار الهندسة تخصصًا.",[2,20]),
+    P("B1","My parents asked about my educational background.","سألني والداي عن خلفيتي التعليمية.",[2,20]),
   ],
   M03: [
     P("A1","I wake up at six.","أستيقظ الساعة السادسة.",[1]),
@@ -233,7 +238,7 @@ const phraseDefinitions = {
     P("A1","I walk home after work.","أمشي إلى المنزل بعد العمل.",[11]),
     P("A2","I usually arrive at eight.","أصل عادةً الساعة الثامنة.",[12,6]),
     P("A2","I start after breakfast and finish at four.","أبدأ بعد الفطور وأنتهي الساعة الرابعة.",[7,3,8]),
-    P("A2","I sometimes commute by bus.","أتنقل أحيانًا بالحافلة.",[13,9]),
+    P("A2","I sometimes make the journey to work by bus.","أذهب أحيانًا في رحلة العمل بالحافلة.",[13,9]),
     P("A2","I always have lunch at noon.","أتناول الغداء دائمًا عند الظهر.",[14,18]),
     P("B1","My weekday routine changes on the weekend.","يتغير روتين أيام العمل في نهاية الأسبوع.",[16,17]),
     P("B1","I never eat dinner late.","لا أتناول العشاء متأخرًا أبدًا.",[15,19]),
@@ -249,7 +254,7 @@ const phraseDefinitions = {
     P("A2","I'm not sure I understand.","لست متأكدًا أنني فهمت.",[8,7]),
     P("A2","Who should I ask, and when?","من أسأل، ومتى؟",[15,1,14]),
     P("A2","Which option is correct?","أي خيار هو الصحيح؟",[17]),
-    P("B1","Could you clarify how this works?","هل يمكنك توضيح كيفية عمل هذا؟",[20,16],"polite"),
+    P("B1","Could you give me a summary of how this works?","هل يمكنك إعطائي ملخصًا عن كيفية عمل هذا؟",[20,16],"polite"),
     P("B1","Do you really mean that?","هل تقصد ذلك فعلًا؟",[10,6]),
     P("B1","Maybe you could tell me what happened next.","ربما يمكنك إخباري بما حدث بعد ذلك.",[9,12]),
   ],
@@ -263,8 +268,8 @@ const phraseDefinitions = {
     P("A2","I have an appointment on Tuesday.","لدي موعد يوم الثلاثاء.",[13]),
     P("A2","Check the calendar and the schedule.","راجع التقويم والجدول.",[7,16]),
     P("A2","The meeting starts early.","يبدأ الاجتماع مبكرًا.",[19,11]),
-    P("B1","Please confirm or cancel the appointment.","يرجى تأكيد الموعد أو إلغائه.",[18,17,13],"polite"),
-    P("B1","There is a delay, so I will be late.","يوجد تأخير، لذلك سأتأخر.",[20,12]),
+    P("B1","Please confirm the appointment or arrange another time.","يرجى تأكيد الموعد أو ترتيب وقت آخر.",[18,17,13],"polite"),
+    P("B1","I received a schedule update, so I will be late.","وصلني تحديث للجدول، لذلك سأتأخر.",[20,16,12]),
     P("B1","That arrangement works for me.","هذا الترتيب يناسبني.",[16]),
   ],
   M06: [
@@ -302,7 +307,7 @@ const phraseDefinitions = {
     P("A1","I have a project and a task.","لدي مشروع ومهمة.",[7,8]),
     P("A1","Let's take a break and talk about the weather.","لنأخذ استراحة ونتحدث عن الطقس.",[10,11]),
     P("A2","The discussion starts after lunch.","يبدأ النقاش بعد الغداء.",[6]),
-    P("A2","The due date is Friday.","تاريخ التسليم يوم الجمعة.",[9]),
+    P("A2","The project is due Friday.","المشروع مستحق يوم الجمعة.",[9,7]),
     P("A2","Your feedback was helpful and interesting.","كانت ملاحظاتك مفيدة وممتعة.",[13,14]),
     P("A2","The first task was difficult, but the second was easy.","كانت المهمة الأولى صعبة، والثانية سهلة.",[8,15,16]),
     P("B1","Our team has a practical idea.","لدى فريقنا فكرة عملية.",[18,17]),
@@ -424,7 +429,7 @@ const explainError = (type) => ({
 const harmonizedErrors = commonErrors.map((item) => {
   const index = Number(item.id.match(/-(\d{3})$/)[1]);
   const override = errorOverrides[item.id];
-  const wrong = override?.[0] ?? item.incorrect;
+  const wrong = override?.[0] ?? item.incorrect ?? item.wrong;
   const correct = override?.[1] ?? item.correct;
   const errorType = override?.[2] ?? (item.error_type === "grammar" ? "grammar" : item.error_type === "literal-translation" ? "literal-translation" : /\b(at|in|to|with|from)\b/i.test(wrong) ? "preposition" : "grammar");
   const scope = override?.[3] ?? (errorType === "preposition" ? "both" : "writing");
@@ -528,7 +533,7 @@ const harmonizedPronunciation = pronunciation.map((item, index) => {
     native_review_note: null,
     runtime_status: "approved",
     word: item.word,
-    ipa_en_us: ipaCorrections[item.word] ?? item.ipa_us,
+    ipa_en_us: ipaCorrections[item.word] ?? item.ipa_us ?? item.ipa_en_us,
     arpabet: arpabet[item.word],
     sound_focus: soundFocus,
     target_words: [item.word],
@@ -635,3 +640,6 @@ writeJson("pronunciation.json", harmonizedPronunciation);
 writeJson("idioms-proverbs.json", harmonizedExpressions);
 
 console.log("Harmonized English foundations pack: 384 core items.");
+
+
+

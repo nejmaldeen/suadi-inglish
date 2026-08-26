@@ -450,9 +450,9 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "My parents encouraged me to choose engineering as my major.",
-        "tts_text": "My parents encouraged me to choose engineering as my major.",
-        "meaning_ar": "شجعني والداي على اختيار الهندسة تخصصًا."
+        "display_text": "My parents asked about my educational background.",
+        "tts_text": "My parents asked about my educational background.",
+        "meaning_ar": "سألني والداي عن خلفيتي التعليمية."
       },
       {
         "speaker": "learner",
@@ -608,9 +608,9 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "I sometimes commute by bus.",
-        "tts_text": "I sometimes commute by bus.",
-        "meaning_ar": "أتنقل أحيانًا بالحافلة."
+        "display_text": "I sometimes make the journey to work by bus.",
+        "tts_text": "I sometimes make the journey to work by bus.",
+        "meaning_ar": "أذهب أحيانًا في رحلة العمل بالحافلة."
       },
       {
         "speaker": "learner",
@@ -919,9 +919,9 @@
     "turns": [
       {
         "speaker": "teacher",
-        "display_text": "Could you clarify how this works?",
-        "tts_text": "Could you clarify how this works?",
-        "meaning_ar": "هل يمكنك توضيح كيفية عمل هذا؟"
+        "display_text": "Could you give me a summary of how this works?",
+        "tts_text": "Could you give me a summary of how this works?",
+        "meaning_ar": "هل يمكنك إعطائي ملخصًا عن كيفية عمل هذا؟"
       },
       {
         "speaker": "learner",
@@ -1161,15 +1161,15 @@
     "turns": [
       {
         "speaker": "teacher",
-        "display_text": "Please confirm or cancel the appointment.",
-        "tts_text": "Please confirm or cancel the appointment.",
-        "meaning_ar": "يرجى تأكيد الموعد أو إلغائه."
+        "display_text": "Please confirm the appointment or arrange another time.",
+        "tts_text": "Please confirm the appointment or arrange another time.",
+        "meaning_ar": "يرجى تأكيد الموعد أو ترتيب وقت آخر."
       },
       {
         "speaker": "learner",
-        "display_text": "There is a delay, so I will be late.",
-        "tts_text": "There is a delay, so I will be late.",
-        "meaning_ar": "يوجد تأخير، لذلك سأتأخر."
+        "display_text": "I received a schedule update, so I will be late.",
+        "tts_text": "I received a schedule update, so I will be late.",
+        "meaning_ar": "وصلني تحديث للجدول، لذلك سأتأخر."
       },
       {
         "speaker": "teacher",
@@ -1197,9 +1197,9 @@
       "vocab-m05-013",
       "phrase-m05-011",
       "vocab-m05-020",
+      "vocab-m05-016",
       "vocab-m05-012",
-      "phrase-m05-012",
-      "vocab-m05-016"
+      "phrase-m05-012"
     ],
     "follow_up": "What would you suggest as the next step?"
   },
@@ -1810,9 +1810,9 @@
       },
       {
         "speaker": "learner",
-        "display_text": "The due date is Friday.",
-        "tts_text": "The due date is Friday.",
-        "meaning_ar": "تاريخ التسليم يوم الجمعة."
+        "display_text": "The project is due Friday.",
+        "tts_text": "The project is due Friday.",
+        "meaning_ar": "المشروع مستحق يوم الجمعة."
       },
       {
         "speaker": "teacher",
@@ -1844,6 +1844,7 @@
       "vocab-m08-006",
       "phrase-m08-007",
       "vocab-m08-009",
+      "vocab-m08-007",
       "phrase-m08-008",
       "vocab-m08-013",
       "vocab-m08-014",

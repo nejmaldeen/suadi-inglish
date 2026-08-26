@@ -152,8 +152,18 @@ function isApproved(item) {
 }
 
 function validateSourcePack(allItems, approvedItems, excludedItems, knownSourceIds) {
-  if (allItems.length !== 384 || approvedItems.length !== 365 || excludedItems.length !== 19) {
-    throw new Error("Expected 384 total, 365 approved, and 19 review-required items.");
+  // EXP-08A: the pack identity is still exactly 384 items, but the review-required set is a
+  // floor rather than a fixed number. A stage that honestly escalates an item to human review
+  // must not break the export, so only the retained minimum of 19 is enforced here.
+  const MINIMUM_REVIEW_REQUIRED = 19;
+  if (allItems.length !== 384) {
+    throw new Error(`Expected 384 total items, found ${allItems.length}.`);
+  }
+  if (excludedItems.length < MINIMUM_REVIEW_REQUIRED) {
+    throw new Error(`Expected at least ${MINIMUM_REVIEW_REQUIRED} review-required items, found ${excludedItems.length}.`);
+  }
+  if (approvedItems.length + excludedItems.length !== allItems.length) {
+    throw new Error("Approved and review-required items must account for every item.");
   }
   const ids = new Set();
   for (const item of allItems) {

@@ -72,8 +72,26 @@ export function validatePack(repoRoot = path.resolve(path.dirname(fileURLToPath(
   }
 
   const reviewIds = new Set(allItems.filter((item) => item.needs_native_review).map((item) => item.id));
+  const itemById = new Map(allItems.map((item) => [item.id, item]));
+  // EXP-08A: the original 19 must stay under review and stay out of the approved runtime, but
+  // the set is allowed to grow when a stage finds an item that genuinely needs a human
+  // decision. The old exact-19 assertion made honest escalation impossible.
   for (const id of originalReviewIds) assert(reviewIds.has(id), `${id}: original review flag was removed`);
-  assert(reviewIds.size === 19, `expected retained review set of 19, got ${reviewIds.size}`);
+  assert(reviewIds.size >= originalReviewIds.size, `review set shrank below the retained ${originalReviewIds.size}`);
+  for (const id of originalReviewIds) {
+    assert(itemById.get(id)?.runtime_status !== "approved", `${id}: original review item must stay out of approved runtime`);
+  }
+
+  // EXP-08A: an approved item may never point at content the runtime withholds. This is the
+  // rule dialogue-m08-003 violated by reusing review_required M08 phrases.
+  for (const item of allItems) {
+    if (item.runtime_status !== "approved") continue;
+    for (const targetId of item.target_item_ids ?? []) {
+      const target = itemById.get(targetId);
+      assert(target, `${item.id}: target ${targetId} does not exist`);
+      assert(target.runtime_status === "approved", `${item.id}: approved item targets ${targetId} which is ${target.runtime_status}`);
+    }
+  }
 
   const coreInstructional = allItems.filter((item) => !item.optional_enrichment);
   for (const moduleId of MODULES) {
@@ -114,15 +132,53 @@ export function validatePack(repoRoot = path.resolve(path.dirname(fileURLToPath(
       }
     }
   }
+  const isPureQuestionTurn = (text) => {
+    const sentences = text.split(/(?<=[.?!])\s+/).map((part) => part.trim()).filter(Boolean);
+    return sentences.length > 0 && sentences.every((sentence) => sentence.endsWith("?"));
+  };
   for (const dialogue of dialogues) {
     assert(Array.isArray(dialogue.learning_outcomes) && dialogue.learning_outcomes.length >= 2, `${dialogue.id}: learning_outcomes required`);
     assert(Array.isArray(dialogue.target_item_ids) && dialogue.target_item_ids.length > 0, `${dialogue.id}: target_item_ids required`);
     assert(dialogue.turns.length >= 5, `${dialogue.id}: dialogue is too short`);
-    for (const targetId of dialogue.target_item_ids) assert(idSet.has(targetId), `${dialogue.id}: invalid target ${targetId}`);
+    // EXP-08A: an exchange this long stops being one coherent situation.
+    assert(dialogue.turns.length <= 10, `${dialogue.id}: dialogue is too long to stay one situation`);
+    assert(dialogue.situation, `${dialogue.id}: a dialogue must declare its situation`);
+    for (const targetId of dialogue.target_item_ids) {
+      assert(idSet.has(targetId), `${dialogue.id}: invalid target ${targetId}`);
+      // EXP-08A: grounding stays inside the module the dialogue belongs to.
+      assert(itemById.get(targetId).module === dialogue.module, `${dialogue.id}: target ${targetId} is outside ${dialogue.module}`);
+    }
     for (const turn of dialogue.turns) {
       assert(turn.display_text && turn.tts_text, `${dialogue.id}: turn text missing`);
       if (turn.display_text !== turn.tts_text) assert(turn.tts_adjustment_reason, `${dialogue.id}: turn TTS difference needs reason`);
+      // EXP-08A: the old generator appended this canned filler regardless of context.
+      assert(turn.display_text !== "Thanks. That helps.", `${dialogue.id}: canned filler turn is back`);
     }
+    const speakers = dialogue.turns.map((turn) => turn.speaker);
+    assert(new Set(speakers).size === 2, `${dialogue.id}: a dialogue needs both roles`);
+    for (let i = 2; i < speakers.length; i += 1) {
+      assert(!(speakers[i] === speakers[i - 1] && speakers[i - 1] === speakers[i - 2]), `${dialogue.id}: three turns in a row from one speaker`);
+    }
+    // EXP-08A: two back-to-back turns that are nothing but questions mean the first one was
+    // never answered. A question inside a turn that also answers is fine.
+    for (let i = 1; i < dialogue.turns.length; i += 1) {
+      const previous = dialogue.turns[i - 1];
+      const current = dialogue.turns[i];
+      assert(
+        !(previous.speaker !== current.speaker && isPureQuestionTurn(previous.display_text) && isPureQuestionTurn(current.display_text)),
+        `${dialogue.id}: turn ${i + 1} answers a question with only another question`,
+      );
+    }
+  }
+  // EXP-08A: the exact confirmed QA-01 incoherence in the first dialogue.
+  const firstDialogue = dialogues.find((dialogue) => dialogue.id === "dialogue-m01-001");
+  if (firstDialogue) {
+    const texts = firstDialogue.turns.map((turn) => turn.display_text);
+    const askedOrigin = texts.indexOf("Where are you from?");
+    assert(
+      askedOrigin === -1 || texts[askedOrigin + 1] !== "Good morning. I live in Riyadh.",
+      "dialogue-m01-001: origin question is still answered with an unrelated greeting",
+    );
   }
 
   const errors = files["common-errors.json"].data;
@@ -130,11 +186,43 @@ export function validatePack(repoRoot = path.resolve(path.dirname(fileURLToPath(
     for (const key of ["error_type", "wrong", "correct", "explanation_ar", "corrective_feedback", "evidence_scope"]) assert(item[key], `${item.id}: missing ${key}`);
     assert(["speech", "writing", "both", "contrastive"].includes(item.evidence_scope), `${item.id}: invalid evidence_scope`);
     assert(item.wrong !== item.correct, `${item.id}: wrong and correct must differ`);
+    // EXP-08A: a correction is only usable live if it points at what actually teaches it.
+    assert(Array.isArray(item.target_item_ids), `${item.id}: target_item_ids must be an array`);
+    if (item.runtime_status === "approved") {
+      assert(item.target_item_ids.length > 0, `${item.id}: an approved common error needs grounding links`);
+      for (const targetId of item.target_item_ids) {
+        const target = itemById.get(targetId);
+        assert(target, `${item.id}: unknown grounding target ${targetId}`);
+        assert(target.module === item.module, `${item.id}: grounding target ${targetId} is outside module ${item.module}`);
+        assert(target.runtime_status === "approved", `${item.id}: grounding target ${targetId} is ${target.runtime_status}`);
+      }
+    } else {
+      // EXP-08A: holding an error back is allowed, but the reason must be written down.
+      assert(item.native_review_note, `${item.id}: a review-required error must document why`);
+    }
+    // EXP-08A: word-order-only pair that is not reliably wrong (QA-01 BLOCKER on error-m08-005).
+    assert(
+      !(normalize(item.wrong) === "finished already" && normalize(item.correct) === "already finished"),
+      `${item.id}: bare finished-already correction is misleading, both orders can be correct`,
+    );
+    // EXP-08A: adverb placement must not be presented as an absolute rule (QA-01 on error-m03-001).
+    if (normalize(item.wrong) === "i wake up usually") {
+      throw new Error(`${item.id}: end-position 'usually' is not categorically ungrammatical`);
+    }
   }
 
   const pronunciation = files["pronunciation.json"].data;
   for (const item of pronunciation) {
-    for (const key of ["ipa_en_us", "arpabet", "sound_focus", "target_words", "minimal_pairs", "saudi_learner_challenge", "coaching_tip_ar", "evidence_scope"]) assert(item[key]?.length ?? item[key], `${item.id}: missing ${key}`);
+    for (const key of ["ipa_en_us", "arpabet", "sound_focus", "target_words", "saudi_learner_challenge", "coaching_tip_ar", "evidence_scope"]) assert(item[key]?.length ?? item[key], `${item.id}: missing ${key}`);
+    // EXP-08A: `minimal_pairs` may now be empty, because not every drill is a minimal pair.
+    // A drill still has to exist, and a stress comparison must not be labelled a minimal pair.
+    for (const key of ["minimal_pairs", "contrast_drills", "stress_drills"]) assert(Array.isArray(item[key]), `${item.id}: ${key} must be an array`);
+    const drillCount = item.minimal_pairs.length + item.contrast_drills.length + item.stress_drills.length;
+    assert(drillCount > 0, `${item.id}: needs at least one drill`);
+    if (/stress/i.test(item.sound_focus)) {
+      assert(item.minimal_pairs.length === 0, `${item.id}: a stress focus must not present its contrast as a minimal pair`);
+      assert(item.stress_drills.length > 0, `${item.id}: a stress focus needs a stress drill`);
+    }
     assert(!/[ɜə]ː|əʊ/.test(item.ipa_en_us), `${item.id}: British-primary IPA token found`);
     assert(item.evidence_scope === "speech", `${item.id}: pronunciation evidence_scope must be speech`);
   }
@@ -149,6 +237,21 @@ export function validatePack(repoRoot = path.resolve(path.dirname(fileURLToPath(
 
   const packText = [manifestFile.text, ...Object.values(files).map((file) => file.text)].join("\n");
   assert(!/\b(favourite|colour|city centre|programme|at the weekend)\b/i.test(packText), "unintended British English found");
+  // EXP-08A regression guards. These are the exact defects QA-01 confirmed by hand. They stop
+  // a known bad string from coming back; they are not evidence that the rest of the pack reads
+  // naturally to a native speaker, which only human review can establish.
+  const bannedFragments = [
+    "Goodbye for now. Could you spell your name?",
+    "I sometimes make the journey to work by bus.",
+    "Why did it change? Because the time changed.",
+    "The service was helpful.",
+    "Are you married or single?",
+    "I need a return ticket.",
+    "I wake up usually.",
+  ];
+  for (const fragment of bannedFragments) {
+    assert(!packText.includes(fragment), `QA-01 regression: banned text is back — ${fragment}`);
+  }
   assert(!/Do you take card\?/i.test(packText), "banned card wording found");
   assert(!/\[(?:happy|sad|angry|excited|whisper|emotion)[^\]]*\]/i.test(packText), "emotion tag found");
   assert(!/(?:sk-[A-Za-z0-9_-]{16,}|AIza[A-Za-z0-9_-]{20,}|AKIA[A-Z0-9]{16})/.test(packText), "secret-shaped value found");
@@ -162,16 +265,28 @@ export function validatePack(repoRoot = path.resolve(path.dirname(fileURLToPath(
   const vocabularyIds = files["vocabulary.json"].data.map((item) => item.id);
   const phraseTargets = new Set(phrases.flatMap((item) => item.target_item_ids).filter((id) => id.startsWith("vocab-")));
   const dialogueTargets = new Set(dialogues.flatMap((item) => item.target_item_ids).filter((id) => id.startsWith("vocab-")));
+  const instructionalTargets = new Set([...phraseTargets, ...dialogueTargets]);
+  const percent = (count) => Number(((count / vocabularyIds.length) * 100).toFixed(2));
   const metrics = {
     words_in_phrases: phraseTargets.size,
     words_in_dialogues: dialogueTargets.size,
-    phrase_recycling_percent: Number(((phraseTargets.size / vocabularyIds.length) * 100).toFixed(2)),
-    dialogue_recycling_percent: Number(((dialogueTargets.size / vocabularyIds.length) * 100).toFixed(2)),
+    words_in_phrases_or_dialogues: instructionalTargets.size,
+    phrase_recycling_percent: percent(phraseTargets.size),
+    dialogue_recycling_percent: percent(dialogueTargets.size),
+    instructional_recycling_percent: percent(instructionalTargets.size),
     unused_in_phrases: vocabularyIds.filter((id) => !phraseTargets.has(id)),
     unused_in_dialogues: vocabularyIds.filter((id) => !dialogueTargets.has(id)),
+    unused_instructionally: vocabularyIds.filter((id) => !instructionalTargets.has(id)),
   };
-  assert(metrics.phrase_recycling_percent === 100, "all vocabulary must be linked from at least one phrase");
-  assert(metrics.dialogue_recycling_percent === 100, "all vocabulary must be linked from at least one dialogue");
+  // EXP-08A: every word still needs at least one real instructional application, but it no
+  // longer has to appear in BOTH a phrase and a dialogue. Requiring 100% dialogue coverage is
+  // what forced words into dialogues that did not need them and produced the stuffed,
+  // incoherent exchanges QA-01 flagged. Phrase and dialogue percentages stay as reported
+  // measurements; only the union is enforced.
+  assert(
+    metrics.instructional_recycling_percent === 100,
+    `every word needs a phrase or dialogue application; missing: ${metrics.unused_instructionally.join(", ")}`,
+  );
 
   const distribution = {};
   for (const [name, { data }] of Object.entries(files)) {

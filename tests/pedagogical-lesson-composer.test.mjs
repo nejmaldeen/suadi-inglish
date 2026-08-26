@@ -25,10 +25,15 @@ test("coverage audit reports all 24 contexts and explicitly exposes sparse M08/B
   assert.equal(keys.size, 24);
   const m08b1 = rows.find((row) => row.module.id === "M08" && row.target_cefr_level === "B1");
   assert.ok(m08b1);
-  assert.equal(m08b1.exact_counts.total, 4);
+  // EXP-08A: M08/B1 lost its only exact-level common error to human review (error-m08-006), so
+  // the exact count drops by one and the audit now names common_errors as a scarcity reason.
+  // Surfacing that debt is the point of this audit, so it is asserted rather than hidden.
+  assert.equal(m08b1.exact_counts.total, 3);
+  assert.equal(m08b1.exact_counts.common_errors, 0);
   assert.equal(m08b1.lower_support_item_count, 39);
   assert.equal(m08b1.is_sparse, true);
   assert.ok(m08b1.scarcity_reasons.some((reason) => reason.startsWith("phrases:")));
+  assert.ok(m08b1.scarcity_reasons.some((reason) => reason.startsWith("common_errors:")));
 });
 
 test("all 24 plans obey cumulative CEFR policy, exact dialogue level, ids, sources, and review gate", () => {
@@ -36,7 +41,10 @@ test("all 24 plans obey cumulative CEFR policy, exact dialogue level, ids, sourc
     const plan = createPedagogicalLessonPlan({ module_id: moduleId, target_cefr_level: targetLevel, session_seed: "policy-check" });
     assert.equal(plan.primary_dialogue.item.cefr_level, targetLevel);
     assert.equal(plan.primary_dialogue.role, "primary_target");
-    assert.equal(plan.total_review_excluded_count, 19);
+    // EXP-08A: the retained review set is a floor, not a fixed number. Every review-required
+    // item must still be excluded from every plan, which line 45 below checks item by item.
+    assert.ok(plan.total_review_excluded_count >= 19);
+    assert.equal(plan.total_review_excluded_count, reviewIds.size);
     assert.ok(plan.primary_target_item_ids.length > 0);
     assert.equal(new Set([...plan.primary_target_item_ids, ...plan.supporting_review_item_ids]).size, selected(plan).length);
 
@@ -64,8 +72,14 @@ test("the same input and session seed produce a byte-identical plan", () => {
 
 test("M08/B1 stays useful while A1/A2 content is review only and expressions remain empty", () => {
   const plan = createPedagogicalLessonPlan({ module_id: "M08", target_cefr_level: "B1", session_seed: "m08-proof" });
-  assert.equal(plan.selection_counts.primary.total, 4);
-  assert.equal(plan.selection_counts.supporting_review.total, 13);
+  // EXP-08A: error-m08-006 ("look forward to meeting") was M08's only B1 common error and is now
+  // review_required, because the structure it corrects is represented in M08 only by
+  // idiom-m08-001, which is itself under review. Grounding an approved error in a withheld item
+  // is not allowed, so the error moves to human review rather than being wired to something
+  // unrelated. The composer backfills from supporting review, so the primary/supporting split
+  // shifts by one while the combined lesson stays the same size and shortfall-free.
+  assert.equal(plan.selection_counts.primary.total, 3);
+  assert.equal(plan.selection_counts.supporting_review.total, 14);
   assert.equal(plan.selection_counts.combined.vocabulary, 8);
   assert.equal(plan.selection_counts.combined.phrases, 4);
   assert.equal(plan.selection_counts.combined.dialogues, 1);

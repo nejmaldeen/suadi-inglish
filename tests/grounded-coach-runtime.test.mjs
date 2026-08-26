@@ -98,7 +98,11 @@ test("all used IDs and sources are grounded, review-gated, and CEFR-safe", () =>
     assert.ok(response.source_ids.every((id) => grounding.source_ids.includes(id)));
     assert.ok(grounding.primary_targets.every((item) => item.cefr_level === cefrLevel));
     assert.ok(grounding.supporting_review.every((item) => levelRank[item.cefr_level] < levelRank[cefrLevel]));
-    assert.equal(plan.total_review_excluded_count, 19);
+    // EXP-08A: the retained review set is a floor, not a fixed number. What the coach must
+    // guarantee is that every review-required item stays out of grounding, which the
+    // used_target/used_supporting assertions above check id by id.
+    assert.ok(plan.total_review_excluded_count >= 19);
+    assert.equal(plan.total_review_excluded_count, reviewIds.size);
     assert.ok(plan.excluded_review_item_ids.every((id) => reviewIds.has(id)));
   }
 });

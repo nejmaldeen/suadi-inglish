@@ -27,6 +27,13 @@ import {
 
 type ContentType = "vocabulary" | "phrases" | "dialogues" | "common_errors" | "pronunciation" | "expressions";
 
+/**
+ * The review-required items retained from EXP-06A.1. The runtime treats this as a floor: later
+ * stages may escalate further items to human review, and every review-required item is withheld
+ * regardless of the total.
+ */
+const MINIMUM_REVIEW_REQUIRED = 19;
+
 interface ManifestShape {
   id: string;
   version: string;
@@ -189,9 +196,12 @@ function validatePack(): void {
     }
   }
 
+  // EXP-08A: the retained review set is a floor, not a fixed count. A later stage may honestly
+  // escalate an item to human review, and the runtime must keep withholding all of them rather
+  // than refusing to load. Approving fewer than the retained 19 is still a hard failure.
   const reviewCount = entries.filter(({ item }) => isReviewRequired(item)).length;
-  if (reviewCount !== 19) {
-    throw new Error(`Expected 19 review-required items, received ${reviewCount}.`);
+  if (reviewCount < MINIMUM_REVIEW_REQUIRED) {
+    throw new Error(`Expected at least ${MINIMUM_REVIEW_REQUIRED} review-required items, received ${reviewCount}.`);
   }
 
   for (const type of Object.keys(collections) as ContentType[]) {

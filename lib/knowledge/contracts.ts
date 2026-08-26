@@ -61,6 +61,10 @@ export interface DialogueTurn {
 
 export interface DialogueItem extends KnowledgeItem {
   learning_outcomes: string[];
+  /** The single situation the exchange stays inside. */
+  situation: string;
+  teacher_role?: string;
+  learner_role?: string;
   turns: DialogueTurn[];
   target_item_ids: string[];
   follow_up: string;
@@ -81,8 +85,15 @@ export interface PronunciationItem extends KnowledgeItem {
   ipa_en_us: string;
   arpabet: string;
   sound_focus: string;
+  /** Which kind of drill this entry actually is. */
+  drill_type?: "minimal-pair" | "stress-placement" | "contrast-buildup";
   target_words: string[];
+  /** True minimal pairs only — one phoneme apart. May be empty. */
   minimal_pairs: string[];
+  /** Build-ups and segment-addition contrasts that are not minimal pairs. */
+  contrast_drills?: string[];
+  /** Stress-placement comparisons, which are never minimal pairs. */
+  stress_drills?: string[];
   saudi_learner_challenge: string;
   coaching_tip_ar: string;
 }

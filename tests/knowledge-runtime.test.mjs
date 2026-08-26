@@ -34,10 +34,19 @@ function contextFor(moduleId, cefrLevel) {
   return JSON.stringify(selected.map((item) => item.id));
 }
 
-test("the runtime source pack has 384 legal items and excludes exactly 19 review-required items", () => {
+// EXP-08A: the review-required set is a floor of 19, not a fixed 19, so a stage that honestly
+// escalates an item to human review does not break the runtime contract. What must hold is that
+// the pack is still exactly 384 items and that approved and withheld items account for all of
+// them.
+const MINIMUM_REVIEW_REQUIRED = 19;
+
+test("the runtime source pack has 384 legal items and withholds at least the retained 19", () => {
   assert.equal(allItems.length, 384);
-  assert.equal(approvedItems.length, 365);
-  assert.equal(excludedItems.length, 19);
+  assert.ok(
+    excludedItems.length >= MINIMUM_REVIEW_REQUIRED,
+    `expected at least ${MINIMUM_REVIEW_REQUIRED} review-required items, got ${excludedItems.length}`,
+  );
+  assert.equal(approvedItems.length + excludedItems.length, allItems.length);
   assert.equal(new Set(allItems.map((item) => item.id)).size, 384);
 });
 
@@ -58,7 +67,7 @@ test("every M01-M08 and A1-A2-B1 context is deterministic, approved, and relatio
   }
 });
 
-test("Fish Knowledge export contains eight UTF-8 Markdown files under 1 MB and exactly 365 IDs", async () => {
+test("Fish Knowledge export contains eight UTF-8 Markdown files under 1 MB and exactly the approved IDs", async () => {
   const diskFiles = (await readdir(exportDirectory)).filter((file) => file.endsWith(".md")).sort();
   assert.equal(diskFiles.length, 8);
 
@@ -74,8 +83,8 @@ test("Fish Knowledge export contains eight UTF-8 Markdown files under 1 MB and e
     exportedIds.push(...[...markdown.matchAll(/^#### `([^`]+)`$/gm)].map((match) => match[1]));
   }
 
-  assert.equal(exportedIds.length, 365);
-  assert.equal(new Set(exportedIds).size, 365);
+  assert.equal(exportedIds.length, approvedItems.length);
+  assert.equal(new Set(exportedIds).size, approvedItems.length);
   assert.deepEqual(new Set(exportedIds), new Set(approvedItems.map((item) => item.id)));
   assert.ok(excludedItems.every((item) => !exportedIds.includes(item.id)));
 });
@@ -97,8 +106,10 @@ test("the committed canonical export and manifest match deterministic regenerati
   const second = await buildFishKnowledgeExport(repositoryRoot);
   assert.deepEqual(first, second);
   assert.equal(first.files.length, 8);
-  assert.equal(first.manifest.total_item_count, 365);
-  assert.equal(first.manifest.excluded_review_count, 19);
+  assert.equal(first.manifest.total_item_count, approvedItems.length);
+  assert.equal(first.manifest.excluded_review_count, excludedItems.length);
+  assert.ok(first.manifest.excluded_review_count >= MINIMUM_REVIEW_REQUIRED);
+  assert.equal(first.manifest.total_item_count + first.manifest.excluded_review_count, 384);
 
   const diskManifest = await readJson(path.join(exportDirectory, "manifest.json"));
   assert.deepEqual(diskManifest, first.manifest);

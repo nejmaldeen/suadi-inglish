@@ -63,15 +63,20 @@ function generateLocalResponse(
     ...grounding.primary_dialogue.source_ids,
     ...[...targetIds, ...supportIds].flatMap((id) => itemById.get(id)?.source_ids ?? []),
   ]).sort();
-  const focus = primary?.teaching_text ?? grounding.primary_dialogue.turns[0]?.display_text ?? "Practice the dialogue.";
-  const reviewNote = supporting ? ` مراجعة مساندة: ${supporting.teaching_text}.` : "";
-  const correctionNote = correction ? ` التصحيح: ${correction.corrected_text}.` : "";
+  const dialogueFocus = grounding.primary_dialogue.turns[0]?.display_text ?? "Practice the dialogue.";
+  const focusInstruction = primary?.content_type === "common_errors"
+    ? `راجع التصحيح المعتمد: ${primary.teaching_text}`
+    : `تدرب على ${primary?.teaching_text ?? dialogueFocus}`;
+  const reviewNote = supporting ? ` مراجعة مساندة: ${sentence(supporting.teaching_text)}` : "";
+  const correctionNote = correction && correction.evidence_item_id !== primary?.id
+    ? ` التصحيح: ${sentence(correction.corrected_text)}`
+    : "";
   const completed = request.session_state === "complete";
   const followUp = completed ? null : chooseTeacherTurn(grounding, request.turn_number);
 
   return {
-    coach_text: `الدور ${request.turn_number}: تدرب على ${focus}.${reviewNote}${correctionNote}`,
-    tts_text: `Practice turn ${request.turn_number}. ${focus}.${correction ? ` ${correction.corrected_text}.` : ""}`,
+    coach_text: `الدور ${request.turn_number}: ${sentence(focusInstruction)}${reviewNote}${correctionNote}`,
+    tts_text: `Practice turn ${request.turn_number}. ${sentence(spokenFocus(primary, dialogueFocus))}`,
     follow_up_question: followUp,
     correction,
     used_target_item_ids: targetIds,
@@ -166,6 +171,17 @@ function choose<T>(items: T[], index: number): T | undefined {
 function chooseTeacherTurn(context: CoachGroundingContext, turnNumber: number): string {
   const chosen = choose(groundedFollowUps(context), turnNumber - 1);
   return chosen ?? "What do you say next?";
+}
+
+function spokenFocus(item: CoachGroundingItem | undefined, fallback: string): string {
+  if (!item) return fallback;
+  if (item.content_type !== "common_errors") return item.teaching_text;
+  return item.teaching_text.split(" → ").at(-1) ?? item.teaching_text;
+}
+
+function sentence(value: string): string {
+  const text = value.trim();
+  return /[.!?]$/.test(text) ? text : `${text}.`;
 }
 
 function unique(values: string[]): string[] {

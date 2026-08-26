@@ -186,12 +186,15 @@ export function createGroundedSessionSummary(
   const totalTargets = plan.primary_target_item_ids.length;
   const completionPercent = totalTargets === 0 ? 0 : Math.round((practicedPrimaryIds.length / totalTargets) * 100);
   const overallScore = clamp(Math.round(35 + completionPercent * 0.5 + session.turns.length * 5 - corrections.length * 5));
+  const correctionCountAr = corrections.length === 0 ? "دون تصحيحات فعلية"
+    : corrections.length === 1 ? "مع تصحيح فعلي واحد"
+    : `مع ${corrections.length} تصحيحات فعلية`;
   const strengths = [
     `أكملت ${session.turns.length} أدوار نصية مرتكزة على خطة الدرس.`,
     `تدرّبت على ${practicedPrimaryIds.length} من الأهداف الأساسية المستخدمة في الجلسة.`,
     corrections.length === 0
       ? "لم تظهر في الأدوار أخطاء تطابق أدلة التصحيح القانونية المتاحة."
-      : `استفدت من ${corrections.length} تصحيح قانوني مرتبط بكلامك.`,
+      : corrections.length === 1 ? "استفدت من تصحيح قانوني واحد مرتبط بكلامك." : `استفدت من ${corrections.length} تصحيحات قانونية مرتبطة بكلامك.`,
   ].slice(0, MAX_SESSION_SUMMARY_STRENGTHS);
   const grounding = createCoachGroundingContext(plan);
   const nextItem = grounding.primary_targets.find(({ id }) => !practicedPrimaryIds.includes(id));
@@ -201,7 +204,7 @@ export function createGroundedSessionSummary(
     score_basis: "textual-learning-evidence-only",
     pronunciation_score: null,
     score_note_ar: "هذه درجة تعليمية مبنية على التفاعل النصي وتغطية أهداف الدرس، وليست Pronunciation Score.",
-    summary_ar: `اكتملت جلسة نصية من ${session.turns.length} أدوار، ومورست ${practicedPrimaryIds.length} أهداف أساسية مع ${corrections.length} تصحيحات فعلية.`,
+    summary_ar: `اكتملت جلسة نصية من ${session.turns.length} أدوار، ومورست ${practicedPrimaryIds.length} أهداف أساسية ${correctionCountAr}.`,
     strengths,
     corrections,
     vocabulary,

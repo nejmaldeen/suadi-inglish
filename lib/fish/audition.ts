@@ -1,3 +1,12 @@
+/**
+ * Legacy EXP-05 voice-audition connector.
+ *
+ * INT-P01: like `./tts.ts`, this keeps its own wire shape — an operator-typed
+ * reference id plus the audition prosody settings — but delegates the request,
+ * the timeout and the audio-response validation to the canonical transport in
+ * `lib/voice/fish.ts`.
+ */
+import { FISH_TTS_URL, FishTtsTransportError, postFishTtsAudio } from "../voice/fish.ts";
 import type { FishTtsEnvironment, FishTtsFetcher } from "./tts.ts";
 import {
   FISH_AUDITION_MODEL,
@@ -6,7 +15,7 @@ import {
   type FishAuditionScriptId,
 } from "./audition-contracts.ts";
 
-export const FISH_AUDITION_URL = "https://api.fish.audio/v1/tts";
+export const FISH_AUDITION_URL = FISH_TTS_URL;
 export type FishAuditionAudio = {
   bytes: ArrayBuffer;
   contentType: string;
@@ -50,19 +59,11 @@ export async function generateFishAuditionClip(
   const apiKey = environment.FISH_API_KEY?.trim();
   if (!apiKey) throw new FishAuditionConfigurationError();
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
   try {
-    const response = await fetcher(FISH_AUDITION_URL, {
-      method: "POST",
-      signal: controller.signal,
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        Accept: "audio/mpeg",
-        "Content-Type": "application/json",
-        model: FISH_AUDITION_MODEL,
-      },
-      body: JSON.stringify({
+    const { bytes, contentType } = await postFishTtsAudio({
+      apiKey,
+      model: FISH_AUDITION_MODEL,
+      body: {
         text: FISH_AUDITION_SCRIPTS[scriptId],
         reference_id: referenceId,
         temperature: FISH_AUDITION_SETTINGS.temperature,
@@ -71,19 +72,14 @@ export async function generateFishAuditionClip(
         format: "mp3",
         normalize: true,
         latency: "normal",
-      }),
+      },
+      timeoutMs: REQUEST_TIMEOUT_MS,
+      fetcher,
     });
-    if (!response.ok) throw new FishAuditionProviderError(response.status);
-
-    const contentType = response.headers.get("Content-Type")?.split(";", 1)[0].trim() || "audio/mpeg";
-    if (!contentType.startsWith("audio/")) throw new FishAuditionProviderError(response.status);
-    const bytes = await response.arrayBuffer();
-    if (bytes.byteLength === 0) throw new FishAuditionProviderError(response.status);
     return { bytes, contentType, model: FISH_AUDITION_MODEL, scriptId };
   } catch (error) {
-    if (error instanceof FishAuditionProviderError) throw error;
-    throw new FishAuditionProviderError();
-  } finally {
-    clearTimeout(timeout);
+    throw new FishAuditionProviderError(
+      error instanceof FishTtsTransportError ? error.status : undefined,
+    );
   }
 }

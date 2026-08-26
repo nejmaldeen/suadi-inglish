@@ -1,4 +1,16 @@
-export const FISH_TTS_URL = "https://api.fish.audio/v1/tts";
+/**
+ * Legacy EXP-04B expressive-TTS connector.
+ *
+ * INT-P01: this module no longer speaks HTTP itself. It keeps its own wire
+ * shape (the `s2.1-pro` production model, a 60s budget, no reference id) and
+ * its own error vocabulary, but the request, the timeout and the response
+ * validation are delegated to the canonical transport in `lib/voice/fish.ts`.
+ * That leaves exactly one copy of "is this response actually audio?" in the
+ * codebase, so hardening it hardens every Fish route at once.
+ */
+import { FISH_TTS_URL, FishTtsTransportError, postFishTtsAudio } from "../voice/fish.ts";
+
+export { FISH_TTS_URL };
 export const FISH_TTS_MODEL = "s2.1-pro";
 
 const FISH_TTS_TIMEOUT_MS = 60_000;
@@ -13,30 +25,11 @@ export class FishTtsConfigurationError extends Error {
 
 export class FishTtsProviderError extends Error {
   readonly status?: number;
-  readonly upstreamMessage?: string;
-  constructor(status?: number, upstreamMessage?: string) {
+  constructor(status?: number) {
     super("Fish TTS request failed.");
     this.name = "FishTtsProviderError";
     this.status = status;
-    this.upstreamMessage = upstreamMessage;
   }
-}
-
-function safeProviderMessage(value: unknown, apiKey: string) {
-  if (typeof value !== "string") return undefined;
-  const redacted = value.replaceAll(apiKey, "[redacted]").replace(/[\r\n\t]+/g, " ").trim();
-  return redacted ? redacted.slice(0, 180) : undefined;
-}
-
-async function providerError(response: Response, apiKey: string) {
-  let message: unknown;
-  try {
-    const payload = (await response.json()) as { message?: unknown; error?: unknown; detail?: unknown };
-    message = payload.message ?? payload.error ?? payload.detail;
-  } catch {
-    // Provider response bodies are intentionally not copied verbatim.
-  }
-  return new FishTtsProviderError(response.status, safeProviderMessage(message, apiKey));
 }
 
 export async function generateFishExpressiveSpeech(
@@ -46,30 +39,19 @@ export async function generateFishExpressiveSpeech(
 ): Promise<FishTtsAudio> {
   const apiKey = environment.FISH_API_KEY?.trim();
   if (!apiKey) throw new FishTtsConfigurationError();
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), FISH_TTS_TIMEOUT_MS);
+
   try {
-    const response = await fetcher(FISH_TTS_URL, {
-      method: "POST",
-      signal: controller.signal,
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        Accept: "audio/mpeg",
-        "Content-Type": "application/json",
-        model: FISH_TTS_MODEL,
-      },
-      body: JSON.stringify({ text, format: "mp3", normalize: true, latency: "normal" }),
+    const { bytes, contentType } = await postFishTtsAudio({
+      apiKey,
+      model: FISH_TTS_MODEL,
+      body: { text, format: "mp3", normalize: true, latency: "normal" },
+      timeoutMs: FISH_TTS_TIMEOUT_MS,
+      fetcher,
     });
-    if (!response.ok) throw await providerError(response, apiKey);
-    const contentType = response.headers.get("Content-Type")?.split(";", 1)[0].trim() || "audio/mpeg";
-    if (!contentType.startsWith("audio/")) throw new FishTtsProviderError(response.status);
-    const bytes = await response.arrayBuffer();
-    if (bytes.byteLength === 0) throw new FishTtsProviderError(response.status);
     return { bytes, contentType, model: FISH_TTS_MODEL };
   } catch (error) {
-    if (error instanceof FishTtsProviderError) throw error;
-    throw new FishTtsProviderError();
-  } finally {
-    clearTimeout(timeout);
+    // Only the upstream status crosses this boundary. The provider's body is
+    // never read, so it cannot be echoed to a caller or written to a log.
+    throw new FishTtsProviderError(error instanceof FishTtsTransportError ? error.status : undefined);
   }
 }

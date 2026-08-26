@@ -164,7 +164,6 @@ function choose<T>(items: T[], index: number): T | undefined {
 }
 
 function chooseTeacherTurn(context: CoachGroundingContext, turnNumber: number): string {
-  const teacherTurns = context.primary_dialogue.turns.filter(({ speaker }) => speaker === "teacher");
   const chosen = choose(groundedFollowUps(context), turnNumber - 1);
   return chosen ?? "What do you say next?";
 }

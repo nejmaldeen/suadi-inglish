@@ -1,19 +1,21 @@
+import type { Fetcher } from "../../../lib/voice/elevenlabs.ts";
 import {
-  generateElevenLabsSpeech,
-  type ElevenLabsEnvironment,
-  type Fetcher,
-  VoiceConfigurationError,
-} from "../../../lib/voice/elevenlabs.ts";
+  buildVoiceCacheKey,
+  generateSpeech,
+  resolveTtsProvider,
+  VoiceGenerationError,
+  type VoiceEnvironment,
+} from "../../../lib/voice/provider.ts";
 import { getVoiceScript } from "../../../lib/voice/scripts.ts";
 
 const audioCache = new Map<string, Uint8Array>();
 
-async function readVoiceEnvironment(): Promise<ElevenLabsEnvironment> {
+async function readVoiceEnvironment(): Promise<VoiceEnvironment> {
   try {
     const workers = await import("cloudflare:workers");
-    return workers.env as unknown as ElevenLabsEnvironment;
+    return workers.env as unknown as VoiceEnvironment;
   } catch {
-    return process.env as unknown as ElevenLabsEnvironment;
+    return process.env as unknown as VoiceEnvironment;
   }
 }
 
@@ -34,7 +36,7 @@ function audioResponse(audio: Uint8Array) {
 
 type TtsHandlerDependencies = {
   cache?: Map<string, Uint8Array>;
-  environment?: () => Promise<ElevenLabsEnvironment>;
+  environment?: () => Promise<VoiceEnvironment>;
   fetcher?: Fetcher;
 };
 
@@ -51,6 +53,8 @@ export function createTtsPostHandler(dependencies: TtsHandlerDependencies = {}) 
       return errorResponse(400, "Invalid voice request.");
     }
 
+    // The request contract is exactly `{ scriptId }`. Any extra key — a voice
+    // id, a reference id, a model — is a rejected request, not an ignored one.
     if (
       !body ||
       typeof body !== "object" ||
@@ -65,16 +69,23 @@ export function createTtsPostHandler(dependencies: TtsHandlerDependencies = {}) 
     const script = getVoiceScript(scriptId);
     if (!script) return errorResponse(400, "Unknown voice script.");
 
-    const cached = cache.get(scriptId);
+    const voiceEnvironment = await environment();
+    const provider = resolveTtsProvider(voiceEnvironment);
+    const cacheKey = buildVoiceCacheKey(scriptId, script, provider, voiceEnvironment);
+
+    const cached = cache.get(cacheKey);
     if (cached) return audioResponse(cached);
 
     try {
-      const audio = await generateElevenLabsSpeech(script, await environment(), dependencies.fetcher);
-      cache.set(scriptId, audio);
+      const audio = await generateSpeech(script, voiceEnvironment, dependencies.fetcher);
+      cache.set(cacheKey, audio);
       return audioResponse(audio);
     } catch (error) {
-      if (error instanceof VoiceConfigurationError) {
+      if (error instanceof VoiceGenerationError && error.kind === "unconfigured") {
         return errorResponse(503, "Voice service is unavailable.");
+      }
+      if (error instanceof VoiceGenerationError && error.kind === "invalid") {
+        return errorResponse(400, "Invalid voice request.");
       }
       return errorResponse(502, "Voice generation failed.");
     }

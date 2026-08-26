@@ -10,6 +10,12 @@ import {
   type CoachFetcher,
 } from "../../../lib/coach/openai.ts";
 import { generateCoachResult } from "../../../lib/coach/provider.ts";
+import {
+  GroundedCoachValidationError,
+  hasGroundedModeField,
+  parseKnowledgeGroundedCoachRequest,
+} from "../../../lib/coach/grounded-contracts.ts";
+import { executeKnowledgeGroundedCoach } from "../../../lib/coach/grounded-runtime.ts";
 import { getCoachScenario } from "../../../lib/coach/scenarios/coffee-v1.ts";
 
 async function readCoachEnvironment(): Promise<CoachEnvironment> {
@@ -56,9 +62,32 @@ export function createCoachPostHandler(dependencies: CoachHandlerDependencies = 
       return errorResponse(413, "request_too_large", "The coach request is too large.");
     }
 
+    let parsedBody: unknown;
+    try {
+      parsedBody = JSON.parse(rawBody);
+    } catch {
+      return errorResponse(400, "invalid_request", "Invalid coach request.");
+    }
+
+    if (hasGroundedModeField(parsedBody)) {
+      try {
+        const groundedRequest = parseKnowledgeGroundedCoachRequest(parsedBody);
+        const { response } = executeKnowledgeGroundedCoach(groundedRequest);
+        return Response.json(response, {
+          status: 200,
+          headers: { "Cache-Control": "no-store" },
+        });
+      } catch (error) {
+        if (error instanceof GroundedCoachValidationError) {
+          return errorResponse(400, error.code, error.message);
+        }
+        return errorResponse(500, "grounding_failed", "Grounded coach generation failed.");
+      }
+    }
+
     let coachRequest;
     try {
-      coachRequest = parseCoachRequest(JSON.parse(rawBody));
+      coachRequest = parseCoachRequest(parsedBody);
     } catch (error) {
       if (error instanceof CoachValidationError) {
         return errorResponse(400, error.code, error.message);

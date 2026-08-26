@@ -496,48 +496,54 @@
 - **formality:** neutral
 - **tags:** greetings · dialogue · en-US · A1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة first-introduction بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يقدّم المتعلم نفسه ويسأل عن اسم الطرف الآخر ومكانه بمستوى A1. · يبادل المتعلم السؤال نفسه بدل الاكتفاء بالإجابة.
+- **situation:** لقاء أول بين شخصين في مركز لغة: تعارف مباشر ثم تبادل بلد ومدينة السكن.
+- **teacher_role:** تبدأ التعارف وتسأل أسئلة تعريف بسيطة.
+- **learner_role:** يعرّف بنفسه، يجيب عن مكانه، ويبادل السؤال.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Hello, my name is Amal.
-    - **tts_text:** Hello, my name is Amal.
-    - **meaning_ar:** مرحبًا، اسمي أمل.
+    - **display_text:** Hello. My name is Amal.
+    - **tts_text:** Hello. My name is Amal.
+    - **meaning_ar:** مرحبًا. اسمي أمل.
   - **2**
     - **speaker:** learner
-    - **display_text:** Nice to meet you.
-    - **tts_text:** Nice to meet you.
-    - **meaning_ar:** سعيد بمعرفتك.
+    - **display_text:** Hi, Amal. I'm Faisal.
+    - **tts_text:** Hi, Amal. I'm Faisal.
+    - **meaning_ar:** أهلًا أمل. أنا فيصل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Where are you from?
-    - **tts_text:** Where are you from?
-    - **meaning_ar:** من أين أنت؟
+    - **display_text:** Nice to meet you, Faisal. Where are you from?
+    - **tts_text:** Nice to meet you, Faisal. Where are you from?
+    - **meaning_ar:** سعيدة بلقائك يا فيصل. من أين أنت؟
   - **4**
     - **speaker:** learner
-    - **display_text:** Good morning. I live in Riyadh.
-    - **tts_text:** Good morning. I live in Riyadh.
-    - **meaning_ar:** صباح الخير. أسكن في الرياض.
+    - **display_text:** I'm from Riyadh. And you?
+    - **tts_text:** I'm from Riyadh. And you?
+    - **meaning_ar:** أنا من الرياض. وأنت؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Hi, what's your first name?
-    - **tts_text:** Hi, what's your first name?
-    - **meaning_ar:** أهلًا، ما اسمك الأول؟
+    - **display_text:** I'm from Jeddah, but I live in Riyadh now.
+    - **tts_text:** I'm from Jeddah, but I live in Riyadh now.
+    - **meaning_ar:** أنا من جدة، لكنني أسكن في الرياض الآن.
   - **6**
     - **speaker:** learner
-    - **display_text:** Thanks. That helps.
-    - **tts_text:** Thanks. That helps.
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Welcome. It's a big city.
+    - **tts_text:** Welcome. It's a big city.
+    - **meaning_ar:** أهلًا بك. إنها مدينة كبيرة.
   - **7**
     - **speaker:** teacher
-    - **display_text:** You're welcome.
-    - **tts_text:** You're welcome.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m01-001 · vocab-m01-001 · vocab-m01-007 · phrase-m01-002 · vocab-m01-008 · phrase-m01-003 · vocab-m01-010 · vocab-m01-013 · phrase-m01-004 · vocab-m01-003 · vocab-m01-011 · vocab-m01-012 · phrase-m01-005 · vocab-m01-002 · vocab-m01-014
-- **follow_up:** Thanks. That helps.
+    - **display_text:** Thank you. See you in class tomorrow.
+    - **tts_text:** Thank you. See you in class tomorrow.
+    - **meaning_ar:** شكرًا. أراك في الحصة غدًا.
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Goodbye, Amal.
+    - **tts_text:** Goodbye, Amal.
+    - **meaning_ar:** إلى اللقاء يا أمل.
+- **target_item_ids:** phrase-m01-001 · phrase-m01-002 · phrase-m01-003 · vocab-m01-001 · vocab-m01-002 · vocab-m01-006 · vocab-m01-007 · vocab-m01-008 · vocab-m01-009 · vocab-m01-010 · vocab-m01-011 · vocab-m01-012
+- **follow_up:** See you in class tomorrow.
 
 ### الأخطاء الشائعة
 
@@ -556,7 +562,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My name is Ahmed.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m01-007 · phrase-m01-001
 
 #### `error-m01-002`
 
@@ -573,7 +579,7 @@
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I come from Riyadh.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m01-010 · phrase-m01-003
 
 #### `error-m01-003`
 
@@ -590,7 +596,7 @@
 - **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Nice to meet you.
 - **evidence_scope:** both
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m01-008 · phrase-m01-002
 
 ### تدريبات النطق
 
@@ -607,8 +613,11 @@
 - **ipa_en_us:** /pliːz/
 - **arpabet:** P L IY1 Z
 - **sound_focus:** /p/ and /b/
+- **drill_type:** minimal-pair
 - **target_words:** please
 - **minimal_pairs:** pack / back
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** /p/ ليس فونيمًا أصليًا في معظم الأنظمة الصوتية العربية؛ راقب خروج الهواء.
 - **coaching_tip_ar:** ضع ورقة أمام الفم؛ يجب أن تتحرك مع /p/ أكثر من /b/.
 - **evidence_scope:** speech
@@ -627,8 +636,11 @@
 - **ipa_en_us:** /ˈpiː.pəl/
 - **arpabet:** P IY1 P AH0 L
 - **sound_focus:** /p/ and /b/
+- **drill_type:** minimal-pair
 - **target_words:** people
 - **minimal_pairs:** pat / bat
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يتحول /p/ إلى /b/ عند بعض المتعلمين.
 - **coaching_tip_ar:** ابدأ بـ /p/ مهموسة ثم أضف بقية الكلمة.
 - **evidence_scope:** speech
@@ -755,43 +767,49 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** greetings · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة introducing-others بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يقدّم المتعلم شخصًا ثالثًا بصيغة مهذبة بمستوى A2. · يتهجى المتعلم اسم العائلة عند الطلب.
+- **situation:** تقديم زميل في المكتب: المتعلم يعرّف زميله ثم يتهجى اسم العائلة.
+- **teacher_role:** تستقبل الزميل الجديد وتطلب تهجئة اسم العائلة.
+- **learner_role:** يقدّم زميله، يتهجى الاسم، ويوضح من أين هو.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** My last name is Alharbi.
-    - **tts_text:** My last name is Alharbi.
-    - **meaning_ar:** اسم عائلتي الحربي.
+    - **display_text:** Good afternoon, Faisal. Is this your colleague?
+    - **tts_text:** Good afternoon, Faisal. Is this your colleague?
+    - **meaning_ar:** مساء الخير يا فيصل. هل هذا زميلك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** Let me introduce my colleague.
-    - **tts_text:** Let me introduce my colleague.
-    - **meaning_ar:** دعني أعرّفك بزميلي.
+    - **display_text:** Yes. Let me introduce my colleague, Nasser.
+    - **tts_text:** Yes. Let me introduce my colleague, Nasser.
+    - **meaning_ar:** نعم. دعيني أعرّفك بزميلي ناصر.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Good afternoon, my friend.
-    - **tts_text:** Good afternoon, my friend.
-    - **meaning_ar:** مساء الخير يا صديقي.
+    - **display_text:** Nice to meet you, Nasser. Could you spell your last name?
+    - **tts_text:** Nice to meet you, Nasser. Could you spell your last name?
+    - **meaning_ar:** سعيدة بلقائك يا ناصر. هل يمكنك تهجئة اسم عائلتك؟
   - **4**
     - **speaker:** learner
-    - **display_text:** Good evening, and welcome.
-    - **tts_text:** Good evening, and welcome.
-    - **meaning_ar:** مساء الخير، وأهلًا بك.
+    - **display_text:** My last name is Alharbi. A-L-H-A-R-B-I.
+    - **tts_text:** My last name is Alharbi. A-L-H-A-R-B-I.
+    - **meaning_ar:** اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Is there anything else?
-    - **tts_text:** Is there anything else?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Thank you. Are you from Riyadh too?
+    - **tts_text:** Thank you. Are you from Riyadh too?
+    - **meaning_ar:** شكرًا. هل أنت من الرياض أيضًا؟
   - **6**
     - **speaker:** learner
-    - **display_text:** No, that's all for now.
-    - **tts_text:** No, that's all for now.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m01-006 · vocab-m01-015 · phrase-m01-007 · vocab-m01-020 · vocab-m01-017 · phrase-m01-008 · vocab-m01-004 · vocab-m01-019 · phrase-m01-009 · vocab-m01-005 · vocab-m01-009
-- **follow_up:** Is there anything else?
+    - **display_text:** No, I'm from Dammam, but I live in Riyadh now.
+    - **tts_text:** No, I'm from Dammam, but I live in Riyadh now.
+    - **meaning_ar:** لا، أنا من الدمام، لكنني أسكن في الرياض الآن.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Welcome. I hope you like the city.
+    - **tts_text:** Welcome. I hope you like the city.
+    - **meaning_ar:** أهلًا بك. أتمنى أن تحب المدينة.
+- **target_item_ids:** phrase-m01-002 · phrase-m01-006 · phrase-m01-007 · vocab-m01-004 · vocab-m01-008 · vocab-m01-009 · vocab-m01-010 · vocab-m01-011 · vocab-m01-012 · vocab-m01-015 · vocab-m01-016 · vocab-m01-017 · vocab-m01-020
+- **follow_up:** I hope you like the city.
 
 ### الأخطاء الشائعة
 
@@ -810,7 +828,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: How are you?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** phrase-m01-003 · phrase-m01-010
 
 #### `error-m01-005`
 
@@ -827,7 +845,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: What is your name?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m01-007 · phrase-m01-005
 
 ### تدريبات النطق
 
@@ -844,8 +862,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˈver.i/
 - **arpabet:** V EH1 R IY0
 - **sound_focus:** /v/ and /f/
+- **drill_type:** minimal-pair
 - **target_words:** very
 - **minimal_pairs:** van / fan
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يتداخل /v/ و/f/ عند بعض المتعلمين السعوديين.
 - **coaching_tip_ar:** المس الأسنان السفلى بالشفة العليا؛ شغّل الصوت في /v/ وأوقفه في /f/.
 - **evidence_scope:** speech
@@ -864,8 +885,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /θriː/
 - **arpabet:** TH R IY1
 - **sound_focus:** /θ/
+- **drill_type:** minimal-pair
 - **target_words:** three
 - **minimal_pairs:** three / tree
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يُستبدل /θ/ بصوت أقرب في العربية أو الإنجليزية.
 - **coaching_tip_ar:** أظهر طرف اللسان قليلًا ومرر الهواء بلا اهتزاز.
 - **evidence_scope:** speech
@@ -951,12 +975,12 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **tags:** greetings · phrase · en-US
 - **evidence_status:** authored_and_checked
 - **evidence_note:** Project-authored functional phrase aligned to B1 interaction complexity; SRC-CAMBRIDGE-B1-PRELIMINARY supports the level pattern or vocabulary range.
-- **display_text:** Goodbye for now. Could you spell your name?
-- **tts_text:** Goodbye for now. Could you spell your name?
-- **meaning_ar:** إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟
-- **explanation_ar_saudi:** إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟
+- **display_text:** Before you go, could you spell your name?
+- **tts_text:** Before you go, could you spell your name?
+- **meaning_ar:** قبل أن تذهب، هل يمكنك تهجئة اسمك؟
+- **explanation_ar_saudi:** قبل أن تذهب، هل يمكنك تهجئة اسمك؟
 - **situation:** التحية والتعارف
-- **target_item_ids:** vocab-m01-006 · vocab-m01-016 · vocab-m01-007
+- **target_item_ids:** vocab-m01-016 · vocab-m01-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
 - **recycled_in:** dialogue-m01
@@ -972,38 +996,54 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** greetings · dialogue · en-US · B1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة professional-follow-up بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يدير المتعلم لقاءً مهنيًا متابعًا ويشير إلى حدث سابق بمستوى B1. · ينهي المتعلم الحديث بعد تلبية طلب أخير بدل قطعه فجأة.
+- **situation:** لقاء ثانٍ مسائي في فعالية عمل: التعرف على شخص سبق لقاؤه ثم طلب تهجئة الاسم قبل الانصراف.
+- **teacher_role:** تتذكر اللقاء السابق وتطلب معلومة أخيرة قبل نهاية الحديث.
+- **learner_role:** يؤكد اللقاء السابق، يعلّق على تجربة سابقة، ويستجيب لطلب التهجئة.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Have we met before?
-    - **tts_text:** Have we met before?
-    - **meaning_ar:** هل سبق أن التقينا؟
+    - **display_text:** Good evening. Have we met before?
+    - **tts_text:** Good evening. Have we met before?
+    - **meaning_ar:** مساء الخير. هل سبق أن التقينا؟
   - **2**
     - **speaker:** learner
-    - **display_text:** You made a good first impression.
-    - **tts_text:** You made a good first impression.
-    - **meaning_ar:** تركت انطباعًا أوليًا جيدًا.
+    - **display_text:** Yes, we met at the training day in March. I'm Faisal.
+    - **tts_text:** Yes, we met at the training day in March. I'm Faisal.
+    - **meaning_ar:** نعم، التقينا في يوم التدريب في مارس. أنا فيصل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Goodbye for now. Could you spell your name?
-    - **tts_text:** Goodbye for now. Could you spell your name?
-    - **meaning_ar:** إلى اللقاء الآن. هل يمكنك تهجئة اسمك؟
+    - **display_text:** Of course. You made a good first impression that day.
+    - **tts_text:** Of course. You made a good first impression that day.
+    - **meaning_ar:** بالطبع. تركت انطباعًا أوليًا جيدًا ذلك اليوم.
   - **4**
     - **speaker:** learner
-    - **display_text:** What would you suggest as the next step?
-    - **tts_text:** What would you suggest as the next step?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Thank you. I remember your talk was very clear.
+    - **tts_text:** Thank you. I remember your talk was very clear.
+    - **meaning_ar:** شكرًا. أتذكر أن حديثك كان واضحًا جدًا.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's continue from there.
-    - **tts_text:** Let's continue from there.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m01-010 · vocab-m01-008 · phrase-m01-011 · vocab-m01-018 · phrase-m01-012 · vocab-m01-006 · vocab-m01-016 · vocab-m01-007
-- **follow_up:** What would you suggest as the next step?
+    - **display_text:** That's kind. Are you still working with the same colleague?
+    - **tts_text:** That's kind. Are you still working with the same colleague?
+    - **meaning_ar:** هذا لطف منك. هل ما زلت تعمل مع الزميل نفسه؟
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Yes, Nasser and I still work together. He says hello.
+    - **tts_text:** Yes, Nasser and I still work together. He says hello.
+    - **meaning_ar:** نعم، ما زلت أعمل مع ناصر. يبلغك السلام.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Please say hello back. Before you go, could you spell your name?
+    - **tts_text:** Please say hello back. Before you go, could you spell your name?
+    - **meaning_ar:** أبلغه سلامي. قبل أن تذهب، هل يمكنك تهجئة اسمك؟
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Of course. F-A-I-S-A-L.
+    - **tts_text:** Of course. F-A-I-S-A-L.
+    - **meaning_ar:** بالطبع. ف-ي-ص-ل.
+- **target_item_ids:** phrase-m01-010 · phrase-m01-011 · phrase-m01-012 · vocab-m01-001 · vocab-m01-005 · vocab-m01-007 · vocab-m01-008 · vocab-m01-016 · vocab-m01-017 · vocab-m01-018
+- **follow_up:** Could you spell your name?
 
 ### الأخطاء الشائعة
 
@@ -1022,7 +1062,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** لا تكرر الفاعل باسم ثم ضمير داخل الجملة البسيطة نفسها.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My friend lives in Jeddah.
 - **evidence_scope:** contrastive
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m01-011 · vocab-m01-019
 
 ### تدريبات النطق
 
@@ -1039,8 +1079,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ðɪs/
 - **arpabet:** DH IH1 S
 - **sound_focus:** /ð/
+- **drill_type:** minimal-pair
 - **target_words:** this
 - **minimal_pairs:** then / den
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يُستبدل /ð/ بـ /d/ أو /z/.
 - **coaching_tip_ar:** ضع اللسان كما في /θ/ لكن أضف اهتزاز الحنجرة.
 - **evidence_scope:** speech

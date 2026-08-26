@@ -8,64 +8,64 @@
     "source_snapshot_date": "2026-08-26"
   },
   "generated_by": "scripts/export-fish-knowledge.mjs",
-  "total_item_count": 365,
-  "excluded_review_count": 19,
+  "total_item_count": 363,
+  "excluded_review_count": 21,
   "files": [
     {
       "module_id": "M01",
       "file": "M01-greetings.md",
       "item_count": 46,
-      "size_bytes": 54732,
-      "sha256": "fc63bb03327ec94b677ddeccb7c5f5397afb065759c2b0313a06da8a5d44cf8a"
+      "size_bytes": 58066,
+      "sha256": "4c960578201e77eb98e882741e59ae6359cf532fcc8db107b30ac46eb40f8da4"
     },
     {
       "module_id": "M02",
       "file": "M02-self-family.md",
       "item_count": 46,
-      "size_bytes": 55172,
-      "sha256": "aeaba95c50b30038ed2a4ad48b3e0a37ecc0b28b3ac15f28c908dae3faf15069"
+      "size_bytes": 57868,
+      "sha256": "67a72376addac5ddbc7a6939f4dceec8d2c5437569e97d8972fa652e50adbb0c"
     },
     {
       "module_id": "M03",
       "file": "M03-routine.md",
       "item_count": 46,
-      "size_bytes": 55066,
-      "sha256": "ba0e0299b336ba2661b0a5bc42296b834f2e32673c5cd502355ecf46a93a690b"
+      "size_bytes": 58117,
+      "sha256": "915a9c0915023321d890cb872b7b4d882985dc4a7e9a42315bc46317a2998e47"
     },
     {
       "module_id": "M04",
       "file": "M04-questions.md",
       "item_count": 46,
-      "size_bytes": 54967,
-      "sha256": "3e87c250ea0e6c02e7d6674f016c6b1ad86e2200b53880609c1891071ecd01f3"
+      "size_bytes": 58748,
+      "sha256": "33f661cc53be5e2b44b2f3b9dabaafd3f5925d82b826593ea10713903300f4a5"
     },
     {
       "module_id": "M05",
       "file": "M05-time.md",
       "item_count": 46,
-      "size_bytes": 54971,
-      "sha256": "1b27c3c21539fa7576917ea31f4becc89b4ec4d15f38de4207abcd5d8b202a4d"
+      "size_bytes": 57385,
+      "sha256": "d82983655773fb21e15817214cf4a24186d8ee6fbd4190f7e8ee23fab666e964"
     },
     {
       "module_id": "M06",
       "file": "M06-shopping.md",
-      "item_count": 46,
-      "size_bytes": 55224,
-      "sha256": "c46f220cf38021469f8dc718c9467cccec0d4ad5c2bc7fbafaea9d8ae1b226e0"
+      "item_count": 45,
+      "size_bytes": 56948,
+      "sha256": "c28c756cd14e3fd72d5e66a95aaf22757adb6e54482e6204a94fc07c3bde7307"
     },
     {
       "module_id": "M07",
       "file": "M07-travel.md",
       "item_count": 46,
-      "size_bytes": 54740,
-      "sha256": "034098ad908ca843ec867de20e4954d36e0c256f212503ee832b29cc0791acf9"
+      "size_bytes": 58010,
+      "sha256": "953f8820992839576bbb0817068f30b6d5ead60f5e1cfba4e551816ddff93f84"
     },
     {
       "module_id": "M08",
       "file": "M08-work-study.md",
-      "item_count": 43,
-      "size_bytes": 52511,
-      "sha256": "93778d0f52daf0b0197a289814d209400d942071cfb51c2b6379bd2bb35dd0dd"
+      "item_count": 42,
+      "size_bytes": 55916,
+      "sha256": "c16447dc691f383c7580aae077f0a53840dee666223e59384344c3a46ecc5f08"
     }
   ]
 }

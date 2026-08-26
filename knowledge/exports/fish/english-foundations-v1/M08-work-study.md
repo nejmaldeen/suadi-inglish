@@ -454,48 +454,49 @@
 - **formality:** neutral
 - **tags:** work-study · dialogue · en-US · A1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة class-and-office بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يعرّف المتعلم بنفسه في سياق دراسي ويسأل عن مكان بمستوى A1. · يذكر المتعلم أعماله المطلوبة لهذا الأسبوع.
+- **situation:** طالب جديد في الدورة يتعرف على المعلم ومكان المكتب.
+- **teacher_role:** يرحب بالطالب الجديد ويوضح مكان مكتبه.
+- **learner_role:** يعرّف بنفسه كطالب جديد، يسأل عن المكتب، ويذكر أعماله.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** The teacher starts the class.
-    - **tts_text:** The teacher starts the class.
-    - **meaning_ar:** يبدأ المعلم الحصة.
+    - **display_text:** Good morning. Are you a new student in this course?
+    - **tts_text:** Good morning. Are you a new student in this course?
+    - **meaning_ar:** صباح الخير. هل أنت طالب جديد في هذه الدورة؟
   - **2**
     - **speaker:** learner
-    - **display_text:** The student joined the course.
-    - **tts_text:** The student joined the course.
-    - **meaning_ar:** انضم الطالب إلى الدورة.
+    - **display_text:** Yes. I joined the course last week.
+    - **tts_text:** Yes. I joined the course last week.
+    - **meaning_ar:** نعم. انضممت إلى الدورة الأسبوع الماضي.
   - **3**
     - **speaker:** teacher
-    - **display_text:** My office is upstairs.
-    - **tts_text:** My office is upstairs.
-    - **meaning_ar:** مكتبي في الأعلى.
+    - **display_text:** Welcome. I am the teacher for this class.
+    - **tts_text:** Welcome. I am the teacher for this class.
+    - **meaning_ar:** أهلًا بك. أنا معلم هذه الحصة.
   - **4**
     - **speaker:** learner
-    - **display_text:** I have a project and a task.
-    - **tts_text:** I have a project and a task.
-    - **meaning_ar:** لدي مشروع ومهمة.
+    - **display_text:** Where is your office?
+    - **tts_text:** Where is your office?
+    - **meaning_ar:** أين مكتبك؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's take a break and talk about the weather.
-    - **tts_text:** Let's take a break and talk about the weather.
-    - **meaning_ar:** لنأخذ استراحة ونتحدث عن الطقس.
+    - **display_text:** My office is upstairs, next to the library.
+    - **tts_text:** My office is upstairs, next to the library.
+    - **meaning_ar:** مكتبي في الأعلى، بجانب المكتبة.
   - **6**
     - **speaker:** learner
-    - **display_text:** Thanks. That helps.
-    - **tts_text:** Thanks. That helps.
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Thank you. I have a project and a task for this week.
+    - **tts_text:** Thank you. I have a project and a task for this week.
+    - **meaning_ar:** شكرًا. لدي مشروع ومهمة لهذا الأسبوع.
   - **7**
     - **speaker:** teacher
-    - **display_text:** You're welcome.
-    - **tts_text:** You're welcome.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m08-001 · vocab-m08-003 · vocab-m08-001 · phrase-m08-002 · vocab-m08-004 · vocab-m08-002 · phrase-m08-003 · vocab-m08-005 · phrase-m08-004 · vocab-m08-007 · vocab-m08-008 · phrase-m08-005 · vocab-m08-010 · vocab-m08-011
-- **follow_up:** Thanks. That helps.
+    - **display_text:** Come to my office if you need help.
+    - **tts_text:** Come to my office if you need help.
+    - **meaning_ar:** تعال إلى مكتبي إذا احتجت مساعدة.
+- **target_item_ids:** phrase-m08-001 · phrase-m08-002 · phrase-m08-003 · phrase-m08-004 · vocab-m08-001 · vocab-m08-002 · vocab-m08-003 · vocab-m08-004 · vocab-m08-005 · vocab-m08-007 · vocab-m08-008
+- **follow_up:** Come to my office if you need help.
 
 ### الأخطاء الشائعة
 
@@ -514,7 +515,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: work on a project
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m08-007 · phrase-m08-007
 
 #### `error-m08-002`
 
@@ -531,7 +532,7 @@
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I agree.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m08-006 · phrase-m08-004
 
 #### `error-m08-003`
 
@@ -548,7 +549,7 @@
 - **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: meeting at ten
 - **evidence_scope:** both
-- **target_item_ids:** —
+- **target_item_ids:** dialogue-m08-002
 
 ### تدريبات النطق
 
@@ -565,32 +566,15 @@
 - **ipa_en_us:** /ˈprɑ.dʒekt/
 - **arpabet:** P R AA1 JH EH0 K T
 - **sound_focus:** word stress
+- **drill_type:** stress-placement
 - **target_words:** project
-- **minimal_pairs:** project noun / project verb
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** project noun / project verb
 - **saudi_learner_challenge:** يختلف الضغط باختلاف الاستعمال الاسمي والفعلي.
 - **coaching_tip_ar:** في الاسم شدد المقطع الأول كما في المثال.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/project
-
-#### `pronunciation-m08-002`
-
-- **id:** `pronunciation-m08-002`
-- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
-- **intent:** work-study
-- **formality:** neutral
-- **tags:** work-study · pronunciation · General-American
-- **evidence_status:** peer_reviewed
-- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
-- **word:** colleague
-- **ipa_en_us:** /ˈkɑ.liɡ/
-- **arpabet:** K AA1 L IY0 G
-- **sound_focus:** word stress
-- **target_words:** colleague
-- **minimal_pairs:** colleague / league
-- **saudi_learner_challenge:** قد يطول المقطع غير المشدد.
-- **coaching_tip_ar:** شدد المقطع الأول واختصر الثاني.
-- **evidence_scope:** speech
-- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/colleague
 
 ### التعبيرات المعتمدة
 
@@ -755,43 +739,49 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** work-study · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة project-coordination بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يبلّغ المتعلم عن عمل أنجزه ويقترح موعدًا بمستوى A2. · يربط المتعلم موعد المراجعة بالموعد النهائي للمشروع.
+- **situation:** متابعة تقدم المشروع وتحديد موعد مراجعة الساعة العاشرة.
+- **teacher_role:** يسأل عن تقدم المشروع، يذكّر بالموعد النهائي، ويثبت وقت المراجعة.
+- **learner_role:** يبلّغ عن مهمة أنجزها، يقترح وقتًا للاجتماع، ويعلّق على الملاحظات السابقة.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** The discussion starts after lunch.
-    - **tts_text:** The discussion starts after lunch.
-    - **meaning_ar:** يبدأ النقاش بعد الغداء.
+    - **display_text:** How is your project going?
+    - **tts_text:** How is your project going?
+    - **meaning_ar:** كيف يسير مشروعك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** The project is due Friday.
-    - **tts_text:** The project is due Friday.
-    - **meaning_ar:** المشروع مستحق يوم الجمعة.
+    - **display_text:** It is going well. I've already finished the first task.
+    - **tts_text:** It is going well. I've already finished the first task.
+    - **meaning_ar:** يسير جيدًا. لقد أنهيت المهمة الأولى بالفعل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Your feedback was helpful and interesting.
-    - **tts_text:** Your feedback was helpful and interesting.
-    - **meaning_ar:** كانت ملاحظاتك مفيدة وممتعة.
+    - **display_text:** That is fast. The project is due Friday.
+    - **tts_text:** That is fast. The project is due Friday.
+    - **meaning_ar:** هذا سريع. المشروع مستحق يوم الجمعة.
   - **4**
     - **speaker:** learner
-    - **display_text:** The first task was difficult, but the second was easy.
-    - **tts_text:** The first task was difficult, but the second was easy.
-    - **meaning_ar:** كانت المهمة الأولى صعبة، والثانية سهلة.
+    - **display_text:** I know. Can we meet at ten tomorrow to check the rest?
+    - **tts_text:** I know. Can we meet at ten tomorrow to check the rest?
+    - **meaning_ar:** أعلم. هل يمكننا الاجتماع الساعة العاشرة غدًا لمراجعة الباقي؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Is there anything else?
-    - **tts_text:** Is there anything else?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Yes, ten works. The discussion starts after lunch, so we will have time before it.
+    - **tts_text:** Yes, ten works. The discussion starts after lunch, so we will have time before it.
+    - **meaning_ar:** نعم، العاشرة مناسبة. النقاش يبدأ بعد الغداء، لذا سيكون لدينا وقت قبله.
   - **6**
     - **speaker:** learner
-    - **display_text:** No, that's all for now.
-    - **tts_text:** No, that's all for now.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m08-006 · vocab-m08-006 · phrase-m08-007 · vocab-m08-009 · vocab-m08-007 · phrase-m08-008 · vocab-m08-013 · vocab-m08-014 · phrase-m08-009 · vocab-m08-008 · vocab-m08-015 · vocab-m08-016
-- **follow_up:** Is there anything else?
+    - **display_text:** Good. Your feedback was helpful and interesting last time.
+    - **tts_text:** Good. Your feedback was helpful and interesting last time.
+    - **meaning_ar:** جيد. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Thank you. Bring your notes at ten.
+    - **tts_text:** Thank you. Bring your notes at ten.
+    - **meaning_ar:** شكرًا. أحضر ملاحظاتك الساعة العاشرة.
+- **target_item_ids:** phrase-m08-006 · phrase-m08-007 · phrase-m08-008 · vocab-m08-006 · vocab-m08-007 · vocab-m08-008 · vocab-m08-009 · vocab-m08-013 · vocab-m08-014
+- **follow_up:** Can we meet at ten tomorrow to check the rest?
 
 ### الأخطاء الشائعة
 
@@ -810,7 +800,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: How is your course going?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m08-002 · phrase-m08-002
 
 #### `error-m08-005`
 
@@ -818,18 +808,41 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** work-study
 - **formality:** neutral
-- **tags:** work-study · common-error · grammar
+- **tags:** work-study · common-error · present-perfect
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
-- **wrong:** finished already
-- **correct:** already finished
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: already finished
-- **evidence_scope:** writing
-- **target_item_ids:** —
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** present-perfect
+- **wrong:** I already finish the task.
+- **correct:** I've already finished the task.
+- **explanation_ar:** للإخبار عن عمل اكتمل قبل الآن مع already استخدم المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل، لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.
+- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I've already finished the task.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m08-008 · dialogue-m08-002
 
 ### تدريبات النطق
+
+#### `pronunciation-m08-002`
+
+- **id:** `pronunciation-m08-002`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
+- **intent:** work-study
+- **formality:** neutral
+- **tags:** work-study · pronunciation · General-American
+- **evidence_status:** peer_reviewed
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category. مراجعة عبر الوحدات: الكلمة معجميًا vocab-m01-017 بمستوى A2 في M01، وتُستعاد هنا في سياق العمل بالمستوى نفسه.
+- **word:** colleague
+- **ipa_en_us:** /ˈkɑ.liɡ/
+- **arpabet:** K AA1 L IY0 G
+- **sound_focus:** word stress and the reduced second syllable
+- **drill_type:** stress-placement
+- **target_words:** colleague
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** COL-league — الضغط على المقطع الأول · colleague / league — تُقارنان لموضع الضغط وعدد المقاطع فقط، وليستا minimal pair
+- **saudi_learner_challenge:** قد يُشدد المقطع الثاني أو يُنطق كاملًا دون تخفيف؛ الصواب تشديد الأول وتخفيف الثاني.
+- **coaching_tip_ar:** شدد /ˈkɑ/ ثم خفف /liɡ/، ولا تطل المقطع الثاني.
+- **evidence_scope:** speech
+- **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/colleague
 
 #### `pronunciation-m08-003`
 
@@ -844,8 +857,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˈkʌm.fɚ.t̬ə.bəl/
 - **arpabet:** K AH1 M F ER0 T AH0 B AH0 L
 - **sound_focus:** word stress and reduction
+- **drill_type:** stress-placement
 - **target_words:** comfortable
-- **minimal_pairs:** comfortable / comfort
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** comfortable / comfort
 - **saudi_learner_challenge:** قد تُنطق الكلمة مقطعًا مقطعًا بوضوح زائد.
 - **coaching_tip_ar:** حافظ على الضغط الأول وخفف المقاطع الوسطى.
 - **evidence_scope:** speech
@@ -864,8 +880,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /dɪˈvel.əp.mənt/
 - **arpabet:** D IH0 V EH1 L AH0 P M AH0 N T
 - **sound_focus:** /v/ and /f/
+- **drill_type:** minimal-pair
 - **target_words:** development
 - **minimal_pairs:** save / safe
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد تتحول /v/ إلى /f/.
 - **coaching_tip_ar:** شغّل الصوت في الحنجرة مع /v/.
 - **evidence_scope:** speech
@@ -914,57 +933,63 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** work-study · dialogue · en-US · B1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة team-small-talk بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** ينتقل المتعلم بين حديث خفيف وتقييم عمل بمستوى B1. · يعطي المتعلم سببًا لصعوبة مهمة ويعرض خطة عملية للأسبوع القادم.
+- **situation:** استراحة قصيرة في العمل: حديث خفيف ثم تقييم صعوبة المهام وخطة الأسبوع القادم.
+- **teacher_role:** يقترح استراحة، يسأل عن صعوبة المهمة وعن الخطة القادمة.
+- **learner_role:** يعلّق على الطقس، يقارن بين مهمتين، يعطي سببًا، ويعرض خطته.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Our team has a practical idea.
-    - **tts_text:** Our team has a practical idea.
-    - **meaning_ar:** لدى فريقنا فكرة عملية.
+    - **display_text:** You have been working since eight. Let's take a break.
+    - **tts_text:** You have been working since eight. Let's take a break.
+    - **meaning_ar:** أنت تعمل منذ الثامنة. لنأخذ استراحة.
   - **2**
     - **speaker:** learner
-    - **display_text:** I want to learn and practice this skill.
-    - **tts_text:** I want to learn and practice this skill.
-    - **meaning_ar:** أريد تعلم هذه المهارة والتدرب عليها.
+    - **display_text:** Good idea. The weather is much cooler today.
+    - **tts_text:** Good idea. The weather is much cooler today.
+    - **meaning_ar:** فكرة جيدة. الطقس أبرد بكثير اليوم.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Our plan is to finish the project this week.
-    - **tts_text:** Our plan is to finish the project this week.
-    - **meaning_ar:** خطتنا إنهاء المشروع هذا الأسبوع.
+    - **display_text:** It is. Was the first task difficult?
+    - **tts_text:** It is. Was the first task difficult?
+    - **meaning_ar:** نعم. هل كانت المهمة الأولى صعبة؟
   - **4**
     - **speaker:** learner
-    - **display_text:** What would you suggest as the next step?
-    - **tts_text:** What would you suggest as the next step?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** The first task was difficult, but the second was easy.
+    - **tts_text:** The first task was difficult, but the second was easy.
+    - **meaning_ar:** كانت المهمة الأولى صعبة، والثانية سهلة.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's continue from there.
-    - **tts_text:** Let's continue from there.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m08-010 · vocab-m08-018 · vocab-m08-017 · phrase-m08-011 · vocab-m08-019 · vocab-m08-020 · phrase-m08-012 · vocab-m08-012 · vocab-m08-007
-- **follow_up:** What would you suggest as the next step?
+    - **display_text:** Why was the first one hard?
+    - **tts_text:** Why was the first one hard?
+    - **meaning_ar:** لماذا كانت الأولى صعبة؟
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Because the instructions were not clear, so I asked the team for help.
+    - **tts_text:** Because the instructions were not clear, so I asked the team for help.
+    - **meaning_ar:** لأن التعليمات لم تكن واضحة، لذلك طلبت مساعدة الفريق.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** That was sensible. What is your plan for next week?
+    - **tts_text:** That was sensible. What is your plan for next week?
+    - **meaning_ar:** كان تصرفًا حكيمًا. ما خطتك للأسبوع القادم؟
+  - **8**
+    - **speaker:** learner
+    - **display_text:** I want to learn the new tool and practice it before Friday.
+    - **tts_text:** I want to learn the new tool and practice it before Friday.
+    - **meaning_ar:** أريد تعلم الأداة الجديدة والتدرب عليها قبل الجمعة.
+  - **9**
+    - **speaker:** teacher
+    - **display_text:** That is a practical idea.
+    - **tts_text:** That is a practical idea.
+    - **meaning_ar:** هذه فكرة عملية.
+- **target_item_ids:** phrase-m08-005 · phrase-m08-009 · vocab-m08-008 · vocab-m08-010 · vocab-m08-011 · vocab-m08-012 · vocab-m08-015 · vocab-m08-016 · vocab-m08-017 · vocab-m08-018 · vocab-m08-019 · vocab-m08-020
+- **follow_up:** What is your plan for next week?
 
 ### الأخطاء الشائعة
 
-#### `error-m08-006`
-
-- **id:** `error-m08-006`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
-- **intent:** work-study
-- **formality:** neutral
-- **tags:** work-study · common-error · literal-translation
-- **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
-- **wrong:** look forward to meet
-- **correct:** look forward to meeting
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: look forward to meeting
-- **evidence_scope:** writing
-- **target_item_ids:** —
+_لا توجد عناصر معتمدة في هذا القسم._
 
 ### تدريبات النطق
 
@@ -981,8 +1006,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˌprez.ənˈteɪ.ʃən/
 - **arpabet:** P R EH2 Z AH0 N T EY1 SH AH0 N
 - **sound_focus:** word stress
+- **drill_type:** stress-placement
 - **target_words:** presentation
-- **minimal_pairs:** presentation / present
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** presentation / present
 - **saudi_learner_challenge:** قد يقع الضغط على المقطع الأول.
 - **coaching_tip_ar:** شدد /teɪ/ وخفف المقاطع السابقة.
 - **evidence_scope:** speech

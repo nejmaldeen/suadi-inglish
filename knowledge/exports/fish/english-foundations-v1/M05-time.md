@@ -412,16 +412,17 @@
 - **formality:** neutral
 - **tags:** time · dialogue · en-US · A1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة telling-time بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يقرأ المتعلم الوقت ويحدد موعدًا بمستوى A1. · يذكر المتعلم مدة زمنية بالساعات والدقائق.
+- **situation:** سؤال عن الوقت الحالي ثم تحديد وقت الاجتماع ومدته.
+- **teacher_role:** يسأل عن الساعة وعن موعد الاجتماع ومدته.
+- **learner_role:** يقرأ الساعة، يحدد اليوم والوقت، ويذكر المدة.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** What time is it?
-    - **tts_text:** What time is it?
-    - **meaning_ar:** كم الساعة؟
+    - **display_text:** Faisal, what time is it?
+    - **tts_text:** Faisal, what time is it?
+    - **meaning_ar:** فيصل، كم الساعة؟
   - **2**
     - **speaker:** learner
     - **display_text:** The clock says ten.
@@ -429,31 +430,31 @@
     - **meaning_ar:** تشير الساعة إلى العاشرة.
   - **3**
     - **speaker:** teacher
+    - **display_text:** Is the meeting today or tomorrow?
+    - **tts_text:** Is the meeting today or tomorrow?
+    - **meaning_ar:** هل الاجتماع اليوم أم غدًا؟
+  - **4**
+    - **speaker:** learner
+    - **display_text:** It is today, at noon.
+    - **tts_text:** It is today, at noon.
+    - **meaning_ar:** اليوم، عند الظهر.
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** How long is it?
+    - **tts_text:** How long is it?
+    - **meaning_ar:** كم يستغرق؟
+  - **6**
+    - **speaker:** learner
     - **display_text:** The meeting lasts one hour and ten minutes.
     - **tts_text:** The meeting lasts one hour and ten minutes.
     - **meaning_ar:** يستمر الاجتماع ساعة وعشر دقائق.
-  - **4**
-    - **speaker:** learner
-    - **display_text:** Let's meet at noon, not midnight.
-    - **tts_text:** Let's meet at noon, not midnight.
-    - **meaning_ar:** لنلتقِ ظهرًا، لا عند منتصف الليل.
-  - **5**
-    - **speaker:** teacher
-    - **display_text:** I was busy yesterday, but I am free today and tomorrow.
-    - **tts_text:** I was busy yesterday, but I am free today and tomorrow.
-    - **meaning_ar:** كنت مشغولًا أمس، لكنني متفرغ اليوم وغدًا.
-  - **6**
-    - **speaker:** learner
-    - **display_text:** Thanks. That helps.
-    - **tts_text:** Thanks. That helps.
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
   - **7**
     - **speaker:** teacher
-    - **display_text:** You're welcome.
-    - **tts_text:** You're welcome.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m05-001 · vocab-m05-001 · phrase-m05-002 · vocab-m05-002 · phrase-m05-003 · vocab-m05-003 · vocab-m05-004 · vocab-m05-019 · phrase-m05-004 · vocab-m05-005 · vocab-m05-006 · phrase-m05-005 · vocab-m05-015 · vocab-m05-010 · vocab-m05-008 · vocab-m05-009
-- **follow_up:** Thanks. That helps.
+    - **display_text:** Then we finish early.
+    - **tts_text:** Then we finish early.
+    - **meaning_ar:** إذًا سننتهي مبكرًا.
+- **target_item_ids:** phrase-m05-001 · phrase-m05-002 · phrase-m05-003 · vocab-m05-001 · vocab-m05-002 · vocab-m05-003 · vocab-m05-004 · vocab-m05-005 · vocab-m05-008 · vocab-m05-009 · vocab-m05-011 · vocab-m05-019
+- **follow_up:** Should we start now?
 
 ### الأخطاء الشائعة
 
@@ -472,7 +473,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: on Monday
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m05-013 · phrase-m05-007
 
 #### `error-m05-002`
 
@@ -489,7 +490,7 @@
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: at 3 p.m.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m05-005 · phrase-m05-004
 
 #### `error-m05-003`
 
@@ -506,7 +507,7 @@
 - **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: on Sunday
 - **evidence_scope:** both
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m05-007 · phrase-m05-007
 
 ### تدريبات النطق
 
@@ -523,8 +524,11 @@
 - **ipa_en_us:** /ˈwenz.deɪ/
 - **arpabet:** W EH1 N Z D IY0
 - **sound_focus:** word stress
+- **drill_type:** stress-placement
 - **target_words:** Wednesday
-- **minimal_pairs:** weekday / weekend
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** weekday / weekend
 - **saudi_learner_challenge:** قد تُنطق المقاطع بالضغط نفسه.
 - **coaching_tip_ar:** شدد المقطع الأول وخفف الثاني.
 - **evidence_scope:** speech
@@ -543,8 +547,11 @@
 - **ipa_en_us:** /aʊr/
 - **arpabet:** AW1 ER0
 - **sound_focus:** General American /r/
+- **drill_type:** minimal-pair
 - **target_words:** hour
 - **minimal_pairs:** hour / owl
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد تُحذف /r/ النهائية في الهدف الأمريكي.
 - **coaching_tip_ar:** حافظ على الراء الرخوة في نهاية الكلمة.
 - **evidence_scope:** speech
@@ -713,10 +720,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** time · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة scheduling بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** ينسق المتعلم موعدًا ويوضح توفره بمستوى A2. · يقترح المتعلم بديلًا عندما لا يناسبه الوقت الأول.
+- **situation:** ترتيب موعد خلال الأسبوع بمراجعة التقويم والجدول.
+- **teacher_role:** يقترح وقتًا، يراجع التقويم، ويثبت الموعد.
+- **learner_role:** يوضح ارتباطاته، يقترح يومًا بديلًا، ويوافق.
 - **turns:**
   - **1**
     - **speaker:** teacher
@@ -725,31 +733,36 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** هل أنت متاح بعد الثالثة؟
   - **2**
     - **speaker:** learner
-    - **display_text:** I have an appointment on Tuesday.
-    - **tts_text:** I have an appointment on Tuesday.
-    - **meaning_ar:** لدي موعد يوم الثلاثاء.
+    - **display_text:** Not today, I am busy. I have an appointment on Tuesday too.
+    - **tts_text:** Not today, I am busy. I have an appointment on Tuesday too.
+    - **meaning_ar:** ليس اليوم، أنا مشغول. لدي موعد يوم الثلاثاء أيضًا.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Check the calendar and the schedule.
-    - **tts_text:** Check the calendar and the schedule.
-    - **meaning_ar:** راجع التقويم والجدول.
+    - **display_text:** Let me check the calendar and the schedule.
+    - **tts_text:** Let me check the calendar and the schedule.
+    - **meaning_ar:** دعني أراجع التقويم والجدول.
   - **4**
     - **speaker:** learner
-    - **display_text:** The meeting starts early.
-    - **tts_text:** The meeting starts early.
-    - **meaning_ar:** يبدأ الاجتماع مبكرًا.
+    - **display_text:** Is Wednesday free?
+    - **tts_text:** Is Wednesday free?
+    - **meaning_ar:** هل الأربعاء متاح؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Is there anything else?
-    - **tts_text:** Is there anything else?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Yes, Wednesday at four is open.
+    - **tts_text:** Yes, Wednesday at four is open.
+    - **meaning_ar:** نعم، الأربعاء الساعة الرابعة متاح.
   - **6**
     - **speaker:** learner
-    - **display_text:** No, that's all for now.
-    - **tts_text:** No, that's all for now.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m05-006 · vocab-m05-014 · phrase-m05-007 · vocab-m05-013 · phrase-m05-008 · vocab-m05-007 · vocab-m05-016 · phrase-m05-009 · vocab-m05-019 · vocab-m05-011
-- **follow_up:** Is there anything else?
+    - **display_text:** That works for me. I am free tomorrow as well, if you prefer.
+    - **tts_text:** That works for me. I am free tomorrow as well, if you prefer.
+    - **meaning_ar:** هذا يناسبني. أنا متفرغ غدًا أيضًا إن كنت تفضل.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Wednesday is better. I will put it in the schedule.
+    - **tts_text:** Wednesday is better. I will put it in the schedule.
+    - **meaning_ar:** الأربعاء أفضل. سأضعه في الجدول.
+- **target_item_ids:** phrase-m05-006 · phrase-m05-007 · phrase-m05-008 · vocab-m05-007 · vocab-m05-009 · vocab-m05-013 · vocab-m05-014 · vocab-m05-015 · vocab-m05-016
+- **follow_up:** I will put it in the schedule.
 
 ### الأخطاء الشائعة
 
@@ -768,7 +781,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I have an appointment.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m05-013 · phrase-m05-007
 
 #### `error-m05-005`
 
@@ -785,7 +798,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: The meeting is delayed.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m05-019 · phrase-m05-009
 
 ### تدريبات النطق
 
@@ -802,8 +815,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˈmɪn.ɪt/
 - **arpabet:** M IH1 N AH0 T
 - **sound_focus:** /ɪ/ and /iː/
+- **drill_type:** minimal-pair
 - **target_words:** minute
 - **minimal_pairs:** live / leave
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يطول /ɪ/ فيصبح قريبًا من /iː/.
 - **coaching_tip_ar:** اجعل /ɪ/ أقصر والفك أكثر ارتخاءً.
 - **evidence_scope:** speech
@@ -821,11 +837,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **word:** appointment
 - **ipa_en_us:** /əˈpɔɪnt.mənt/
 - **arpabet:** AH0 P OY1 N T M AH0 N T
-- **sound_focus:** word stress
+- **sound_focus:** word stress on the second syllable
+- **drill_type:** stress-placement
 - **target_words:** appointment
-- **minimal_pairs:** appointment / apartment
-- **saudi_learner_challenge:** قد ينتقل الضغط إلى المقطع الأول.
-- **coaching_tip_ar:** شدد مقطع /pɔɪnt/ وخفف البداية والنهاية.
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** a-POINT-ment — الضغط على المقطع الثاني · appointment / apartment — كلمتان مختلفتان تُقارنان لموضع الضغط فقط، وليستا minimal pair
+- **saudi_learner_challenge:** قد ينتقل الضغط إلى المقطع الأول، وقد تُخلط الكلمة بـ apartment رغم أن الفرق بينهما ليس فونيمًا واحدًا.
+- **coaching_tip_ar:** شدد المقطع الثاني /ˈpɔɪnt/ وخفف المقطع الأول والأخير: a-POINT-ment.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/appointment
 
@@ -972,38 +991,49 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** time · dialogue · en-US · B1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة changing-plans بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يتعامل المتعلم مع تغيير في الموعد ويعرض بديلين بمستوى B1. · يتخذ المتعلم قرارًا واضحًا بعد معرفة مدة التأخير.
+- **situation:** تأخر أحد الطرفين بسبب تحديث الجدول واتخاذ قرار بشأن الموعد.
+- **teacher_role:** يبلغ بالتأخير ويطلب تثبيت الموعد.
+- **learner_role:** يستفسر عن مدة التأخير، يعرض بديلين، ثم يقرر.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Please confirm the appointment or arrange another time.
-    - **tts_text:** Please confirm the appointment or arrange another time.
-    - **meaning_ar:** يرجى تأكيد الموعد أو ترتيب وقت آخر.
-  - **2**
-    - **speaker:** learner
     - **display_text:** I received a schedule update, so I will be late.
     - **tts_text:** I received a schedule update, so I will be late.
     - **meaning_ar:** وصلني تحديث للجدول، لذلك سأتأخر.
+  - **2**
+    - **speaker:** learner
+    - **display_text:** How late will you be?
+    - **tts_text:** How late will you be?
+    - **meaning_ar:** كم ستتأخر؟
   - **3**
     - **speaker:** teacher
-    - **display_text:** That arrangement works for me.
-    - **tts_text:** That arrangement works for me.
-    - **meaning_ar:** هذا الترتيب يناسبني.
+    - **display_text:** About twenty minutes.
+    - **tts_text:** About twenty minutes.
+    - **meaning_ar:** حوالي عشرين دقيقة.
   - **4**
     - **speaker:** learner
-    - **display_text:** What would you suggest as the next step?
-    - **tts_text:** What would you suggest as the next step?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** That is fine. Should I confirm the appointment or arrange another time?
+    - **tts_text:** That is fine. Should I confirm the appointment or arrange another time?
+    - **meaning_ar:** لا بأس. هل أؤكد الموعد أم أرتب وقتًا آخر؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's continue from there.
-    - **tts_text:** Let's continue from there.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m05-010 · vocab-m05-018 · vocab-m05-017 · vocab-m05-013 · phrase-m05-011 · vocab-m05-020 · vocab-m05-016 · vocab-m05-012 · phrase-m05-012
-- **follow_up:** What would you suggest as the next step?
+    - **display_text:** Please confirm it. Twenty minutes will not change the plan.
+    - **tts_text:** Please confirm it. Twenty minutes will not change the plan.
+    - **meaning_ar:** أكّده من فضلك. عشرون دقيقة لن تغير الخطة.
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Then that arrangement works for me. I will wait in the office.
+    - **tts_text:** Then that arrangement works for me. I will wait in the office.
+    - **meaning_ar:** إذًا هذا الترتيب يناسبني. سأنتظر في المكتب.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Thank you. I will send an update if anything changes.
+    - **tts_text:** Thank you. I will send an update if anything changes.
+    - **meaning_ar:** شكرًا. سأرسل تحديثًا إذا تغير شيء.
+- **target_item_ids:** phrase-m05-010 · phrase-m05-011 · phrase-m05-012 · vocab-m05-004 · vocab-m05-012 · vocab-m05-013 · vocab-m05-016 · vocab-m05-017 · vocab-m05-018 · vocab-m05-020
+- **follow_up:** I will send an update if anything changes.
 
 ### الأخطاء الشائعة
 
@@ -1022,7 +1052,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: tomorrow morning
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m05-009 · phrase-m05-005
 
 ### تدريبات النطق
 
@@ -1039,8 +1069,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /əˈveɪ.lə.bəl/
 - **arpabet:** AH0 V EY1 L AH0 B AH0 L
 - **sound_focus:** /v/ and /f/
+- **drill_type:** minimal-pair
 - **target_words:** available
 - **minimal_pairs:** veil / fail
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يتحول /v/ إلى /f/.
 - **coaching_tip_ar:** شغّل اهتزاز الحنجرة طوال /v/.
 - **evidence_scope:** speech

@@ -454,48 +454,49 @@
 - **formality:** neutral
 - **tags:** self-family · dialogue · en-US · A1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة basic-family بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** تصف المتعلمة أفراد عائلتها وأماكنهم بمستوى A1. · تضيف المتعلمة معلومة تفصيلية واحدة دون أن تُسأل عنها.
+- **situation:** حديث بسيط عن أفراد العائلة ومكان سكنهم.
+- **teacher_role:** تسأل أسئلة مباشرة عن العائلة.
+- **learner_role:** تجيب عن عدد الإخوة ومكان الوالدين وتضيف معلومة واحدة.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** I live with my family.
-    - **tts_text:** I live with my family.
-    - **meaning_ar:** أسكن مع عائلتي.
+    - **display_text:** Nora, do you live with your family?
+    - **tts_text:** Nora, do you live with your family?
+    - **meaning_ar:** نورة، هل تسكنين مع عائلتك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** My father and mother are in Jeddah.
-    - **tts_text:** My father and mother are in Jeddah.
-    - **meaning_ar:** والدي ووالدتي في جدة.
+    - **display_text:** Yes, I live with my family in Jeddah.
+    - **tts_text:** Yes, I live with my family in Jeddah.
+    - **meaning_ar:** نعم، أسكن مع عائلتي في جدة.
   - **3**
     - **speaker:** teacher
+    - **display_text:** How many brothers and sisters do you have?
+    - **tts_text:** How many brothers and sisters do you have?
+    - **meaning_ar:** كم أخًا وأختًا لديك؟
+  - **4**
+    - **speaker:** learner
     - **display_text:** I have one brother and one sister.
     - **tts_text:** I have one brother and one sister.
     - **meaning_ar:** لدي أخ واحد وأخت واحدة.
-  - **4**
-    - **speaker:** learner
-    - **display_text:** This is my husband, Omar.
-    - **tts_text:** This is my husband, Omar.
-    - **meaning_ar:** هذا زوجي عمر.
   - **5**
     - **speaker:** teacher
-    - **display_text:** We have one child, a daughter.
-    - **tts_text:** We have one child, a daughter.
-    - **meaning_ar:** لدينا طفلة، وهي ابنتنا.
+    - **display_text:** Are your parents in Jeddah too?
+    - **tts_text:** Are your parents in Jeddah too?
+    - **meaning_ar:** وهل والداك في جدة أيضًا؟
   - **6**
     - **speaker:** learner
-    - **display_text:** Thanks. That helps.
-    - **tts_text:** Thanks. That helps.
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** My father and mother are in Jeddah. My brother lives in Riyadh.
+    - **tts_text:** My father and mother are in Jeddah. My brother lives in Riyadh.
+    - **meaning_ar:** والدي ووالدتي في جدة. أخي يسكن في الرياض.
   - **7**
     - **speaker:** teacher
-    - **display_text:** You're welcome.
-    - **tts_text:** You're welcome.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m02-001 · vocab-m02-001 · phrase-m02-002 · vocab-m02-003 · vocab-m02-004 · phrase-m02-003 · vocab-m02-005 · vocab-m02-006 · phrase-m02-004 · vocab-m02-007 · phrase-m02-005 · vocab-m02-009 · vocab-m02-011
-- **follow_up:** Thanks. That helps.
+    - **display_text:** That's a nice family.
+    - **tts_text:** That's a nice family.
+    - **meaning_ar:** عائلة جميلة.
+- **target_item_ids:** phrase-m02-001 · phrase-m02-002 · phrase-m02-003 · vocab-m02-001 · vocab-m02-002 · vocab-m02-003 · vocab-m02-004 · vocab-m02-005 · vocab-m02-006
+- **follow_up:** Do your parents visit you often?
 
 ### الأخطاء الشائعة
 
@@ -514,7 +515,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I am 25 years old.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m02-014 · phrase-m02-007
 
 #### `error-m02-002`
 
@@ -531,7 +532,7 @@
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: He has brothers.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m02-005 · phrase-m02-003
 
 #### `error-m02-003`
 
@@ -548,7 +549,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: There are five people in my family.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m02-001 · phrase-m02-001
 
 ### تدريبات النطق
 
@@ -565,8 +566,11 @@
 - **ipa_en_us:** /ˈfæm.əl.i/
 - **arpabet:** F AE1 M AH0 L IY0
 - **sound_focus:** /æ/ and /e/
+- **drill_type:** minimal-pair
 - **target_words:** family
 - **minimal_pairs:** bad / bed
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يضيق الفرق بين /æ/ و/e/.
 - **coaching_tip_ar:** افتح الفك أكثر في /æ/ وقارن التسجيلين.
 - **evidence_scope:** speech
@@ -585,8 +589,11 @@
 - **ipa_en_us:** /ˈbrʌð.ɚ/
 - **arpabet:** B R AH1 DH ER0
 - **sound_focus:** /ð/
+- **drill_type:** minimal-pair
 - **target_words:** brother
 - **minimal_pairs:** they / day
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** يحتاج /ð/ إلى موضع لسان واضح وصوت مجهور.
 - **coaching_tip_ar:** ثبت اللسان بين الأسنان ثم شغّل الصوت.
 - **evidence_scope:** speech
@@ -714,10 +721,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **tags:** self-family · phrase · en-US
 - **evidence_status:** authored_and_checked
 - **evidence_note:** Project-authored functional phrase aligned to A2 interaction complexity; SRC-CAMBRIDGE-A2-KEY supports the level pattern or vocabulary range.
-- **display_text:** Are you married or single?
-- **tts_text:** Are you married or single?
-- **meaning_ar:** هل أنت متزوج أم غير متزوج؟
-- **explanation_ar_saudi:** هل أنت متزوج أم غير متزوج؟
+- **display_text:** My brother is married, and my sister is single.
+- **tts_text:** My brother is married, and my sister is single.
+- **meaning_ar:** أخي متزوج، وأختي غير متزوجة.
+- **explanation_ar_saudi:** أخي متزوج، وأختي غير متزوجة.
 - **situation:** الحديث عن النفس والعائلة
 - **target_item_ids:** vocab-m02-012 · vocab-m02-013
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
@@ -755,43 +762,49 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** self-family · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة personal-profile بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** تعرّف المتعلمة بأسرتها المباشرة وتذكر الأعمار بمستوى A2. · تربط المتعلمة الحديث بهواية مفضلة ضمن الموقف نفسه.
+- **situation:** التعليق على صورة عائلية: الزوج والابنة وعمرها ثم الهوايات.
+- **teacher_role:** تسأل عن الأشخاص في الصورة وعن الهوايات.
+- **learner_role:** تعرّف بأفراد أسرتها، تذكر العمر، وتضيف هوايتها المفضلة.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** My wife works in healthcare.
-    - **tts_text:** My wife works in healthcare.
-    - **meaning_ar:** زوجتي تعمل في القطاع الصحي.
+    - **display_text:** Nora, is this a photo of your family?
+    - **tts_text:** Nora, is this a photo of your family?
+    - **meaning_ar:** نورة، هل هذه صورة عائلتك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** Our son is ten years old.
-    - **tts_text:** Our son is ten years old.
-    - **meaning_ar:** ابننا عمره عشر سنوات.
+    - **display_text:** Yes. This is my husband, Omar, and this is our daughter.
+    - **tts_text:** Yes. This is my husband, Omar, and this is our daughter.
+    - **meaning_ar:** نعم. هذا زوجي عمر، وهذه ابنتنا.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Are you married or single?
-    - **tts_text:** Are you married or single?
-    - **meaning_ar:** هل أنت متزوج أم غير متزوج؟
+    - **display_text:** How old is your daughter?
+    - **tts_text:** How old is your daughter?
+    - **meaning_ar:** كم عمر ابنتك؟
   - **4**
     - **speaker:** learner
-    - **display_text:** My favorite hobby is reading.
-    - **tts_text:** My favorite hobby is reading.
-    - **meaning_ar:** هوايتي المفضلة القراءة.
+    - **display_text:** She is six years old. She is our only child.
+    - **tts_text:** She is six years old. She is our only child.
+    - **meaning_ar:** عمرها ست سنوات. هي طفلتنا الوحيدة.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Is there anything else?
-    - **tts_text:** Is there anything else?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Does she have a favorite hobby?
+    - **tts_text:** Does she have a favorite hobby?
+    - **meaning_ar:** هل لديها هواية مفضلة؟
   - **6**
     - **speaker:** learner
-    - **display_text:** No, that's all for now.
-    - **tts_text:** No, that's all for now.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m02-006 · vocab-m02-008 · phrase-m02-007 · vocab-m02-010 · vocab-m02-014 · phrase-m02-008 · vocab-m02-012 · vocab-m02-013 · phrase-m02-009 · vocab-m02-017 · vocab-m02-015
-- **follow_up:** Is there anything else?
+    - **display_text:** She loves drawing. My favorite hobby is reading.
+    - **tts_text:** She loves drawing. My favorite hobby is reading.
+    - **meaning_ar:** تحب الرسم. أما هوايتي المفضلة فهي القراءة.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Reading is a good hobby for the whole family.
+    - **tts_text:** Reading is a good hobby for the whole family.
+    - **meaning_ar:** القراءة هواية جيدة للعائلة كلها.
+- **target_item_ids:** phrase-m02-004 · phrase-m02-005 · phrase-m02-007 · phrase-m02-009 · vocab-m02-001 · vocab-m02-007 · vocab-m02-009 · vocab-m02-011 · vocab-m02-014 · vocab-m02-015 · vocab-m02-017
+- **follow_up:** Which book are you reading now?
 
 ### الأخطاء الشائعة
 
@@ -810,7 +823,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I am married to Sara.
 - **evidence_scope:** both
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m02-012 · phrase-m02-008
 
 #### `error-m02-005`
 
@@ -827,7 +840,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: She studies.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m02-008 · phrase-m02-006
 
 ### تدريبات النطق
 
@@ -844,8 +857,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /waɪf/
 - **arpabet:** W AY1 F
 - **sound_focus:** /v/ and /f/
+- **drill_type:** minimal-pair
 - **target_words:** wife
 - **minimal_pairs:** save / safe
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يضعف الفرق بين الصوت المجهور والمهموس.
 - **coaching_tip_ar:** المس الحنجرة؛ ستشعر بالاهتزاز في /v/.
 - **evidence_scope:** speech
@@ -864,8 +880,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˈper.ənt/
 - **arpabet:** P EH1 R AH0 N T
 - **sound_focus:** /æ/ and /e/
+- **drill_type:** minimal-pair
 - **target_words:** parent
 - **minimal_pairs:** pan / pen
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد تُرفع /æ/ فتقترب من /e/.
 - **coaching_tip_ar:** افتح الفم أكثر في /æ/ وحافظ على قصر الحركة.
 - **evidence_scope:** speech
@@ -972,38 +991,54 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** self-family · dialogue · en-US · B1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة background-discussion بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** تشرح المتعلمة خلفيتها ومهنتها وتعطي سببًا بمستوى B1. · تقيّم المتعلمة تجربتها بعبارة فيها موازنة.
+- **situation:** حديث عن مدينة النشأة والمهنة والخلفية التعليمية مع سبب واضح.
+- **teacher_role:** تسأل عن الخلفية والمهنة وتطلب السبب.
+- **learner_role:** تشرح خلفيتها، تعطي سببًا، وتقيّم تجربتها.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** What is your occupation?
-    - **tts_text:** What is your occupation?
-    - **meaning_ar:** ما مهنتك؟
+    - **display_text:** Nora, is Jeddah your hometown?
+    - **tts_text:** Nora, is Jeddah your hometown?
+    - **meaning_ar:** نورة، هل جدة مدينة نشأتك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** I enjoy talking about my hometown.
-    - **tts_text:** I enjoy talking about my hometown.
-    - **meaning_ar:** أستمتع بالحديث عن مدينة نشأتي.
+    - **display_text:** No, my hometown is Abha. I moved to Jeddah for work.
+    - **tts_text:** No, my hometown is Abha. I moved to Jeddah for work.
+    - **meaning_ar:** لا، مدينة نشأتي أبها. انتقلت إلى جدة للعمل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** My parents asked about my educational background.
-    - **tts_text:** My parents asked about my educational background.
-    - **meaning_ar:** سألني والداي عن خلفيتي التعليمية.
+    - **display_text:** What is your occupation now?
+    - **tts_text:** What is your occupation now?
+    - **meaning_ar:** ما مهنتك الآن؟
   - **4**
     - **speaker:** learner
-    - **display_text:** What would you suggest as the next step?
-    - **tts_text:** What would you suggest as the next step?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** I'm a nurse. My parents asked about my educational background before I chose it.
+    - **tts_text:** I'm a nurse. My parents asked about my educational background before I chose it.
+    - **meaning_ar:** أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أختارها.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's continue from there.
-    - **tts_text:** Let's continue from there.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m02-010 · vocab-m02-019 · phrase-m02-011 · vocab-m02-016 · vocab-m02-018 · phrase-m02-012 · vocab-m02-002 · vocab-m02-020
-- **follow_up:** What would you suggest as the next step?
+    - **display_text:** Why did they ask about that?
+    - **tts_text:** Why did they ask about that?
+    - **meaning_ar:** لماذا سألا عن ذلك؟
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Because they wanted me to finish my studies first.
+    - **tts_text:** Because they wanted me to finish my studies first.
+    - **meaning_ar:** لأنهما أرادا أن أنهي دراستي أولًا.
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** And do you enjoy the work?
+    - **tts_text:** And do you enjoy the work?
+    - **meaning_ar:** وهل تستمتعين بالعمل؟
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Yes, I enjoy it. It is difficult, but it matters.
+    - **tts_text:** Yes, I enjoy it. It is difficult, but it matters.
+    - **meaning_ar:** نعم، أستمتع به. إنه صعب، لكنه مهم.
+- **target_item_ids:** phrase-m02-010 · phrase-m02-011 · phrase-m02-012 · vocab-m02-002 · vocab-m02-016 · vocab-m02-018 · vocab-m02-019 · vocab-m02-020
+- **follow_up:** Would you go back to Abha one day?
 
 ### الأخطاء الشائعة
 
@@ -1022,7 +1057,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I enjoy reading.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m02-016 · phrase-m02-011
 
 ### تدريبات النطق
 
@@ -1039,8 +1074,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˈtʃɪl.drən/
 - **arpabet:** CH IH1 L D R AH0 N
 - **sound_focus:** /ɪ/ and /iː/
+- **drill_type:** minimal-pair
 - **target_words:** children
 - **minimal_pairs:** ship / sheep
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يندمج الصوتان في حركة واحدة.
 - **coaching_tip_ar:** اجعل /iː/ أطول وأكثر شدًا من /ɪ/.
 - **evidence_scope:** speech

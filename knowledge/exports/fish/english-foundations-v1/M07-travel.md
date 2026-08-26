@@ -166,7 +166,7 @@
 - **part_of_speech:** noun-or-fixed-lexical-item
 - **meaning_ar:** تذكرة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: تذكرة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
-- **example_en:** I need a return ticket.
+- **example_en:** I need a round-trip ticket.
 - **example_ar:** مثال يوضح استعمال «تذكرة» في سياق الوحدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
@@ -391,48 +391,49 @@
 - **formality:** neutral
 - **tags:** travel · dialogue · en-US · A1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة simple-directions بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يسأل المتعلم عن الطريق ويتابع الاتجاهات خطوة بخطوة بمستوى A1. · يتحقق المتعلم من المسافة ومن علامة مميزة في الطريق.
+- **situation:** سؤال أحد المارة عن الطريق إلى محطة الحافلات.
+- **teacher_role:** يعمل أحد المارة: يعطي اتجاهات متسلسلة وواضحة.
+- **learner_role:** يسأل عن الطريق، يتحقق من المسافة، ويتأكد من نقطة التوقف.
 - **turns:**
   - **1**
-    - **speaker:** teacher
-    - **display_text:** Turn left, then right.
-    - **tts_text:** Turn left, then right.
-    - **meaning_ar:** انعطف يسارًا، ثم يمينًا.
-  - **2**
     - **speaker:** learner
-    - **display_text:** Go straight to the corner.
-    - **tts_text:** Go straight to the corner.
-    - **meaning_ar:** اذهب مباشرةً إلى الزاوية.
-  - **3**
+    - **display_text:** Excuse me, where is the bus station?
+    - **tts_text:** Excuse me, where is the bus station?
+    - **meaning_ar:** عذرًا، أين محطة الحافلات؟
+  - **2**
     - **speaker:** teacher
+    - **display_text:** Go straight to the corner, then turn left.
+    - **tts_text:** Go straight to the corner, then turn left.
+    - **meaning_ar:** اذهب مباشرةً إلى الزاوية، ثم انعطف يسارًا.
+  - **3**
+    - **speaker:** learner
     - **display_text:** Is it near or far?
     - **tts_text:** Is it near or far?
-    - **meaning_ar:** هل هو قريب أم بعيد؟
+    - **meaning_ar:** هل هي قريبة أم بعيدة؟
   - **4**
-    - **speaker:** learner
-    - **display_text:** Stop at the traffic light.
-    - **tts_text:** Stop at the traffic light.
-    - **meaning_ar:** توقف عند إشارة المرور.
+    - **speaker:** teacher
+    - **display_text:** It is near. It is about five minutes on foot.
+    - **tts_text:** It is near. It is about five minutes on foot.
+    - **meaning_ar:** قريبة. حوالي خمس دقائق مشيًا.
   - **5**
-    - **speaker:** teacher
-    - **display_text:** The bus station is ahead.
-    - **tts_text:** The bus station is ahead.
-    - **meaning_ar:** محطة الحافلات أمامك.
-  - **6**
     - **speaker:** learner
-    - **display_text:** Thanks. That helps.
-    - **tts_text:** Thanks. That helps.
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
-  - **7**
+    - **display_text:** Do I stop at the traffic light?
+    - **tts_text:** Do I stop at the traffic light?
+    - **meaning_ar:** هل أتوقف عند إشارة المرور؟
+  - **6**
     - **speaker:** teacher
-    - **display_text:** You're welcome.
-    - **tts_text:** You're welcome.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m07-001 · vocab-m07-001 · vocab-m07-002 · vocab-m07-020 · phrase-m07-002 · vocab-m07-003 · vocab-m07-006 · phrase-m07-003 · vocab-m07-004 · vocab-m07-005 · phrase-m07-004 · vocab-m07-007 · phrase-m07-005 · vocab-m07-008 · vocab-m07-014
-- **follow_up:** Thanks. That helps.
+    - **display_text:** Yes. Stop at the traffic light, then turn right. The bus station is ahead.
+    - **tts_text:** Yes. Stop at the traffic light, then turn right. The bus station is ahead.
+    - **meaning_ar:** نعم. توقف عند إشارة المرور، ثم انعطف يمينًا. محطة الحافلات أمامك.
+  - **7**
+    - **speaker:** learner
+    - **display_text:** Thank you very much.
+    - **tts_text:** Thank you very much.
+    - **meaning_ar:** شكرًا جزيلًا.
+- **target_item_ids:** phrase-m07-001 · phrase-m07-002 · phrase-m07-003 · phrase-m07-004 · phrase-m07-005 · vocab-m07-001 · vocab-m07-002 · vocab-m07-003 · vocab-m07-004 · vocab-m07-005 · vocab-m07-006 · vocab-m07-007 · vocab-m07-008 · vocab-m07-014 · vocab-m07-020
+- **follow_up:** Is it near or far?
 
 ### الأخطاء الشائعة
 
@@ -451,7 +452,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Where is the airport?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m07-009 · phrase-m07-006
 
 #### `error-m07-002`
 
@@ -468,7 +469,7 @@
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Turn left.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m07-001 · phrase-m07-001
 
 #### `error-m07-003`
 
@@ -485,7 +486,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Go straight.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m07-003 · phrase-m07-002
 
 ### تدريبات النطق
 
@@ -502,9 +503,12 @@
 - **ipa_en_us:** /ˈpæs.pɔrt/
 - **arpabet:** P AE1 S P AO2 R T
 - **sound_focus:** /p/ and /b/
+- **drill_type:** minimal-pair
 - **target_words:** passport
 - **minimal_pairs:** cap / cab
-- **saudi_learner_challenge:** قد يضعف الفرق في بداية الكلمة.
+- **contrast_drills:** —
+- **stress_drills:** —
+- **saudi_learner_challenge:** قد يضعف الفرق في نهاية الكلمة.
 - **coaching_tip_ar:** استخدم دفعة هواء في /p/ من دون جهر.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/passport
@@ -522,8 +526,11 @@
 - **ipa_en_us:** /flaɪt/
 - **arpabet:** F L AY1 T
 - **sound_focus:** /v/ and /f/
+- **drill_type:** minimal-pair
 - **target_words:** flight
 - **minimal_pairs:** vine / fine
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يتغير /f/ أو /v/ في بداية الكلمة.
 - **coaching_tip_ar:** حافظ على موضع الشفة والأسنان وبدّل الجهر فقط.
 - **evidence_scope:** speech
@@ -734,43 +741,54 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** travel · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة travel-check-in بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** ينفذ المتعلم إجراء مغادرة في المطار بمستوى A2. · يسأل المتعلم عن اتجاه المدخل بعد استلام التعليمات.
+- **situation:** إجراءات المغادرة في المطار فقط: التذكرة وجواز السفر والأمتعة ثم الاتجاه إلى البوابة.
+- **teacher_role:** يعمل موظف مطار: يطلب المستندات ويرشد إلى البوابة.
+- **learner_role:** يسلّم المستندات، يذكر عدد الحقائب، ويسأل عن المدخل.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** I need my passport at the airport.
-    - **tts_text:** I need my passport at the airport.
-    - **meaning_ar:** أحتاج جواز سفري في المطار.
+    - **display_text:** Good morning. May I see your ticket and passport?
+    - **tts_text:** Good morning. May I see your ticket and passport?
+    - **meaning_ar:** صباح الخير. هل يمكنني رؤية تذكرتك وجواز سفرك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** Where is the hotel entrance?
-    - **tts_text:** Where is the hotel entrance?
-    - **meaning_ar:** أين مدخل الفندق؟
+    - **display_text:** Here they are. This is my first time at this airport.
+    - **tts_text:** Here they are. This is my first time at this airport.
+    - **meaning_ar:** تفضل. هذه أول مرة لي في هذا المطار.
   - **3**
     - **speaker:** teacher
-    - **display_text:** I bought a train ticket.
-    - **tts_text:** I bought a train ticket.
-    - **meaning_ar:** اشتريت تذكرة قطار.
+    - **display_text:** Thank you. How many bags do you have?
+    - **tts_text:** Thank you. How many bags do you have?
+    - **meaning_ar:** شكرًا. كم حقيبة لديك؟
   - **4**
     - **speaker:** learner
-    - **display_text:** My luggage is on the train.
-    - **tts_text:** My luggage is on the train.
-    - **meaning_ar:** أمتعتي في القطار.
+    - **display_text:** One. My luggage is heavy.
+    - **tts_text:** One. My luggage is heavy.
+    - **meaning_ar:** واحدة. أمتعتي ثقيلة.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Is there anything else?
-    - **tts_text:** Is there anything else?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** That is fine. Your gate is near the exit on the left.
+    - **tts_text:** That is fine. Your gate is near the exit on the left.
+    - **meaning_ar:** لا بأس. بوابتك قرب المخرج على اليسار.
   - **6**
     - **speaker:** learner
-    - **display_text:** No, that's all for now.
-    - **tts_text:** No, that's all for now.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m07-006 · vocab-m07-012 · vocab-m07-009 · phrase-m07-007 · vocab-m07-010 · vocab-m07-018 · phrase-m07-008 · vocab-m07-011 · vocab-m07-015 · phrase-m07-009 · vocab-m07-013
-- **follow_up:** Is there anything else?
+    - **display_text:** Where is the entrance to the gate area?
+    - **tts_text:** Where is the entrance to the gate area?
+    - **meaning_ar:** أين مدخل منطقة البوابات؟
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Straight ahead, past the corner.
+    - **tts_text:** Straight ahead, past the corner.
+    - **meaning_ar:** مباشرةً إلى الأمام، بعد الزاوية.
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Thank you. I will go there now.
+    - **tts_text:** Thank you. I will go there now.
+    - **meaning_ar:** شكرًا. سأذهب إلى هناك الآن.
+- **target_item_ids:** phrase-m07-006 · vocab-m07-001 · vocab-m07-003 · vocab-m07-006 · vocab-m07-009 · vocab-m07-011 · vocab-m07-012 · vocab-m07-013 · vocab-m07-018 · vocab-m07-019
+- **follow_up:** Where is the entrance to the gate area?
 
 ### الأخطاء الشائعة
 
@@ -789,7 +807,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: near here
 - **evidence_scope:** both
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m07-004 · phrase-m07-003
 
 #### `error-m07-005`
 
@@ -806,7 +824,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: by taxi
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m07-014 · phrase-m07-005
 
 ### تدريبات النطق
 
@@ -823,8 +841,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /striːt/
 - **arpabet:** S T R IY1 T
 - **sound_focus:** initial consonant cluster
+- **drill_type:** contrast-buildup
 - **target_words:** street
-- **minimal_pairs:** street / seat
+- **minimal_pairs:** —
+- **contrast_drills:** street / seat
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد تُضاف حركة قبل /str/ أو داخله.
 - **coaching_tip_ar:** ابدأ بـ /s/ ثم صِل /tr/ بلا حركة.
 - **evidence_scope:** speech
@@ -843,8 +864,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /left/
 - **arpabet:** L EH1 F T
 - **sound_focus:** final consonant cluster
+- **drill_type:** minimal-pair
 - **target_words:** left
 - **minimal_pairs:** left / let
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يُحذف /f/ من النهاية.
 - **coaching_tip_ar:** قل /lef/ ثم أضف /t/ من دون حركة.
 - **evidence_scope:** speech
@@ -972,38 +996,54 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** travel · dialogue · en-US · B1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة route-problem-solving بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يحل المتعلم مشكلة طريق مغلق باختيار مسار بديل بمستوى B1. · يقارن المتعلم بين مسارين قبل اتخاذ القرار.
+- **situation:** الطريق إلى الفندق مغلق فيتفق الطرفان على مسار بديل على الخريطة.
+- **teacher_role:** يبلغ بإغلاق الطريق ويقترح مسارًا بديلًا على الخريطة.
+- **learner_role:** يطلب تحديد المسار، يقارن بالطريق الرئيسي، ويقرر.
 - **turns:**
   - **1**
     - **speaker:** teacher
+    - **display_text:** The road to the hotel is closed today.
+    - **tts_text:** The road to the hotel is closed today.
+    - **meaning_ar:** الطريق إلى الفندق مغلق اليوم.
+  - **2**
+    - **speaker:** learner
     - **display_text:** Could you mark this route on the map?
     - **tts_text:** Could you mark this route on the map?
     - **meaning_ar:** هل يمكنك تحديد هذا المسار على الخريطة؟
-  - **2**
-    - **speaker:** learner
-    - **display_text:** Take the next exit, then turn right.
-    - **tts_text:** Take the next exit, then turn right.
-    - **meaning_ar:** خذ المخرج التالي، ثم انعطف يمينًا.
   - **3**
     - **speaker:** teacher
-    - **display_text:** This route avoids the busy station.
-    - **tts_text:** This route avoids the busy station.
-    - **meaning_ar:** هذا المسار يتجنب المحطة المزدحمة.
+    - **display_text:** Yes. Take the next exit, then turn right.
+    - **tts_text:** Yes. Take the next exit, then turn right.
+    - **meaning_ar:** نعم. خذ المخرج التالي، ثم انعطف يمينًا.
   - **4**
     - **speaker:** learner
-    - **display_text:** What would you suggest as the next step?
-    - **tts_text:** What would you suggest as the next step?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** Is that faster than the main road?
+    - **tts_text:** Is that faster than the main road?
+    - **meaning_ar:** هل هذا أسرع من الطريق الرئيسي؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's continue from there.
-    - **tts_text:** Let's continue from there.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m07-010 · vocab-m07-016 · vocab-m07-017 · phrase-m07-011 · vocab-m07-019 · vocab-m07-020 · vocab-m07-002 · phrase-m07-012 · vocab-m07-008
-- **follow_up:** What would you suggest as the next step?
+    - **display_text:** It is. This route avoids the busy station.
+    - **tts_text:** It is. This route avoids the busy station.
+    - **meaning_ar:** نعم. هذا المسار يتجنب المحطة المزدحمة.
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Then I will take it. Where is the hotel entrance from that side?
+    - **tts_text:** Then I will take it. Where is the hotel entrance from that side?
+    - **meaning_ar:** إذًا سآخذه. أين مدخل الفندق من تلك الجهة؟
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** It is near the corner, on the right.
+    - **tts_text:** It is near the corner, on the right.
+    - **meaning_ar:** قرب الزاوية، على اليمين.
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Thank you. That is much clearer now.
+    - **tts_text:** Thank you. That is much clearer now.
+    - **meaning_ar:** شكرًا. صار الأمر أوضح بكثير.
+- **target_item_ids:** phrase-m07-007 · phrase-m07-010 · phrase-m07-011 · phrase-m07-012 · vocab-m07-002 · vocab-m07-004 · vocab-m07-006 · vocab-m07-008 · vocab-m07-010 · vocab-m07-016 · vocab-m07-017 · vocab-m07-018 · vocab-m07-019
+- **follow_up:** Where is the hotel entrance from that side?
 
 ### الأخطاء الشائعة
 
@@ -1022,7 +1062,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My luggage
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m07-013 · phrase-m07-009
 
 ### تدريبات النطق
 
@@ -1039,8 +1079,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /nekst/
 - **arpabet:** N EH1 K S T
 - **sound_focus:** final consonant cluster
+- **drill_type:** minimal-pair
 - **target_words:** next
 - **minimal_pairs:** next / nest
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يُحذف /k/ من التجمع.
 - **coaching_tip_ar:** ابنِ النهاية /ks/ ثم أضف /t/.
 - **evidence_scope:** speech

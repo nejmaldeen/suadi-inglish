@@ -496,10 +496,10 @@
 - **tags:** questions · phrase · en-US
 - **evidence_status:** authored_and_checked
 - **evidence_note:** Project-authored functional phrase aligned to A1 interaction complexity; SRC-CEFR-2020 supports the level pattern or vocabulary range.
-- **display_text:** Why did it change? Because the time changed.
-- **tts_text:** Why did it change? Because the time changed.
-- **meaning_ar:** لماذا تغير؟ لأن الوقت تغير.
-- **explanation_ar_saudi:** لماذا تغير؟ لأن الوقت تغير.
+- **display_text:** Why are you late? Because the traffic is bad.
+- **tts_text:** Why are you late? Because the traffic is bad.
+- **meaning_ar:** لماذا تأخرت؟ لأن الزحام شديد.
+- **explanation_ar_saudi:** لماذا تأخرت؟ لأن الزحام شديد.
 - **situation:** طرح الأسئلة والمتابعة
 - **target_item_ids:** vocab-m04-011 · vocab-m04-018
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
@@ -517,48 +517,54 @@
 - **formality:** neutral
 - **tags:** questions · dialogue · en-US · A1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة basic-clarification بمستوى A1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يستأذن المتعلم بالسؤال ويستوضح معنى كلمة بمستوى A1. · يجيب المتعلم عن سؤال المعلم بجملة مكتملة.
+- **situation:** داخل الحصة: المتعلم يستأذن بسؤال ثم يستوضح معنى كلمة ويطلب مثالًا.
+- **teacher_role:** يفتح الدرس، يأذن بالسؤال، يشرح، ثم يختبر الفهم.
+- **learner_role:** يستأذن، يسأل عن المعنى، يطلب مثالًا، ثم يجيب.
 - **turns:**
   - **1**
     - **speaker:** teacher
+    - **display_text:** Today we will practice new words.
+    - **tts_text:** Today we will practice new words.
+    - **meaning_ar:** اليوم سنتدرب على كلمات جديدة.
+  - **2**
+    - **speaker:** learner
     - **display_text:** Could I ask a question?
     - **tts_text:** Could I ask a question?
     - **meaning_ar:** هل يمكنني طرح سؤال؟
-  - **2**
-    - **speaker:** learner
-    - **display_text:** Can you answer this?
-    - **tts_text:** Can you answer this?
-    - **meaning_ar:** هل يمكنك الإجابة عن هذا؟
   - **3**
     - **speaker:** teacher
-    - **display_text:** What does this mean?
-    - **tts_text:** What does this mean?
-    - **meaning_ar:** ماذا يعني هذا؟
+    - **display_text:** Yes, please ask.
+    - **tts_text:** Yes, please ask.
+    - **meaning_ar:** نعم، تفضل بالسؤال.
   - **4**
+    - **speaker:** learner
+    - **display_text:** What does this word mean?
+    - **tts_text:** What does this word mean?
+    - **meaning_ar:** ماذا تعني هذه الكلمة؟
+  - **5**
+    - **speaker:** teacher
+    - **display_text:** It means 'not free'.
+    - **tts_text:** It means 'not free'.
+    - **meaning_ar:** تعني «غير متفرغ».
+  - **6**
     - **speaker:** learner
     - **display_text:** Where can I find an example?
     - **tts_text:** Where can I find an example?
     - **meaning_ar:** أين أجد مثالًا؟
-  - **5**
-    - **speaker:** teacher
-    - **display_text:** Why did it change? Because the time changed.
-    - **tts_text:** Why did it change? Because the time changed.
-    - **meaning_ar:** لماذا تغير؟ لأن الوقت تغير.
-  - **6**
-    - **speaker:** learner
-    - **display_text:** Thanks. That helps.
-    - **tts_text:** Thanks. That helps.
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
   - **7**
     - **speaker:** teacher
-    - **display_text:** You're welcome.
-    - **tts_text:** You're welcome.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m04-001 · vocab-m04-001 · vocab-m04-003 · phrase-m04-002 · vocab-m04-002 · phrase-m04-003 · vocab-m04-012 · vocab-m04-006 · phrase-m04-004 · vocab-m04-013 · vocab-m04-019 · phrase-m04-005 · vocab-m04-011 · vocab-m04-018
-- **follow_up:** Thanks. That helps.
+    - **display_text:** There is one on page ten. Can you answer this question now?
+    - **tts_text:** There is one on page ten. Can you answer this question now?
+    - **meaning_ar:** يوجد مثال في صفحة عشرة. هل يمكنك الإجابة عن هذا السؤال الآن؟
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Yes. 'I am busy this morning.'
+    - **tts_text:** Yes. 'I am busy this morning.'
+    - **meaning_ar:** نعم. «أنا مشغول هذا الصباح.»
+- **target_item_ids:** phrase-m04-001 · phrase-m04-002 · phrase-m04-003 · phrase-m04-004 · vocab-m04-001 · vocab-m04-002 · vocab-m04-003 · vocab-m04-006 · vocab-m04-012 · vocab-m04-013 · vocab-m04-019
+- **follow_up:** Can you answer this question now?
 
 ### الأخطاء الشائعة
 
@@ -577,7 +583,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: What does this mean?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m04-006 · phrase-m04-003
 
 #### `error-m04-002`
 
@@ -591,10 +597,10 @@
 - **error_type:** uncountable-noun
 - **wrong:** I need an information.
 - **correct:** I need some information.
-- **explanation_ar:** information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية.
+- **explanation_ar:** information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية. قارنه بـ example وهو اسم معدود يأخذ an.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I need some information.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m04-019 · phrase-m04-004
 
 #### `error-m04-003`
 
@@ -611,7 +617,7 @@
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Why are you late?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m04-011 · phrase-m04-005
 
 ### تدريبات النطق
 
@@ -628,8 +634,11 @@
 - **ipa_en_us:** /ˈkwes.tʃən/
 - **arpabet:** K W EH1 S CH AH0 N
 - **sound_focus:** initial cluster
+- **drill_type:** minimal-pair
 - **target_words:** question
 - **minimal_pairs:** quick / kick
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد تُحذف /w/ من /kw/.
 - **coaching_tip_ar:** قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة.
 - **evidence_scope:** speech
@@ -638,20 +647,23 @@
 #### `pronunciation-m04-002`
 
 - **id:** `pronunciation-m04-002`
-- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ALYAMI-ALATHWARY-2021-CLUSTERS`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
 - **intent:** questions
 - **formality:** neutral
 - **tags:** questions · pronunciation · General-American
 - **evidence_status:** peer_reviewed
-- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** answer
 - **ipa_en_us:** /ˈæn.sɚ/
 - **arpabet:** AE1 N S ER0
-- **sound_focus:** final cluster
+- **sound_focus:** silent w and the medial /ns/ sequence
+- **drill_type:** contrast-buildup
 - **target_words:** answer
-- **minimal_pairs:** answer / ant
-- **saudi_learner_challenge:** قد تُختزل الأصوات غير المألوفة في النهاية.
-- **coaching_tip_ar:** قسّم الكلمة إلى مقطعين ثم صلهما من دون حذف.
+- **minimal_pairs:** —
+- **contrast_drills:** answer → /ˈæn.sɚ/ بلا صوت /w/ · an · sɚ — مقطعان بلا حركة فاصلة
+- **stress_drills:** —
+- **saudi_learner_challenge:** الحرف w في answer لا يُنطق، وقد يُقحم صوت /w/ أو تُضاف حركة داخل تتابع /ns/ في وسط الكلمة.
+- **coaching_tip_ar:** انطقها مقطعين: /ˈæn/ ثم /sɚ/، بلا صوت /w/ وبلا حركة بين /n/ و/s/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/answer
 
@@ -757,43 +769,49 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** questions · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored A2 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة checking-understanding بمستوى A2. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يطلب المتعلم الإعادة والتوضيح بصيغة مهذبة بمستوى A2. · يتحقق المتعلم من الشخص والوقت المناسبين لطرح سؤال لاحق.
+- **situation:** المتعلم لم يفهم تعليمات المعلم فيطلب الإعادة والتوضيح ثم يتأكد من طريقة السؤال لاحقًا.
+- **teacher_role:** يعطي تعليمات، يعيدها بوضوح، ويحدد قناة السؤال لاحقًا.
+- **learner_role:** يطلب الإعادة، يعلن عدم تأكده، ثم يسأل عن الشخص والوقت المناسبين.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Could you repeat and explain that?
-    - **tts_text:** Could you repeat and explain that?
-    - **meaning_ar:** هل يمكنك إعادة ذلك وشرحه؟
+    - **display_text:** Please open the book and read the first line.
+    - **tts_text:** Please open the book and read the first line.
+    - **meaning_ar:** افتح الكتاب واقرأ السطر الأول من فضلك.
   - **2**
     - **speaker:** learner
-    - **display_text:** I'm not sure I understand.
-    - **tts_text:** I'm not sure I understand.
-    - **meaning_ar:** لست متأكدًا أنني فهمت.
+    - **display_text:** I'm sorry. Could you repeat and explain that?
+    - **tts_text:** I'm sorry. Could you repeat and explain that?
+    - **meaning_ar:** عذرًا. هل يمكنك إعادة ذلك وشرحه؟
   - **3**
     - **speaker:** teacher
-    - **display_text:** Who should I ask, and when?
-    - **tts_text:** Who should I ask, and when?
-    - **meaning_ar:** من أسأل، ومتى؟
+    - **display_text:** Of course. Open the book, then read the first line.
+    - **tts_text:** Of course. Open the book, then read the first line.
+    - **meaning_ar:** بالطبع. افتح الكتاب، ثم اقرأ السطر الأول.
   - **4**
     - **speaker:** learner
-    - **display_text:** Which option is correct?
-    - **tts_text:** Which option is correct?
-    - **meaning_ar:** أي خيار هو الصحيح؟
+    - **display_text:** I'm not sure I understand. Which line is first?
+    - **tts_text:** I'm not sure I understand. Which line is first?
+    - **meaning_ar:** لست متأكدًا أنني فهمت. أي سطر هو الأول؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Is there anything else?
-    - **tts_text:** Is there anything else?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** The line under the title.
+    - **tts_text:** The line under the title.
+    - **meaning_ar:** السطر الذي تحت العنوان.
   - **6**
     - **speaker:** learner
-    - **display_text:** No, that's all for now.
-    - **tts_text:** No, that's all for now.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m04-006 · vocab-m04-004 · vocab-m04-005 · phrase-m04-007 · vocab-m04-008 · vocab-m04-007 · phrase-m04-008 · vocab-m04-015 · vocab-m04-001 · vocab-m04-014 · phrase-m04-009 · vocab-m04-017
-- **follow_up:** Is there anything else?
+    - **display_text:** Now I understand. Who should I ask, and when, if I have another question?
+    - **tts_text:** Now I understand. Who should I ask, and when, if I have another question?
+    - **meaning_ar:** الآن فهمت. من أسأل، ومتى، إذا كان لدي سؤال آخر؟
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Ask me after class, or send a message any time.
+    - **tts_text:** Ask me after class, or send a message any time.
+    - **meaning_ar:** اسألني بعد الحصة، أو أرسل رسالة في أي وقت.
+- **target_item_ids:** phrase-m04-006 · phrase-m04-007 · phrase-m04-008 · vocab-m04-001 · vocab-m04-004 · vocab-m04-005 · vocab-m04-007 · vocab-m04-008 · vocab-m04-014 · vocab-m04-015 · vocab-m04-017
+- **follow_up:** Who should I ask, and when?
 
 ### الأخطاء الشائعة
 
@@ -812,7 +830,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Where do you work?
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m04-013 · phrase-m04-004
 
 #### `error-m04-005`
 
@@ -829,7 +847,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Could you tell me where the station is?
 - **evidence_scope:** both
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m04-012 · phrase-m04-012
 
 ### تدريبات النطق
 
@@ -846,8 +864,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ɪkˈspleɪn/
 - **arpabet:** IH0 K S P L EY1 N
 - **sound_focus:** vowel insertion
+- **drill_type:** minimal-pair
 - **target_words:** explain
 - **minimal_pairs:** play / pay
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد تُضاف حركة داخل /spl/ أو /pl/.
 - **coaching_tip_ar:** ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله.
 - **evidence_scope:** speech
@@ -866,8 +887,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /rɪˈpiːt/
 - **arpabet:** R IH0 P IY1 T
 - **sound_focus:** /ɪ/ and /iː/
+- **drill_type:** minimal-pair
 - **target_words:** repeat
 - **minimal_pairs:** sit / seat
+- **contrast_drills:** —
+- **stress_drills:** —
 - **saudi_learner_challenge:** قد يقصر /iː/ أو يطول /ɪ/.
 - **coaching_tip_ar:** قارن الطول وشكل الفم، لا الطول وحده.
 - **evidence_scope:** speech
@@ -974,38 +998,59 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **formality:** polite-neutral
 - **tags:** questions · dialogue · en-US · B1
 - **evidence_status:** authored_and_checked
-- **evidence_note:** Project-authored B1 dialogue; CEFR supports the performance level and Cambridge supports the vocabulary/functional range.
-- **learning_outcomes:** يؤدي المتعلم وظيفة extended-follow-up بمستوى B1. · يستخدم عناصر الوحدة المستهدفة ويضيف متابعة واحدة على الأقل.
-- **teacher_role:** يفتح الموقف ويطلب أو يقدم معلومة مناسبة للمستوى.
-- **learner_role:** يجيب، يضيف معلومة، ويحافظ على استمرار المحادثة.
+- **evidence_note:** Project-authored B1 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
+- **learning_outcomes:** يستفسر المتعلم عن سبب تغيير ويطلب ملخصًا منظمًا بمستوى B1. · يتحقق المتعلم من معلومة ثم يطلب متابعة مستقبلية.
+- **situation:** تغيّر جدول الحصص: المتعلم يسأل عن السبب ثم يطلب ملخصًا ويتحقق من التفاصيل.
+- **teacher_role:** يعلن التغيير، يعطي السبب، ويلخص الترتيب الجديد.
+- **learner_role:** يسأل عن السبب، يطلب ملخصًا، يتحقق، ثم يطلب متابعة.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Could you give me a summary of how this works?
-    - **tts_text:** Could you give me a summary of how this works?
-    - **meaning_ar:** هل يمكنك إعطائي ملخصًا عن كيفية عمل هذا؟
+    - **display_text:** We changed the class schedule this week.
+    - **tts_text:** We changed the class schedule this week.
+    - **meaning_ar:** غيّرنا جدول الحصص هذا الأسبوع.
   - **2**
     - **speaker:** learner
-    - **display_text:** Do you really mean that?
-    - **tts_text:** Do you really mean that?
-    - **meaning_ar:** هل تقصد ذلك فعلًا؟
+    - **display_text:** Why did it change?
+    - **tts_text:** Why did it change?
+    - **meaning_ar:** لماذا تغير؟
   - **3**
     - **speaker:** teacher
-    - **display_text:** Maybe you could tell me what happened next.
-    - **tts_text:** Maybe you could tell me what happened next.
-    - **meaning_ar:** ربما يمكنك إخباري بما حدث بعد ذلك.
+    - **display_text:** Because the building is closed for repairs on Sunday.
+    - **tts_text:** Because the building is closed for repairs on Sunday.
+    - **meaning_ar:** لأن المبنى مغلق للصيانة يوم الأحد.
   - **4**
     - **speaker:** learner
-    - **display_text:** What would you suggest as the next step?
-    - **tts_text:** What would you suggest as the next step?
-    - **meaning_ar:** متابعة تحافظ على استمرار الحوار.
+    - **display_text:** I see. Could you give me a summary of how this works now?
+    - **tts_text:** I see. Could you give me a summary of how this works now?
+    - **meaning_ar:** فهمت. هل يمكنك إعطائي ملخصًا عن كيفية سير الأمر الآن؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Let's continue from there.
-    - **tts_text:** Let's continue from there.
-    - **meaning_ar:** استجابة ختامية طبيعية.
-- **target_item_ids:** phrase-m04-010 · vocab-m04-020 · vocab-m04-016 · phrase-m04-011 · vocab-m04-010 · vocab-m04-006 · phrase-m04-012 · vocab-m04-009 · vocab-m04-012
-- **follow_up:** What would you suggest as the next step?
+    - **display_text:** We meet online on Sunday and in class on Tuesday.
+    - **tts_text:** We meet online on Sunday and in class on Tuesday.
+    - **meaning_ar:** نلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء.
+  - **6**
+    - **speaker:** learner
+    - **display_text:** Do you really mean every week?
+    - **tts_text:** Do you really mean every week?
+    - **meaning_ar:** هل تقصد فعلًا كل أسبوع؟
+  - **7**
+    - **speaker:** teacher
+    - **display_text:** Yes, every week until the repairs finish.
+    - **tts_text:** Yes, every week until the repairs finish.
+    - **meaning_ar:** نعم، كل أسبوع حتى تنتهي الصيانة.
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Maybe you could tell me what happens after that.
+    - **tts_text:** Maybe you could tell me what happens after that.
+    - **meaning_ar:** ربما يمكنك إخباري بما يحدث بعد ذلك.
+  - **9**
+    - **speaker:** teacher
+    - **display_text:** I will send the new schedule as soon as it is ready.
+    - **tts_text:** I will send the new schedule as soon as it is ready.
+    - **meaning_ar:** سأرسل الجدول الجديد فور جهوزه.
+- **target_item_ids:** phrase-m04-005 · phrase-m04-010 · phrase-m04-011 · phrase-m04-012 · vocab-m04-009 · vocab-m04-010 · vocab-m04-011 · vocab-m04-012 · vocab-m04-016 · vocab-m04-018 · vocab-m04-020
+- **follow_up:** Maybe you could tell me what happens after that.
 
 ### الأخطاء الشائعة
 
@@ -1024,7 +1069,7 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
 - **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Explain this to me.
 - **evidence_scope:** writing
-- **target_item_ids:** —
+- **target_item_ids:** vocab-m04-005 · phrase-m04-006
 
 ### تدريبات النطق
 
@@ -1041,8 +1086,11 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **ipa_en_us:** /ˌʌn.dɚˈstænd/
 - **arpabet:** AH2 N D ER0 S T AE1 N D
 - **sound_focus:** word stress
+- **drill_type:** stress-placement
 - **target_words:** understand
-- **minimal_pairs:** present noun / present verb
+- **minimal_pairs:** —
+- **contrast_drills:** —
+- **stress_drills:** present noun / present verb
 - **saudi_learner_challenge:** قد يقع الضغط على المقطع غير الصحيح.
 - **coaching_tip_ar:** حدد المقطع المشدد ثم خفف المقاطع الأخرى.
 - **evidence_scope:** speech

@@ -10,8 +10,20 @@
 | Merged SHA (INT-P01) | `791c0a1368df9a6585cb5a0f3f7ccb377e3628f8` |
 | merge-base | `dca53f032e065b11bb935f1c4b8e550fdaa30a8a` (EXP-06E) |
 | Merge commit | `5f2775ef5fc723f8222904d312af6ad7794e045f` |
-| Final SHA | `ac4cc493b2894bf4dfbca84367ed22abb99c8984` |
+| Final SHA | رأس الفرع بعد سلسلة §1.1 (آخر commit فيها) |
 | GitHub | https://github.com/nejmaldeen/suadi-inglish/tree/int/p02-content-voice-structural-combination |
+
+### 1.1 سلسلة الـcommits على هذا الفرع
+
+| # | SHA | الوصف |
+| --- | --- | --- |
+| 1 | `5f2775e` | merge — دمج INT-P01 داخل قاعدة EXP-08A بـ`--no-ff` |
+| 2 | `ac4cc49` | test — توسيع قاعدة حارس العزل إلى EXP-08A (§8) |
+| 3 | `b776ff3` | docs — هذا التسليم |
+| 4 | `4794b5e` | docs — توضيح سلوك نهايات الأسطر (§11) |
+| 5 | (هذا الـcommit) | docs — تثبيت سلسلة الـcommits بدل SHA ذاتي المرجع |
+
+لا تغييرات شيفرة تشغيلية بعد الـcommit رقم 2؛ الباقي توثيق فقط.
 
 الـmerge-base المرصود طابق المتوقع `dca53f0` تمامًا قبل الدمج.
 

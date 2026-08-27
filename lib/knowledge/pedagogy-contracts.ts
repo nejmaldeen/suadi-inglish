@@ -80,6 +80,13 @@ export interface CoverageAuditRow {
   lower_support_item_count: number;
   is_sparse: boolean;
   scarcity_reasons: string[];
+  /**
+   * EXP-08A.1 — whether this module/level could be taught by a live tutor today. It is false
+   * everywhere while the pack has no native en-US signoff, and it carries the extra, separate
+   * reason when the context has too little exact-level content of its own (M08/B1).
+   */
+  live_tutor_eligible: boolean;
+  live_tutor_block_reasons: string[];
 }
 
 export interface CoachGroundingItem {
@@ -88,6 +95,14 @@ export interface CoachGroundingItem {
   cefr_level: CefrLevel;
   content_type: LessonContentType;
   teaching_text: string;
+  /**
+   * EXP-08A.2 (QA-03 H-2) — the surface that is actually safe to hand to TTS. `teaching_text`
+   * stays a short label meant for the Arabic coaching instruction (e.g. a bare word or a
+   * "wrong → correct" pair); reusing it for speech produced isolated vocabulary words, raw IPA,
+   * and correction arrows reaching the learner's ears. `spoken_text` is always a real spoken-form
+   * sentence or word for its content_type — see grounding.ts's `spokenText()`.
+   */
+  spoken_text: string;
   meaning_or_guidance_ar: string;
   source_ids: string[];
   selection_reason: string;

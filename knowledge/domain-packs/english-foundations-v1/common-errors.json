@@ -8,26 +8,29 @@
     "tags": [
       "greetings",
       "common-error",
-      "grammar"
+      "copula-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "copula-be",
     "wrong": "My name Ahmed.",
     "correct": "My name is Ahmed.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: My name is Ahmed.",
-    "evidence_scope": "writing",
+    "explanation_ar": "الجملة الاسمية تصح في العربية بلا فعل، لكن الإنجليزية تحتاج فعل الكينونة. هنا سقط is بين الفاعل My name والخبر Ahmed.",
+    "corrective_feedback": "أضف is بين My name و Ahmed: My name is Ahmed.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m01-007",
-      "phrase-m01-001"
-    ]
+      "phrase-m01-001",
+      "dialogue-m01-001"
+    ],
+    "grounding_note": "phrase-m01-001 هو الجملة المصححة نفسها بصيغة أخرى (Hello, my name is Amal)، وdialogue-m01-001 ينطقها داخل تعارف حقيقي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m01-002",
@@ -38,26 +41,29 @@
     "tags": [
       "greetings",
       "common-error",
-      "literal-translation"
+      "redundant-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "redundant-be",
     "wrong": "I am come from Riyadh.",
     "correct": "I come from Riyadh.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I come from Riyadh.",
-    "evidence_scope": "writing",
+    "explanation_ar": "لا يجتمع فعل الكينونة am مع فعل رئيسي في المضارع البسيط. إما I am from Riyadh وإما I come from Riyadh، ولا تُجمع الصيغتان.",
+    "corrective_feedback": "احذف am واترك الفعل الرئيسي وحده: I come from Riyadh.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m01-010",
-      "phrase-m01-003"
-    ]
+      "phrase-m01-004",
+      "dialogue-m01-001"
+    ],
+    "grounding_note": "phrase-m01-004 يمارس المضارع البسيط بلا am (I live in Riyadh)، وdialogue-m01-001 يقابله بصيغة الكينونة وحدها (I'm from Riyadh)؛ التقابل يوضح أن الصيغتين لا تجتمعان.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m01-003",
@@ -68,26 +74,29 @@
     "tags": [
       "greetings",
       "common-error",
-      "preposition"
+      "verb-complement"
     ],
     "source_ids": [
-      "SRC-KSU-ARTICLES-PREPOSITIONS"
+      "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "preposition",
+    "error_type": "verb-complement",
     "wrong": "Nice to meet with you.",
     "correct": "Nice to meet you.",
-    "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Nice to meet you.",
+    "explanation_ar": "الفعل meet في معنى التعارف يأخذ مفعولًا مباشرًا بلا حرف جر. إضافة with تنقل تركيب «يتقابل مع» العربي حرفيًا.",
+    "corrective_feedback": "احذف with بعد meet: Nice to meet you.",
     "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m01-008",
       "phrase-m01-002"
-    ]
+    ],
+    "grounding_note": "مثال vocab-m01-008 وphrase-m01-002 كلاهما ينطق meet you بلا حرف جر.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m01-004",
@@ -98,26 +107,29 @@
     "tags": [
       "greetings",
       "common-error",
-      "grammar"
+      "question-formation"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "question-formation",
     "wrong": "How you are?",
     "correct": "How are you?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: How are you?",
-    "evidence_scope": "writing",
+    "explanation_ar": "في السؤال المباشر بأداة استفهام يتقدم فعل الكينونة على الفاعل: How + are + you. ترتيب الجملة الخبرية (you are) لا يصلح للسؤال.",
+    "corrective_feedback": "قدّم are على you: How are you?",
+    "evidence_scope": "both",
     "target_item_ids": [
       "phrase-m01-003",
       "phrase-m01-010"
-    ]
+    ],
+    "grounding_note": "phrase-m01-003 يمارس تقديم are على الفاعل بعد أداة الاستفهام، وphrase-m01-010 يمارس التقديم نفسه مع فعل مساعد (Have we met before?).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m01-005",
@@ -128,26 +140,29 @@
     "tags": [
       "greetings",
       "common-error",
-      "grammar"
+      "copula-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "copula-be",
     "wrong": "What your name?",
     "correct": "What is your name?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: What is your name?",
-    "evidence_scope": "writing",
+    "explanation_ar": "سقط فعل الكينونة is من السؤال. أداة الاستفهام وحدها لا تكفي؛ التركيب هو What + is + your name.",
+    "corrective_feedback": "أضف is بعد What: What is your name?",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m01-007",
       "phrase-m01-005"
-    ]
+    ],
+    "grounding_note": "مثال vocab-m01-007 هو الجملة المصححة نفسها، وphrase-m01-005 يمارسها بالصيغة المختصرة what's.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m01-006",
@@ -171,46 +186,19 @@
     "error_type": "subject-repetition",
     "wrong": "My friend he lives in Jeddah.",
     "correct": "My friend lives in Jeddah.",
-    "explanation_ar": "لا تكرر الفاعل باسم ثم ضمير داخل الجملة البسيطة نفسها.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: My friend lives in Jeddah.",
+    "explanation_ar": "ذُكر الفاعل مرتين: اسمًا (My friend) ثم ضميرًا (he) داخل الجملة نفسها. الإنجليزية تذكر الفاعل مرة واحدة في الجملة البسيطة.",
+    "corrective_feedback": "احذف الضمير he واترك الاسم فاعلًا وحيدًا: My friend lives in Jeddah.",
     "evidence_scope": "contrastive",
     "target_item_ids": [
-      "vocab-m01-011",
-      "vocab-m01-019"
-    ]
+      "phrase-m01-006",
+      "dialogue-m01-002"
+    ],
+    "grounding_note": "phrase-m01-006 جملة بفاعل اسمي واحد بلا ضمير مكرر (My last name is Alharbi)، وdialogue-m01-002 يسمّي الشخص في جملة ثم يستعمل الضمير في جملة جديدة (He starts today too)، وهو التقابل المباشر مع تكرار الفاعل داخل الجملة الواحدة.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m02-001",
-    "module": "M02",
-    "cefr_level": "A1",
-    "intent": "self-family",
-    "formality": "neutral",
-    "tags": [
-      "self-family",
-      "common-error",
-      "grammar"
-    ],
-    "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
-    ],
-    "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
-    "needs_native_review": false,
-    "native_review_note": null,
-    "runtime_status": "approved",
-    "error_type": "grammar",
-    "wrong": "I have 25 years.",
-    "correct": "I am 25 years old.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I am 25 years old.",
-    "evidence_scope": "writing",
-    "target_item_ids": [
-      "vocab-m02-014",
-      "phrase-m02-007"
-    ]
-  },
-  {
-    "id": "error-m02-002",
     "module": "M02",
     "cefr_level": "A1",
     "intent": "self-family",
@@ -224,20 +212,56 @@
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
     "error_type": "literal-translation",
+    "wrong": "I have 25 years.",
+    "correct": "I am 25 years old.",
+    "explanation_ar": "العربية تقول «عندي ٢٥ سنة»، لكن الإنجليزية تعبّر عن العمر بفعل الكينونة: be + العدد + years old، لا بالفعل have.",
+    "corrective_feedback": "استبدل have بـ am وأضف old: I am 25 years old.",
+    "evidence_scope": "both",
+    "target_item_ids": [
+      "vocab-m02-010",
+      "phrase-m02-007"
+    ],
+    "grounding_note": "كلاهما يذكر العمر بالصيغة نفسها: is + العدد + years old.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
+  },
+  {
+    "id": "error-m02-002",
+    "module": "M02",
+    "cefr_level": "A1",
+    "intent": "self-family",
+    "formality": "neutral",
+    "tags": [
+      "self-family",
+      "common-error",
+      "subject-verb-agreement"
+    ],
+    "source_ids": [
+      "SRC-ALSOFI-2022-SYNTAX"
+    ],
+    "evidence_status": "peer_reviewed",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "needs_native_review": false,
+    "native_review_note": null,
+    "runtime_status": "approved",
+    "error_type": "subject-verb-agreement",
     "wrong": "He have brothers.",
     "correct": "He has brothers.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: He has brothers.",
-    "evidence_scope": "writing",
+    "explanation_ar": "مع He/She/It في المضارع البسيط يتحول have إلى has. الخطأ في مطابقة الفعل للفاعل المفرد الغائب، لا في معنى الجملة.",
+    "corrective_feedback": "حوّل have إلى has مع He: He has brothers.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m02-005",
+      "phrase-m02-006",
       "phrase-m02-003"
-    ]
+    ],
+    "grounding_note": "phrase-m02-006 يمارس مطابقة الفعل للمفرد الغائب (My wife works)، وphrase-m02-003 يقابله بصيغة المتكلم (I have) ليتضح أن الفرق في المطابقة وحدها.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m02-003",
@@ -248,7 +272,7 @@
     "tags": [
       "self-family",
       "common-error",
-      "grammar"
+      "existential-there"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
@@ -258,16 +282,19 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "existential-there",
     "wrong": "My family is five people.",
     "correct": "There are five people in my family.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: There are five people in my family.",
+    "explanation_ar": "الإنجليزية لا تجعل العائلة نفسها مساوية للعدد. عدد الأفراد يُذكر بصيغة الوجود There are + العدد + الاسم، ثم يُذكر الانتماء بـ in my family.",
+    "corrective_feedback": "ابدأ بـ There are ثم العدد، واجعل my family بعد in: There are five people in my family.",
     "evidence_scope": "writing",
     "target_item_ids": [
-      "vocab-m02-001",
-      "phrase-m02-001"
-    ]
+      "phrase-m02-003",
+      "phrase-m02-005"
+    ],
+    "grounding_note": "العنصران يمارسان الطريقة الإنجليزية لذكر عدد أفراد الأسرة بجعل الشخص فاعلًا (I have one brother and one sister / We have one child)، وهو البديل الوظيفي المباشر لصيغة There are. لا يوجد داخل M02 عنصر معتمد يمارس There are نفسها، وهذا دَين مسجل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m02-004",
@@ -291,13 +318,15 @@
     "error_type": "preposition",
     "wrong": "I am married with Sara.",
     "correct": "I am married to Sara.",
-    "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I am married to Sara.",
+    "explanation_ar": "الصفة married تُتبع بـ to لا with عند ذكر الشريك. حرف الجر هنا جزء من التعبير الثابت وليس ترجمة لـ«مع».",
+    "corrective_feedback": "بدّل with بـ to: I am married to Sara.",
     "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m02-012",
-      "phrase-m02-008"
-    ]
+      "vocab-m02-012"
+    ],
+    "grounding_note": "مثال vocab-m02-012 هو الصيغة المصححة نفسها: I am married to Reem.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m02-005",
@@ -308,26 +337,29 @@
     "tags": [
       "self-family",
       "common-error",
-      "grammar"
+      "redundant-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "redundant-be",
     "wrong": "She is study.",
     "correct": "She studies.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: She studies.",
-    "evidence_scope": "writing",
+    "explanation_ar": "study فعل رئيسي، فلا يسبقه is في المضارع البسيط. ومع She يأخذ الفعل النهاية -es: She studies.",
+    "corrective_feedback": "احذف is وأضف -es إلى الفعل: She studies.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m02-008",
+      "vocab-m02-006",
       "phrase-m02-006"
-    ]
+    ],
+    "grounding_note": "مثال vocab-m02-006 يمارس studies نفسها بلا is (My sister studies medicine)، وphrase-m02-006 يمارس النمط ذاته بفعل آخر.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m02-006",
@@ -338,26 +370,29 @@
     "tags": [
       "self-family",
       "common-error",
-      "literal-translation"
+      "verb-complement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "verb-complement",
     "wrong": "I enjoy to read.",
     "correct": "I enjoy reading.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I enjoy reading.",
-    "evidence_scope": "writing",
+    "explanation_ar": "بعد الفعل enjoy يأتي الفعل بصيغة -ing لا بصيغة to + مصدر. الخطأ في نوع مكمّل الفعل، لا في المعنى.",
+    "corrective_feedback": "حوّل to read إلى reading: I enjoy reading.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m02-016",
       "phrase-m02-011"
-    ]
+    ],
+    "grounding_note": "كلاهما يمارس enjoy + فعل بصيغة -ing (enjoy cooking / enjoy talking).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m03-001",
@@ -382,13 +417,16 @@
     "wrong": "I have usually breakfast at seven.",
     "correct": "I usually have breakfast at seven.",
     "explanation_ar": "ظرف التكرار مثل usually يأتي قبل الفعل الرئيسي، ولا يُوضع بين الفعل ومفعوله. الموضع الأوسط هو المحايد في الجملة الخبرية العادية؛ ويبقى الموضع النهائي ممكنًا في سياق التوكيد أو المقابلة، فلا يوصف بأنه خطأ مطلق.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I usually have breakfast at seven.",
+    "corrective_feedback": "انقل usually إلى ما قبل الفعل الرئيسي: I usually have breakfast at seven.",
     "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m03-012",
-      "vocab-m03-003",
-      "phrase-m03-006"
-    ]
+      "phrase-m03-006",
+      "phrase-m03-009"
+    ],
+    "grounding_note": "phrase-m03-009 يمارس الموضع الصحيح تمامًا: ظرف التكرار قبل الفعل ومفعوله (always have lunch)، وهو التقابل المباشر مع حشر الظرف بين have وbreakfast؛ وvocab-m03-012 وphrase-m03-006 يمارسان الموضع الأوسط نفسه.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m03-002",
@@ -399,26 +437,29 @@
     "tags": [
       "routine",
       "common-error",
-      "literal-translation"
+      "subject-verb-agreement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "subject-verb-agreement",
     "wrong": "He go to work.",
     "correct": "He goes to work.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: He goes to work.",
-    "evidence_scope": "writing",
+    "explanation_ar": "مع He/She/It يأخذ الفعل في المضارع البسيط النهاية -es: goes. الخطأ في المطابقة، لا في اختيار الفعل.",
+    "corrective_feedback": "أضف -es إلى go مع He: He goes to work.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m03-010",
+      "vocab-m03-006",
       "phrase-m03-004"
-    ]
+    ],
+    "grounding_note": "مثال vocab-m03-006 يمارس المطابقة نفسها بفاعل مفرد غائب وفي السياق نفسه (She arrives at work early)، وphrase-m03-004 يقابله بصيغة المتكلم (I drive to work).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m03-003",
@@ -429,26 +470,29 @@
     "tags": [
       "routine",
       "common-error",
-      "grammar"
+      "redundant-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "redundant-be",
     "wrong": "I am go daily.",
     "correct": "I go daily.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I go daily.",
-    "evidence_scope": "writing",
+    "explanation_ar": "لا يسبق فعل الكينونة am الفعل الرئيسي في المضارع البسيط. الصواب I go، أو I am going إذا أردت المضارع المستمر.",
+    "corrective_feedback": "احذف am: I go daily.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m03-001",
       "phrase-m03-001"
-    ]
+    ],
+    "grounding_note": "كلاهما يمارس المضارع البسيط للمتكلم بلا am (I wake up at six).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m03-004",
@@ -459,26 +503,29 @@
     "tags": [
       "routine",
       "common-error",
-      "grammar"
+      "collocation"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "collocation",
     "wrong": "I take breakfast.",
     "correct": "I have breakfast.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I have breakfast.",
-    "evidence_scope": "writing",
+    "explanation_ar": "الوجبات في الإنجليزية الأمريكية تقترن بالفعل have (أو eat) لا بالفعل take. التركيب سليم نحويًا لكنه غير مستعمل.",
+    "corrective_feedback": "استبدل take بـ have: I have breakfast.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m03-003",
       "phrase-m03-003"
-    ]
+    ],
+    "grounding_note": "كلاهما يمارس الاقتران الصحيح have + breakfast.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m03-005",
@@ -489,26 +536,29 @@
     "tags": [
       "routine",
       "common-error",
-      "grammar"
+      "preposition"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "preposition",
     "wrong": "I return to home.",
     "correct": "I return home.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I return home.",
-    "evidence_scope": "writing",
+    "explanation_ar": "كلمة home بعد أفعال الحركة تعمل عمل الظرف، فلا يسبقها to. قارن: go home، come home، walk home.",
+    "corrective_feedback": "احذف to قبل home: I return home.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m03-011",
+      "vocab-m03-005",
       "phrase-m03-005"
-    ]
+    ],
+    "grounding_note": "كلاهما يستعمل home بلا حرف جر بعد فعل الحركة (leave home / walk home).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m03-006",
@@ -532,13 +582,15 @@
     "error_type": "past-tense",
     "wrong": "Yesterday I go to bed at eleven.",
     "correct": "Yesterday I went to bed at eleven.",
-    "explanation_ar": "وجود yesterday يضع الحدث في الماضي، لذلك استخدم صيغة الماضي.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Yesterday I went to bed at eleven.",
+    "explanation_ar": "كلمة Yesterday تضع الحدث في الماضي، فيجب أن يتحول go إلى went. المشكلة في زمن الفعل لا في ترتيب الجملة.",
+    "corrective_feedback": "حوّل go إلى went مع Yesterday: Yesterday I went to bed at eleven.",
     "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m03-020",
-      "phrase-m03-012"
-    ]
+      "dialogue-m03-003"
+    ],
+    "grounding_note": "dialogue-m03-003 يمارس التعبير نفسه go to bed في المضارع ضمن حديث عن العادة، فالتقابل بينه وبين المثال المصحح يبيّن أن Yesterday وحدها هي التي تفرض went. لا يوجد داخل M03 عنصر معتمد يمارس الماضي البسيط، وهذا دَين مسجل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m04-001",
@@ -549,26 +601,29 @@
     "tags": [
       "questions",
       "common-error",
-      "grammar"
+      "question-formation"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "question-formation",
     "wrong": "What means this?",
     "correct": "What does this mean?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: What does this mean?",
-    "evidence_scope": "writing",
+    "explanation_ar": "في السؤال بأداة استفهام مع فعل عادي تُستخدم does مع المفرد الغائب ويبقى الفعل في صيغته الأصلية: What does this mean؟ ولا يُقدَّم الفعل على الفاعل كما في العربية.",
+    "corrective_feedback": "أدخل does وأعد الفعل إلى أصله: What does this mean?",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m04-006",
       "phrase-m04-003"
-    ]
+    ],
+    "grounding_note": "مثال vocab-m04-006 وphrase-m04-003 كلاهما هو التركيب المصحح نفسه (What does this word mean?).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m04-002",
@@ -592,13 +647,16 @@
     "error_type": "uncountable-noun",
     "wrong": "I need an information.",
     "correct": "I need some information.",
-    "explanation_ar": "information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية. قارنه بـ example وهو اسم معدود يأخذ an.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I need some information.",
+    "explanation_ar": "information اسم غير معدود؛ لا يأخذ an ولا صيغة جمع. يُستعمل معه some أو يُترك بلا أداة. قارنه بـ example وهو اسم معدود يأخذ an.",
+    "corrective_feedback": "استبدل an بـ some مع الاسم غير المعدود: I need some information.",
     "evidence_scope": "writing",
     "target_item_ids": [
       "vocab-m04-019",
       "phrase-m04-004"
-    ]
+    ],
+    "grounding_note": "العنصران يمارسان an example، وهو الاسم المعدود الذي يقابل information غير المعدود؛ التقابل مقصود ومذكور صراحة في الشرح.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m04-003",
@@ -609,26 +667,29 @@
     "tags": [
       "questions",
       "common-error",
-      "grammar"
+      "question-formation"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "question-formation",
     "wrong": "Why you are late?",
     "correct": "Why are you late?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Why are you late?",
-    "evidence_scope": "writing",
+    "explanation_ar": "بعد أداة الاستفهام Why يتقدم فعل الكينونة are على الفاعل you. ترتيب الجملة الخبرية you are لا يصلح في السؤال المباشر.",
+    "corrective_feedback": "قدّم are على you: Why are you late?",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m04-011",
       "phrase-m04-005"
-    ]
+    ],
+    "grounding_note": "كلاهما ينطق السؤال المصحح نفسه (Why are you late?).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m04-004",
@@ -639,26 +700,29 @@
     "tags": [
       "questions",
       "common-error",
-      "grammar"
+      "question-formation"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "question-formation",
     "wrong": "Where you work?",
     "correct": "Where do you work?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Where do you work?",
-    "evidence_scope": "writing",
+    "explanation_ar": "السؤال بفعل عادي يحتاج do/does قبل الفاعل: Where do you work؟ حذف do يترك السؤال بترتيب جملة خبرية.",
+    "corrective_feedback": "أضف do قبل الفاعل: Where do you work?",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m04-013",
-      "phrase-m04-004"
-    ]
+      "phrase-m04-003"
+    ],
+    "grounding_note": "مثال vocab-m04-013 هو التركيب المصحح نفسه بفاعل آخر (Where does she work?)، وphrase-m04-003 يمارس do-support مع أداة استفهام أخرى.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m04-005",
@@ -682,13 +746,16 @@
     "error_type": "indirect-question",
     "wrong": "Could you tell me where is the station?",
     "correct": "Could you tell me where the station is?",
-    "explanation_ar": "في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Could you tell me where the station is?",
+    "explanation_ar": "في السؤال المضمّن داخل جملة أخرى يعود الترتيب إلى فاعل ثم فعل: where the station is. تقديم الفعل (is the station) خاص بالسؤال المباشر وحده.",
+    "corrective_feedback": "أعد الفاعل قبل الفعل داخل الجزء المضمّن: Could you tell me where the station is?",
     "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m04-012",
-      "phrase-m04-012"
-    ]
+      "phrase-m04-010",
+      "dialogue-m04-003"
+    ],
+    "grounding_note": "كلاهما يمارس سؤالًا مضمّنًا بترتيب فاعل ثم فعل (a summary of how this works).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m04-006",
@@ -699,26 +766,29 @@
     "tags": [
       "questions",
       "common-error",
-      "literal-translation"
+      "verb-complement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "verb-complement",
     "wrong": "Explain me this.",
     "correct": "Explain this to me.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Explain this to me.",
-    "evidence_scope": "writing",
+    "explanation_ar": "الفعل explain لا يأخذ مفعولًا غير مباشر بلا حرف جر. يأتي الشيء المشروح أولًا ثم الشخص بعد to: explain this to me.",
+    "corrective_feedback": "قدّم الشيء ثم أضف to قبل الشخص: Explain this to me.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m04-005",
       "phrase-m04-006"
-    ]
+    ],
+    "grounding_note": "كلاهما يضع الشيء المشروح مفعولًا مباشرًا بعد explain بلا مفعول غير مباشر (explain this rule / explain that).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m05-001",
@@ -729,26 +799,29 @@
     "tags": [
       "time",
       "common-error",
-      "grammar"
+      "preposition"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "preposition",
     "wrong": "at Monday",
     "correct": "on Monday",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: on Monday",
-    "evidence_scope": "writing",
+    "explanation_ar": "أيام الأسبوع تأخذ on: on Monday. حرف at يُستعمل مع أوقات الساعة، وin مع الشهور والسنوات والفترات.",
+    "corrective_feedback": "استبدل at بـ on مع اسم اليوم: on Monday.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m05-013",
-      "phrase-m05-007"
-    ]
+      "phrase-m05-007",
+      "dialogue-m05-002"
+    ],
+    "grounding_note": "كلاهما يمارس on مع اسم اليوم (an appointment on Tuesday).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m05-002",
@@ -759,26 +832,29 @@
     "tags": [
       "time",
       "common-error",
-      "literal-translation"
+      "preposition"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "preposition",
     "wrong": "in 3 p.m.",
     "correct": "at 3 p.m.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: at 3 p.m.",
-    "evidence_scope": "writing",
+    "explanation_ar": "أوقات الساعة تأخذ at: at 3 p.m. حرف in يُستعمل مع الفترات (in the morning) والشهور والسنوات.",
+    "corrective_feedback": "استبدل in بـ at مع وقت الساعة: at 3 p.m.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m05-005",
-      "phrase-m05-004"
-    ]
+      "phrase-m05-004",
+      "dialogue-m05-002"
+    ],
+    "grounding_note": "كلاهما يستعمل at مع نقطة زمنية محددة (at noon / Wednesday at four).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m05-003",
@@ -802,13 +878,16 @@
     "error_type": "preposition",
     "wrong": "in Sunday",
     "correct": "on Sunday",
-    "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: on Sunday",
+    "explanation_ar": "أيام الأسبوع تأخذ on لا in: on Sunday. حرف in يُحفظ للفترات الأطول مثل in July أو in the morning.",
+    "corrective_feedback": "استبدل in بـ on مع اسم اليوم: on Sunday.",
     "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m05-007",
-      "phrase-m05-007"
-    ]
+      "phrase-m05-007",
+      "dialogue-m05-002"
+    ],
+    "grounding_note": "كلاهما يمارس on مع اسم اليوم (an appointment on Tuesday).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m05-004",
@@ -819,26 +898,29 @@
     "tags": [
       "time",
       "common-error",
-      "grammar"
+      "article"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-ALHAISONI-2017-ARTICLES"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALHAISONI-2017-ARTICLES supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "article",
     "wrong": "I have appointment.",
     "correct": "I have an appointment.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I have an appointment.",
-    "evidence_scope": "writing",
+    "explanation_ar": "appointment اسم مفرد معدود، فيحتاج أداة تنكير an عند ذكره أول مرة. العربية لا تملك أداة تنكير، فيسقطها المتعلم.",
+    "corrective_feedback": "أضف an قبل الاسم المفرد المعدود: I have an appointment.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m05-013",
       "phrase-m05-007"
-    ]
+    ],
+    "grounding_note": "phrase-m05-007 هو الجملة المصححة نفسها، وvocab-m05-013 يمارس الأداة نفسها مع وصف إضافي (a dentist appointment).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m05-005",
@@ -849,7 +931,7 @@
     "tags": [
       "time",
       "common-error",
-      "grammar"
+      "copula-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
@@ -859,16 +941,19 @@
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "copula-be",
     "wrong": "The meeting delayed.",
     "correct": "The meeting is delayed.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: The meeting is delayed.",
+    "explanation_ar": "delayed هنا اسم مفعول يصف حالة الاجتماع، فيحتاج فعل الكينونة is قبله. بدون is تُقرأ الجملة كأن الاجتماع هو من أخّر شيئًا آخر.",
+    "corrective_feedback": "أضف is قبل delayed: The meeting is delayed.",
     "evidence_scope": "writing",
     "target_item_ids": [
-      "vocab-m05-019",
-      "phrase-m05-009"
-    ]
+      "dialogue-m05-002",
+      "phrase-m05-011"
+    ],
+    "grounding_note": "كلاهما يمارس فعل الكينونة قبل الوصف (Wednesday at four is open / I will be late)، وهو العنصر الساقط في الخطأ. لا يوجد داخل M05 عنصر معتمد يمارس المبني للمجهول، وهذا دَين مسجل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m05-006",
@@ -879,26 +964,29 @@
     "tags": [
       "time",
       "common-error",
-      "literal-translation"
+      "fixed-expression"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "fixed-expression",
     "wrong": "tomorrow at morning",
     "correct": "tomorrow morning",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: tomorrow morning",
-    "evidence_scope": "writing",
+    "explanation_ar": "مع tomorrow وyesterday وthis تُحذف أداة الجر وأداة التعريف: tomorrow morning. صيغة in the morning صحيحة وحدها لكنها لا تُجمع مع tomorrow.",
+    "corrective_feedback": "احذف at واكتب الكلمتين متتاليتين: tomorrow morning.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m05-009",
       "phrase-m05-005"
-    ]
+    ],
+    "grounding_note": "كلاهما يستعمل today/tomorrow/yesterday ظروف زمن بلا حرف جر ولا أداة تعريف.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m06-001",
@@ -909,26 +997,29 @@
     "tags": [
       "shopping",
       "common-error",
-      "grammar"
+      "subject-verb-agreement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "subject-verb-agreement",
     "wrong": "How much is these?",
     "correct": "How much are these?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: How much are these?",
-    "evidence_scope": "writing",
+    "explanation_ar": "these جمع، فيجب أن يكون فعل الكينونة are لا is. الخطأ في مطابقة الفعل للمشار إليه الجمع.",
+    "corrective_feedback": "حوّل is إلى are مع these: How much are these?",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m06-001",
-      "phrase-m06-001"
-    ]
+      "phrase-m06-001",
+      "phrase-m06-005"
+    ],
+    "grounding_note": "العنصران يمارسان مطابقة فعل الكينونة للمفرد (What is the price / this one is cheap)، وهو التقابل المباشر مع مطابقة الجمع المطلوبة في these are. لا يوجد داخل M06 عنصر معتمد بفاعل جمع مع be، وهذا دَين مسجل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m06-002",
@@ -939,26 +1030,29 @@
     "tags": [
       "shopping",
       "common-error",
-      "literal-translation"
+      "verb-complement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "verb-complement",
     "wrong": "I want buy.",
     "correct": "I want to buy.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I want to buy.",
-    "evidence_scope": "writing",
+    "explanation_ar": "بعد الفعل want يأتي الفعل الثاني بصيغة المصدر to + verb. حذف to يترك فعلين متتاليين بلا رابط.",
+    "corrective_feedback": "أضف to قبل الفعل الثاني: I want to buy.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m06-014",
       "phrase-m06-008"
-    ]
+    ],
+    "grounding_note": "كلاهما يمارس المصدر بـ to بعد فعل الرغبة (would like to order).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m06-003",
@@ -969,26 +1063,30 @@
     "tags": [
       "shopping",
       "common-error",
-      "grammar"
+      "collocation"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "collocation",
     "wrong": "pay by cash",
     "correct": "pay in cash",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: pay in cash",
-    "evidence_scope": "writing",
+    "explanation_ar": "الاقتران الثابت مع النقد هو pay in cash، بينما تُستعمل by مع وسائل الدفع الأخرى: pay by card. الفرق اصطلاحي لا منطقي.",
+    "corrective_feedback": "استبدل by بـ in مع cash: pay in cash.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m06-003",
-      "phrase-m06-002"
-    ]
+      "vocab-m06-004",
+      "dialogue-m06-001"
+    ],
+    "grounding_note": "vocab-m06-003 وdialogue-m06-001 يمارسان pay in cash، وvocab-m06-004 يقابلهما بـ pay by card ليتضح أن الفرق اقتراني بين وسيلتَي الدفع.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m06-004",
@@ -1012,10 +1110,13 @@
     "error_type": "literal-translation",
     "wrong": "Open the light.",
     "correct": "Turn on the light.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Turn on the light.",
+    "explanation_ar": "العربية تقول «افتح النور»، لكن الإنجليزية تستعمل الفعل المركب turn on مع الإضاءة والأجهزة. الفعل open يخص الأبواب والصناديق والحاويات.",
+    "corrective_feedback": "استبدل open بالفعل المركب turn on: Turn on the light.",
     "evidence_scope": "contrastive",
-    "target_item_ids": []
+    "target_item_ids": [],
+    "grounding_note": null,
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "error-m06-005",
@@ -1026,26 +1127,29 @@
     "tags": [
       "shopping",
       "common-error",
-      "grammar"
+      "degree-modifier"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "degree-modifier",
     "wrong": "too much expensive",
     "correct": "too expensive",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: too expensive",
-    "evidence_scope": "writing",
+    "explanation_ar": "too وحدها تكفي لتشديد الصفة. لا تُضاف much قبل صفة؛ تُستعمل much مع الأسماء غير المعدودة (too much sugar) أو بعد الفعل.",
+    "corrective_feedback": "احذف much قبل الصفة: too expensive.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m06-009",
       "phrase-m06-005"
-    ]
+    ],
+    "grounding_note": "مثال vocab-m06-009 هو الصيغة المصححة نفسها (That jacket is too expensive)، وphrase-m06-005 يمارس الصفة نفسها بلا مشدّد زائد.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m06-006",
@@ -1056,26 +1160,29 @@
     "tags": [
       "shopping",
       "common-error",
-      "literal-translation"
+      "verb-complement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "verb-complement",
     "wrong": "I need return it.",
     "correct": "I need to return it.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I need to return it.",
-    "evidence_scope": "writing",
+    "explanation_ar": "بعد need يأتي الفعل بصيغة to + verb. حذف to يترك فعلين متتاليين بلا رابط.",
+    "corrective_feedback": "أضف to قبل return: I need to return it.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m06-017",
-      "phrase-m06-010"
-    ]
+      "vocab-m06-018",
+      "vocab-m06-014"
+    ],
+    "grounding_note": "مثال vocab-m06-018 هو التركيب المصحح نفسه بفعل آخر (I need to exchange this shirt)، وvocab-m06-014 يمارس to + مصدر بعد فعل رغبة.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m07-001",
@@ -1086,26 +1193,29 @@
     "tags": [
       "travel",
       "common-error",
-      "grammar"
+      "article"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-ALHAISONI-2017-ARTICLES"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALHAISONI-2017-ARTICLES supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "article",
     "wrong": "Where is airport?",
     "correct": "Where is the airport?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Where is the airport?",
-    "evidence_scope": "writing",
+    "explanation_ar": "airport اسم معدود محدد في هذا السياق، فيحتاج أداة التعريف the. حذف الأداة ينقل «المطار» العربية بلا مقابلها الإنجليزي.",
+    "corrective_feedback": "أضف the قبل airport: Where is the airport?",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m07-009",
       "phrase-m07-006"
-    ]
+    ],
+    "grounding_note": "كلاهما يستعمل the مع اسم محدد في السياق (the airport).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m07-002",
@@ -1116,26 +1226,29 @@
     "tags": [
       "travel",
       "common-error",
-      "literal-translation"
+      "preposition"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "preposition",
     "wrong": "Turn to left.",
     "correct": "Turn left.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Turn left.",
-    "evidence_scope": "writing",
+    "explanation_ar": "left وright بعد turn تعملان عمل الظرف، فلا يسبقهما to. قارن: turn left، turn right.",
+    "corrective_feedback": "احذف to بعد turn: Turn left.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m07-001",
       "phrase-m07-001"
-    ]
+    ],
+    "grounding_note": "كلاهما ينطق turn left بلا حرف جر.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m07-003",
@@ -1146,26 +1259,29 @@
     "tags": [
       "travel",
       "common-error",
-      "grammar"
+      "adverb-form"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "adverb-form",
     "wrong": "Go straightly.",
     "correct": "Go straight.",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: Go straight.",
-    "evidence_scope": "writing",
+    "explanation_ar": "straight تعمل ظرفًا بصيغتها نفسها بعد أفعال الحركة ولا تأخذ اللاحقة -ly؛ والكلمة straightly غير مستعملة في هذا المعنى.",
+    "corrective_feedback": "احذف -ly واستعمل straight كما هي: Go straight.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m07-003",
       "phrase-m07-002"
-    ]
+    ],
+    "grounding_note": "كلاهما يستعمل straight ظرفًا بلا -ly (Go straight for two blocks).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m07-004",
@@ -1189,13 +1305,16 @@
     "error_type": "preposition",
     "wrong": "near from here",
     "correct": "near here",
-    "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: near here",
+    "explanation_ar": "near تعمل حرف جر بنفسها فلا يتبعها from. الصواب near here أو near the station.",
+    "corrective_feedback": "احذف from بعد near: near here.",
     "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m07-004",
       "phrase-m07-003"
-    ]
+    ],
+    "grounding_note": "كلاهما يستعمل near بلا from (The station is near the mall / Is it near or far?).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m07-005",
@@ -1206,26 +1325,28 @@
     "tags": [
       "travel",
       "common-error",
-      "grammar"
+      "fixed-expression"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "fixed-expression",
     "wrong": "by the taxi",
     "correct": "by taxi",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: by taxi",
-    "evidence_scope": "writing",
+    "explanation_ar": "تعبير وسيلة التنقل بـ by يأتي بلا أداة تعريف: by taxi، by bus، by car. أما مع الأداة فيُقال take the taxi أو take the bus.",
+    "corrective_feedback": "احذف the بعد by: by taxi.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m07-014",
-      "phrase-m07-005"
-    ]
+      "vocab-m07-014"
+    ],
+    "grounding_note": "مثال vocab-m07-014 يمارس البديل الأمريكي بالأداة (take the bus)، وهو التقابل المباشر المذكور في الشرح. لا يوجد داخل M07 عنصر معتمد يستعمل by + وسيلة تنقل، وهذا دَين مسجل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m07-006",
@@ -1236,26 +1357,29 @@
     "tags": [
       "travel",
       "common-error",
-      "literal-translation"
+      "uncountable-noun"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "uncountable-noun",
     "wrong": "My luggages",
     "correct": "My luggage",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: My luggage",
-    "evidence_scope": "writing",
+    "explanation_ar": "luggage اسم غير معدود فلا يأخذ صيغة الجمع. للعدّ يُقال two pieces of luggage أو bags.",
+    "corrective_feedback": "احذف علامة الجمع: My luggage.",
+    "evidence_scope": "both",
     "target_item_ids": [
       "vocab-m07-013",
       "phrase-m07-009"
-    ]
+    ],
+    "grounding_note": "كلاهما يستعمل luggage مفردًا مع فعل مفرد (My luggage is heavy / is on the train).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m08-001",
@@ -1266,26 +1390,28 @@
     "tags": [
       "work-study",
       "common-error",
-      "grammar"
+      "collocation"
     ],
     "source_ids": [
-      "SRC-ALSOFI-2022-SYNTAX"
+      "SRC-KSU-ARTICLES-PREPOSITIONS"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "collocation",
     "wrong": "work in a project",
     "correct": "work on a project",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: work on a project",
-    "evidence_scope": "writing",
+    "explanation_ar": "الاقتران الثابت هو work on a project. حرف in يُستعمل مع المكان أو المجال (work in an office)، لا مع المشروع.",
+    "corrective_feedback": "استبدل in بـ on مع project: work on a project.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m08-007",
-      "phrase-m08-007"
-    ]
+      "vocab-m08-007"
+    ],
+    "grounding_note": "مثال vocab-m08-007 هو الاقتران المصحح نفسه: I am working on a new project.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m08-002",
@@ -1296,26 +1422,29 @@
     "tags": [
       "work-study",
       "common-error",
-      "literal-translation"
+      "redundant-be"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "literal-translation",
+    "error_type": "redundant-be",
     "wrong": "I am agree.",
     "correct": "I agree.",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I agree.",
-    "evidence_scope": "writing",
+    "explanation_ar": "agree فعل تام في الإنجليزية فلا يسبقه am. صيغة I am agree تنقل «أنا موافق» العربية حرفيًا.",
+    "corrective_feedback": "احذف am: I agree.",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m08-006",
-      "phrase-m08-004"
-    ]
+      "vocab-m08-020",
+      "dialogue-m08-003"
+    ],
+    "grounding_note": "كلاهما يمارس فعلًا رئيسيًا بصيغة المتكلم بلا am (I practice speaking every day / I want to learn)، وهو التقابل المباشر مع إقحام am قبل الفعل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m08-003",
@@ -1339,12 +1468,15 @@
     "error_type": "preposition",
     "wrong": "meeting in ten",
     "correct": "meeting at ten",
-    "explanation_ar": "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: meeting at ten",
+    "explanation_ar": "الساعة تأخذ at: at ten. وحرف in يُستعمل مع المدة القادمة (in ten minutes) فيتغير المعنى تمامًا.",
+    "corrective_feedback": "استبدل in بـ at مع الساعة: meeting at ten.",
     "evidence_scope": "both",
     "target_item_ids": [
       "dialogue-m08-002"
-    ]
+    ],
+    "grounding_note": "dialogue-m08-002 يمارس at مع الساعة مرتين داخل تنسيق موعد حقيقي (meet at ten / Bring your notes at ten).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m08-004",
@@ -1355,26 +1487,29 @@
     "tags": [
       "work-study",
       "common-error",
-      "grammar"
+      "word-order"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
+    "evidence_note": "SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
-    "error_type": "grammar",
+    "error_type": "word-order",
     "wrong": "How is going your course?",
     "correct": "How is your course going?",
-    "explanation_ar": "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: How is your course going?",
-    "evidence_scope": "writing",
+    "explanation_ar": "في السؤال بالمضارع المستمر يأتي الفاعل بين is والفعل: How is + your course + going؟ وضع الفاعل بعد الفعل ترتيب عربي لا إنجليزي.",
+    "corrective_feedback": "انقل your course إلى ما بين is وgoing: How is your course going?",
+    "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m08-002",
-      "phrase-m08-002"
-    ]
+      "dialogue-m08-002",
+      "vocab-m08-002"
+    ],
+    "grounding_note": "dialogue-m08-002 يمارس التركيب المصحح نفسه بفاعل آخر (How is your project going?)، وvocab-m08-002 يمارس المضارع المستمر بترتيب فاعل ثم فعل.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m08-005",
@@ -1398,13 +1533,15 @@
     "error_type": "present-perfect",
     "wrong": "I already finish the task.",
     "correct": "I've already finished the task.",
-    "explanation_ar": "للإخبار عن عمل اكتمل قبل الآن مع already استخدم المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل، لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: I've already finished the task.",
+    "explanation_ar": "للإخبار عن عمل اكتمل قبل الآن مع already يُستعمل المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.",
+    "corrective_feedback": "استعمل have + التصريف الثالث: I've already finished the task.",
     "evidence_scope": "both",
     "target_item_ids": [
-      "vocab-m08-008",
       "dialogue-m08-002"
-    ]
+    ],
+    "grounding_note": "dialogue-m08-002 ينطق التركيب المصحح نفسه داخل تقرير إنجاز (I've already finished the first task).",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "error-m08-006",
@@ -1415,7 +1552,7 @@
     "tags": [
       "work-study",
       "common-error",
-      "literal-translation"
+      "verb-complement"
     ],
     "source_ids": [
       "SRC-ALSOFI-2022-SYNTAX"
@@ -1425,12 +1562,15 @@
     "needs_native_review": true,
     "native_review_note": "التركيب المصحح (look forward to + اسم/فعل بصيغة ing) لا يمثله داخل M08 إلا idiom-m08-001 وهو review_required، وربط خطأ معتمد بعنصر تحت المراجعة غير مسموح.",
     "runtime_status": "review_required",
-    "error_type": "literal-translation",
+    "error_type": "verb-complement",
     "wrong": "look forward to meet",
     "correct": "look forward to meeting",
-    "explanation_ar": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-    "corrective_feedback": "جرّب مرة أخرى باستخدام هذا النموذج: look forward to meeting",
+    "explanation_ar": "في تعبير look forward to تكون to حرف جر لا أداة مصدر، فيأتي بعدها اسم أو فعل بصيغة -ing: look forward to meeting.",
+    "corrective_feedback": "حوّل meet إلى meeting بعد to: look forward to meeting you.",
     "evidence_scope": "writing",
-    "target_item_ids": []
+    "target_item_ids": [],
+    "grounding_note": null,
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   }
 ]

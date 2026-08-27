@@ -163,6 +163,179 @@ const verbWords = new Set(["meet","live","spell","introduce","enjoy","wake up","
 const adjectiveWords = new Set(["welcome","married","single","favorite","sure","available","busy","cheap","expensive","straight","near","far","left","right","helpful","interesting","difficult","easy"]);
 const adverbWords = new Set(["usually","sometimes","always","never","maybe","really","why","what","where","when","who","how","which","today","tomorrow","yesterday","early","late"]);
 
+// EXP-08A.1 (QA-02 BLOCKER B-2): example_ar used to be one generated placeholder repeated
+// across all 160 entries, so the Arabic never carried the meaning of the English example.
+// Each entry below is a real Arabic translation of that entry's own example_en. The generator
+// throws when an id is missing, so a regenerated pack can never fall back to a placeholder.
+const exampleTranslations = {
+  "vocab-m01-001": "مرحبًا، أنا نورة.",
+  "vocab-m01-002": "أهلًا، اسمي سعد.",
+  "vocab-m01-003": "صباح الخير يا سيد لي.",
+  "vocab-m01-004": "مساء الخير للجميع.",
+  "vocab-m01-005": "مساء الخير، أهلًا بك في الرياض.",
+  "vocab-m01-006": "مع السلامة، أراك غدًا.",
+  "vocab-m01-007": "ما اسمك؟",
+  "vocab-m01-008": "سعيد بلقائك.",
+  "vocab-m01-009": "أهلًا بك في مكتبنا.",
+  "vocab-m01-010": "أنا من جدة.",
+  "vocab-m01-011": "أسكن في الدمام.",
+  "vocab-m01-012": "الرياض مدينة كبيرة.",
+  "vocab-m01-013": "من أي دولة أنت؟",
+  "vocab-m01-014": "اسمي الأول فيصل.",
+  "vocab-m01-015": "اسم عائلتي القحطاني.",
+  "vocab-m01-016": "هل يمكنك تهجئة ذلك من فضلك؟",
+  "vocab-m01-017": "مها زميلتي.",
+  "vocab-m01-018": "الانطباع الأول الجيد يساعد على بدء الحديث بشكل جيد.",
+  "vocab-m01-019": "هذا صديقي عمر.",
+  "vocab-m01-020": "دعني أعرّفك بأختي.",
+  "vocab-m02-001": "عائلتي تسكن في الطائف.",
+  "vocab-m02-002": "أحد الوالدين ينتظر في الخارج.",
+  "vocab-m02-003": "والدي يستمتع بالبستنة.",
+  "vocab-m02-004": "والدتها معلمة.",
+  "vocab-m02-005": "لدي أخ أكبر واحد.",
+  "vocab-m02-006": "أختي تدرس الطب.",
+  "vocab-m02-007": "زوجها يعمل قريبًا من هنا.",
+  "vocab-m02-008": "زوجته من أبها.",
+  "vocab-m02-009": "لديهما طفل واحد.",
+  "vocab-m02-010": "ابنهما عمره ست سنوات.",
+  "vocab-m02-011": "ابنتي تحب الرسم.",
+  "vocab-m02-012": "أنا متزوج من ريم.",
+  "vocab-m02-013": "هو غير متزوج.",
+  "vocab-m02-014": "نحن في العمر نفسه.",
+  "vocab-m02-015": "التصوير هوايتي الأساسية.",
+  "vocab-m02-016": "أستمتع بالطبخ في البيت.",
+  "vocab-m02-017": "الأزرق لوني المفضل.",
+  "vocab-m02-018": "الهفوف مدينة نشأتي.",
+  "vocab-m02-019": "ما مهنتك؟",
+  "vocab-m02-020": "حدثني عن خلفيتك التعليمية.",
+  "vocab-m03-001": "أستيقظ الساعة السادسة.",
+  "vocab-m03-002": "أنهض بعد عشر دقائق.",
+  "vocab-m03-003": "أتناول الفطور في البيت.",
+  "vocab-m03-004": "أستحم استحمامًا سريعًا.",
+  "vocab-m03-005": "نغادر البيت الساعة السابعة.",
+  "vocab-m03-006": "تصل إلى العمل مبكرًا.",
+  "vocab-m03-007": "تبدأ الحصة الساعة الثامنة.",
+  "vocab-m03-008": "أنتهي من العمل الساعة الرابعة.",
+  "vocab-m03-009": "رحلتي إلى العمل قصيرة.",
+  "vocab-m03-010": "أقود سيارتي إلى المكتب.",
+  "vocab-m03-011": "نمشي إلى المقهى القريب.",
+  "vocab-m03-012": "أتناول الغداء عادةً الساعة الواحدة.",
+  "vocab-m03-013": "أحيانًا أعمل من البيت.",
+  "vocab-m03-014": "تصل دائمًا في الوقت المحدد.",
+  "vocab-m03-015": "لا أفوّت الفطور أبدًا.",
+  "vocab-m03-016": "روتيني في أيام العمل بسيط.",
+  "vocab-m03-017": "نزور العائلة في نهاية الأسبوع.",
+  "vocab-m03-018": "الغداء الساعة الواحدة والنصف.",
+  "vocab-m03-019": "نتناول العشاء معًا.",
+  "vocab-m03-020": "أنام سبع ساعات.",
+  "vocab-m04-001": "هل لي أن أطرح سؤالًا؟",
+  "vocab-m04-002": "أجب عن السؤال الأخير من فضلك.",
+  "vocab-m04-003": "هذا سؤال مفيد.",
+  "vocab-m04-004": "هل يمكنك إعادة الرقم؟",
+  "vocab-m04-005": "هل يمكنك شرح هذه القاعدة؟",
+  "vocab-m04-006": "ماذا تعني هذه الكلمة؟",
+  "vocab-m04-007": "أفهم الفكرة الرئيسية.",
+  "vocab-m04-008": "هل أنت متأكد من الوقت؟",
+  "vocab-m04-009": "ربما يكون المتجر مغلقًا.",
+  "vocab-m04-010": "هل يعجبك فعلًا؟",
+  "vocab-m04-011": "لماذا تتعلم الإنجليزية؟",
+  "vocab-m04-012": "ماذا تحتاج؟",
+  "vocab-m04-013": "أين تعمل؟",
+  "vocab-m04-014": "متى يبدأ الاجتماع؟",
+  "vocab-m04-015": "من معلمك؟",
+  "vocab-m04-016": "كيف تصل إلى العمل؟",
+  "vocab-m04-017": "أي خيار تفضل؟",
+  "vocab-m04-018": "سألت لأنني لم أكن متأكدًا.",
+  "vocab-m04-019": "هل يمكنك إعطائي مثالًا؟",
+  "vocab-m04-020": "هل يمكنك إعطائي ملخصًا قصيرًا؟",
+  "vocab-m05-001": "في أي ساعة الموعد؟",
+  "vocab-m05-002": "الساعة متقدمة خمس دقائق.",
+  "vocab-m05-003": "تستغرق الرحلة ساعة واحدة.",
+  "vocab-m05-004": "انتظر دقيقة من فضلك.",
+  "vocab-m05-005": "لنلتقِ عند الظهر.",
+  "vocab-m05-006": "تنتهي الخدمة عند منتصف الليل.",
+  "vocab-m05-007": "الموعد مسجّل في تقويمي.",
+  "vocab-m05-008": "لدي اجتماعان اليوم.",
+  "vocab-m05-009": "يمكننا أن نلتقي غدًا.",
+  "vocab-m05-010": "كان المكتب مغلقًا أمس.",
+  "vocab-m05-011": "وصلت مبكرًا بعشر دقائق.",
+  "vocab-m05-012": "آسف، أنا متأخر.",
+  "vocab-m05-013": "لدي موعد عند طبيب الأسنان.",
+  "vocab-m05-014": "هل أنت متاح بعد الغداء؟",
+  "vocab-m05-015": "هي مشغولة حتى الثالثة.",
+  "vocab-m05-016": "جدولي ممتلئ اليوم.",
+  "vocab-m05-017": "لنرتب موعدًا آخر.",
+  "vocab-m05-018": "يرجى تأكيد التاريخ بالبريد الإلكتروني.",
+  "vocab-m05-019": "يبدأ الاجتماع الساعة التاسعة.",
+  "vocab-m05-020": "وصلني تحديث بخصوص الاجتماع.",
+  "vocab-m06-001": "السعر يشمل الضريبة.",
+  "vocab-m06-002": "كم يكلف التوصيل؟",
+  "vocab-m06-003": "هل يمكنني الدفع نقدًا؟",
+  "vocab-m06-004": "سأدفع بالبطاقة.",
+  "vocab-m06-005": "هل يمكنني الحصول على الإيصال؟",
+  "vocab-m06-006": "هل لديكم هذا بمقاس أكبر؟",
+  "vocab-m06-007": "أي لون تريد؟",
+  "vocab-m06-008": "هذا الخيار أرخص.",
+  "vocab-m06-009": "تلك السترة غالية جدًا.",
+  "vocab-m06-010": "تفضل الباقي.",
+  "vocab-m06-011": "يغلق المتجر الساعة العاشرة.",
+  "vocab-m06-012": "العميل يحتاج مساعدة.",
+  "vocab-m06-013": "اسأل موظف الصندوق من فضلك.",
+  "vocab-m06-014": "أود أن أطلب الغداء.",
+  "vocab-m06-015": "هل يمكنني رؤية القائمة؟",
+  "vocab-m06-016": "كانت الخدمة سريعة.",
+  "vocab-m06-017": "هل يمكنني إرجاع هذه القطعة؟",
+  "vocab-m06-018": "أحتاج إلى استبدال هذا القميص.",
+  "vocab-m06-019": "أعاد لي المتجر المبلغ.",
+  "vocab-m06-020": "كم المجموع من فضلك؟",
+  "vocab-m07-001": "انعطف يسارًا بعد البنك.",
+  "vocab-m07-002": "الفندق على يمينك.",
+  "vocab-m07-003": "امشِ على طول مسافة شارعين.",
+  "vocab-m07-004": "المحطة قريبة من المركز التجاري.",
+  "vocab-m07-005": "هل المطار بعيد من هنا؟",
+  "vocab-m07-006": "المقهى عند الزاوية.",
+  "vocab-m07-007": "انعطف يمينًا عند إشارة المرور.",
+  "vocab-m07-008": "أي حافلة تذهب إلى المحطة؟",
+  "vocab-m07-009": "كم يستغرق الوصول إلى المطار؟",
+  "vocab-m07-010": "فندقنا قريب من المترو.",
+  "vocab-m07-011": "أحتاج تذكرة ذهاب وعودة.",
+  "vocab-m07-012": "احتفظ بجواز سفرك معك.",
+  "vocab-m07-013": "أمتعتي ثقيلة.",
+  "vocab-m07-014": "يمكننا أن نأخذ الحافلة.",
+  "vocab-m07-015": "يغادر القطار الساعة السادسة.",
+  "vocab-m07-016": "هذا المسار يؤدي إلى المطار.",
+  "vocab-m07-017": "هل يمكنك أن تريني على الخريطة؟",
+  "vocab-m07-018": "المدخل بعد الزاوية.",
+  "vocab-m07-019": "استخدم المخرج التالي.",
+  "vocab-m07-020": "انعطف يمينًا عند الدوار.",
+  "vocab-m08-001": "تبدأ حصة الإنجليزية قريبًا.",
+  "vocab-m08-002": "أدرس دورة عبر الإنترنت.",
+  "vocab-m08-003": "شرح المعلم المهمة.",
+  "vocab-m08-004": "لكل طالب كتاب تدريبات.",
+  "vocab-m08-005": "مكتبها في الطابق الثاني.",
+  "vocab-m08-006": "يبدأ النقاش بعد الاستراحة.",
+  "vocab-m08-007": "أعمل على مشروع جديد.",
+  "vocab-m08-008": "تستغرق هذه المهمة عشرين دقيقة.",
+  "vocab-m08-009": "موعد تسليم المشروع يوم الجمعة.",
+  "vocab-m08-010": "لنأخذ استراحة قصيرة.",
+  "vocab-m08-011": "الطقس لطيف اليوم.",
+  "vocab-m08-012": "خطتنا واضحة.",
+  "vocab-m08-013": "كانت ملاحظاتك مفيدة.",
+  "vocab-m08-014": "كان الحديث ممتعًا.",
+  "vocab-m08-015": "هذا التمرين صعب.",
+  "vocab-m08-016": "التعليمات سهلة الاتباع.",
+  "vocab-m08-017": "تبدو فكرة جيدة.",
+  "vocab-m08-018": "فريقنا يعمل معًا بشكل جيد.",
+  "vocab-m08-019": "أريد أن أتعلم عبارات جديدة.",
+  "vocab-m08-020": "أتدرب على التحدث كل يوم.",
+};
+
+const exampleTranslation = (id) => {
+  const translation = exampleTranslations[id];
+  if (!translation) throw new Error(`Missing Arabic example translation for ${id}.`);
+  return translation;
+};
+
 const harmonizedVocabulary = vocabulary.map((item) => {
   const moduleIndex = Number(item.id.match(/-(\d{3})$/)[1]) - 1;
   const replacement = replacements[item.id];
@@ -192,7 +365,7 @@ const harmonizedVocabulary = vocabulary.map((item) => {
     meaning_ar: meaningAr,
     explanation_ar_saudi: `المعنى المستخدم هنا: ${meaningAr}. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.`,
     example_en: exampleEn,
-    example_ar: `مثال يوضح استعمال «${meaningAr}» في سياق الوحدة.`,
+    example_ar: exampleTranslation(item.id),
     usage_note: "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     pronunciation_note: "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     introduced_in: item.module,
@@ -317,6 +490,16 @@ const phraseDefinitions = {
   ],
 };
 
+// EXP-08A.1 (QA-02 GOVERNANCE BLOCKER G-2): the three withheld M08 phrases used to share one
+// generic rationale ("راجع طبيعية الشرح السعودي") that applied equally to all 96 phrases and so
+// explained nothing about why these three specifically are held back. Each now records the
+// decision a human reviewer actually has to make about that phrase.
+const phraseReviewNotes = {
+  "phrase-m08-010": "مراجعة طبيعية واقتران: هل practical idea هو الاقتران الأمريكي المعتاد لوصف فكرة قابلة للتنفيذ، أم أن workable idea أو practical solution أنسب؟ القرار اقتراني ويحتاج ناطقًا أصليًا en-US؛ لا تحسمه اختبارات آلية.",
+  "phrase-m08-011": "النص سليم نحويًا ومناسب للمستوى، والمطلوب توقيع ناطق أصلي en-US على طبيعية تتابع learn and practice this skill قبل اعتماد العبارة للعرض الافتراضي.",
+  "phrase-m08-012": "مراجعة مستوى ومصدر: التركيب Our plan is to + مصدر قد يكون أدنى من أداء B1 المطلوب في هذه الوحدة، والدليل الحالي لا يثبت أنه عنصر B1 بذاته. يحتاج قرار مراجع بشري في تصنيف CEFR وقوة المصدر.",
+};
+
 const harmonizedPhrases = modules.flatMap((module) => phraseDefinitions[module.id].map((definition, index) => {
   const id = `phrase-${module.id.toLowerCase()}-${String(index + 1).padStart(3, "0")}`;
   const needsNativeReview = module.id === "M08" && index >= 9;
@@ -332,7 +515,7 @@ const harmonizedPhrases = modules.flatMap((module) => phraseDefinitions[module.i
     evidence_status: needsNativeReview ? "needs_expert_review" : "authored_and_checked",
     evidence_note: `Project-authored functional phrase aligned to ${definition.level} interaction complexity; ${levelSource} supports the level pattern or vocabulary range.`,
     needs_native_review: needsNativeReview,
-    native_review_note: needsNativeReview ? "راجع طبيعية الشرح السعودي قبل الاعتماد الافتراضي." : null,
+    native_review_note: needsNativeReview ? phraseReviewNotes[id] ?? null : null,
     runtime_status: needsNativeReview ? "review_required" : "approved",
     display_text: definition.text,
     tts_text: definition.text,
@@ -382,8 +565,8 @@ const dialogueDefinitions = {
         T("teacher", "Nice to meet you, Faisal. Where are you from?", "سعيدة بلقائك يا فيصل. من أين أنت؟"),
         T("learner", "I'm from Riyadh. And you?", "أنا من الرياض. وأنت؟"),
         T("teacher", "I'm from Jeddah, but I live in Riyadh now.", "أنا من جدة، لكنني أسكن في الرياض الآن."),
-        T("learner", "Welcome. It's a big city.", "أهلًا بك. إنها مدينة كبيرة."),
-        T("teacher", "Thank you. See you in class tomorrow.", "شكرًا. أراك في الحصة غدًا."),
+        T("learner", "Welcome to Riyadh, then. It's a big city, but you'll like it.", "أهلًا بك في الرياض إذًا. إنها مدينة كبيرة، لكنها ستعجبك."),
+        T("teacher", "Thanks. See you in class tomorrow.", "شكرًا. أراك في الحصة غدًا."),
         T("learner", "Goodbye, Amal.", "إلى اللقاء يا أمل."),
       ],
       phrases: [1, 2, 3],
@@ -391,21 +574,27 @@ const dialogueDefinitions = {
       follow_up: "See you in class tomorrow.",
     },
     {
-      situation: "تقديم زميل في المكتب: المتعلم يعرّف زميله ثم يتهجى اسم العائلة.",
-      teacher_role: "تستقبل الزميل الجديد وتطلب تهجئة اسم العائلة.",
-      learner_role: "يقدّم زميله، يتهجى الاسم، ويوضح من أين هو.",
+      situation: "اليوم الأول في المكتب: الموظف الجديد يعرّف بنفسه، يتهجى اسم عائلته، ثم يتفق على تعريف زميله لاحقًا.",
+      teacher_role: "تستقبل الموظف الجديد وتطلب تهجئة اسم العائلة للبطاقة.",
+      learner_role: "يعرّف بنفسه، يتهجى اسم عائلته، يوضح من أين هو، ويعرض تعريف زميله لاحقًا.",
       outcomes: [
-        "يقدّم المتعلم شخصًا ثالثًا بصيغة مهذبة بمستوى A2.",
-        "يتهجى المتعلم اسم العائلة عند الطلب.",
+        "يعرّف المتعلم بنفسه في موقف عمل ويستجيب لطلب تهجئة اسم العائلة بمستوى A2.",
+        "يعرض المتعلم تقديم شخص ثالث في وقت لاحق بصيغة مهذبة.",
       ],
+      // EXP-08A.1 (QA-02 H-1): the previous version had the teacher greet Faisal, then address a
+      // question to a third person (Nasser) that Faisal answered in Nasser's own voice. The
+      // schema has exactly two speaker roles, so a three-party scene cannot be performed. The
+      // exchange is now genuinely two-party: Faisal answers about himself, and the colleague is
+      // referred to rather than spoken to.
       turns: [
-        T("teacher", "Good afternoon, Faisal. Is this your colleague?", "مساء الخير يا فيصل. هل هذا زميلك؟"),
-        T("learner", "Yes. Let me introduce my colleague, Nasser.", "نعم. دعيني أعرّفك بزميلي ناصر."),
-        T("teacher", "Nice to meet you, Nasser. Could you spell your last name?", "سعيدة بلقائك يا ناصر. هل يمكنك تهجئة اسم عائلتك؟"),
-        T("learner", "My last name is Alharbi. A-L-H-A-R-B-I.", "اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي."),
-        T("teacher", "Thank you. Are you from Riyadh too?", "شكرًا. هل أنت من الرياض أيضًا؟"),
+        T("teacher", "Good afternoon. You must be the new engineer.", "مساء الخير. لا بد أنك المهندس الجديد."),
+        T("learner", "Yes, I'm Faisal. Nice to meet you.", "نعم، أنا فيصل. سعيد بلقائك."),
+        T("teacher", "Nice to meet you too. Could you spell your last name for the badge?", "وأنا سعيدة بلقائك. هل يمكنك تهجئة اسم عائلتك للبطاقة؟"),
+        T("learner", "Sure. My last name is Alharbi. A-L-H-A-R-B-I.", "بالتأكيد. اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي."),
+        T("teacher", "Thanks. Are you from Riyadh?", "شكرًا. هل أنت من الرياض؟"),
         T("learner", "No, I'm from Dammam, but I live in Riyadh now.", "لا، أنا من الدمام، لكنني أسكن في الرياض الآن."),
         T("teacher", "Welcome. I hope you like the city.", "أهلًا بك. أتمنى أن تحب المدينة."),
+        T("learner", "Thanks. Let me introduce my colleague Nasser after the meeting. He starts today too.", "شكرًا. دعيني أعرّفك بزميلي ناصر بعد الاجتماع. هو أيضًا يبدأ اليوم."),
       ],
       phrases: [2, 6, 7],
       vocab: [4, 8, 9, 10, 11, 12, 15, 16, 17, 20],
@@ -422,12 +611,12 @@ const dialogueDefinitions = {
       turns: [
         T("teacher", "Good evening. Have we met before?", "مساء الخير. هل سبق أن التقينا؟"),
         T("learner", "Yes, we met at the training day in March. I'm Faisal.", "نعم، التقينا في يوم التدريب في مارس. أنا فيصل."),
-        T("teacher", "Of course. You made a good first impression that day.", "بالطبع. تركت انطباعًا أوليًا جيدًا ذلك اليوم."),
-        T("learner", "Thank you. I remember your talk was very clear.", "شكرًا. أتذكر أن حديثك كان واضحًا جدًا."),
-        T("teacher", "That's kind. Are you still working with the same colleague?", "هذا لطف منك. هل ما زلت تعمل مع الزميل نفسه؟"),
+        T("teacher", "I do remember. You made a good first impression that day.", "أتذكر. تركت انطباعًا أوليًا جيدًا ذلك اليوم."),
+        T("learner", "Thanks. I remember your talk. It was really clear.", "شكرًا. أتذكر حديثك. كان واضحًا جدًا."),
+        T("teacher", "That's kind of you. Are you still working with the same colleague?", "هذا لطف منك. هل ما زلت تعمل مع الزميل نفسه؟"),
         T("learner", "Yes, Nasser and I still work together. He says hello.", "نعم، ما زلت أعمل مع ناصر. يبلغك السلام."),
-        T("teacher", "Please say hello back. Before you go, could you spell your name?", "أبلغه سلامي. قبل أن تذهب، هل يمكنك تهجئة اسمك؟"),
-        T("learner", "Of course. F-A-I-S-A-L.", "بالطبع. ف-ي-ص-ل."),
+        T("teacher", "Say hello back for me. Before you go, could you spell your name?", "أبلغه سلامي. قبل أن تذهب، هل يمكنك تهجئة اسمك؟"),
+        T("learner", "Sure. F-A-I-S-A-L.", "بالتأكيد. ف-ي-ص-ل."),
       ],
       phrases: [10, 11, 12],
       vocab: [1, 5, 7, 8, 16, 17, 18],
@@ -450,7 +639,7 @@ const dialogueDefinitions = {
         T("learner", "I have one brother and one sister.", "لدي أخ واحد وأخت واحدة."),
         T("teacher", "Are your parents in Jeddah too?", "وهل والداك في جدة أيضًا؟"),
         T("learner", "My father and mother are in Jeddah. My brother lives in Riyadh.", "والدي ووالدتي في جدة. أخي يسكن في الرياض."),
-        T("teacher", "That's a nice family.", "عائلة جميلة."),
+        T("teacher", "That sounds like a nice family.", "تبدو عائلة جميلة."),
       ],
       phrases: [1, 2, 3],
       vocab: [1, 2, 3, 4, 5, 6],
@@ -468,13 +657,15 @@ const dialogueDefinitions = {
         T("teacher", "Nora, is this a photo of your family?", "نورة، هل هذه صورة عائلتك؟"),
         T("learner", "Yes. This is my husband, Omar, and this is our daughter.", "نعم. هذا زوجي عمر، وهذه ابنتنا."),
         T("teacher", "How old is your daughter?", "كم عمر ابنتك؟"),
-        T("learner", "She is six years old. She is our only child.", "عمرها ست سنوات. هي طفلتنا الوحيدة."),
+        T("learner", "She's six. She's our only child.", "عمرها ست سنوات. هي طفلتنا الوحيدة."),
         T("teacher", "Does she have a favorite hobby?", "هل لديها هواية مفضلة؟"),
         T("learner", "She loves drawing. My favorite hobby is reading.", "تحب الرسم. أما هوايتي المفضلة فهي القراءة."),
         T("teacher", "Reading is a good hobby for the whole family.", "القراءة هواية جيدة للعائلة كلها."),
       ],
-      phrases: [4, 5, 7, 9],
-      vocab: [1, 7, 9, 11, 14, 15, 17],
+      // EXP-08A.1 (QA-02 §16): phrase-m02-007 ("Our son is ten years old.") and vocab-m02-014
+      // ("age") were metadata-only claims — this exchange has no son and never says "age".
+      phrases: [4, 5, 9],
+      vocab: [1, 7, 9, 11, 15, 17],
       follow_up: "Which book are you reading now?",
     },
     {
@@ -489,13 +680,15 @@ const dialogueDefinitions = {
         T("teacher", "Nora, is Jeddah your hometown?", "نورة، هل جدة مدينة نشأتك؟"),
         T("learner", "No, my hometown is Abha. I moved to Jeddah for work.", "لا، مدينة نشأتي أبها. انتقلت إلى جدة للعمل."),
         T("teacher", "What is your occupation now?", "ما مهنتك الآن؟"),
-        T("learner", "I'm a nurse. My parents asked about my educational background before I chose it.", "أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أختارها."),
+        T("learner", "I'm a nurse. My parents asked about my educational background before I started.", "أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أبدأ."),
         T("teacher", "Why did they ask about that?", "لماذا سألا عن ذلك؟"),
         T("learner", "Because they wanted me to finish my studies first.", "لأنهما أرادا أن أنهي دراستي أولًا."),
         T("teacher", "And do you enjoy the work?", "وهل تستمتعين بالعمل؟"),
-        T("learner", "Yes, I enjoy it. It is difficult, but it matters.", "نعم، أستمتع به. إنه صعب، لكنه مهم."),
+        T("learner", "Yes, I do. It's hard, but it matters.", "نعم، أستمتع به. إنه صعب، لكنه مهم."),
       ],
-      phrases: [10, 11, 12],
+      // EXP-08A.1 (QA-02 §16): phrase-m02-011 ("I enjoy talking about my hometown.") is never
+      // practised here, so the claim is dropped rather than counted as recycling.
+      phrases: [10, 12],
       vocab: [2, 16, 18, 19, 20],
       follow_up: "Would you go back to Abha one day?",
     },
@@ -516,7 +709,7 @@ const dialogueDefinitions = {
         T("learner", "I get up and take a shower.", "أنهض وأستحم."),
         T("teacher", "Do you eat before work?", "هل تأكل قبل العمل؟"),
         T("learner", "Yes, I have breakfast before I leave.", "نعم، أتناول الفطور قبل أن أغادر."),
-        T("teacher", "That is a good start to the day.", "بداية جيدة لليوم."),
+        T("teacher", "That's a good start to the day.", "بداية جيدة لليوم."),
       ],
       phrases: [1, 2, 3],
       vocab: [1, 2, 3, 4, 5],
@@ -554,7 +747,7 @@ const dialogueDefinitions = {
       ],
       turns: [
         T("teacher", "Does your routine change on the weekend?", "هل يتغير روتينك في نهاية الأسبوع؟"),
-        T("learner", "Yes. My weekday routine changes on the weekend.", "نعم. يتغير روتين أيام العمل في نهاية الأسبوع."),
+        T("learner", "It does. My weekday routine changes on the weekend.", "نعم يتغير. يتغير روتين أيام العمل في نهاية الأسبوع."),
         T("teacher", "In what way?", "بأي طريقة؟"),
         T("learner", "On weekdays I always have lunch at noon, but on the weekend we eat later.", "في أيام العمل أتناول الغداء دائمًا عند الظهر، لكن في نهاية الأسبوع نأكل متأخرين."),
         T("teacher", "Do you stay up late then?", "وهل تسهر إذًا؟"),
@@ -577,14 +770,14 @@ const dialogueDefinitions = {
         "يجيب المتعلم عن سؤال المعلم بجملة مكتملة.",
       ],
       turns: [
-        T("teacher", "Today we will practice new words.", "اليوم سنتدرب على كلمات جديدة."),
+        T("teacher", "Today we'll practice new words.", "اليوم سنتدرب على كلمات جديدة."),
         T("learner", "Could I ask a question?", "هل يمكنني طرح سؤال؟"),
         T("teacher", "Yes, please ask.", "نعم، تفضل بالسؤال."),
         T("learner", "What does this word mean?", "ماذا تعني هذه الكلمة؟"),
         T("teacher", "It means 'not free'.", "تعني «غير متفرغ»."),
         T("learner", "Where can I find an example?", "أين أجد مثالًا؟"),
-        T("teacher", "There is one on page ten. Can you answer this question now?", "يوجد مثال في صفحة عشرة. هل يمكنك الإجابة عن هذا السؤال الآن؟"),
-        T("learner", "Yes. 'I am busy this morning.'", "نعم. «أنا مشغول هذا الصباح.»"),
+        T("teacher", "There's one on page ten. Can you answer this question now?", "يوجد مثال في صفحة عشرة. هل يمكنك الإجابة عن هذا السؤال الآن؟"),
+        T("learner", "Sure. 'I'm busy this morning.'", "بالتأكيد. «أنا مشغول هذا الصباح.»"),
       ],
       phrases: [1, 2, 3, 4],
       vocab: [1, 2, 3, 6, 12, 13, 19],
@@ -605,7 +798,7 @@ const dialogueDefinitions = {
         T("learner", "I'm not sure I understand. Which line is first?", "لست متأكدًا أنني فهمت. أي سطر هو الأول؟"),
         T("teacher", "The line under the title.", "السطر الذي تحت العنوان."),
         T("learner", "Now I understand. Who should I ask, and when, if I have another question?", "الآن فهمت. من أسأل، ومتى، إذا كان لدي سؤال آخر؟"),
-        T("teacher", "Ask me after class, or send a message any time.", "اسألني بعد الحصة، أو أرسل رسالة في أي وقت."),
+        T("teacher", "Ask me after class, or send me a message anytime.", "اسألني بعد الحصة، أو أرسل لي رسالة في أي وقت."),
       ],
       phrases: [6, 7, 8],
       vocab: [1, 4, 5, 7, 8, 14, 15, 17],
@@ -624,13 +817,15 @@ const dialogueDefinitions = {
         T("learner", "Why did it change?", "لماذا تغير؟"),
         T("teacher", "Because the building is closed for repairs on Sunday.", "لأن المبنى مغلق للصيانة يوم الأحد."),
         T("learner", "I see. Could you give me a summary of how this works now?", "فهمت. هل يمكنك إعطائي ملخصًا عن كيفية سير الأمر الآن؟"),
-        T("teacher", "We meet online on Sunday and in class on Tuesday.", "نلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء."),
+        T("teacher", "We'll meet online on Sunday and in class on Tuesday.", "سنلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء."),
         T("learner", "Do you really mean every week?", "هل تقصد فعلًا كل أسبوع؟"),
-        T("teacher", "Yes, every week until the repairs finish.", "نعم، كل أسبوع حتى تنتهي الصيانة."),
+        T("teacher", "Yes, every week until the repairs are done.", "نعم، كل أسبوع حتى تنتهي الصيانة."),
         T("learner", "Maybe you could tell me what happens after that.", "ربما يمكنك إخباري بما يحدث بعد ذلك."),
-        T("teacher", "I will send the new schedule as soon as it is ready.", "سأرسل الجدول الجديد فور جهوزه."),
+        T("teacher", "I'll send the new schedule as soon as it's ready.", "سأرسل الجدول الجديد فور جهوزه."),
       ],
-      phrases: [5, 10, 11, 12],
+      // EXP-08A.1 (QA-02 §16): phrase-m04-005 ("Why are you late? Because the traffic is bad.")
+      // is not practised in this exchange, so the link is removed instead of inflating recycling.
+      phrases: [10, 11, 12],
       vocab: [9, 10, 11, 12, 16, 18, 20],
       follow_up: "Maybe you could tell me what happens after that.",
     },
@@ -646,12 +841,12 @@ const dialogueDefinitions = {
       ],
       turns: [
         T("teacher", "Faisal, what time is it?", "فيصل، كم الساعة؟"),
-        T("learner", "The clock says ten.", "تشير الساعة إلى العاشرة."),
+        T("learner", "Let me check. The clock says ten.", "دعني أتحقق. تشير الساعة إلى العاشرة."),
         T("teacher", "Is the meeting today or tomorrow?", "هل الاجتماع اليوم أم غدًا؟"),
-        T("learner", "It is today, at noon.", "اليوم، عند الظهر."),
+        T("learner", "It's today, at noon.", "اليوم، عند الظهر."),
         T("teacher", "How long is it?", "كم يستغرق؟"),
         T("learner", "The meeting lasts one hour and ten minutes.", "يستمر الاجتماع ساعة وعشر دقائق."),
-        T("teacher", "Then we finish early.", "إذًا سننتهي مبكرًا."),
+        T("teacher", "Then we'll finish early.", "إذًا سننتهي مبكرًا."),
       ],
       phrases: [1, 2, 3],
       vocab: [1, 2, 3, 4, 5, 8, 9, 11, 19],
@@ -667,12 +862,12 @@ const dialogueDefinitions = {
       ],
       turns: [
         T("teacher", "Are you available after three?", "هل أنت متاح بعد الثالثة؟"),
-        T("learner", "Not today, I am busy. I have an appointment on Tuesday too.", "ليس اليوم، أنا مشغول. لدي موعد يوم الثلاثاء أيضًا."),
+        T("learner", "Not today, I'm busy. I have an appointment on Tuesday too.", "ليس اليوم، أنا مشغول. لدي موعد يوم الثلاثاء أيضًا."),
         T("teacher", "Let me check the calendar and the schedule.", "دعني أراجع التقويم والجدول."),
         T("learner", "Is Wednesday free?", "هل الأربعاء متاح؟"),
         T("teacher", "Yes, Wednesday at four is open.", "نعم، الأربعاء الساعة الرابعة متاح."),
-        T("learner", "That works for me. I am free tomorrow as well, if you prefer.", "هذا يناسبني. أنا متفرغ غدًا أيضًا إن كنت تفضل."),
-        T("teacher", "Wednesday is better. I will put it in the schedule.", "الأربعاء أفضل. سأضعه في الجدول."),
+        T("learner", "That works for me. I'm free tomorrow too, if you prefer.", "هذا يناسبني. أنا متفرغ غدًا أيضًا إن كنت تفضل."),
+        T("teacher", "Wednesday is better. I'll put it in the schedule.", "الأربعاء أفضل. سأضعه في الجدول."),
       ],
       phrases: [6, 7, 8],
       vocab: [7, 9, 13, 14, 15, 16],
@@ -690,10 +885,10 @@ const dialogueDefinitions = {
         T("teacher", "I received a schedule update, so I will be late.", "وصلني تحديث للجدول، لذلك سأتأخر."),
         T("learner", "How late will you be?", "كم ستتأخر؟"),
         T("teacher", "About twenty minutes.", "حوالي عشرين دقيقة."),
-        T("learner", "That is fine. Should I confirm the appointment or arrange another time?", "لا بأس. هل أؤكد الموعد أم أرتب وقتًا آخر؟"),
-        T("teacher", "Please confirm it. Twenty minutes will not change the plan.", "أكّده من فضلك. عشرون دقيقة لن تغير الخطة."),
-        T("learner", "Then that arrangement works for me. I will wait in the office.", "إذًا هذا الترتيب يناسبني. سأنتظر في المكتب."),
-        T("teacher", "Thank you. I will send an update if anything changes.", "شكرًا. سأرسل تحديثًا إذا تغير شيء."),
+        T("learner", "That's fine. Should I confirm the appointment or arrange another time?", "لا بأس. هل أؤكد الموعد أم أرتب وقتًا آخر؟"),
+        T("teacher", "Please confirm it. Twenty minutes won't change the plan.", "أكّده من فضلك. عشرون دقيقة لن تغير الخطة."),
+        T("learner", "Then that arrangement works for me. I'll wait in the office.", "إذًا هذا الترتيب يناسبني. سأنتظر في المكتب."),
+        T("teacher", "Thanks. I'll send an update if anything changes.", "شكرًا. سأرسل تحديثًا إذا تغير شيء."),
       ],
       phrases: [10, 11, 12],
       vocab: [4, 12, 13, 16, 17, 18, 20],
@@ -715,8 +910,8 @@ const dialogueDefinitions = {
         T("teacher", "The price is sixty riyals.", "السعر ستون ريالًا."),
         T("learner", "Do you accept cash or credit cards?", "هل تقبلون النقد أو بطاقات الائتمان؟"),
         T("teacher", "We accept both.", "نقبل الاثنين."),
-        T("learner", "I will pay in cash. Could I have a receipt?", "سأدفع نقدًا. هل يمكنني الحصول على إيصال؟"),
-        T("teacher", "Here is your receipt, and here is your change.", "تفضل إيصالك، وهذا الباقي."),
+        T("learner", "I'll pay in cash. Could I have a receipt?", "سأدفع نقدًا. هل يمكنني الحصول على إيصال؟"),
+        T("teacher", "Here's your receipt, and here's your change.", "تفضل إيصالك، وهذا الباقي."),
       ],
       phrases: [1, 2, 3],
       vocab: [1, 2, 3, 4, 5, 10],
@@ -733,14 +928,16 @@ const dialogueDefinitions = {
       turns: [
         T("teacher", "Good afternoon. Can I help you find something?", "مساء الخير. هل أساعدك في إيجاد شيء؟"),
         T("learner", "Yes. Do you have this size in blue?", "نعم. هل لديكم هذا المقاس باللون الأزرق؟"),
-        T("teacher", "We do. This one is blue, and it is the same size.", "نعم لدينا. هذا أزرق، وبالمقاس نفسه."),
-        T("learner", "This one is cheap, but that one is expensive. Why?", "هذا رخيص، لكن ذاك غالٍ. لماذا؟"),
-        T("teacher", "The second one is a different material.", "الثاني من خامة مختلفة."),
-        T("learner", "I understand. I would like to order the blue one.", "فهمت. أود طلب الأزرق."),
+        T("teacher", "We do. This one's blue, and it's the same size.", "نعم لدينا. هذا أزرق، وبالمقاس نفسه."),
+        T("learner", "This one is cheap, but that one is expensive. What's the difference?", "هذا رخيص، لكن ذاك غالٍ. ما الفرق بينهما؟"),
+        T("teacher", "The second one's a different material.", "الثاني من خامة مختلفة."),
+        T("learner", "I see. I would like to order the blue one.", "فهمت. أود طلب الأزرق."),
         T("teacher", "Of course. The cashier will tell you the total.", "بالطبع. سيخبرك موظف الصندوق بالمجموع."),
       ],
+      // EXP-08A.1 (QA-02 §16): vocab-m06-007 ("color") is never said in this exchange — the
+      // colour is only named as "blue" — so the recycling claim is dropped.
       phrases: [4, 5, 7],
-      vocab: [6, 7, 8, 9, 13, 14, 20],
+      vocab: [6, 8, 9, 13, 14, 20],
       follow_up: "The cashier will tell you the total.",
     },
     {
@@ -757,8 +954,8 @@ const dialogueDefinitions = {
         T("teacher", "Do you have the receipt?", "هل لديك الإيصال؟"),
         T("learner", "Yes, here it is. The size was wrong.", "نعم، تفضل. كان المقاس خطأ."),
         T("teacher", "Then you can exchange it, or we can give you a refund.", "إذًا يمكنك استبداله، أو نعطيك استرداد المبلغ."),
-        T("learner", "I would prefer a refund, please.", "أفضل استرداد المبلغ من فضلك."),
-        T("teacher", "No problem. I will process it now.", "لا مشكلة. سأنفذه الآن."),
+        T("learner", "I'd prefer a refund, please.", "أفضل استرداد المبلغ من فضلك."),
+        T("teacher", "No problem. I'll take care of it now.", "لا مشكلة. سأتولى ذلك الآن."),
         T("learner", "Thank you. The service was fast and friendly.", "شكرًا. كانت الخدمة سريعة ولطيفة."),
       ],
       phrases: [9, 10],
@@ -779,7 +976,7 @@ const dialogueDefinitions = {
         T("learner", "Excuse me, where is the bus station?", "عذرًا، أين محطة الحافلات؟"),
         T("teacher", "Go straight to the corner, then turn left.", "اذهب مباشرةً إلى الزاوية، ثم انعطف يسارًا."),
         T("learner", "Is it near or far?", "هل هي قريبة أم بعيدة؟"),
-        T("teacher", "It is near. It is about five minutes on foot.", "قريبة. حوالي خمس دقائق مشيًا."),
+        T("teacher", "It's near. It's about a five-minute walk.", "قريبة. حوالي خمس دقائق مشيًا."),
         T("learner", "Do I stop at the traffic light?", "هل أتوقف عند إشارة المرور؟"),
         T("teacher", "Yes. Stop at the traffic light, then turn right. The bus station is ahead.", "نعم. توقف عند إشارة المرور، ثم انعطف يمينًا. محطة الحافلات أمامك."),
         T("learner", "Thank you very much.", "شكرًا جزيلًا."),
@@ -801,12 +998,14 @@ const dialogueDefinitions = {
         T("learner", "Here they are. This is my first time at this airport.", "تفضل. هذه أول مرة لي في هذا المطار."),
         T("teacher", "Thank you. How many bags do you have?", "شكرًا. كم حقيبة لديك؟"),
         T("learner", "One. My luggage is heavy.", "واحدة. أمتعتي ثقيلة."),
-        T("teacher", "That is fine. Your gate is near the exit on the left.", "لا بأس. بوابتك قرب المخرج على اليسار."),
+        T("teacher", "That's fine. Your gate is near the exit on the left.", "لا بأس. بوابتك قرب المخرج على اليسار."),
         T("learner", "Where is the entrance to the gate area?", "أين مدخل منطقة البوابات؟"),
         T("teacher", "Straight ahead, past the corner.", "مباشرةً إلى الأمام، بعد الزاوية."),
-        T("learner", "Thank you. I will go there now.", "شكرًا. سأذهب إلى هناك الآن."),
+        T("learner", "Thanks. I'll head there now.", "شكرًا. سأتوجه إلى هناك الآن."),
       ],
-      phrases: [6],
+      // EXP-08A.1 (QA-02 §16): phrase-m07-006 ("I need my passport at the airport.") is not
+      // practised here; only the individual words are. The phrase-level claim is dropped.
+      phrases: [],
       vocab: [1, 3, 6, 9, 11, 12, 13, 18, 19],
       follow_up: "Where is the entrance to the gate area?",
     },
@@ -824,9 +1023,9 @@ const dialogueDefinitions = {
         T("teacher", "Yes. Take the next exit, then turn right.", "نعم. خذ المخرج التالي، ثم انعطف يمينًا."),
         T("learner", "Is that faster than the main road?", "هل هذا أسرع من الطريق الرئيسي؟"),
         T("teacher", "It is. This route avoids the busy station.", "نعم. هذا المسار يتجنب المحطة المزدحمة."),
-        T("learner", "Then I will take it. Where is the hotel entrance from that side?", "إذًا سآخذه. أين مدخل الفندق من تلك الجهة؟"),
-        T("teacher", "It is near the corner, on the right.", "قرب الزاوية، على اليمين."),
-        T("learner", "Thank you. That is much clearer now.", "شكرًا. صار الأمر أوضح بكثير."),
+        T("learner", "Then I'll take it. Where is the hotel entrance from that side?", "إذًا سآخذه. أين مدخل الفندق من تلك الجهة؟"),
+        T("teacher", "It's near the corner, on the right.", "قرب الزاوية، على اليمين."),
+        T("learner", "Thanks. That's much clearer now.", "شكرًا. صار الأمر أوضح بكثير."),
       ],
       phrases: [7, 10, 11, 12],
       vocab: [2, 4, 6, 8, 10, 16, 17, 18, 19],
@@ -845,13 +1044,15 @@ const dialogueDefinitions = {
       turns: [
         T("teacher", "Good morning. Are you a new student in this course?", "صباح الخير. هل أنت طالب جديد في هذه الدورة؟"),
         T("learner", "Yes. I joined the course last week.", "نعم. انضممت إلى الدورة الأسبوع الماضي."),
-        T("teacher", "Welcome. I am the teacher for this class.", "أهلًا بك. أنا معلم هذه الحصة."),
+        T("teacher", "Welcome. I'm the teacher for this class.", "أهلًا بك. أنا معلم هذه الحصة."),
         T("learner", "Where is your office?", "أين مكتبك؟"),
         T("teacher", "My office is upstairs, next to the library.", "مكتبي في الأعلى، بجانب المكتبة."),
-        T("learner", "Thank you. I have a project and a task for this week.", "شكرًا. لدي مشروع ومهمة لهذا الأسبوع."),
+        T("learner", "Thanks. I have a project and a task for this week.", "شكرًا. لدي مشروع ومهمة لهذا الأسبوع."),
         T("teacher", "Come to my office if you need help.", "تعال إلى مكتبي إذا احتجت مساعدة."),
       ],
-      phrases: [1, 2, 3, 4],
+      // EXP-08A.1 (QA-02 §16): phrase-m08-001 ("The teacher starts the class.") is not practised
+      // here — the teacher only identifies themself — so the link is removed.
+      phrases: [2, 3, 4],
       vocab: [1, 2, 3, 4, 5, 7, 8],
       follow_up: "Come to my office if you need help.",
     },
@@ -865,12 +1066,12 @@ const dialogueDefinitions = {
       ],
       turns: [
         T("teacher", "How is your project going?", "كيف يسير مشروعك؟"),
-        T("learner", "It is going well. I've already finished the first task.", "يسير جيدًا. لقد أنهيت المهمة الأولى بالفعل."),
-        T("teacher", "That is fast. The project is due Friday.", "هذا سريع. المشروع مستحق يوم الجمعة."),
+        T("learner", "It's going well. I've already finished the first task.", "يسير جيدًا. لقد أنهيت المهمة الأولى بالفعل."),
+        T("teacher", "That's fast. The project is due Friday.", "هذا سريع. المشروع مستحق يوم الجمعة."),
         T("learner", "I know. Can we meet at ten tomorrow to check the rest?", "أعلم. هل يمكننا الاجتماع الساعة العاشرة غدًا لمراجعة الباقي؟"),
-        T("teacher", "Yes, ten works. The discussion starts after lunch, so we will have time before it.", "نعم، العاشرة مناسبة. النقاش يبدأ بعد الغداء، لذا سيكون لدينا وقت قبله."),
-        T("learner", "Good. Your feedback was helpful and interesting last time.", "جيد. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية."),
-        T("teacher", "Thank you. Bring your notes at ten.", "شكرًا. أحضر ملاحظاتك الساعة العاشرة."),
+        T("teacher", "Yes, ten works. The discussion starts after lunch, so we'll have time before it.", "نعم، العاشرة مناسبة. النقاش يبدأ بعد الغداء، لذا سيكون لدينا وقت قبله."),
+        T("learner", "Sounds good. Your feedback was helpful and interesting last time.", "يبدو جيدًا. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية."),
+        T("teacher", "Thanks. Bring your notes at ten.", "شكرًا. أحضر ملاحظاتك الساعة العاشرة."),
       ],
       phrases: [6, 7, 8],
       vocab: [6, 7, 8, 9, 13, 14],
@@ -885,15 +1086,15 @@ const dialogueDefinitions = {
         "يعطي المتعلم سببًا لصعوبة مهمة ويعرض خطة عملية للأسبوع القادم.",
       ],
       turns: [
-        T("teacher", "You have been working since eight. Let's take a break.", "أنت تعمل منذ الثامنة. لنأخذ استراحة."),
+        T("teacher", "You've been working since eight. Let's take a break.", "أنت تعمل منذ الثامنة. لنأخذ استراحة."),
         T("learner", "Good idea. The weather is much cooler today.", "فكرة جيدة. الطقس أبرد بكثير اليوم."),
         T("teacher", "It is. Was the first task difficult?", "نعم. هل كانت المهمة الأولى صعبة؟"),
         T("learner", "The first task was difficult, but the second was easy.", "كانت المهمة الأولى صعبة، والثانية سهلة."),
         T("teacher", "Why was the first one hard?", "لماذا كانت الأولى صعبة؟"),
         T("learner", "Because the instructions were not clear, so I asked the team for help.", "لأن التعليمات لم تكن واضحة، لذلك طلبت مساعدة الفريق."),
-        T("teacher", "That was sensible. What is your plan for next week?", "كان تصرفًا حكيمًا. ما خطتك للأسبوع القادم؟"),
+        T("teacher", "That was smart. What's your plan for next week?", "كان تصرفًا حكيمًا. ما خطتك للأسبوع القادم؟"),
         T("learner", "I want to learn the new tool and practice it before Friday.", "أريد تعلم الأداة الجديدة والتدرب عليها قبل الجمعة."),
-        T("teacher", "That is a practical idea.", "هذه فكرة عملية."),
+        T("teacher", "That's a practical idea.", "هذه فكرة عملية."),
       ],
       phrases: [5, 9],
       vocab: [8, 10, 11, 12, 15, 16, 17, 18, 19, 20],
@@ -949,56 +1150,398 @@ const errorOverrides = {
   "error-m08-005": ["I already finish the task.", "I've already finished the task.", "present-perfect", "both"],
 };
 
-// EXP-08A: every approved common error is grounded in real instructional items from its own
-// module. Links point at the item that actually practices the corrected structure or function.
-// No id is added merely to satisfy the validator.
-const errorTargets = {
-  "error-m01-001": ["vocab-m01-007", "phrase-m01-001"],
-  "error-m01-002": ["vocab-m01-010", "phrase-m01-003"],
-  "error-m01-003": ["vocab-m01-008", "phrase-m01-002"],
-  "error-m01-004": ["phrase-m01-003", "phrase-m01-010"],
-  "error-m01-005": ["vocab-m01-007", "phrase-m01-005"],
-  "error-m01-006": ["vocab-m01-011", "vocab-m01-019"],
-  "error-m02-001": ["vocab-m02-014", "phrase-m02-007"],
-  "error-m02-002": ["vocab-m02-005", "phrase-m02-003"],
-  "error-m02-003": ["vocab-m02-001", "phrase-m02-001"],
-  "error-m02-004": ["vocab-m02-012", "phrase-m02-008"],
-  "error-m02-005": ["vocab-m02-008", "phrase-m02-006"],
-  "error-m02-006": ["vocab-m02-016", "phrase-m02-011"],
-  "error-m03-001": ["vocab-m03-012", "vocab-m03-003", "phrase-m03-006"],
-  "error-m03-002": ["vocab-m03-010", "phrase-m03-004"],
-  "error-m03-003": ["vocab-m03-001", "phrase-m03-001"],
-  "error-m03-004": ["vocab-m03-003", "phrase-m03-003"],
-  "error-m03-005": ["vocab-m03-011", "phrase-m03-005"],
-  "error-m03-006": ["vocab-m03-020", "phrase-m03-012"],
-  "error-m04-001": ["vocab-m04-006", "phrase-m04-003"],
-  "error-m04-002": ["vocab-m04-019", "phrase-m04-004"],
-  "error-m04-003": ["vocab-m04-011", "phrase-m04-005"],
-  "error-m04-004": ["vocab-m04-013", "phrase-m04-004"],
-  "error-m04-005": ["vocab-m04-012", "phrase-m04-012"],
-  "error-m04-006": ["vocab-m04-005", "phrase-m04-006"],
-  "error-m05-001": ["vocab-m05-013", "phrase-m05-007"],
-  "error-m05-002": ["vocab-m05-005", "phrase-m05-004"],
-  "error-m05-003": ["vocab-m05-007", "phrase-m05-007"],
-  "error-m05-004": ["vocab-m05-013", "phrase-m05-007"],
-  "error-m05-005": ["vocab-m05-019", "phrase-m05-009"],
-  "error-m05-006": ["vocab-m05-009", "phrase-m05-005"],
-  "error-m06-001": ["vocab-m06-001", "phrase-m06-001"],
-  "error-m06-002": ["vocab-m06-014", "phrase-m06-008"],
-  "error-m06-003": ["vocab-m06-003", "phrase-m06-002"],
-  "error-m06-005": ["vocab-m06-009", "phrase-m06-005"],
-  "error-m06-006": ["vocab-m06-017", "phrase-m06-010"],
-  "error-m07-001": ["vocab-m07-009", "phrase-m07-006"],
-  "error-m07-002": ["vocab-m07-001", "phrase-m07-001"],
-  "error-m07-003": ["vocab-m07-003", "phrase-m07-002"],
-  "error-m07-004": ["vocab-m07-004", "phrase-m07-003"],
-  "error-m07-005": ["vocab-m07-014", "phrase-m07-005"],
-  "error-m07-006": ["vocab-m07-013", "phrase-m07-009"],
-  "error-m08-001": ["vocab-m08-007", "phrase-m08-007"],
-  "error-m08-002": ["vocab-m08-006", "phrase-m08-004"],
-  "error-m08-003": ["dialogue-m08-002"],
-  "error-m08-004": ["vocab-m08-002", "phrase-m08-002"],
-  "error-m08-005": ["vocab-m08-008", "dialogue-m08-002"],
+// EXP-08A.1 (QA-02 BLOCKER B-1 + HIGH H-7/H-8/H-9): all 48 corrections were re-audited item by
+// item. Before this stage, error_type was inferred from a regex over the wrong sentence and
+// explanation_ar came from a per-type boilerplate table, so an approved item could explain a
+// rule that had nothing to do with its own example. Every entry below now names the phenomenon
+// the example actually shows, explains that example, and links only to items whose own teaching
+// text realizes the corrected structure or is a documented direct contrast. Topic overlap alone
+// is not grounding. `grounding` records, in the data, how the links relate to the correction.
+const errorSpecs = {
+  "error-m01-001": {
+    type: "copula-be",
+    scope: "both",
+    explanation: "الجملة الاسمية تصح في العربية بلا فعل، لكن الإنجليزية تحتاج فعل الكينونة. هنا سقط is بين الفاعل My name والخبر Ahmed.",
+    feedback: "أضف is بين My name و Ahmed: My name is Ahmed.",
+    targets: ["phrase-m01-001","dialogue-m01-001"],
+    grounding: "phrase-m01-001 هو الجملة المصححة نفسها بصيغة أخرى (Hello, my name is Amal)، وdialogue-m01-001 ينطقها داخل تعارف حقيقي.",
+  },
+  "error-m01-002": {
+    type: "redundant-be",
+    scope: "both",
+    explanation: "لا يجتمع فعل الكينونة am مع فعل رئيسي في المضارع البسيط. إما I am from Riyadh وإما I come from Riyadh، ولا تُجمع الصيغتان.",
+    feedback: "احذف am واترك الفعل الرئيسي وحده: I come from Riyadh.",
+    targets: ["phrase-m01-004","dialogue-m01-001"],
+    grounding: "phrase-m01-004 يمارس المضارع البسيط بلا am (I live in Riyadh)، وdialogue-m01-001 يقابله بصيغة الكينونة وحدها (I'm from Riyadh)؛ التقابل يوضح أن الصيغتين لا تجتمعان.",
+  },
+  "error-m01-003": {
+    type: "verb-complement",
+    scope: "both",
+    explanation: "الفعل meet في معنى التعارف يأخذ مفعولًا مباشرًا بلا حرف جر. إضافة with تنقل تركيب «يتقابل مع» العربي حرفيًا.",
+    feedback: "احذف with بعد meet: Nice to meet you.",
+    targets: ["vocab-m01-008","phrase-m01-002"],
+    grounding: "مثال vocab-m01-008 وphrase-m01-002 كلاهما ينطق meet you بلا حرف جر.",
+  },
+  "error-m01-004": {
+    type: "question-formation",
+    scope: "both",
+    explanation: "في السؤال المباشر بأداة استفهام يتقدم فعل الكينونة على الفاعل: How + are + you. ترتيب الجملة الخبرية (you are) لا يصلح للسؤال.",
+    feedback: "قدّم are على you: How are you?",
+    targets: ["phrase-m01-003","phrase-m01-010"],
+    grounding: "phrase-m01-003 يمارس تقديم are على الفاعل بعد أداة الاستفهام، وphrase-m01-010 يمارس التقديم نفسه مع فعل مساعد (Have we met before?).",
+  },
+  "error-m01-005": {
+    type: "copula-be",
+    scope: "both",
+    explanation: "سقط فعل الكينونة is من السؤال. أداة الاستفهام وحدها لا تكفي؛ التركيب هو What + is + your name.",
+    feedback: "أضف is بعد What: What is your name?",
+    targets: ["vocab-m01-007","phrase-m01-005"],
+    grounding: "مثال vocab-m01-007 هو الجملة المصححة نفسها، وphrase-m01-005 يمارسها بالصيغة المختصرة what's.",
+  },
+  "error-m01-006": {
+    type: "subject-repetition",
+    scope: "contrastive",
+    explanation: "ذُكر الفاعل مرتين: اسمًا (My friend) ثم ضميرًا (he) داخل الجملة نفسها. الإنجليزية تذكر الفاعل مرة واحدة في الجملة البسيطة.",
+    feedback: "احذف الضمير he واترك الاسم فاعلًا وحيدًا: My friend lives in Jeddah.",
+    targets: ["phrase-m01-006","dialogue-m01-002"],
+    grounding: "phrase-m01-006 جملة بفاعل اسمي واحد بلا ضمير مكرر (My last name is Alharbi)، وdialogue-m01-002 يسمّي الشخص في جملة ثم يستعمل الضمير في جملة جديدة (He starts today too)، وهو التقابل المباشر مع تكرار الفاعل داخل الجملة الواحدة.",
+  },
+  "error-m02-001": {
+    type: "literal-translation",
+    scope: "both",
+    explanation: "العربية تقول «عندي ٢٥ سنة»، لكن الإنجليزية تعبّر عن العمر بفعل الكينونة: be + العدد + years old، لا بالفعل have.",
+    feedback: "استبدل have بـ am وأضف old: I am 25 years old.",
+    targets: ["vocab-m02-010","phrase-m02-007"],
+    grounding: "كلاهما يذكر العمر بالصيغة نفسها: is + العدد + years old.",
+  },
+  "error-m02-002": {
+    type: "subject-verb-agreement",
+    scope: "both",
+    explanation: "مع He/She/It في المضارع البسيط يتحول have إلى has. الخطأ في مطابقة الفعل للفاعل المفرد الغائب، لا في معنى الجملة.",
+    feedback: "حوّل have إلى has مع He: He has brothers.",
+    targets: ["phrase-m02-006","phrase-m02-003"],
+    grounding: "phrase-m02-006 يمارس مطابقة الفعل للمفرد الغائب (My wife works)، وphrase-m02-003 يقابله بصيغة المتكلم (I have) ليتضح أن الفرق في المطابقة وحدها.",
+  },
+  "error-m02-003": {
+    type: "existential-there",
+    scope: "writing",
+    explanation: "الإنجليزية لا تجعل العائلة نفسها مساوية للعدد. عدد الأفراد يُذكر بصيغة الوجود There are + العدد + الاسم، ثم يُذكر الانتماء بـ in my family.",
+    feedback: "ابدأ بـ There are ثم العدد، واجعل my family بعد in: There are five people in my family.",
+    targets: ["phrase-m02-003","phrase-m02-005"],
+    grounding: "العنصران يمارسان الطريقة الإنجليزية لذكر عدد أفراد الأسرة بجعل الشخص فاعلًا (I have one brother and one sister / We have one child)، وهو البديل الوظيفي المباشر لصيغة There are. لا يوجد داخل M02 عنصر معتمد يمارس There are نفسها، وهذا دَين مسجل.",
+  },
+  "error-m02-004": {
+    type: "preposition",
+    scope: "both",
+    explanation: "الصفة married تُتبع بـ to لا with عند ذكر الشريك. حرف الجر هنا جزء من التعبير الثابت وليس ترجمة لـ«مع».",
+    feedback: "بدّل with بـ to: I am married to Sara.",
+    targets: ["vocab-m02-012"],
+    grounding: "مثال vocab-m02-012 هو الصيغة المصححة نفسها: I am married to Reem.",
+  },
+  "error-m02-005": {
+    type: "redundant-be",
+    scope: "both",
+    explanation: "study فعل رئيسي، فلا يسبقه is في المضارع البسيط. ومع She يأخذ الفعل النهاية -es: She studies.",
+    feedback: "احذف is وأضف -es إلى الفعل: She studies.",
+    targets: ["vocab-m02-006","phrase-m02-006"],
+    grounding: "مثال vocab-m02-006 يمارس studies نفسها بلا is (My sister studies medicine)، وphrase-m02-006 يمارس النمط ذاته بفعل آخر.",
+  },
+  "error-m02-006": {
+    type: "verb-complement",
+    scope: "both",
+    explanation: "بعد الفعل enjoy يأتي الفعل بصيغة -ing لا بصيغة to + مصدر. الخطأ في نوع مكمّل الفعل، لا في المعنى.",
+    feedback: "حوّل to read إلى reading: I enjoy reading.",
+    targets: ["vocab-m02-016","phrase-m02-011"],
+    grounding: "كلاهما يمارس enjoy + فعل بصيغة -ing (enjoy cooking / enjoy talking).",
+  },
+  "error-m03-001": {
+    type: "adverb-position",
+    scope: "both",
+    explanation: "ظرف التكرار مثل usually يأتي قبل الفعل الرئيسي، ولا يُوضع بين الفعل ومفعوله. الموضع الأوسط هو المحايد في الجملة الخبرية العادية؛ ويبقى الموضع النهائي ممكنًا في سياق التوكيد أو المقابلة، فلا يوصف بأنه خطأ مطلق.",
+    feedback: "انقل usually إلى ما قبل الفعل الرئيسي: I usually have breakfast at seven.",
+    targets: ["vocab-m03-012","phrase-m03-006","phrase-m03-009"],
+    grounding: "phrase-m03-009 يمارس الموضع الصحيح تمامًا: ظرف التكرار قبل الفعل ومفعوله (always have lunch)، وهو التقابل المباشر مع حشر الظرف بين have وbreakfast؛ وvocab-m03-012 وphrase-m03-006 يمارسان الموضع الأوسط نفسه.",
+  },
+  "error-m03-002": {
+    type: "subject-verb-agreement",
+    scope: "both",
+    explanation: "مع He/She/It يأخذ الفعل في المضارع البسيط النهاية -es: goes. الخطأ في المطابقة، لا في اختيار الفعل.",
+    feedback: "أضف -es إلى go مع He: He goes to work.",
+    targets: ["vocab-m03-006","phrase-m03-004"],
+    grounding: "مثال vocab-m03-006 يمارس المطابقة نفسها بفاعل مفرد غائب وفي السياق نفسه (She arrives at work early)، وphrase-m03-004 يقابله بصيغة المتكلم (I drive to work).",
+  },
+  "error-m03-003": {
+    type: "redundant-be",
+    scope: "both",
+    explanation: "لا يسبق فعل الكينونة am الفعل الرئيسي في المضارع البسيط. الصواب I go، أو I am going إذا أردت المضارع المستمر.",
+    feedback: "احذف am: I go daily.",
+    targets: ["vocab-m03-001","phrase-m03-001"],
+    grounding: "كلاهما يمارس المضارع البسيط للمتكلم بلا am (I wake up at six).",
+  },
+  "error-m03-004": {
+    type: "collocation",
+    scope: "both",
+    explanation: "الوجبات في الإنجليزية الأمريكية تقترن بالفعل have (أو eat) لا بالفعل take. التركيب سليم نحويًا لكنه غير مستعمل.",
+    feedback: "استبدل take بـ have: I have breakfast.",
+    targets: ["vocab-m03-003","phrase-m03-003"],
+    grounding: "كلاهما يمارس الاقتران الصحيح have + breakfast.",
+  },
+  "error-m03-005": {
+    type: "preposition",
+    scope: "both",
+    explanation: "كلمة home بعد أفعال الحركة تعمل عمل الظرف، فلا يسبقها to. قارن: go home، come home، walk home.",
+    feedback: "احذف to قبل home: I return home.",
+    targets: ["vocab-m03-005","phrase-m03-005"],
+    grounding: "كلاهما يستعمل home بلا حرف جر بعد فعل الحركة (leave home / walk home).",
+  },
+  "error-m03-006": {
+    type: "past-tense",
+    scope: "both",
+    explanation: "كلمة Yesterday تضع الحدث في الماضي، فيجب أن يتحول go إلى went. المشكلة في زمن الفعل لا في ترتيب الجملة.",
+    feedback: "حوّل go إلى went مع Yesterday: Yesterday I went to bed at eleven.",
+    targets: ["dialogue-m03-003"],
+    grounding: "dialogue-m03-003 يمارس التعبير نفسه go to bed في المضارع ضمن حديث عن العادة، فالتقابل بينه وبين المثال المصحح يبيّن أن Yesterday وحدها هي التي تفرض went. لا يوجد داخل M03 عنصر معتمد يمارس الماضي البسيط، وهذا دَين مسجل.",
+  },
+  "error-m04-001": {
+    type: "question-formation",
+    scope: "both",
+    explanation: "في السؤال بأداة استفهام مع فعل عادي تُستخدم does مع المفرد الغائب ويبقى الفعل في صيغته الأصلية: What does this mean؟ ولا يُقدَّم الفعل على الفاعل كما في العربية.",
+    feedback: "أدخل does وأعد الفعل إلى أصله: What does this mean?",
+    targets: ["vocab-m04-006","phrase-m04-003"],
+    grounding: "مثال vocab-m04-006 وphrase-m04-003 كلاهما هو التركيب المصحح نفسه (What does this word mean?).",
+  },
+  "error-m04-002": {
+    type: "uncountable-noun",
+    scope: "writing",
+    explanation: "information اسم غير معدود؛ لا يأخذ an ولا صيغة جمع. يُستعمل معه some أو يُترك بلا أداة. قارنه بـ example وهو اسم معدود يأخذ an.",
+    feedback: "استبدل an بـ some مع الاسم غير المعدود: I need some information.",
+    targets: ["vocab-m04-019","phrase-m04-004"],
+    grounding: "العنصران يمارسان an example، وهو الاسم المعدود الذي يقابل information غير المعدود؛ التقابل مقصود ومذكور صراحة في الشرح.",
+  },
+  "error-m04-003": {
+    type: "question-formation",
+    scope: "both",
+    explanation: "بعد أداة الاستفهام Why يتقدم فعل الكينونة are على الفاعل you. ترتيب الجملة الخبرية you are لا يصلح في السؤال المباشر.",
+    feedback: "قدّم are على you: Why are you late?",
+    targets: ["vocab-m04-011","phrase-m04-005"],
+    grounding: "كلاهما ينطق السؤال المصحح نفسه (Why are you late?).",
+  },
+  "error-m04-004": {
+    type: "question-formation",
+    scope: "both",
+    explanation: "السؤال بفعل عادي يحتاج do/does قبل الفاعل: Where do you work؟ حذف do يترك السؤال بترتيب جملة خبرية.",
+    feedback: "أضف do قبل الفاعل: Where do you work?",
+    targets: ["vocab-m04-013","phrase-m04-003"],
+    grounding: "مثال vocab-m04-013 هو التركيب المصحح نفسه بفاعل آخر (Where does she work?)، وphrase-m04-003 يمارس do-support مع أداة استفهام أخرى.",
+  },
+  "error-m04-005": {
+    type: "indirect-question",
+    scope: "both",
+    explanation: "في السؤال المضمّن داخل جملة أخرى يعود الترتيب إلى فاعل ثم فعل: where the station is. تقديم الفعل (is the station) خاص بالسؤال المباشر وحده.",
+    feedback: "أعد الفاعل قبل الفعل داخل الجزء المضمّن: Could you tell me where the station is?",
+    targets: ["phrase-m04-010","dialogue-m04-003"],
+    grounding: "كلاهما يمارس سؤالًا مضمّنًا بترتيب فاعل ثم فعل (a summary of how this works).",
+  },
+  "error-m04-006": {
+    type: "verb-complement",
+    scope: "both",
+    explanation: "الفعل explain لا يأخذ مفعولًا غير مباشر بلا حرف جر. يأتي الشيء المشروح أولًا ثم الشخص بعد to: explain this to me.",
+    feedback: "قدّم الشيء ثم أضف to قبل الشخص: Explain this to me.",
+    targets: ["vocab-m04-005","phrase-m04-006"],
+    grounding: "كلاهما يضع الشيء المشروح مفعولًا مباشرًا بعد explain بلا مفعول غير مباشر (explain this rule / explain that).",
+  },
+  "error-m05-001": {
+    type: "preposition",
+    scope: "both",
+    explanation: "أيام الأسبوع تأخذ on: on Monday. حرف at يُستعمل مع أوقات الساعة، وin مع الشهور والسنوات والفترات.",
+    feedback: "استبدل at بـ on مع اسم اليوم: on Monday.",
+    targets: ["phrase-m05-007","dialogue-m05-002"],
+    grounding: "كلاهما يمارس on مع اسم اليوم (an appointment on Tuesday).",
+  },
+  "error-m05-002": {
+    type: "preposition",
+    scope: "both",
+    explanation: "أوقات الساعة تأخذ at: at 3 p.m. حرف in يُستعمل مع الفترات (in the morning) والشهور والسنوات.",
+    feedback: "استبدل in بـ at مع وقت الساعة: at 3 p.m.",
+    targets: ["phrase-m05-004","dialogue-m05-002"],
+    grounding: "كلاهما يستعمل at مع نقطة زمنية محددة (at noon / Wednesday at four).",
+  },
+  "error-m05-003": {
+    type: "preposition",
+    scope: "both",
+    explanation: "أيام الأسبوع تأخذ on لا in: on Sunday. حرف in يُحفظ للفترات الأطول مثل in July أو in the morning.",
+    feedback: "استبدل in بـ on مع اسم اليوم: on Sunday.",
+    targets: ["phrase-m05-007","dialogue-m05-002"],
+    grounding: "كلاهما يمارس on مع اسم اليوم (an appointment on Tuesday).",
+  },
+  "error-m05-004": {
+    type: "article",
+    scope: "both",
+    explanation: "appointment اسم مفرد معدود، فيحتاج أداة تنكير an عند ذكره أول مرة. العربية لا تملك أداة تنكير، فيسقطها المتعلم.",
+    feedback: "أضف an قبل الاسم المفرد المعدود: I have an appointment.",
+    targets: ["vocab-m05-013","phrase-m05-007"],
+    grounding: "phrase-m05-007 هو الجملة المصححة نفسها، وvocab-m05-013 يمارس الأداة نفسها مع وصف إضافي (a dentist appointment).",
+  },
+  "error-m05-005": {
+    type: "copula-be",
+    scope: "writing",
+    explanation: "delayed هنا اسم مفعول يصف حالة الاجتماع، فيحتاج فعل الكينونة is قبله. بدون is تُقرأ الجملة كأن الاجتماع هو من أخّر شيئًا آخر.",
+    feedback: "أضف is قبل delayed: The meeting is delayed.",
+    targets: ["dialogue-m05-002","phrase-m05-011"],
+    grounding: "كلاهما يمارس فعل الكينونة قبل الوصف (Wednesday at four is open / I will be late)، وهو العنصر الساقط في الخطأ. لا يوجد داخل M05 عنصر معتمد يمارس المبني للمجهول، وهذا دَين مسجل.",
+  },
+  "error-m05-006": {
+    type: "fixed-expression",
+    scope: "both",
+    explanation: "مع tomorrow وyesterday وthis تُحذف أداة الجر وأداة التعريف: tomorrow morning. صيغة in the morning صحيحة وحدها لكنها لا تُجمع مع tomorrow.",
+    feedback: "احذف at واكتب الكلمتين متتاليتين: tomorrow morning.",
+    targets: ["vocab-m05-009","phrase-m05-005"],
+    grounding: "كلاهما يستعمل today/tomorrow/yesterday ظروف زمن بلا حرف جر ولا أداة تعريف.",
+  },
+  "error-m06-001": {
+    type: "subject-verb-agreement",
+    scope: "both",
+    explanation: "these جمع، فيجب أن يكون فعل الكينونة are لا is. الخطأ في مطابقة الفعل للمشار إليه الجمع.",
+    feedback: "حوّل is إلى are مع these: How much are these?",
+    targets: ["phrase-m06-001","phrase-m06-005"],
+    grounding: "العنصران يمارسان مطابقة فعل الكينونة للمفرد (What is the price / this one is cheap)، وهو التقابل المباشر مع مطابقة الجمع المطلوبة في these are. لا يوجد داخل M06 عنصر معتمد بفاعل جمع مع be، وهذا دَين مسجل.",
+  },
+  "error-m06-002": {
+    type: "verb-complement",
+    scope: "both",
+    explanation: "بعد الفعل want يأتي الفعل الثاني بصيغة المصدر to + verb. حذف to يترك فعلين متتاليين بلا رابط.",
+    feedback: "أضف to قبل الفعل الثاني: I want to buy.",
+    targets: ["vocab-m06-014","phrase-m06-008"],
+    grounding: "كلاهما يمارس المصدر بـ to بعد فعل الرغبة (would like to order).",
+  },
+  "error-m06-003": {
+    type: "collocation",
+    scope: "both",
+    explanation: "الاقتران الثابت مع النقد هو pay in cash، بينما تُستعمل by مع وسائل الدفع الأخرى: pay by card. الفرق اصطلاحي لا منطقي.",
+    feedback: "استبدل by بـ in مع cash: pay in cash.",
+    targets: ["vocab-m06-003","vocab-m06-004","dialogue-m06-001"],
+    grounding: "vocab-m06-003 وdialogue-m06-001 يمارسان pay in cash، وvocab-m06-004 يقابلهما بـ pay by card ليتضح أن الفرق اقتراني بين وسيلتَي الدفع.",
+  },
+  "error-m06-004": {
+    type: "literal-translation",
+    scope: "contrastive",
+    explanation: "العربية تقول «افتح النور»، لكن الإنجليزية تستعمل الفعل المركب turn on مع الإضاءة والأجهزة. الفعل open يخص الأبواب والصناديق والحاويات.",
+    feedback: "استبدل open بالفعل المركب turn on: Turn on the light.",
+    targets: [],
+    grounding: null,
+  },
+  "error-m06-005": {
+    type: "degree-modifier",
+    scope: "both",
+    explanation: "too وحدها تكفي لتشديد الصفة. لا تُضاف much قبل صفة؛ تُستعمل much مع الأسماء غير المعدودة (too much sugar) أو بعد الفعل.",
+    feedback: "احذف much قبل الصفة: too expensive.",
+    targets: ["vocab-m06-009","phrase-m06-005"],
+    grounding: "مثال vocab-m06-009 هو الصيغة المصححة نفسها (That jacket is too expensive)، وphrase-m06-005 يمارس الصفة نفسها بلا مشدّد زائد.",
+  },
+  "error-m06-006": {
+    type: "verb-complement",
+    scope: "both",
+    explanation: "بعد need يأتي الفعل بصيغة to + verb. حذف to يترك فعلين متتاليين بلا رابط.",
+    feedback: "أضف to قبل return: I need to return it.",
+    targets: ["vocab-m06-018","vocab-m06-014"],
+    grounding: "مثال vocab-m06-018 هو التركيب المصحح نفسه بفعل آخر (I need to exchange this shirt)، وvocab-m06-014 يمارس to + مصدر بعد فعل رغبة.",
+  },
+  "error-m07-001": {
+    type: "article",
+    scope: "both",
+    explanation: "airport اسم معدود محدد في هذا السياق، فيحتاج أداة التعريف the. حذف الأداة ينقل «المطار» العربية بلا مقابلها الإنجليزي.",
+    feedback: "أضف the قبل airport: Where is the airport?",
+    targets: ["vocab-m07-009","phrase-m07-006"],
+    grounding: "كلاهما يستعمل the مع اسم محدد في السياق (the airport).",
+  },
+  "error-m07-002": {
+    type: "preposition",
+    scope: "both",
+    explanation: "left وright بعد turn تعملان عمل الظرف، فلا يسبقهما to. قارن: turn left، turn right.",
+    feedback: "احذف to بعد turn: Turn left.",
+    targets: ["vocab-m07-001","phrase-m07-001"],
+    grounding: "كلاهما ينطق turn left بلا حرف جر.",
+  },
+  "error-m07-003": {
+    type: "adverb-form",
+    scope: "both",
+    explanation: "straight تعمل ظرفًا بصيغتها نفسها بعد أفعال الحركة ولا تأخذ اللاحقة -ly؛ والكلمة straightly غير مستعملة في هذا المعنى.",
+    feedback: "احذف -ly واستعمل straight كما هي: Go straight.",
+    targets: ["vocab-m07-003","phrase-m07-002"],
+    grounding: "كلاهما يستعمل straight ظرفًا بلا -ly (Go straight for two blocks).",
+  },
+  "error-m07-004": {
+    type: "preposition",
+    scope: "both",
+    explanation: "near تعمل حرف جر بنفسها فلا يتبعها from. الصواب near here أو near the station.",
+    feedback: "احذف from بعد near: near here.",
+    targets: ["vocab-m07-004","phrase-m07-003"],
+    grounding: "كلاهما يستعمل near بلا from (The station is near the mall / Is it near or far?).",
+  },
+  "error-m07-005": {
+    type: "fixed-expression",
+    scope: "both",
+    explanation: "تعبير وسيلة التنقل بـ by يأتي بلا أداة تعريف: by taxi، by bus، by car. أما مع الأداة فيُقال take the taxi أو take the bus.",
+    feedback: "احذف the بعد by: by taxi.",
+    targets: ["vocab-m07-014"],
+    grounding: "مثال vocab-m07-014 يمارس البديل الأمريكي بالأداة (take the bus)، وهو التقابل المباشر المذكور في الشرح. لا يوجد داخل M07 عنصر معتمد يستعمل by + وسيلة تنقل، وهذا دَين مسجل.",
+  },
+  "error-m07-006": {
+    type: "uncountable-noun",
+    scope: "both",
+    explanation: "luggage اسم غير معدود فلا يأخذ صيغة الجمع. للعدّ يُقال two pieces of luggage أو bags.",
+    feedback: "احذف علامة الجمع: My luggage.",
+    targets: ["vocab-m07-013","phrase-m07-009"],
+    grounding: "كلاهما يستعمل luggage مفردًا مع فعل مفرد (My luggage is heavy / is on the train).",
+  },
+  "error-m08-001": {
+    type: "collocation",
+    scope: "both",
+    explanation: "الاقتران الثابت هو work on a project. حرف in يُستعمل مع المكان أو المجال (work in an office)، لا مع المشروع.",
+    feedback: "استبدل in بـ on مع project: work on a project.",
+    targets: ["vocab-m08-007"],
+    grounding: "مثال vocab-m08-007 هو الاقتران المصحح نفسه: I am working on a new project.",
+  },
+  "error-m08-002": {
+    type: "redundant-be",
+    scope: "both",
+    explanation: "agree فعل تام في الإنجليزية فلا يسبقه am. صيغة I am agree تنقل «أنا موافق» العربية حرفيًا.",
+    feedback: "احذف am: I agree.",
+    targets: ["vocab-m08-020","dialogue-m08-003"],
+    grounding: "كلاهما يمارس فعلًا رئيسيًا بصيغة المتكلم بلا am (I practice speaking every day / I want to learn)، وهو التقابل المباشر مع إقحام am قبل الفعل.",
+  },
+  "error-m08-003": {
+    type: "preposition",
+    scope: "both",
+    explanation: "الساعة تأخذ at: at ten. وحرف in يُستعمل مع المدة القادمة (in ten minutes) فيتغير المعنى تمامًا.",
+    feedback: "استبدل in بـ at مع الساعة: meeting at ten.",
+    targets: ["dialogue-m08-002"],
+    grounding: "dialogue-m08-002 يمارس at مع الساعة مرتين داخل تنسيق موعد حقيقي (meet at ten / Bring your notes at ten).",
+  },
+  "error-m08-004": {
+    type: "word-order",
+    scope: "both",
+    explanation: "في السؤال بالمضارع المستمر يأتي الفاعل بين is والفعل: How is + your course + going؟ وضع الفاعل بعد الفعل ترتيب عربي لا إنجليزي.",
+    feedback: "انقل your course إلى ما بين is وgoing: How is your course going?",
+    targets: ["dialogue-m08-002","vocab-m08-002"],
+    grounding: "dialogue-m08-002 يمارس التركيب المصحح نفسه بفاعل آخر (How is your project going?)، وvocab-m08-002 يمارس المضارع المستمر بترتيب فاعل ثم فعل.",
+  },
+  "error-m08-005": {
+    type: "present-perfect",
+    scope: "both",
+    explanation: "للإخبار عن عمل اكتمل قبل الآن مع already يُستعمل المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.",
+    feedback: "استعمل have + التصريف الثالث: I've already finished the task.",
+    targets: ["dialogue-m08-002"],
+    grounding: "dialogue-m08-002 ينطق التركيب المصحح نفسه داخل تقرير إنجاز (I've already finished the first task).",
+  },
+  "error-m08-006": {
+    type: "verb-complement",
+    scope: "writing",
+    explanation: "في تعبير look forward to تكون to حرف جر لا أداة مصدر، فيأتي بعدها اسم أو فعل بصيغة -ing: look forward to meeting.",
+    feedback: "حوّل meet إلى meeting بعد to: look forward to meeting you.",
+    targets: [],
+    grounding: null,
+  },
 };
 
 // EXP-08A: these two corrections have no honest grounding inside their own module, so they are
@@ -1008,31 +1551,25 @@ const errorReviewNotes = {
   "error-m08-006": "التركيب المصحح (look forward to + اسم/فعل بصيغة ing) لا يمثله داخل M08 إلا idiom-m08-001 وهو review_required، وربط خطأ معتمد بعنصر تحت المراجعة غير مسموح.",
 };
 
-const explainError = (type) => ({
-  grammar: "استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.",
-  "literal-translation": "الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.",
-  vocabulary: "اختر التركيب الاصطلاحي الصحيح ولا تضف كلمة أو حرف جر غير لازم.",
-  preposition: "حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.",
-  article: "استخدم a أو an مع الاسم المفرد المعدود غير المحدد، وthe عندما يكون المرجع محددًا.",
-  "subject-repetition": "لا تكرر الفاعل باسم ثم ضمير داخل الجملة البسيطة نفسها.",
-  "past-tense": "وجود yesterday يضع الحدث في الماضي، لذلك استخدم صيغة الماضي.",
-  "uncountable-noun": "information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية. قارنه بـ example وهو اسم معدود يأخذ an.",
-  "indirect-question": "في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل.",
-  "adverb-position": "ظرف التكرار مثل usually يأتي قبل الفعل الرئيسي، ولا يُوضع بين الفعل ومفعوله. الموضع الأوسط هو المحايد في الجملة الخبرية العادية؛ ويبقى الموضع النهائي ممكنًا في سياق التوكيد أو المقابلة، فلا يوصف بأنه خطأ مطلق.",
-  "present-perfect": "للإخبار عن عمل اكتمل قبل الآن مع already استخدم المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل، لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.",
-}[type] ?? "صحح ترتيب الكلمات أو صيغة الفعل وفق التركيب الإنجليزي.");
+const errorSourceByType = {
+  article: "SRC-ALHAISONI-2017-ARTICLES",
+  preposition: "SRC-KSU-ARTICLES-PREPOSITIONS",
+  collocation: "SRC-KSU-ARTICLES-PREPOSITIONS",
+  "fixed-expression": "SRC-KSU-ARTICLES-PREPOSITIONS",
+};
 
 const harmonizedErrors = commonErrors.map((item) => {
   const index = Number(item.id.match(/-(\d{3})$/)[1]);
   const override = errorOverrides[item.id];
+  const spec = errorSpecs[item.id];
+  if (!spec) throw new Error(`Missing audited specification for ${item.id}.`);
   const wrong = override?.[0] ?? item.incorrect ?? item.wrong;
   const correct = override?.[1] ?? item.correct;
-  const errorType = override?.[2] ?? (item.error_type === "grammar" ? "grammar" : item.error_type === "literal-translation" ? "literal-translation" : /\b(at|in|to|with|from)\b/i.test(wrong) ? "preposition" : "grammar");
-  const scope = override?.[3] ?? (errorType === "preposition" ? "both" : "writing");
+  const errorType = spec.type;
+  const scope = spec.scope;
   const level = index <= 3 ? "A1" : index <= 5 ? "A2" : "B1";
-  const sourceId = errorType === "article" ? "SRC-ALHAISONI-2017-ARTICLES" : errorType === "preposition" ? "SRC-KSU-ARTICLES-PREPOSITIONS" : "SRC-ALSOFI-2022-SYNTAX";
+  const sourceId = errorSourceByType[errorType] ?? "SRC-ALSOFI-2022-SYNTAX";
   const reviewNote = errorReviewNotes[item.id];
-  const targets = errorTargets[item.id] ?? [];
   return {
     id: item.id,
     module: item.module,
@@ -1049,10 +1586,11 @@ const harmonizedErrors = commonErrors.map((item) => {
     error_type: errorType,
     wrong,
     correct,
-    explanation_ar: explainError(errorType),
-    corrective_feedback: `جرّب مرة أخرى باستخدام هذا النموذج: ${correct}`,
+    explanation_ar: spec.explanation,
+    corrective_feedback: spec.feedback,
     evidence_scope: scope,
-    target_item_ids: targets,
+    target_item_ids: spec.targets,
+    grounding_note: spec.grounding,
   };
 });
 
@@ -1061,14 +1599,37 @@ const arpabet = {
   family:"F AE1 M AH0 L IY0", brother:"B R AH1 DH ER0", wife:"W AY1 F", parent:"P EH1 R AH0 N T", children:"CH IH1 L D R AH0 N",
   breakfast:"B R EH1 K F AH0 S T", usually:"Y UW1 ZH AH0 W AH0 L IY0", work:"W ER1 K", asked:"AE1 S K T", world:"W ER1 L D",
   question:"K W EH1 S CH AH0 N", answer:"AE1 N S ER0", explain:"IH0 K S P L EY1 N", repeat:"R IH0 P IY1 T", understand:"AH2 N D ER0 S T AE1 N D",
-  Wednesday:"W EH1 N Z D IY0", hour:"AW1 ER0", minute:"M IH1 N AH0 T", appointment:"AH0 P OY1 N T M AH0 N T", available:"AH0 V EY1 L AH0 B AH0 L",
+  Wednesday:"W EH1 N Z D EY2", hour:"AW1 ER0", minute:"M IH1 N AH0 T", appointment:"AH0 P OY1 N T M AH0 N T", available:"AH0 V EY1 L AH0 B AH0 L",
   price:"P R AY1 S", receipt:"R IH0 S IY1 T", clothes:"K L OW1 DH Z", vegetable:"V EH1 JH T AH0 B AH0 L", service:"S ER1 V AH0 S",
   passport:"P AE1 S P AO2 R T", flight:"F L AY1 T", street:"S T R IY1 T", left:"L EH1 F T", next:"N EH1 K S T",
   project:"P R AA1 JH EH0 K T", colleague:"K AA1 L IY0 G", comfortable:"K AH1 M F ER0 T AH0 B AH0 L", development:"D IH0 V EH1 L AH0 P M AH0 N T", presentation:"P R EH2 Z AH0 N T EY1 SH AH0 N",
 };
 
+// EXP-08A.1 (QA-02 H-4): the pack now states one General American transcription convention and
+// holds every entry to it, because QA-02 found entries whose IPA and ARPAbet disagreed:
+//
+//   1. Long vowels carry the length mark (iː uː ɑː ɔː ɝː). EXP-08A had /wɝk/ next to /wɝːld/.
+//   2. Where Cambridge writes an unstressed /ɪ/ but CMUdict transcribes AH0, the pack writes the
+//      schwa so IPA and ARPAbet describe the same syllable. The Cambridge alternative is kept in
+//      `ipa_variants` rather than silently dropped.
+//   3. IPA syllable count and primary-stress position must match the ARPAbet vowel phones. The
+//      validator enforces both, so a contradiction cannot come back unnoticed.
+//
+// No transcription here is invented: each is either the Cambridge US form, the CMUdict-consistent
+// form, or both. Nothing in this stage claims pronunciation-expert approval.
 const ipaCorrections = {
-  work:"/wɝk/", service:"/ˈsɝ.vɪs/", passport:"/ˈpæs.pɔrt/", project:"/ˈprɑ.dʒekt/", colleague:"/ˈkɑ.liɡ/",
+  work:"/wɝːk/", service:"/ˈsɝː.vəs/", passport:"/ˈpæs.pɔːrt/", project:"/ˈprɑː.dʒekt/", colleague:"/ˈkɑː.liːɡ/",
+  hour:"/ˈaʊ.ɚ/", minute:"/ˈmɪn.ət/", usually:"/ˈjuː.ʒə.wə.li/",
+};
+
+// Legitimate General American alternatives that this pack does not use as its primary form.
+// Recording them keeps the choice honest instead of implying a single possible pronunciation.
+const ipaVariants = {
+  Wednesday: ["/ˈwenz.di/"],
+  minute: ["/ˈmɪn.ɪt/"],
+  service: ["/ˈsɝː.vɪs/"],
+  usually: ["/ˈjuː.ʒu.ə.li/", "/ˈjuːʒ.li/"],
+  hour: ["/aʊr/"],
 };
 // EXP-08A: drills are classified honestly. `minimal_pairs` now holds only true minimal pairs
 // (one phoneme apart). Contrasts that are build-ups or segment additions live in
@@ -1089,19 +1650,29 @@ const pronunciationFocus = [
   // EXP-08A fix (QA-01 HIGH): the drill used to target the initial /br/, but the real
   // difficulty in "breakfast" is the /kf/ juncture and the final /st/ cluster.
   F("consonant clusters: /kf/ juncture and final /st/", "contrast", ["break + fast → breakfast", "brek · fəst — مقطعان فقط بلا حركة زائدة"], "التحدي الأساسي ليس /br/ في البداية، بل التقاء /k/ و/f/ في وسط الكلمة والتجمع النهائي /st/؛ قد تُضاف حركة داخلهما أو يُحذف صوت من النهاية.", "قل brek ثم fəst ببطء، ثم صِلهما بلا حركة فاصلة، وحافظ على /st/ كاملة في النهاية."),
-  F("word stress", "stress", ["record noun / record verb"], "قد يتساوى ضغط المقاطع.", "صفّق مع المقطع المشدد فقط ثم أعد الكلمة طبيعيًا."),
-  F("General American /r/", "contrast", ["work / woke"], "يتطلب /r/ الأمريكي بقاء اللسان بعيدًا عن سقف الفم.", "لا تدحرج الراء؛ اسحب اللسان للخلف قليلًا."),
+  // EXP-08A.1 (QA-02 H-5): "record noun / record verb" trained a different word entirely. The
+  // drill now trains "usually" itself: first-syllable stress with the following syllables reduced.
+  F("word stress on the first syllable with reduction", "stress", ["USU-al-ly — الضغط على المقطع الأول", "usually / usual — المقطع المشدد نفسه مع اختلاف النهاية"], "قد يُنقل الضغط إلى مقطع لاحق، وقد تُنطق المقاطع الأربعة بوضوح متساوٍ بدل تخفيف ما بعد الأول.", "شدد /ˈjuː/ ثم خفّف ما بعده: ˈjuː · ʒə · wə · li."),
+  // EXP-08A.1 (QA-02 H-6): work/woke differs by exactly one vowel phoneme, so it is a real
+  // minimal pair, not a build-up. The label and the drill_type now match what the drill is.
+  F("the r-colored vowel /ɝː/", "minimal", ["work / woke"], "الحركة الملونة بالراء /ɝː/ ليست في العربية، وقد تُستبدل بحركة عادية أو براء مدحرجة.", "لا تدحرج الراء؛ اسحب اللسان للخلف وأبقِه بعيدًا عن سقف الفم طوال الحركة."),
   F("-ed ending and final cluster", "contrast", ["asked / ask"], "قد تُضاف حركة قبل /t/ أو يُحذف صوت نهائي.", "قل /ask/ ثم أضف /t/ مباشرة بلا مقطع إضافي."),
   F("final consonant cluster", "minimal", ["world / word"], "قد يُحذف صوت من نهاية التجمع.", "ابنِ النهاية تدريجيًا: /wɝ/ ثم /wɝl/ ثم /wɝld/."),
-  F("initial cluster", "minimal", ["quick / kick"], "قد تُحذف /w/ من /kw/.", "قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة."),
+  F("the initial /kw/ cluster", "minimal", ["quick / kick"], "قد تُحذف /w/ من /kw/.", "قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة."),
   // EXP-08A fix (QA-01 HIGH): "answer" has no final cluster, and answer/ant is not a minimal
   // pair. The real targets are the silent w and the medial /ns/ sequence.
   F("silent w and the medial /ns/ sequence", "contrast", ["answer → /ˈæn.sɚ/ بلا صوت /w/", "an · sɚ — مقطعان بلا حركة فاصلة"], "الحرف w في answer لا يُنطق، وقد يُقحم صوت /w/ أو تُضاف حركة داخل تتابع /ns/ في وسط الكلمة.", "انطقها مقطعين: /ˈæn/ ثم /sɚ/، بلا صوت /w/ وبلا حركة بين /n/ و/s/."),
-  F("vowel insertion", "minimal", ["play / pay"], "قد تُضاف حركة داخل /spl/ أو /pl/.", "ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله."),
+  // EXP-08A.1 (QA-02 H-5): "play / pay" trained /pl/ in a different word. The real difficulty in
+  // "explain" is the /kspl/ juncture across the syllable break, so the drill builds that word up.
+  F("the /kspl/ juncture inside the word", "contrast", ["ex + plain → explain", "ɪk · spleɪn — بلا حركة بين /k/ و/s/ ولا داخل /spl/"], "قد تُضاف حركة قصيرة بين /k/ و/s/ أو داخل تجمع /spl/، فتصير الكلمة أربعة مقاطع بدل مقطعين.", "قل /ɪk/ ثم /spleɪn/ ببطء، ثم صِلهما بلا حركة فاصلة."),
   F("/ɪ/ and /iː/", "minimal", ["sit / seat"], "قد يقصر /iː/ أو يطول /ɪ/.", "قارن الطول وشكل الفم، لا الطول وحده."),
-  F("word stress", "stress", ["present noun / present verb"], "قد يقع الضغط على المقطع غير الصحيح.", "حدد المقطع المشدد ثم خفف المقاطع الأخرى."),
-  F("word stress", "stress", ["weekday / weekend"], "قد تُنطق المقاطع بالضغط نفسه.", "شدد المقطع الأول وخفف الثاني."),
-  F("General American /r/", "minimal", ["hour / owl"], "قد تُحذف /r/ النهائية في الهدف الأمريكي.", "حافظ على الراء الرخوة في نهاية الكلمة."),
+  // EXP-08A.1 (QA-02 H-5): "present noun / present verb" trained a different word. The drill now
+  // trains the stress pattern of "understand" itself.
+  F("word stress on the third syllable", "stress", ["un-der-STAND — الضغط الرئيسي على المقطع الثالث", "understand — ˌʌn · dɚ · ˈstænd بضغط ثانوي على الأول"], "قد يقع الضغط الرئيسي على المقطع الأول بتأثير الكتابة، فتفقد الكلمة إيقاعها الأمريكي.", "شدد /ˈstænd/ في النهاية، واجعل الأول ضغطًا ثانويًا خفيفًا والثاني مخففًا تمامًا."),
+  // EXP-08A.1 (QA-02 H-4/H-5): "weekday / weekend" trained different words, and the real feature
+  // of "Wednesday" is that the first d is silent and the word is two syllables, not three.
+  F("silent d and the two-syllable reduction", "contrast", ["Wednes + day → Wednesday بلا صوت /d/ أول", "WENZ-day — مقطعان لا ثلاثة"], "الكتابة توحي بثلاثة مقاطع وبصوت /d/ بعد /n/، والصواب مقطعان بلا ذلك الصوت.", "انطقها /ˈwenz/ ثم /deɪ/ مباشرة، ولا تنطق الحرف d الأول."),
+  F("the final r-colored vowel /ɚ/", "minimal", ["hour / owl"], "قد تُحذف الحركة الملونة بالراء في النهاية، وقد يُنطق الحرف h رغم أنه صامت في هذه الكلمة.", "ابدأ بالحركة /aʊ/ بلا صوت h، ثم أنهِ الكلمة بحركة /ɚ/ رخوة."),
   F("/ɪ/ and /iː/", "minimal", ["live / leave"], "قد يطول /ɪ/ فيصبح قريبًا من /iː/.", "اجعل /ɪ/ أقصر والفك أكثر ارتخاءً."),
   // EXP-08A fix (QA-01 HIGH): appointment/apartment differ in several phonemes, so this is a
   // stress-placement comparison, never a minimal pair.
@@ -1121,7 +1692,9 @@ const pronunciationFocus = [
   // EXP-08A fix (QA-01 HIGH): colleague/league is a stress-and-syllable comparison, not a
   // minimal pair, and the entry is levelled to A2 to match the lexical item vocab-m01-017.
   F("word stress and the reduced second syllable", "stress", ["COL-league — الضغط على المقطع الأول", "colleague / league — تُقارنان لموضع الضغط وعدد المقاطع فقط، وليستا minimal pair"], "قد يُشدد المقطع الثاني أو يُنطق كاملًا دون تخفيف؛ الصواب تشديد الأول وتخفيف الثاني.", "شدد /ˈkɑ/ ثم خفف /liɡ/، ولا تطل المقطع الثاني."),
-  F("word stress and reduction", "stress", ["comfortable / comfort"], "قد تُنطق الكلمة مقطعًا مقطعًا بوضوح زائد.", "حافظ على الضغط الأول وخفف المقاطع الوسطى."),
+  // EXP-08A.1 (QA-02 H-6): "comfortable / comfort" put the stress on the first syllable in both
+  // words, so it demonstrated no stress difference. The drill now trains the word's own pattern.
+  F("word stress on the first syllable with the rest reduced", "stress", ["COM-fort-a-ble — الضغط على المقطع الأول وحده", "comfortable — ˈkʌm · fɚ · t̬ə · bəl بمقاطع لاحقة مخففة"], "قد تُنطق المقاطع الأربعة بوضوح متساوٍ كما تُكتب، فتفقد الكلمة إيقاعها الأمريكي.", "شدد /ˈkʌm/ وحده، ومرّ سريعًا على /fɚ/ و/t̬ə/ و/bəl/."),
   F("/v/ and /f/", "minimal", ["save / safe"], "قد تتحول /v/ إلى /f/.", "شغّل الصوت في الحنجرة مع /v/."),
   F("word stress", "stress", ["presentation / present"], "قد يقع الضغط على المقطع الأول.", "شدد /teɪ/ وخفف المقاطع السابقة."),
 ];
@@ -1154,6 +1727,8 @@ const harmonizedPronunciation = pronunciation.map((item, index) => {
     runtime_status: "approved",
     word: item.word,
     ipa_en_us: ipaCorrections[item.word] ?? item.ipa_us ?? item.ipa_en_us,
+    ipa_variants: ipaVariants[item.word] ?? [],
+    ipa_convention: "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     arpabet: arpabet[item.word],
     sound_focus: soundFocus,
     drill_type: kind === "minimal" ? "minimal-pair" : kind === "stress" ? "stress-placement" : "contrast-buildup",
@@ -1232,34 +1807,153 @@ const harmonizedExpressions = modules.flatMap((module) => expressionDefinitions[
   };
 }));
 
+// ---------------------------------------------------------------------------------------------
+// EXP-08A.1 (QA-02 GOVERNANCE BLOCKER G-1): a data-level native-signoff gate.
+//
+// QA-02 found all 24 rewritten dialogues carrying runtime_status=approved and
+// needs_native_review=false while the EXP-08A handoff said they still needed a native en-US read.
+// The handoff was the only place the debt existed, so nothing downstream could act on it.
+//
+// Flipping the dialogues to review_required was not an option: lib/knowledge/pedagogy.ts requires
+// an exact-level primary dialogue, so it would have made 06C/06D/06E untestable. The three states
+// below therefore separate two different questions that runtime_status alone cannot express:
+//
+//   runtime_status              — may the internal deterministic runtime use this item at all?
+//   needs_native_review         — is the item withheld pending a human decision?
+//   live_tutor_review_status    — has a native en-US reviewer signed this item off for LIVE use?
+//
+// Live-tutor eligibility requires BOTH runtime_status === "approved" AND
+// live_tutor_review_status === "signed_off". No item is signed_off in this stage, because no
+// native reviewer has read the pack since EXP-08A rewrote it. A future live-tutor gate therefore
+// fails closed by default, and this file never claims otherwise.
+const LIVE_TUTOR_SIGNED_OFF = "signed_off";
+const LIVE_TUTOR_PENDING = "pending_native_review";
+const LIVE_TUTOR_BLOCKED = "blocked";
+
+// English text that EXP-08A or EXP-08A.1 authored or rewrote mechanically. These carry a stronger
+// warning than the rest, because their current wording has never been read by any human reviewer.
+const rewrittenInRemediation = new Set([
+  ...harmonizedDialogues.map((dialogue) => dialogue.id),
+  "phrase-m01-012", "phrase-m02-008", "phrase-m03-008", "phrase-m03-012", "phrase-m04-005", "phrase-m06-009",
+  "vocab-m07-011",
+  "error-m03-001", "error-m06-004", "error-m08-005",
+  "pronunciation-m03-001", "pronunciation-m03-002", "pronunciation-m03-003", "pronunciation-m04-002",
+  "pronunciation-m04-003", "pronunciation-m04-005", "pronunciation-m05-001", "pronunciation-m05-004",
+  "pronunciation-m08-002", "pronunciation-m08-003",
+]);
+
+const liveTutorNote = (item) => {
+  if (item.runtime_status === "review_required") {
+    return "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري.";
+  }
+  if (rewrittenInRemediation.has(item.id)) {
+    return "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.";
+  }
+  return "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.";
+};
+
+const applyLiveTutorGate = (items) => items.map((item) => ({
+  ...item,
+  live_tutor_review_status: item.runtime_status === "review_required" ? LIVE_TUTOR_BLOCKED : LIVE_TUTOR_PENDING,
+  live_tutor_review_note: liveTutorNote(item),
+}));
+
+// ---------------------------------------------------------------------------------------------
+// EXP-08A.1 (QA-02 §17): recycled_in used to hold module prefixes ("dialogue-m01") that resolve to
+// no item at all, so nothing could verify or follow them. They are now the real ids of the
+// approved phrases and dialogues whose target_item_ids actually reference the item.
+const gatedVocabulary = applyLiveTutorGate(harmonizedVocabulary);
+const gatedPhrases = applyLiveTutorGate(harmonizedPhrases);
+const gatedDialogues = applyLiveTutorGate(harmonizedDialogues);
+const gatedErrors = applyLiveTutorGate(harmonizedErrors);
+const gatedPronunciation = applyLiveTutorGate(harmonizedPronunciation);
+const gatedExpressions = applyLiveTutorGate(harmonizedExpressions);
+
+const referencesTo = (id, collections) => collections
+  .flatMap((collection) => collection)
+  .filter((candidate) => (candidate.target_item_ids ?? []).includes(id))
+  .map((candidate) => candidate.id)
+  .sort();
+
+const finalVocabulary = gatedVocabulary.map((item) => ({
+  ...item,
+  recycled_in: referencesTo(item.id, [gatedPhrases, gatedDialogues]),
+}));
+const finalPhrases = gatedPhrases.map((item) => ({
+  ...item,
+  recycled_in: referencesTo(item.id, [gatedDialogues]),
+}));
+
+const allFinalItems = [finalVocabulary, finalPhrases, gatedDialogues, gatedErrors, gatedPronunciation, gatedExpressions].flat();
+const countBy = (status) => allFinalItems.filter((item) => item.live_tutor_review_status === status).length;
+const counts = {
+  vocabulary: finalVocabulary.length,
+  phrases: finalPhrases.length,
+  dialogues: gatedDialogues.length,
+  common_errors: gatedErrors.length,
+  pronunciation: gatedPronunciation.length,
+  idioms_proverbs: gatedExpressions.length,
+  core_total: allFinalItems.length,
+};
+
 const manifest = {
   id: "english-foundations-v1",
-  version: "1.1.0",
-  stage: "EXP-06A.1",
-  scope: "evidence-harmonization-content-schema-validation-only",
+  version: "1.2.0",
+  stage: "EXP-08A.1",
+  scope: "pre-human-review-content-remediation",
+  stage_history: [
+    { stage: "EXP-06A.1", scope: "evidence-harmonization-content-schema-validation-only" },
+    { stage: "EXP-08A", scope: "live-tutor-content-remediation-gate" },
+    { stage: "EXP-08A.1", scope: "pre-human-review-content-remediation" },
+  ],
   audience: "متحدث سعودي، A1-B1",
   english_variant: "en-US",
   pronunciation_target: "General American",
+  pronunciation_convention: "Long vowels carry ː; IPA syllable count and primary-stress position match the CMUdict ARPAbet line; documented General American alternatives live in ipa_variants.",
   level_policy: {
     performance: "CEFR Companion Volume 2020 supplies can-do performance descriptors.",
     words: "American Oxford 3000 and Cambridge A2 Key/B1 Preliminary supply lexical levels; CEFR itself is not claimed to level individual words.",
     authored_material: "Project-authored phrases and dialogues are checked against CEFR performance complexity and official exam vocabulary ranges.",
   },
   modules,
-  counts: { vocabulary: 160, phrases: 96, dialogues: 24, common_errors: 48, pronunciation: 40, idioms_proverbs: 16, core_total: 384 },
+  counts,
   source_registry: sources,
   evidence_status_values: ["official_reference", "peer_reviewed", "authored_and_checked", "needs_expert_review"],
   runtime_status_values: ["approved", "review_required", "excluded"],
+  live_tutor_review_status_values: [LIVE_TUTOR_SIGNED_OFF, LIVE_TUTOR_PENDING, LIVE_TUTOR_BLOCKED],
   review_policy: "Any needs_native_review=true item must be review_required and is not approved-by-default runtime content.",
+  review_gate: {
+    runtime_status_meaning: "May the internal deterministic runtime use this item? It is NOT a claim that a native speaker approved the wording.",
+    needs_native_review_meaning: "Is the item withheld from the approved runtime pending a human decision?",
+    live_tutor_review_status_meaning: "Has a native en-US reviewer signed this item off for live tutoring? Live eligibility requires runtime_status=approved AND live_tutor_review_status=signed_off.",
+    native_signoff_complete: false,
+    live_tutor_enabled: false,
+    signed_off_count: countBy(LIVE_TUTOR_SIGNED_OFF),
+    pending_native_review_count: countBy(LIVE_TUTOR_PENDING),
+    blocked_count: countBy(LIVE_TUTOR_BLOCKED),
+    rewritten_in_remediation_count: rewrittenInRemediation.size,
+    outstanding_human_decisions: [
+      "قراءة ناطق أصلي en-US للحوارات الـ24 وللعبارات الست المعدّلة في EXP-08A.",
+      "قرار بشري في error-m06-004 و error-m08-006 و idiom-m08-002 والـ19 الأصلية.",
+      "قرار في ندرة M08/B1: العبارات 0/4 والأخطاء الشائعة 0/2 على المستوى الدقيق.",
+      "مراجعة خبير نطق لاتفاقية IPA/ARPAbet المعلنة في pronunciation_convention.",
+    ],
+  },
+  not_claimed: [
+    "native-reviewed",
+    "live-tutor-approved",
+    "pronunciation-expert-approved",
+    "production-ready",
+  ],
   prohibitions: ["application-changes", "database", "vector-database", "rag", "fish", "agent", "emotion-tags", "voice-binding", "external-tool-reports"],
 };
 
 writeJson("manifest.json", manifest);
-writeJson("vocabulary.json", harmonizedVocabulary);
-writeJson("phrases.json", harmonizedPhrases);
-writeJson("dialogues.json", harmonizedDialogues);
-writeJson("common-errors.json", harmonizedErrors);
-writeJson("pronunciation.json", harmonizedPronunciation);
-writeJson("idioms-proverbs.json", harmonizedExpressions);
+writeJson("vocabulary.json", finalVocabulary);
+writeJson("phrases.json", finalPhrases);
+writeJson("dialogues.json", gatedDialogues);
+writeJson("common-errors.json", gatedErrors);
+writeJson("pronunciation.json", gatedPronunciation);
+writeJson("idioms-proverbs.json", gatedExpressions);
 
-console.log("Harmonized English foundations pack: 384 core items.");
+console.log(`Harmonized English foundations pack: ${counts.core_total} core items, ${manifest.review_gate.signed_off_count} signed off for live tutoring.`);

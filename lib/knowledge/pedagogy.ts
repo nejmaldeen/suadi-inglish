@@ -16,7 +16,16 @@ import type {
   PedagogicalLessonPlan,
   SelectedLessonItem,
 } from "./pedagogy-contracts.ts";
-import { createLessonContext } from "./runtime.ts";
+import { createLessonContext, getLiveTutorGateSummary } from "./runtime.ts";
+
+/**
+ * EXP-08A.1 (QA-02 §15) — the categories a live lesson cannot be built from lower levels.
+ * M08/B1 has zero approved exact-level phrases and zero approved exact-level common errors, so a
+ * lesson there is composed almost entirely from A1/A2 supporting review. The composer backfills
+ * and stays shortfall-free, which is correct for internal testing but must not be mistaken for
+ * "M08 is a complete B1 module". The audit therefore records the block explicitly.
+ */
+const LIVE_TUTOR_EXACT_LEVEL_CRITICAL: LessonContentType[] = ["phrases", "common_errors"];
 
 const REQUESTED_COUNTS: ContentCounts = {
   vocabulary: 8,
@@ -117,6 +126,7 @@ export function createPedagogicalLessonPlan(input: LessonPlanInput): Pedagogical
 }
 
 export function auditLessonCoverage(): CoverageAuditRow[] {
+  const gate = getLiveTutorGateSummary();
   return MODULE_IDS.flatMap((moduleId) => CEFR_LEVELS.map((targetLevel) => {
     const exact = createLessonContext(moduleId, targetLevel);
     const lower = CEFR_LEVELS
@@ -127,6 +137,19 @@ export function auditLessonCoverage(): CoverageAuditRow[] {
       const available = exact.counts[type];
       return available < requested ? [`${type}: ${available}/${requested} exact-level items`] : [];
     });
+    const liveTutorBlockReasons: string[] = [];
+    if (!gate.live_tutor_enabled) {
+      liveTutorBlockReasons.push(
+        `native en-US signoff is outstanding for ${gate.pending_native_review_count} approved items; no item in the pack is signed_off`,
+      );
+    }
+    for (const type of LIVE_TUTOR_EXACT_LEVEL_CRITICAL) {
+      if (exact.counts[type] === 0) {
+        liveTutorBlockReasons.push(
+          `insufficient exact-level coverage: ${type} is 0 at ${targetLevel}, so a live lesson would rest entirely on lower-level supporting review`,
+        );
+      }
+    }
     return {
       module: exact.module,
       target_cefr_level: targetLevel,
@@ -136,6 +159,8 @@ export function auditLessonCoverage(): CoverageAuditRow[] {
       lower_support_item_count: lowerCounts.total,
       is_sparse: scarcityReasons.length > 0,
       scarcity_reasons: scarcityReasons,
+      live_tutor_eligible: liveTutorBlockReasons.length === 0,
+      live_tutor_block_reasons: liveTutorBlockReasons,
     };
   }));
 }

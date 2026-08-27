@@ -1,6 +1,6 @@
 # M05 — الوقت والمواعيد
 
-> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+> Generated deterministically from `english-foundations-v1` v1.2.0. Local knowledge export only.
 
 ## A1
 
@@ -20,12 +20,14 @@
 - **meaning_ar:** وقت
 - **explanation_ar_saudi:** المعنى المستخدم هنا: وقت. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** What time is the appointment?
-- **example_ar:** مثال يوضح استعمال «وقت» في سياق الوحدة.
+- **example_ar:** في أي ساعة الموعد؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-002`
 
@@ -41,12 +43,14 @@
 - **meaning_ar:** ساعة جهاز
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ساعة جهاز. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The clock is five minutes fast.
-- **example_ar:** مثال يوضح استعمال «ساعة جهاز» في سياق الوحدة.
+- **example_ar:** الساعة متقدمة خمس دقائق.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-003`
 
@@ -62,12 +66,14 @@
 - **meaning_ar:** ساعة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ساعة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The trip takes one hour.
-- **example_ar:** مثال يوضح استعمال «ساعة» في سياق الوحدة.
+- **example_ar:** تستغرق الرحلة ساعة واحدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-004`
 
@@ -83,12 +89,14 @@
 - **meaning_ar:** دقيقة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: دقيقة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Please wait a minute.
-- **example_ar:** مثال يوضح استعمال «دقيقة» في سياق الوحدة.
+- **example_ar:** انتظر دقيقة من فضلك.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · dialogue-m05-003 · phrase-m05-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-005`
 
@@ -104,12 +112,14 @@
 - **meaning_ar:** الظهر
 - **explanation_ar_saudi:** المعنى المستخدم هنا: الظهر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Let's meet at noon.
-- **example_ar:** مثال يوضح استعمال «الظهر» في سياق الوحدة.
+- **example_ar:** لنلتقِ عند الظهر.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-006`
 
@@ -125,12 +135,14 @@
 - **meaning_ar:** منتصف الليل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: منتصف الليل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The service ends at midnight.
-- **example_ar:** مثال يوضح استعمال «منتصف الليل» في سياق الوحدة.
+- **example_ar:** تنتهي الخدمة عند منتصف الليل.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** phrase-m05-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-007`
 
@@ -146,12 +158,14 @@
 - **meaning_ar:** تقويم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: تقويم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The appointment is on my calendar.
-- **example_ar:** مثال يوضح استعمال «تقويم» في سياق الوحدة.
+- **example_ar:** الموعد مسجّل في تقويمي.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-002 · phrase-m05-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-008`
 
@@ -167,12 +181,14 @@
 - **meaning_ar:** اليوم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: اليوم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I have two meetings today.
-- **example_ar:** مثال يوضح استعمال «اليوم» في سياق الوحدة.
+- **example_ar:** لدي اجتماعان اليوم.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-009`
 
@@ -188,12 +204,14 @@
 - **meaning_ar:** غدًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: غدًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** We can meet tomorrow.
-- **example_ar:** مثال يوضح استعمال «غدًا» في سياق الوحدة.
+- **example_ar:** يمكننا أن نلتقي غدًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · dialogue-m05-002 · phrase-m05-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-010`
 
@@ -209,12 +227,14 @@
 - **meaning_ar:** أمس
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أمس. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The office was closed yesterday.
-- **example_ar:** مثال يوضح استعمال «أمس» في سياق الوحدة.
+- **example_ar:** كان المكتب مغلقًا أمس.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** phrase-m05-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-011`
 
@@ -230,12 +250,14 @@
 - **meaning_ar:** مبكر
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مبكر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I arrived ten minutes early.
-- **example_ar:** مثال يوضح استعمال «مبكر» في سياق الوحدة.
+- **example_ar:** وصلت مبكرًا بعشر دقائق.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-012`
 
@@ -251,12 +273,14 @@
 - **meaning_ar:** متأخر
 - **explanation_ar_saudi:** المعنى المستخدم هنا: متأخر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Sorry, I am late.
-- **example_ar:** مثال يوضح استعمال «متأخر» في سياق الوحدة.
+- **example_ar:** آسف، أنا متأخر.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-003 · phrase-m05-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-015`
 
@@ -272,12 +296,14 @@
 - **meaning_ar:** مشغول
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مشغول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** She is busy until three.
-- **example_ar:** مثال يوضح استعمال «مشغول» في سياق الوحدة.
+- **example_ar:** هي مشغولة حتى الثالثة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-002 · phrase-m05-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-019`
 
@@ -293,12 +319,14 @@
 - **meaning_ar:** اجتماع
 - **explanation_ar_saudi:** المعنى المستخدم هنا: اجتماع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The meeting starts at nine.
-- **example_ar:** مثال يوضح استعمال «اجتماع» في سياق الوحدة.
+- **example_ar:** يبدأ الاجتماع الساعة التاسعة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-001 · phrase-m05-003 · phrase-m05-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -319,8 +347,10 @@
 - **target_item_ids:** vocab-m05-001
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-002`
 
@@ -339,8 +369,10 @@
 - **target_item_ids:** vocab-m05-002
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-003`
 
@@ -359,8 +391,10 @@
 - **target_item_ids:** vocab-m05-003 · vocab-m05-004 · vocab-m05-019
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-004`
 
@@ -379,8 +413,10 @@
 - **target_item_ids:** vocab-m05-005 · vocab-m05-006
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-005`
 
@@ -399,8 +435,10 @@
 - **target_item_ids:** vocab-m05-015 · vocab-m05-010 · vocab-m05-008 · vocab-m05-009
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -425,9 +463,9 @@
     - **meaning_ar:** فيصل، كم الساعة؟
   - **2**
     - **speaker:** learner
-    - **display_text:** The clock says ten.
-    - **tts_text:** The clock says ten.
-    - **meaning_ar:** تشير الساعة إلى العاشرة.
+    - **display_text:** Let me check. The clock says ten.
+    - **tts_text:** Let me check. The clock says ten.
+    - **meaning_ar:** دعني أتحقق. تشير الساعة إلى العاشرة.
   - **3**
     - **speaker:** teacher
     - **display_text:** Is the meeting today or tomorrow?
@@ -435,8 +473,8 @@
     - **meaning_ar:** هل الاجتماع اليوم أم غدًا؟
   - **4**
     - **speaker:** learner
-    - **display_text:** It is today, at noon.
-    - **tts_text:** It is today, at noon.
+    - **display_text:** It's today, at noon.
+    - **tts_text:** It's today, at noon.
     - **meaning_ar:** اليوم، عند الظهر.
   - **5**
     - **speaker:** teacher
@@ -450,47 +488,55 @@
     - **meaning_ar:** يستمر الاجتماع ساعة وعشر دقائق.
   - **7**
     - **speaker:** teacher
-    - **display_text:** Then we finish early.
-    - **tts_text:** Then we finish early.
+    - **display_text:** Then we'll finish early.
+    - **tts_text:** Then we'll finish early.
     - **meaning_ar:** إذًا سننتهي مبكرًا.
 - **target_item_ids:** phrase-m05-001 · phrase-m05-002 · phrase-m05-003 · vocab-m05-001 · vocab-m05-002 · vocab-m05-003 · vocab-m05-004 · vocab-m05-005 · vocab-m05-008 · vocab-m05-009 · vocab-m05-011 · vocab-m05-019
 - **follow_up:** Should we start now?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
 #### `error-m05-001`
 
 - **id:** `error-m05-001`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
 - **intent:** time
 - **formality:** neutral
-- **tags:** time · common-error · grammar
+- **tags:** time · common-error · preposition
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** preposition
 - **wrong:** at Monday
 - **correct:** on Monday
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: on Monday
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m05-013 · phrase-m05-007
+- **explanation_ar:** أيام الأسبوع تأخذ on: on Monday. حرف at يُستعمل مع أوقات الساعة، وin مع الشهور والسنوات والفترات.
+- **corrective_feedback:** استبدل at بـ on مع اسم اليوم: on Monday.
+- **evidence_scope:** both
+- **target_item_ids:** phrase-m05-007 · dialogue-m05-002
+- **grounding_note:** كلاهما يمارس on مع اسم اليوم (an appointment on Tuesday).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m05-002`
 
 - **id:** `error-m05-002`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
 - **intent:** time
 - **formality:** neutral
-- **tags:** time · common-error · literal-translation
+- **tags:** time · common-error · preposition
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** preposition
 - **wrong:** in 3 p.m.
 - **correct:** at 3 p.m.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: at 3 p.m.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m05-005 · phrase-m05-004
+- **explanation_ar:** أوقات الساعة تأخذ at: at 3 p.m. حرف in يُستعمل مع الفترات (in the morning) والشهور والسنوات.
+- **corrective_feedback:** استبدل in بـ at مع وقت الساعة: at 3 p.m.
+- **evidence_scope:** both
+- **target_item_ids:** phrase-m05-004 · dialogue-m05-002
+- **grounding_note:** كلاهما يستعمل at مع نقطة زمنية محددة (at noon / Wednesday at four).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m05-003`
 
@@ -504,10 +550,13 @@
 - **error_type:** preposition
 - **wrong:** in Sunday
 - **correct:** on Sunday
-- **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: on Sunday
+- **explanation_ar:** أيام الأسبوع تأخذ on لا in: on Sunday. حرف in يُحفظ للفترات الأطول مثل in July أو in the morning.
+- **corrective_feedback:** استبدل in بـ on مع اسم اليوم: on Sunday.
 - **evidence_scope:** both
-- **target_item_ids:** vocab-m05-007 · phrase-m05-007
+- **target_item_ids:** phrase-m05-007 · dialogue-m05-002
+- **grounding_note:** كلاهما يمارس on مع اسم اليوم (an appointment on Tuesday).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -522,17 +571,21 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** Wednesday
 - **ipa_en_us:** /ˈwenz.deɪ/
-- **arpabet:** W EH1 N Z D IY0
-- **sound_focus:** word stress
-- **drill_type:** stress-placement
+- **ipa_variants:** /ˈwenz.di/
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
+- **arpabet:** W EH1 N Z D EY2
+- **sound_focus:** silent d and the two-syllable reduction
+- **drill_type:** contrast-buildup
 - **target_words:** Wednesday
 - **minimal_pairs:** —
-- **contrast_drills:** —
-- **stress_drills:** weekday / weekend
-- **saudi_learner_challenge:** قد تُنطق المقاطع بالضغط نفسه.
-- **coaching_tip_ar:** شدد المقطع الأول وخفف الثاني.
+- **contrast_drills:** Wednes + day → Wednesday بلا صوت /d/ أول · WENZ-day — مقطعان لا ثلاثة
+- **stress_drills:** —
+- **saudi_learner_challenge:** الكتابة توحي بثلاثة مقاطع وبصوت /d/ بعد /n/، والصواب مقطعان بلا ذلك الصوت.
+- **coaching_tip_ar:** انطقها /ˈwenz/ ثم /deɪ/ مباشرة، ولا تنطق الحرف d الأول.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/wednesday
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m05-002`
 
@@ -544,18 +597,22 @@
 - **evidence_status:** peer_reviewed
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** hour
-- **ipa_en_us:** /aʊr/
+- **ipa_en_us:** /ˈaʊ.ɚ/
+- **ipa_variants:** /aʊr/
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** AW1 ER0
-- **sound_focus:** General American /r/
+- **sound_focus:** the final r-colored vowel /ɚ/
 - **drill_type:** minimal-pair
 - **target_words:** hour
 - **minimal_pairs:** hour / owl
 - **contrast_drills:** —
 - **stress_drills:** —
-- **saudi_learner_challenge:** قد تُحذف /r/ النهائية في الهدف الأمريكي.
-- **coaching_tip_ar:** حافظ على الراء الرخوة في نهاية الكلمة.
+- **saudi_learner_challenge:** قد تُحذف الحركة الملونة بالراء في النهاية، وقد يُنطق الحرف h رغم أنه صامت في هذه الكلمة.
+- **coaching_tip_ar:** ابدأ بالحركة /aʊ/ بلا صوت h، ثم أنهِ الكلمة بحركة /ɚ/ رخوة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/hour
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -579,12 +636,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** متاح
 - **explanation_ar_saudi:** المعنى المستخدم هنا: متاح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Are you available after lunch?
-- **example_ar:** مثال يوضح استعمال «متاح» في سياق الوحدة.
+- **example_ar:** هل أنت متاح بعد الغداء؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-002 · phrase-m05-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-016`
 
@@ -600,12 +659,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** جدول
 - **explanation_ar_saudi:** المعنى المستخدم هنا: جدول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My schedule is full today.
-- **example_ar:** مثال يوضح استعمال «جدول» في سياق الوحدة.
+- **example_ar:** جدولي ممتلئ اليوم.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-002 · dialogue-m05-003 · phrase-m05-008 · phrase-m05-011 · phrase-m05-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-017`
 
@@ -621,12 +682,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** يرتب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يرتب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Let us arrange another appointment.
-- **example_ar:** مثال يوضح استعمال «يرتب» في سياق الوحدة.
+- **example_ar:** لنرتب موعدًا آخر.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-003 · phrase-m05-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -647,8 +710,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-014
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-007`
 
@@ -667,8 +732,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-013
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-008`
 
@@ -687,8 +754,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-007 · vocab-m05-016
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-009`
 
@@ -707,8 +776,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-019 · vocab-m05-011
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -733,8 +804,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** هل أنت متاح بعد الثالثة؟
   - **2**
     - **speaker:** learner
-    - **display_text:** Not today, I am busy. I have an appointment on Tuesday too.
-    - **tts_text:** Not today, I am busy. I have an appointment on Tuesday too.
+    - **display_text:** Not today, I'm busy. I have an appointment on Tuesday too.
+    - **tts_text:** Not today, I'm busy. I have an appointment on Tuesday too.
     - **meaning_ar:** ليس اليوم، أنا مشغول. لدي موعد يوم الثلاثاء أيضًا.
   - **3**
     - **speaker:** teacher
@@ -753,35 +824,40 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** نعم، الأربعاء الساعة الرابعة متاح.
   - **6**
     - **speaker:** learner
-    - **display_text:** That works for me. I am free tomorrow as well, if you prefer.
-    - **tts_text:** That works for me. I am free tomorrow as well, if you prefer.
+    - **display_text:** That works for me. I'm free tomorrow too, if you prefer.
+    - **tts_text:** That works for me. I'm free tomorrow too, if you prefer.
     - **meaning_ar:** هذا يناسبني. أنا متفرغ غدًا أيضًا إن كنت تفضل.
   - **7**
     - **speaker:** teacher
-    - **display_text:** Wednesday is better. I will put it in the schedule.
-    - **tts_text:** Wednesday is better. I will put it in the schedule.
+    - **display_text:** Wednesday is better. I'll put it in the schedule.
+    - **tts_text:** Wednesday is better. I'll put it in the schedule.
     - **meaning_ar:** الأربعاء أفضل. سأضعه في الجدول.
 - **target_item_ids:** phrase-m05-006 · phrase-m05-007 · phrase-m05-008 · vocab-m05-007 · vocab-m05-009 · vocab-m05-013 · vocab-m05-014 · vocab-m05-015 · vocab-m05-016
 - **follow_up:** I will put it in the schedule.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
 #### `error-m05-004`
 
 - **id:** `error-m05-004`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-ALHAISONI-2017-ARTICLES`
 - **intent:** time
 - **formality:** neutral
-- **tags:** time · common-error · grammar
+- **tags:** time · common-error · article
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALHAISONI-2017-ARTICLES supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** article
 - **wrong:** I have appointment.
 - **correct:** I have an appointment.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I have an appointment.
-- **evidence_scope:** writing
+- **explanation_ar:** appointment اسم مفرد معدود، فيحتاج أداة تنكير an عند ذكره أول مرة. العربية لا تملك أداة تنكير، فيسقطها المتعلم.
+- **corrective_feedback:** أضف an قبل الاسم المفرد المعدود: I have an appointment.
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m05-013 · phrase-m05-007
+- **grounding_note:** phrase-m05-007 هو الجملة المصححة نفسها، وvocab-m05-013 يمارس الأداة نفسها مع وصف إضافي (a dentist appointment).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m05-005`
 
@@ -789,16 +865,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** time
 - **formality:** neutral
-- **tags:** time · common-error · grammar
+- **tags:** time · common-error · copula-be
 - **evidence_status:** peer_reviewed
 - **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **error_type:** copula-be
 - **wrong:** The meeting delayed.
 - **correct:** The meeting is delayed.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: The meeting is delayed.
+- **explanation_ar:** delayed هنا اسم مفعول يصف حالة الاجتماع، فيحتاج فعل الكينونة is قبله. بدون is تُقرأ الجملة كأن الاجتماع هو من أخّر شيئًا آخر.
+- **corrective_feedback:** أضف is قبل delayed: The meeting is delayed.
 - **evidence_scope:** writing
-- **target_item_ids:** vocab-m05-019 · phrase-m05-009
+- **target_item_ids:** dialogue-m05-002 · phrase-m05-011
+- **grounding_note:** كلاهما يمارس فعل الكينونة قبل الوصف (Wednesday at four is open / I will be late)، وهو العنصر الساقط في الخطأ. لا يوجد داخل M05 عنصر معتمد يمارس المبني للمجهول، وهذا دَين مسجل.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -812,7 +891,9 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_status:** peer_reviewed
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** minute
-- **ipa_en_us:** /ˈmɪn.ɪt/
+- **ipa_en_us:** /ˈmɪn.ət/
+- **ipa_variants:** /ˈmɪn.ɪt/
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** M IH1 N AH0 T
 - **sound_focus:** /ɪ/ and /iː/
 - **drill_type:** minimal-pair
@@ -824,6 +905,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** اجعل /ɪ/ أقصر والفك أكثر ارتخاءً.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/minute
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m05-004`
 
@@ -836,6 +919,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** appointment
 - **ipa_en_us:** /əˈpɔɪnt.mənt/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** AH0 P OY1 N T M AH0 N T
 - **sound_focus:** word stress on the second syllable
 - **drill_type:** stress-placement
@@ -847,6 +932,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** شدد المقطع الثاني /ˈpɔɪnt/ وخفف المقطع الأول والأخير: a-POINT-ment.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/appointment
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -870,12 +957,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** موعد
 - **explanation_ar_saudi:** المعنى المستخدم هنا: موعد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I have a dentist appointment.
-- **example_ar:** مثال يوضح استعمال «موعد» في سياق الوحدة.
+- **example_ar:** لدي موعد عند طبيب الأسنان.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-002 · dialogue-m05-003 · phrase-m05-007 · phrase-m05-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-018`
 
@@ -891,12 +980,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** يؤكد
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يؤكد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Please confirm the date by email.
-- **example_ar:** مثال يوضح استعمال «يؤكد» في سياق الوحدة.
+- **example_ar:** يرجى تأكيد التاريخ بالبريد الإلكتروني.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-003 · phrase-m05-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m05-020`
 
@@ -912,12 +1003,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** تحديث
 - **explanation_ar_saudi:** المعنى المستخدم هنا: تحديث. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I received an update about the meeting.
-- **example_ar:** مثال يوضح استعمال «تحديث» في سياق الوحدة.
+- **example_ar:** وصلني تحديث بخصوص الاجتماع.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M05
-- **recycled_in:** phrase-m05 · dialogue-m05
+- **recycled_in:** dialogue-m05-003 · phrase-m05-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -938,8 +1031,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-018 · vocab-m05-017 · vocab-m05-013
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-011`
 
@@ -958,8 +1053,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-020 · vocab-m05-016 · vocab-m05-012
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m05-012`
 
@@ -978,8 +1075,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m05-016
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M05
-- **recycled_in:** dialogue-m05
+- **recycled_in:** dialogue-m05-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -1014,45 +1113,50 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** حوالي عشرين دقيقة.
   - **4**
     - **speaker:** learner
-    - **display_text:** That is fine. Should I confirm the appointment or arrange another time?
-    - **tts_text:** That is fine. Should I confirm the appointment or arrange another time?
+    - **display_text:** That's fine. Should I confirm the appointment or arrange another time?
+    - **tts_text:** That's fine. Should I confirm the appointment or arrange another time?
     - **meaning_ar:** لا بأس. هل أؤكد الموعد أم أرتب وقتًا آخر؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Please confirm it. Twenty minutes will not change the plan.
-    - **tts_text:** Please confirm it. Twenty minutes will not change the plan.
+    - **display_text:** Please confirm it. Twenty minutes won't change the plan.
+    - **tts_text:** Please confirm it. Twenty minutes won't change the plan.
     - **meaning_ar:** أكّده من فضلك. عشرون دقيقة لن تغير الخطة.
   - **6**
     - **speaker:** learner
-    - **display_text:** Then that arrangement works for me. I will wait in the office.
-    - **tts_text:** Then that arrangement works for me. I will wait in the office.
+    - **display_text:** Then that arrangement works for me. I'll wait in the office.
+    - **tts_text:** Then that arrangement works for me. I'll wait in the office.
     - **meaning_ar:** إذًا هذا الترتيب يناسبني. سأنتظر في المكتب.
   - **7**
     - **speaker:** teacher
-    - **display_text:** Thank you. I will send an update if anything changes.
-    - **tts_text:** Thank you. I will send an update if anything changes.
+    - **display_text:** Thanks. I'll send an update if anything changes.
+    - **tts_text:** Thanks. I'll send an update if anything changes.
     - **meaning_ar:** شكرًا. سأرسل تحديثًا إذا تغير شيء.
 - **target_item_ids:** phrase-m05-010 · phrase-m05-011 · phrase-m05-012 · vocab-m05-004 · vocab-m05-012 · vocab-m05-013 · vocab-m05-016 · vocab-m05-017 · vocab-m05-018 · vocab-m05-020
 - **follow_up:** I will send an update if anything changes.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
 #### `error-m05-006`
 
 - **id:** `error-m05-006`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
 - **intent:** time
 - **formality:** neutral
-- **tags:** time · common-error · literal-translation
+- **tags:** time · common-error · fixed-expression
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** fixed-expression
 - **wrong:** tomorrow at morning
 - **correct:** tomorrow morning
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: tomorrow morning
-- **evidence_scope:** writing
+- **explanation_ar:** مع tomorrow وyesterday وthis تُحذف أداة الجر وأداة التعريف: tomorrow morning. صيغة in the morning صحيحة وحدها لكنها لا تُجمع مع tomorrow.
+- **corrective_feedback:** احذف at واكتب الكلمتين متتاليتين: tomorrow morning.
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m05-009 · phrase-m05-005
+- **grounding_note:** كلاهما يستعمل today/tomorrow/yesterday ظروف زمن بلا حرف جر ولا أداة تعريف.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -1067,6 +1171,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.
 - **word:** available
 - **ipa_en_us:** /əˈveɪ.lə.bəl/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** AH0 V EY1 L AH0 B AH0 L
 - **sound_focus:** /v/ and /f/
 - **drill_type:** minimal-pair
@@ -1078,6 +1184,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** شغّل اهتزاز الحنجرة طوال /v/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/available
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 

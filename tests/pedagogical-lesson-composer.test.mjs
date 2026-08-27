@@ -34,6 +34,26 @@ test("coverage audit reports all 24 contexts and explicitly exposes sparse M08/B
   assert.equal(m08b1.is_sparse, true);
   assert.ok(m08b1.scarcity_reasons.some((reason) => reason.startsWith("phrases:")));
   assert.ok(m08b1.scarcity_reasons.some((reason) => reason.startsWith("common_errors:")));
+
+  // EXP-08A.1 (QA-02 §15): the composer backfills M08/B1 from A1/A2 supporting review and stays
+  // shortfall-free, which is right for internal testing but must never read as "M08 is a complete
+  // B1 module". The audit now says so in the data, for every context and for this one especially.
+  for (const row of rows) {
+    assert.equal(row.live_tutor_eligible, false, `${row.module.id}/${row.target_cefr_level} cannot be live yet`);
+    assert.ok(row.live_tutor_block_reasons.some((reason) => /native en-US signoff is outstanding/.test(reason)));
+  }
+  assert.ok(
+    m08b1.live_tutor_block_reasons.some((reason) => /insufficient exact-level coverage: phrases is 0/.test(reason)),
+    "M08/B1 must declare that it has no exact-level phrases of its own",
+  );
+  assert.ok(
+    m08b1.live_tutor_block_reasons.some((reason) => /insufficient exact-level coverage: common_errors is 0/.test(reason)),
+    "M08/B1 must declare that it has no exact-level common errors of its own",
+  );
+  // A context with real exact-level content carries only the signoff reason, so the scarcity
+  // signal stays specific instead of being reported everywhere.
+  const m01a1 = rows.find((row) => row.module.id === "M01" && row.target_cefr_level === "A1");
+  assert.equal(m01a1.live_tutor_block_reasons.length, 1);
 });
 
 test("all 24 plans obey cumulative CEFR policy, exact dialogue level, ids, sources, and review gate", () => {

@@ -204,3 +204,72 @@ test("coffee-v1 remains present and the legacy route tests remain authoritative"
   assert.match(route, /getCoachScenario/);
   assert.match(route, /generateCoachResult/);
 });
+
+test("EXP-08A.2 (A): dialogue-m01-003 no longer carries the disconnected 'I do.' teacher line", async () => {
+  const dialoguesPath = path.join(root, "knowledge/domain-packs/english-foundations-v1/dialogues.json");
+  const dialogues = JSON.parse(await readFile(dialoguesPath, "utf8"));
+  const dialogue = dialogues.find((item) => item.id === "dialogue-m01-003");
+  assert.ok(dialogue, "dialogue-m01-003 must exist");
+  const teacherReply = dialogue.turns[2];
+  assert.equal(teacherReply.speaker, "teacher");
+  assert.notEqual(teacherReply.display_text, "I do. You made a good first impression that day.");
+  assert.notEqual(teacherReply.tts_text, "I do. You made a good first impression that day.");
+  assert.match(teacherReply.display_text, /I (do remember|remember)\. You made a good first impression that day\./);
+  assert.equal(teacherReply.display_text, teacherReply.tts_text);
+});
+
+test("EXP-08A.2 (B): M01/A1 six-turn tts_text is contextual, not a bare vocabulary word", () => {
+  const bannedBareWords = new Set(["city", "country", "from", "live", "evening", "spell"]);
+  const outputs = [];
+  for (let turnNumber = 1; turnNumber <= 6; turnNumber += 1) {
+    const parsed = parseKnowledgeGroundedCoachRequest(body({
+      module_id: "M01", cefr_level: "A1", session_seed: "M01-A1-default", turn_number: turnNumber,
+    }));
+    const { plan, response } = executeKnowledgeGroundedCoach(parsed);
+    if (turnNumber === 1) assert.equal(plan.plan_id, "lesson-M01-A1-9f8a2508");
+    outputs.push(response.tts_text);
+  }
+  for (const tts of outputs) {
+    const bareWord = tts.replace(/\.$/, "");
+    assert.ok(!bannedBareWords.has(bareWord), `tts_text must not be a bare vocabulary word: ${tts}`);
+    assert.doesNotMatch(tts, /\/[^/]+\//, "no raw IPA in tts_text");
+    assert.doesNotMatch(tts, /→/, "no wrong-to-correct arrow in tts_text");
+  }
+});
+
+test("EXP-08A.2 (C/E): every module/level context speaks dialogue and any existing primary phrase within 6 turns, with no raw IPA, no arrows, and no invalid grounding", () => {
+  for (const moduleId of MODULE_IDS) for (const cefrLevel of CEFR_LEVELS) {
+    let dialogueSpoken = false;
+    let phraseSpoken = false;
+    let hasPrimaryPhrase = false;
+    for (let turnNumber = 1; turnNumber <= 6; turnNumber += 1) {
+      const parsed = parseKnowledgeGroundedCoachRequest(body({
+        module_id: moduleId, cefr_level: cefrLevel, session_seed: `${moduleId}-${cefrLevel}-audit`, turn_number: turnNumber,
+      }));
+      const { plan, grounding, response } = executeKnowledgeGroundedCoach(parsed);
+      assert.doesNotThrow(() => validateGroundedResponse(parsed, grounding, plan, response));
+      assert.doesNotMatch(response.tts_text, /\/[^/]+\//, `${moduleId}/${cefrLevel} t${turnNumber}: no raw IPA`);
+      assert.doesNotMatch(response.tts_text, /→/, `${moduleId}/${cefrLevel} t${turnNumber}: no correction arrow`);
+      hasPrimaryPhrase = grounding.primary_targets.some((item) => item.content_type === "phrases");
+      const teacherTexts = grounding.primary_dialogue.turns.filter((turn) => turn.speaker === "teacher").map((turn) => turn.tts_text);
+      if (teacherTexts.includes(response.tts_text.replace(/\.$/, "")) || teacherTexts.includes(response.tts_text)) dialogueSpoken = true;
+      if (response.used_target_item_ids.some((id) => grounding.primary_targets.find((item) => item.id === id)?.content_type === "phrases")) {
+        phraseSpoken = true;
+      }
+    }
+    assert.ok(dialogueSpoken, `${moduleId}/${cefrLevel}: primary dialogue never reached voice in 6 turns`);
+    if (hasPrimaryPhrase) assert.ok(phraseSpoken, `${moduleId}/${cefrLevel}: primary phrase never reached voice in 6 turns`);
+  }
+});
+
+test("EXP-08A.2 (D): the grounded rotation is deterministic across every turn for a fixed seed", () => {
+  for (let turnNumber = 1; turnNumber <= 6; turnNumber += 1) {
+    const parsed = parseKnowledgeGroundedCoachRequest(body({
+      module_id: "M01", cefr_level: "A1", session_seed: "M01-A1-default", turn_number: turnNumber,
+    }));
+    assert.equal(
+      JSON.stringify(executeKnowledgeGroundedCoach(parsed).response),
+      JSON.stringify(executeKnowledgeGroundedCoach(parsed).response),
+    );
+  }
+});

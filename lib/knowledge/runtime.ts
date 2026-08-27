@@ -17,6 +17,7 @@ import {
   type KnowledgeItem,
   type KnowledgeRuntimeSummary,
   type LessonContext,
+  type LiveTutorGateSummary,
   type ModuleId,
   type ModuleInfo,
   type PhraseItem,
@@ -33,6 +34,8 @@ type ContentType = "vocabulary" | "phrases" | "dialogues" | "common_errors" | "p
  * regardless of the total.
  */
 const MINIMUM_REVIEW_REQUIRED = 19;
+
+const LIVE_TUTOR_STATUSES = new Set<string>(["signed_off", "pending_native_review", "blocked"]);
 
 interface ManifestShape {
   id: string;
@@ -72,11 +75,38 @@ const itemsByType = indexBy(entries, ({ type }) => type);
 
 validatePack();
 
+/**
+ * EXP-08A.1 — the live-tutor gate, and the only place eligibility is decided.
+ *
+ * It requires BOTH gates to be open: the item must be usable by the deterministic runtime, and a
+ * native en-US reviewer must have signed its wording off. Nothing in the pack is signed off yet,
+ * so this returns false for every item and a live-tutor path built on it fails closed. That is
+ * the intended default, not a bug: EXP-08A rewrote the English mechanically and no human has read
+ * it since. Internal deterministic testing (06B/06C/06D/06E) deliberately does not consult this.
+ */
+export function isLiveTutorEligible(item: KnowledgeItem): boolean {
+  return item.runtime_status === "approved" && item.live_tutor_review_status === "signed_off";
+}
+
+export function getLiveTutorGateSummary(): LiveTutorGateSummary {
+  const pending = entries.filter(({ item }) => item.live_tutor_review_status === "pending_native_review");
+  const blocked = entries.filter(({ item }) => item.live_tutor_review_status === "blocked");
+  const signedOff = entries.filter(({ item }) => isLiveTutorEligible(item));
+  return {
+    live_tutor_enabled: pending.length === 0 && signedOff.length > 0,
+    signed_off_count: signedOff.length,
+    pending_native_review_count: pending.length,
+    blocked_count: blocked.length,
+    pending_native_review_item_ids: pending.map(({ item }) => item.id),
+  };
+}
+
 export function getKnowledgeRuntimeSummary(): KnowledgeRuntimeSummary {
   const reviewItems = entries.filter(({ item }) => isReviewRequired(item));
   const counts = countCollections(collections);
 
   return {
+    live_tutor_gate: getLiveTutorGateSummary(),
     pack_id: manifest.id,
     version: manifest.version,
     modules: [...manifest.modules],
@@ -128,6 +158,8 @@ export function createLessonContext(moduleId: ModuleId, cefrLevel: CefrLevel): L
     excluded_review_item_ids: excluded.map(({ item }) => item.id),
     total_review_excluded_count: allReviewItems.length,
     total_review_excluded_item_ids: allReviewItems.map(({ item }) => item.id),
+    live_tutor_eligible_item_ids: approved.filter(({ item }) => isLiveTutorEligible(item)).map(({ item }) => item.id),
+    live_tutor_pending_item_ids: approved.filter(({ item }) => !isLiveTutorEligible(item)).map(({ item }) => item.id),
   };
 }
 
@@ -193,6 +225,14 @@ function validatePack(): void {
     }
     if ((item.target_item_ids ?? []).some((id) => !itemById.has(id))) {
       throw new Error(`Broken target_item_ids relationship on ${item.id}.`);
+    }
+    // EXP-08A.1: the live-tutor gate must exist on every item, and a withheld item can never be
+    // anything but blocked for live use.
+    if (!LIVE_TUTOR_STATUSES.has(item.live_tutor_review_status)) {
+      throw new Error(`Missing or invalid live_tutor_review_status on ${item.id}.`);
+    }
+    if (isReviewRequired(item) && item.live_tutor_review_status !== "blocked") {
+      throw new Error(`${item.id} is withheld from the runtime but is not blocked for live tutoring.`);
     }
   }
 

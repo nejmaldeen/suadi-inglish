@@ -1,6 +1,6 @@
 # M08 — الدراسة والعمل والمحادثة الخفيفة
 
-> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+> Generated deterministically from `english-foundations-v1` v1.2.0. Local knowledge export only.
 
 ## A1
 
@@ -20,12 +20,14 @@
 - **meaning_ar:** حصة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: حصة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Our English class starts soon.
-- **example_ar:** مثال يوضح استعمال «حصة» في سياق الوحدة.
+- **example_ar:** تبدأ حصة الإنجليزية قريبًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · phrase-m08-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-002`
 
@@ -41,12 +43,14 @@
 - **meaning_ar:** دورة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: دورة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I am taking an online course.
-- **example_ar:** مثال يوضح استعمال «دورة» في سياق الوحدة.
+- **example_ar:** أدرس دورة عبر الإنترنت.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · phrase-m08-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-003`
 
@@ -62,12 +66,14 @@
 - **meaning_ar:** معلم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: معلم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The teacher explained the task.
-- **example_ar:** مثال يوضح استعمال «معلم» في سياق الوحدة.
+- **example_ar:** شرح المعلم المهمة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · phrase-m08-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-004`
 
@@ -83,12 +89,14 @@
 - **meaning_ar:** طالب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: طالب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Each student has a workbook.
-- **example_ar:** مثال يوضح استعمال «طالب» في سياق الوحدة.
+- **example_ar:** لكل طالب كتاب تدريبات.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · phrase-m08-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-005`
 
@@ -104,12 +112,14 @@
 - **meaning_ar:** مكتب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مكتب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Her office is on the second floor.
-- **example_ar:** مثال يوضح استعمال «مكتب» في سياق الوحدة.
+- **example_ar:** مكتبها في الطابق الثاني.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · phrase-m08-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-007`
 
@@ -125,12 +135,14 @@
 - **meaning_ar:** مشروع
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مشروع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I am working on a new project.
-- **example_ar:** مثال يوضح استعمال «مشروع» في سياق الوحدة.
+- **example_ar:** أعمل على مشروع جديد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · dialogue-m08-002 · phrase-m08-004 · phrase-m08-007 · phrase-m08-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-010`
 
@@ -146,12 +158,14 @@
 - **meaning_ar:** استراحة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: استراحة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Let us take a short break.
-- **example_ar:** مثال يوضح استعمال «استراحة» في سياق الوحدة.
+- **example_ar:** لنأخذ استراحة قصيرة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-011`
 
@@ -167,12 +181,14 @@
 - **meaning_ar:** طقس
 - **explanation_ar_saudi:** المعنى المستخدم هنا: طقس. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The weather is pleasant today.
-- **example_ar:** مثال يوضح استعمال «طقس» في سياق الوحدة.
+- **example_ar:** الطقس لطيف اليوم.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-012`
 
@@ -188,12 +204,14 @@
 - **meaning_ar:** خطة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: خطة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Our plan is clear.
-- **example_ar:** مثال يوضح استعمال «خطة» في سياق الوحدة.
+- **example_ar:** خطتنا واضحة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-014`
 
@@ -209,12 +227,14 @@
 - **meaning_ar:** ممتع
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ممتع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The talk was interesting.
-- **example_ar:** مثال يوضح استعمال «ممتع» في سياق الوحدة.
+- **example_ar:** كان الحديث ممتعًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-002 · phrase-m08-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-015`
 
@@ -230,12 +250,14 @@
 - **meaning_ar:** صعب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: صعب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** This exercise is difficult.
-- **example_ar:** مثال يوضح استعمال «صعب» في سياق الوحدة.
+- **example_ar:** هذا التمرين صعب.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-016`
 
@@ -251,12 +273,14 @@
 - **meaning_ar:** سهل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: سهل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The instructions are easy to follow.
-- **example_ar:** مثال يوضح استعمال «سهل» في سياق الوحدة.
+- **example_ar:** التعليمات سهلة الاتباع.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-017`
 
@@ -272,12 +296,14 @@
 - **meaning_ar:** فكرة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: فكرة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** That sounds like a good idea.
-- **example_ar:** مثال يوضح استعمال «فكرة» في سياق الوحدة.
+- **example_ar:** تبدو فكرة جيدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-018`
 
@@ -293,12 +319,14 @@
 - **meaning_ar:** فريق
 - **explanation_ar_saudi:** المعنى المستخدم هنا: فريق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Our team works well together.
-- **example_ar:** مثال يوضح استعمال «فريق» في سياق الوحدة.
+- **example_ar:** فريقنا يعمل معًا بشكل جيد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-019`
 
@@ -314,12 +342,14 @@
 - **meaning_ar:** يتعلم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يتعلم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I want to learn new phrases.
-- **example_ar:** مثال يوضح استعمال «يتعلم» في سياق الوحدة.
+- **example_ar:** أريد أن أتعلم عبارات جديدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-020`
 
@@ -335,12 +365,14 @@
 - **meaning_ar:** يتدرّب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يتدرّب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I practice speaking every day.
-- **example_ar:** مثال يوضح استعمال «يتدرّب» في سياق الوحدة.
+- **example_ar:** أتدرب على التحدث كل يوم.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-003 · phrase-m08-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -361,8 +393,10 @@
 - **target_item_ids:** vocab-m08-003 · vocab-m08-001
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-002`
 
@@ -381,8 +415,10 @@
 - **target_item_ids:** vocab-m08-004 · vocab-m08-002
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-003`
 
@@ -401,8 +437,10 @@
 - **target_item_ids:** vocab-m08-005
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-004`
 
@@ -421,8 +459,10 @@
 - **target_item_ids:** vocab-m08-007 · vocab-m08-008
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-005`
 
@@ -441,8 +481,10 @@
 - **target_item_ids:** vocab-m08-010 · vocab-m08-011
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -472,8 +514,8 @@
     - **meaning_ar:** نعم. انضممت إلى الدورة الأسبوع الماضي.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Welcome. I am the teacher for this class.
-    - **tts_text:** Welcome. I am the teacher for this class.
+    - **display_text:** Welcome. I'm the teacher for this class.
+    - **tts_text:** Welcome. I'm the teacher for this class.
     - **meaning_ar:** أهلًا بك. أنا معلم هذه الحصة.
   - **4**
     - **speaker:** learner
@@ -487,35 +529,40 @@
     - **meaning_ar:** مكتبي في الأعلى، بجانب المكتبة.
   - **6**
     - **speaker:** learner
-    - **display_text:** Thank you. I have a project and a task for this week.
-    - **tts_text:** Thank you. I have a project and a task for this week.
+    - **display_text:** Thanks. I have a project and a task for this week.
+    - **tts_text:** Thanks. I have a project and a task for this week.
     - **meaning_ar:** شكرًا. لدي مشروع ومهمة لهذا الأسبوع.
   - **7**
     - **speaker:** teacher
     - **display_text:** Come to my office if you need help.
     - **tts_text:** Come to my office if you need help.
     - **meaning_ar:** تعال إلى مكتبي إذا احتجت مساعدة.
-- **target_item_ids:** phrase-m08-001 · phrase-m08-002 · phrase-m08-003 · phrase-m08-004 · vocab-m08-001 · vocab-m08-002 · vocab-m08-003 · vocab-m08-004 · vocab-m08-005 · vocab-m08-007 · vocab-m08-008
+- **target_item_ids:** phrase-m08-002 · phrase-m08-003 · phrase-m08-004 · vocab-m08-001 · vocab-m08-002 · vocab-m08-003 · vocab-m08-004 · vocab-m08-005 · vocab-m08-007 · vocab-m08-008
 - **follow_up:** Come to my office if you need help.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
 #### `error-m08-001`
 
 - **id:** `error-m08-001`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
 - **intent:** work-study
 - **formality:** neutral
-- **tags:** work-study · common-error · grammar
+- **tags:** work-study · common-error · collocation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** collocation
 - **wrong:** work in a project
 - **correct:** work on a project
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: work on a project
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m08-007 · phrase-m08-007
+- **explanation_ar:** الاقتران الثابت هو work on a project. حرف in يُستعمل مع المكان أو المجال (work in an office)، لا مع المشروع.
+- **corrective_feedback:** استبدل in بـ on مع project: work on a project.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m08-007
+- **grounding_note:** مثال vocab-m08-007 هو الاقتران المصحح نفسه: I am working on a new project.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m08-002`
 
@@ -523,16 +570,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** work-study
 - **formality:** neutral
-- **tags:** work-study · common-error · literal-translation
+- **tags:** work-study · common-error · redundant-be
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** redundant-be
 - **wrong:** I am agree.
 - **correct:** I agree.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I agree.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m08-006 · phrase-m08-004
+- **explanation_ar:** agree فعل تام في الإنجليزية فلا يسبقه am. صيغة I am agree تنقل «أنا موافق» العربية حرفيًا.
+- **corrective_feedback:** احذف am: I agree.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m08-020 · dialogue-m08-003
+- **grounding_note:** كلاهما يمارس فعلًا رئيسيًا بصيغة المتكلم بلا am (I practice speaking every day / I want to learn)، وهو التقابل المباشر مع إقحام am قبل الفعل.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m08-003`
 
@@ -546,10 +596,13 @@
 - **error_type:** preposition
 - **wrong:** meeting in ten
 - **correct:** meeting at ten
-- **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: meeting at ten
+- **explanation_ar:** الساعة تأخذ at: at ten. وحرف in يُستعمل مع المدة القادمة (in ten minutes) فيتغير المعنى تمامًا.
+- **corrective_feedback:** استبدل in بـ at مع الساعة: meeting at ten.
 - **evidence_scope:** both
 - **target_item_ids:** dialogue-m08-002
+- **grounding_note:** dialogue-m08-002 يمارس at مع الساعة مرتين داخل تنسيق موعد حقيقي (meet at ten / Bring your notes at ten).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -563,7 +616,9 @@
 - **evidence_status:** peer_reviewed
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** project
-- **ipa_en_us:** /ˈprɑ.dʒekt/
+- **ipa_en_us:** /ˈprɑː.dʒekt/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** P R AA1 JH EH0 K T
 - **sound_focus:** word stress
 - **drill_type:** stress-placement
@@ -575,6 +630,8 @@
 - **coaching_tip_ar:** في الاسم شدد المقطع الأول كما في المثال.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/project
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -598,12 +655,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** نقاش
 - **explanation_ar_saudi:** المعنى المستخدم هنا: نقاش. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The discussion starts after the break.
-- **example_ar:** مثال يوضح استعمال «نقاش» في سياق الوحدة.
+- **example_ar:** يبدأ النقاش بعد الاستراحة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-002 · phrase-m08-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-008`
 
@@ -619,12 +678,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** مهمة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مهمة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** This task takes twenty minutes.
-- **example_ar:** مثال يوضح استعمال «مهمة» في سياق الوحدة.
+- **example_ar:** تستغرق هذه المهمة عشرين دقيقة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-001 · dialogue-m08-002 · dialogue-m08-003 · phrase-m08-004 · phrase-m08-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m08-013`
 
@@ -640,12 +701,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** مفيد
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مفيد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Your feedback was helpful.
-- **example_ar:** مثال يوضح استعمال «مفيد» في سياق الوحدة.
+- **example_ar:** كانت ملاحظاتك مفيدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-002 · phrase-m08-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -666,8 +729,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m08-006
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-007`
 
@@ -686,8 +751,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m08-009 · vocab-m08-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-008`
 
@@ -706,8 +773,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m08-013 · vocab-m08-014
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m08-009`
 
@@ -726,8 +795,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m08-008 · vocab-m08-015 · vocab-m08-016
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M08
-- **recycled_in:** dialogue-m08
+- **recycled_in:** dialogue-m08-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -752,13 +823,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** كيف يسير مشروعك؟
   - **2**
     - **speaker:** learner
-    - **display_text:** It is going well. I've already finished the first task.
-    - **tts_text:** It is going well. I've already finished the first task.
+    - **display_text:** It's going well. I've already finished the first task.
+    - **tts_text:** It's going well. I've already finished the first task.
     - **meaning_ar:** يسير جيدًا. لقد أنهيت المهمة الأولى بالفعل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** That is fast. The project is due Friday.
-    - **tts_text:** That is fast. The project is due Friday.
+    - **display_text:** That's fast. The project is due Friday.
+    - **tts_text:** That's fast. The project is due Friday.
     - **meaning_ar:** هذا سريع. المشروع مستحق يوم الجمعة.
   - **4**
     - **speaker:** learner
@@ -767,21 +838,23 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** أعلم. هل يمكننا الاجتماع الساعة العاشرة غدًا لمراجعة الباقي؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** Yes, ten works. The discussion starts after lunch, so we will have time before it.
-    - **tts_text:** Yes, ten works. The discussion starts after lunch, so we will have time before it.
+    - **display_text:** Yes, ten works. The discussion starts after lunch, so we'll have time before it.
+    - **tts_text:** Yes, ten works. The discussion starts after lunch, so we'll have time before it.
     - **meaning_ar:** نعم، العاشرة مناسبة. النقاش يبدأ بعد الغداء، لذا سيكون لدينا وقت قبله.
   - **6**
     - **speaker:** learner
-    - **display_text:** Good. Your feedback was helpful and interesting last time.
-    - **tts_text:** Good. Your feedback was helpful and interesting last time.
-    - **meaning_ar:** جيد. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية.
+    - **display_text:** Sounds good. Your feedback was helpful and interesting last time.
+    - **tts_text:** Sounds good. Your feedback was helpful and interesting last time.
+    - **meaning_ar:** يبدو جيدًا. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية.
   - **7**
     - **speaker:** teacher
-    - **display_text:** Thank you. Bring your notes at ten.
-    - **tts_text:** Thank you. Bring your notes at ten.
+    - **display_text:** Thanks. Bring your notes at ten.
+    - **tts_text:** Thanks. Bring your notes at ten.
     - **meaning_ar:** شكرًا. أحضر ملاحظاتك الساعة العاشرة.
 - **target_item_ids:** phrase-m08-006 · phrase-m08-007 · phrase-m08-008 · vocab-m08-006 · vocab-m08-007 · vocab-m08-008 · vocab-m08-009 · vocab-m08-013 · vocab-m08-014
 - **follow_up:** Can we meet at ten tomorrow to check the rest?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -791,16 +864,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** work-study
 - **formality:** neutral
-- **tags:** work-study · common-error · grammar
+- **tags:** work-study · common-error · word-order
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** word-order
 - **wrong:** How is going your course?
 - **correct:** How is your course going?
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: How is your course going?
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m08-002 · phrase-m08-002
+- **explanation_ar:** في السؤال بالمضارع المستمر يأتي الفاعل بين is والفعل: How is + your course + going؟ وضع الفاعل بعد الفعل ترتيب عربي لا إنجليزي.
+- **corrective_feedback:** انقل your course إلى ما بين is وgoing: How is your course going?
+- **evidence_scope:** both
+- **target_item_ids:** dialogue-m08-002 · vocab-m08-002
+- **grounding_note:** dialogue-m08-002 يمارس التركيب المصحح نفسه بفاعل آخر (How is your project going?)، وvocab-m08-002 يمارس المضارع المستمر بترتيب فاعل ثم فعل.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m08-005`
 
@@ -814,10 +890,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **error_type:** present-perfect
 - **wrong:** I already finish the task.
 - **correct:** I've already finished the task.
-- **explanation_ar:** للإخبار عن عمل اكتمل قبل الآن مع already استخدم المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل، لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I've already finished the task.
+- **explanation_ar:** للإخبار عن عمل اكتمل قبل الآن مع already يُستعمل المضارع التام: have/has + التصريف الثالث. المشكلة في صيغة الفعل لا في ترتيب already وحده؛ فكلا الترتيبين قد يصح حسب الجملة.
+- **corrective_feedback:** استعمل have + التصريف الثالث: I've already finished the task.
 - **evidence_scope:** both
-- **target_item_ids:** vocab-m08-008 · dialogue-m08-002
+- **target_item_ids:** dialogue-m08-002
+- **grounding_note:** dialogue-m08-002 ينطق التركيب المصحح نفسه داخل تقرير إنجاز (I've already finished the first task).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -831,7 +910,9 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_status:** peer_reviewed
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category. مراجعة عبر الوحدات: الكلمة معجميًا vocab-m01-017 بمستوى A2 في M01، وتُستعاد هنا في سياق العمل بالمستوى نفسه.
 - **word:** colleague
-- **ipa_en_us:** /ˈkɑ.liɡ/
+- **ipa_en_us:** /ˈkɑː.liːɡ/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** K AA1 L IY0 G
 - **sound_focus:** word stress and the reduced second syllable
 - **drill_type:** stress-placement
@@ -843,6 +924,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** شدد /ˈkɑ/ ثم خفف /liɡ/، ولا تطل المقطع الثاني.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/colleague
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m08-003`
 
@@ -855,17 +938,21 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** comfortable
 - **ipa_en_us:** /ˈkʌm.fɚ.t̬ə.bəl/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** K AH1 M F ER0 T AH0 B AH0 L
-- **sound_focus:** word stress and reduction
+- **sound_focus:** word stress on the first syllable with the rest reduced
 - **drill_type:** stress-placement
 - **target_words:** comfortable
 - **minimal_pairs:** —
 - **contrast_drills:** —
-- **stress_drills:** comfortable / comfort
-- **saudi_learner_challenge:** قد تُنطق الكلمة مقطعًا مقطعًا بوضوح زائد.
-- **coaching_tip_ar:** حافظ على الضغط الأول وخفف المقاطع الوسطى.
+- **stress_drills:** COM-fort-a-ble — الضغط على المقطع الأول وحده · comfortable — ˈkʌm · fɚ · t̬ə · bəl بمقاطع لاحقة مخففة
+- **saudi_learner_challenge:** قد تُنطق المقاطع الأربعة بوضوح متساوٍ كما تُكتب، فتفقد الكلمة إيقاعها الأمريكي.
+- **coaching_tip_ar:** شدد /ˈkʌm/ وحده، ومرّ سريعًا على /fɚ/ و/t̬ə/ و/bəl/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/comfortable
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m08-004`
 
@@ -878,6 +965,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.
 - **word:** development
 - **ipa_en_us:** /dɪˈvel.əp.mənt/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** D IH0 V EH1 L AH0 P M AH0 N T
 - **sound_focus:** /v/ and /f/
 - **drill_type:** minimal-pair
@@ -889,6 +978,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** شغّل الصوت في الحنجرة مع /v/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/development
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -912,12 +1003,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** مستحق
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مستحق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The project is due Friday.
-- **example_ar:** مثال يوضح استعمال «مستحق» في سياق الوحدة.
+- **example_ar:** موعد تسليم المشروع يوم الجمعة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M08
-- **recycled_in:** phrase-m08 · dialogue-m08
+- **recycled_in:** dialogue-m08-002 · phrase-m08-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -941,8 +1034,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** You have been working since eight. Let's take a break.
-    - **tts_text:** You have been working since eight. Let's take a break.
+    - **display_text:** You've been working since eight. Let's take a break.
+    - **tts_text:** You've been working since eight. Let's take a break.
     - **meaning_ar:** أنت تعمل منذ الثامنة. لنأخذ استراحة.
   - **2**
     - **speaker:** learner
@@ -971,8 +1064,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** لأن التعليمات لم تكن واضحة، لذلك طلبت مساعدة الفريق.
   - **7**
     - **speaker:** teacher
-    - **display_text:** That was sensible. What is your plan for next week?
-    - **tts_text:** That was sensible. What is your plan for next week?
+    - **display_text:** That was smart. What's your plan for next week?
+    - **tts_text:** That was smart. What's your plan for next week?
     - **meaning_ar:** كان تصرفًا حكيمًا. ما خطتك للأسبوع القادم؟
   - **8**
     - **speaker:** learner
@@ -981,11 +1074,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** أريد تعلم الأداة الجديدة والتدرب عليها قبل الجمعة.
   - **9**
     - **speaker:** teacher
-    - **display_text:** That is a practical idea.
-    - **tts_text:** That is a practical idea.
+    - **display_text:** That's a practical idea.
+    - **tts_text:** That's a practical idea.
     - **meaning_ar:** هذه فكرة عملية.
 - **target_item_ids:** phrase-m08-005 · phrase-m08-009 · vocab-m08-008 · vocab-m08-010 · vocab-m08-011 · vocab-m08-012 · vocab-m08-015 · vocab-m08-016 · vocab-m08-017 · vocab-m08-018 · vocab-m08-019 · vocab-m08-020
 - **follow_up:** What is your plan for next week?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -1004,6 +1099,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** presentation
 - **ipa_en_us:** /ˌprez.ənˈteɪ.ʃən/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** P R EH2 Z AH0 N T EY1 SH AH0 N
 - **sound_focus:** word stress
 - **drill_type:** stress-placement
@@ -1015,6 +1112,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** شدد /teɪ/ وخفف المقاطع السابقة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/presentation
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 

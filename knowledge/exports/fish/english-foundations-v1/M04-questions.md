@@ -1,6 +1,6 @@
 # M04 — طرح الأسئلة والمتابعة
 
-> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+> Generated deterministically from `english-foundations-v1` v1.2.0. Local knowledge export only.
 
 ## A1
 
@@ -20,12 +20,14 @@
 - **meaning_ar:** يسأل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يسأل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** May I ask a question?
-- **example_ar:** مثال يوضح استعمال «يسأل» في سياق الوحدة.
+- **example_ar:** هل لي أن أطرح سؤالًا؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · dialogue-m04-002 · phrase-m04-001 · phrase-m04-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-002`
 
@@ -41,12 +43,14 @@
 - **meaning_ar:** يجيب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يجيب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Please answer the last question.
-- **example_ar:** مثال يوضح استعمال «يجيب» في سياق الوحدة.
+- **example_ar:** أجب عن السؤال الأخير من فضلك.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · phrase-m04-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-003`
 
@@ -62,12 +66,14 @@
 - **meaning_ar:** سؤال
 - **explanation_ar_saudi:** المعنى المستخدم هنا: سؤال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** That is a useful question.
-- **example_ar:** مثال يوضح استعمال «سؤال» في سياق الوحدة.
+- **example_ar:** هذا سؤال مفيد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · phrase-m04-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-004`
 
@@ -83,12 +89,14 @@
 - **meaning_ar:** يعيد
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يعيد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Could you repeat the number?
-- **example_ar:** مثال يوضح استعمال «يعيد» في سياق الوحدة.
+- **example_ar:** هل يمكنك إعادة الرقم؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-005`
 
@@ -104,12 +112,14 @@
 - **meaning_ar:** يشرح
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يشرح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Can you explain this rule?
-- **example_ar:** مثال يوضح استعمال «يشرح» في سياق الوحدة.
+- **example_ar:** هل يمكنك شرح هذه القاعدة؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-006`
 
@@ -125,12 +135,14 @@
 - **meaning_ar:** يعني
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يعني. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** What does this word mean?
-- **example_ar:** مثال يوضح استعمال «يعني» في سياق الوحدة.
+- **example_ar:** ماذا تعني هذه الكلمة؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · phrase-m04-003 · phrase-m04-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-007`
 
@@ -146,12 +158,14 @@
 - **meaning_ar:** يفهم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يفهم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I understand the main idea.
-- **example_ar:** مثال يوضح استعمال «يفهم» في سياق الوحدة.
+- **example_ar:** أفهم الفكرة الرئيسية.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-008`
 
@@ -167,12 +181,14 @@
 - **meaning_ar:** متأكد
 - **explanation_ar_saudi:** المعنى المستخدم هنا: متأكد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Are you sure about the time?
-- **example_ar:** مثال يوضح استعمال «متأكد» في سياق الوحدة.
+- **example_ar:** هل أنت متأكد من الوقت؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-009`
 
@@ -188,12 +204,14 @@
 - **meaning_ar:** ربما
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ربما. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Maybe the store is closed.
-- **example_ar:** مثال يوضح استعمال «ربما» في سياق الوحدة.
+- **example_ar:** ربما يكون المتجر مغلقًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-003 · phrase-m04-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-010`
 
@@ -209,12 +227,14 @@
 - **meaning_ar:** حقًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: حقًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Do you really like it?
-- **example_ar:** مثال يوضح استعمال «حقًا» في سياق الوحدة.
+- **example_ar:** هل يعجبك فعلًا؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-003 · phrase-m04-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-011`
 
@@ -230,12 +250,14 @@
 - **meaning_ar:** لماذا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: لماذا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Why are you learning English?
-- **example_ar:** مثال يوضح استعمال «لماذا» في سياق الوحدة.
+- **example_ar:** لماذا تتعلم الإنجليزية؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-003 · phrase-m04-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-012`
 
@@ -251,12 +273,14 @@
 - **meaning_ar:** ماذا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ماذا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** What do you need?
-- **example_ar:** مثال يوضح استعمال «ماذا» في سياق الوحدة.
+- **example_ar:** ماذا تحتاج؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · dialogue-m04-003 · phrase-m04-003 · phrase-m04-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-013`
 
@@ -272,12 +296,14 @@
 - **meaning_ar:** أين
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أين. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Where does she work?
-- **example_ar:** مثال يوضح استعمال «أين» في سياق الوحدة.
+- **example_ar:** أين تعمل؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · phrase-m04-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-014`
 
@@ -293,12 +319,14 @@
 - **meaning_ar:** متى
 - **explanation_ar_saudi:** المعنى المستخدم هنا: متى. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** When does the meeting start?
-- **example_ar:** مثال يوضح استعمال «متى» في سياق الوحدة.
+- **example_ar:** متى يبدأ الاجتماع؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-015`
 
@@ -314,12 +342,14 @@
 - **meaning_ar:** من
 - **explanation_ar_saudi:** المعنى المستخدم هنا: من. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Who is your teacher?
-- **example_ar:** مثال يوضح استعمال «من» في سياق الوحدة.
+- **example_ar:** من معلمك؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-016`
 
@@ -335,12 +365,14 @@
 - **meaning_ar:** كيف
 - **explanation_ar_saudi:** المعنى المستخدم هنا: كيف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** How do you get to work?
-- **example_ar:** مثال يوضح استعمال «كيف» في سياق الوحدة.
+- **example_ar:** كيف تصل إلى العمل؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-003 · phrase-m04-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-017`
 
@@ -356,12 +388,14 @@
 - **meaning_ar:** أيّ
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أيّ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Which option do you prefer?
-- **example_ar:** مثال يوضح استعمال «أيّ» في سياق الوحدة.
+- **example_ar:** أي خيار تفضل؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-002 · phrase-m04-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-018`
 
@@ -377,12 +411,14 @@
 - **meaning_ar:** لأن
 - **explanation_ar_saudi:** المعنى المستخدم هنا: لأن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I asked because I was unsure.
-- **example_ar:** مثال يوضح استعمال «لأن» في سياق الوحدة.
+- **example_ar:** سألت لأنني لم أكن متأكدًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-003 · phrase-m04-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m04-019`
 
@@ -398,12 +434,14 @@
 - **meaning_ar:** مثال
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مثال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Could you give me an example?
-- **example_ar:** مثال يوضح استعمال «مثال» في سياق الوحدة.
+- **example_ar:** هل يمكنك إعطائي مثالًا؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-001 · phrase-m04-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -424,8 +462,10 @@
 - **target_item_ids:** vocab-m04-001 · vocab-m04-003
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-002`
 
@@ -444,8 +484,10 @@
 - **target_item_ids:** vocab-m04-002
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-003`
 
@@ -464,8 +506,10 @@
 - **target_item_ids:** vocab-m04-012 · vocab-m04-006
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-004`
 
@@ -484,8 +528,10 @@
 - **target_item_ids:** vocab-m04-013 · vocab-m04-019
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-005`
 
@@ -504,8 +550,10 @@
 - **target_item_ids:** vocab-m04-011 · vocab-m04-018
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -525,8 +573,8 @@
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Today we will practice new words.
-    - **tts_text:** Today we will practice new words.
+    - **display_text:** Today we'll practice new words.
+    - **tts_text:** Today we'll practice new words.
     - **meaning_ar:** اليوم سنتدرب على كلمات جديدة.
   - **2**
     - **speaker:** learner
@@ -555,16 +603,18 @@
     - **meaning_ar:** أين أجد مثالًا؟
   - **7**
     - **speaker:** teacher
-    - **display_text:** There is one on page ten. Can you answer this question now?
-    - **tts_text:** There is one on page ten. Can you answer this question now?
+    - **display_text:** There's one on page ten. Can you answer this question now?
+    - **tts_text:** There's one on page ten. Can you answer this question now?
     - **meaning_ar:** يوجد مثال في صفحة عشرة. هل يمكنك الإجابة عن هذا السؤال الآن؟
   - **8**
     - **speaker:** learner
-    - **display_text:** Yes. 'I am busy this morning.'
-    - **tts_text:** Yes. 'I am busy this morning.'
-    - **meaning_ar:** نعم. «أنا مشغول هذا الصباح.»
+    - **display_text:** Sure. 'I'm busy this morning.'
+    - **tts_text:** Sure. 'I'm busy this morning.'
+    - **meaning_ar:** بالتأكيد. «أنا مشغول هذا الصباح.»
 - **target_item_ids:** phrase-m04-001 · phrase-m04-002 · phrase-m04-003 · phrase-m04-004 · vocab-m04-001 · vocab-m04-002 · vocab-m04-003 · vocab-m04-006 · vocab-m04-012 · vocab-m04-013 · vocab-m04-019
 - **follow_up:** Can you answer this question now?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -574,16 +624,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** questions
 - **formality:** neutral
-- **tags:** questions · common-error · grammar
+- **tags:** questions · common-error · question-formation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** question-formation
 - **wrong:** What means this?
 - **correct:** What does this mean?
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: What does this mean?
-- **evidence_scope:** writing
+- **explanation_ar:** في السؤال بأداة استفهام مع فعل عادي تُستخدم does مع المفرد الغائب ويبقى الفعل في صيغته الأصلية: What does this mean؟ ولا يُقدَّم الفعل على الفاعل كما في العربية.
+- **corrective_feedback:** أدخل does وأعد الفعل إلى أصله: What does this mean?
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m04-006 · phrase-m04-003
+- **grounding_note:** مثال vocab-m04-006 وphrase-m04-003 كلاهما هو التركيب المصحح نفسه (What does this word mean?).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m04-002`
 
@@ -597,10 +650,13 @@
 - **error_type:** uncountable-noun
 - **wrong:** I need an information.
 - **correct:** I need some information.
-- **explanation_ar:** information اسم غير معدود؛ لا يأخذ a ولا صيغة جمع عادية. قارنه بـ example وهو اسم معدود يأخذ an.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I need some information.
+- **explanation_ar:** information اسم غير معدود؛ لا يأخذ an ولا صيغة جمع. يُستعمل معه some أو يُترك بلا أداة. قارنه بـ example وهو اسم معدود يأخذ an.
+- **corrective_feedback:** استبدل an بـ some مع الاسم غير المعدود: I need some information.
 - **evidence_scope:** writing
 - **target_item_ids:** vocab-m04-019 · phrase-m04-004
+- **grounding_note:** العنصران يمارسان an example، وهو الاسم المعدود الذي يقابل information غير المعدود؛ التقابل مقصود ومذكور صراحة في الشرح.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m04-003`
 
@@ -608,16 +664,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** questions
 - **formality:** neutral
-- **tags:** questions · common-error · grammar
+- **tags:** questions · common-error · question-formation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** question-formation
 - **wrong:** Why you are late?
 - **correct:** Why are you late?
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Why are you late?
-- **evidence_scope:** writing
+- **explanation_ar:** بعد أداة الاستفهام Why يتقدم فعل الكينونة are على الفاعل you. ترتيب الجملة الخبرية you are لا يصلح في السؤال المباشر.
+- **corrective_feedback:** قدّم are على you: Why are you late?
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m04-011 · phrase-m04-005
+- **grounding_note:** كلاهما ينطق السؤال المصحح نفسه (Why are you late?).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -632,8 +691,10 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
 - **word:** question
 - **ipa_en_us:** /ˈkwes.tʃən/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** K W EH1 S CH AH0 N
-- **sound_focus:** initial cluster
+- **sound_focus:** the initial /kw/ cluster
 - **drill_type:** minimal-pair
 - **target_words:** question
 - **minimal_pairs:** quick / kick
@@ -643,6 +704,8 @@
 - **coaching_tip_ar:** قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/question
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m04-002`
 
@@ -655,6 +718,8 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** answer
 - **ipa_en_us:** /ˈæn.sɚ/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** AE1 N S ER0
 - **sound_focus:** silent w and the medial /ns/ sequence
 - **drill_type:** contrast-buildup
@@ -666,6 +731,8 @@
 - **coaching_tip_ar:** انطقها مقطعين: /ˈæn/ ثم /sɚ/، بلا صوت /w/ وبلا حركة بين /n/ و/s/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/answer
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -696,8 +763,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-004 · vocab-m04-005
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-007`
 
@@ -716,8 +785,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-008 · vocab-m04-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-008`
 
@@ -736,8 +807,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-015 · vocab-m04-001 · vocab-m04-014
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-009`
 
@@ -756,8 +829,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-017
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -807,11 +882,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** الآن فهمت. من أسأل، ومتى، إذا كان لدي سؤال آخر؟
   - **7**
     - **speaker:** teacher
-    - **display_text:** Ask me after class, or send a message any time.
-    - **tts_text:** Ask me after class, or send a message any time.
-    - **meaning_ar:** اسألني بعد الحصة، أو أرسل رسالة في أي وقت.
+    - **display_text:** Ask me after class, or send me a message anytime.
+    - **tts_text:** Ask me after class, or send me a message anytime.
+    - **meaning_ar:** اسألني بعد الحصة، أو أرسل لي رسالة في أي وقت.
 - **target_item_ids:** phrase-m04-006 · phrase-m04-007 · phrase-m04-008 · vocab-m04-001 · vocab-m04-004 · vocab-m04-005 · vocab-m04-007 · vocab-m04-008 · vocab-m04-014 · vocab-m04-015 · vocab-m04-017
 - **follow_up:** Who should I ask, and when?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -821,16 +898,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** questions
 - **formality:** neutral
-- **tags:** questions · common-error · grammar
+- **tags:** questions · common-error · question-formation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** question-formation
 - **wrong:** Where you work?
 - **correct:** Where do you work?
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Where do you work?
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m04-013 · phrase-m04-004
+- **explanation_ar:** السؤال بفعل عادي يحتاج do/does قبل الفاعل: Where do you work؟ حذف do يترك السؤال بترتيب جملة خبرية.
+- **corrective_feedback:** أضف do قبل الفاعل: Where do you work?
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m04-013 · phrase-m04-003
+- **grounding_note:** مثال vocab-m04-013 هو التركيب المصحح نفسه بفاعل آخر (Where does she work?)، وphrase-m04-003 يمارس do-support مع أداة استفهام أخرى.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m04-005`
 
@@ -844,35 +924,42 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **error_type:** indirect-question
 - **wrong:** Could you tell me where is the station?
 - **correct:** Could you tell me where the station is?
-- **explanation_ar:** في السؤال غير المباشر يعود ترتيب الجملة إلى فاعل ثم فعل.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Could you tell me where the station is?
+- **explanation_ar:** في السؤال المضمّن داخل جملة أخرى يعود الترتيب إلى فاعل ثم فعل: where the station is. تقديم الفعل (is the station) خاص بالسؤال المباشر وحده.
+- **corrective_feedback:** أعد الفاعل قبل الفعل داخل الجزء المضمّن: Could you tell me where the station is?
 - **evidence_scope:** both
-- **target_item_ids:** vocab-m04-012 · phrase-m04-012
+- **target_item_ids:** phrase-m04-010 · dialogue-m04-003
+- **grounding_note:** كلاهما يمارس سؤالًا مضمّنًا بترتيب فاعل ثم فعل (a summary of how this works).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
 #### `pronunciation-m04-003`
 
 - **id:** `pronunciation-m04-003`
-- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ALYAMI-ALATHWARY-2021-CLUSTERS`
+- **source_ids:** `SRC-CAMBRIDGE-US-DICTIONARY`, `SRC-CMU-PRONOUNCING-DICTIONARY`, `SRC-ELMAHDI-KHAN-2015-PRON`
 - **intent:** questions
 - **formality:** neutral
 - **tags:** questions · pronunciation · General-American
 - **evidence_status:** peer_reviewed
-- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
+- **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** explain
 - **ipa_en_us:** /ɪkˈspleɪn/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** IH0 K S P L EY1 N
-- **sound_focus:** vowel insertion
-- **drill_type:** minimal-pair
+- **sound_focus:** the /kspl/ juncture inside the word
+- **drill_type:** contrast-buildup
 - **target_words:** explain
-- **minimal_pairs:** play / pay
-- **contrast_drills:** —
+- **minimal_pairs:** —
+- **contrast_drills:** ex + plain → explain · ɪk · spleɪn — بلا حركة بين /k/ و/s/ ولا داخل /spl/
 - **stress_drills:** —
-- **saudi_learner_challenge:** قد تُضاف حركة داخل /spl/ أو /pl/.
-- **coaching_tip_ar:** ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله.
+- **saudi_learner_challenge:** قد تُضاف حركة قصيرة بين /k/ و/s/ أو داخل تجمع /spl/، فتصير الكلمة أربعة مقاطع بدل مقطعين.
+- **coaching_tip_ar:** قل /ɪk/ ثم /spleɪn/ ببطء، ثم صِلهما بلا حركة فاصلة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/explain
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m04-004`
 
@@ -885,6 +972,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** repeat
 - **ipa_en_us:** /rɪˈpiːt/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** R IH0 P IY1 T
 - **sound_focus:** /ɪ/ and /iː/
 - **drill_type:** minimal-pair
@@ -896,6 +985,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** قارن الطول وشكل الفم، لا الطول وحده.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/repeat
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -919,12 +1010,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** ملخص
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ملخص. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Could you give me a short summary?
-- **example_ar:** مثال يوضح استعمال «ملخص» في سياق الوحدة.
+- **example_ar:** هل يمكنك إعطائي ملخصًا قصيرًا؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M04
-- **recycled_in:** phrase-m04 · dialogue-m04
+- **recycled_in:** dialogue-m04-003 · phrase-m04-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -945,8 +1038,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-020 · vocab-m04-016
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-011`
 
@@ -965,8 +1060,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-010 · vocab-m04-006
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m04-012`
 
@@ -985,8 +1082,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m04-009 · vocab-m04-012
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M04
-- **recycled_in:** dialogue-m04
+- **recycled_in:** dialogue-m04-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -1026,9 +1125,9 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** فهمت. هل يمكنك إعطائي ملخصًا عن كيفية سير الأمر الآن؟
   - **5**
     - **speaker:** teacher
-    - **display_text:** We meet online on Sunday and in class on Tuesday.
-    - **tts_text:** We meet online on Sunday and in class on Tuesday.
-    - **meaning_ar:** نلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء.
+    - **display_text:** We'll meet online on Sunday and in class on Tuesday.
+    - **tts_text:** We'll meet online on Sunday and in class on Tuesday.
+    - **meaning_ar:** سنلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء.
   - **6**
     - **speaker:** learner
     - **display_text:** Do you really mean every week?
@@ -1036,8 +1135,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** هل تقصد فعلًا كل أسبوع؟
   - **7**
     - **speaker:** teacher
-    - **display_text:** Yes, every week until the repairs finish.
-    - **tts_text:** Yes, every week until the repairs finish.
+    - **display_text:** Yes, every week until the repairs are done.
+    - **tts_text:** Yes, every week until the repairs are done.
     - **meaning_ar:** نعم، كل أسبوع حتى تنتهي الصيانة.
   - **8**
     - **speaker:** learner
@@ -1046,11 +1145,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** ربما يمكنك إخباري بما يحدث بعد ذلك.
   - **9**
     - **speaker:** teacher
-    - **display_text:** I will send the new schedule as soon as it is ready.
-    - **tts_text:** I will send the new schedule as soon as it is ready.
+    - **display_text:** I'll send the new schedule as soon as it's ready.
+    - **tts_text:** I'll send the new schedule as soon as it's ready.
     - **meaning_ar:** سأرسل الجدول الجديد فور جهوزه.
-- **target_item_ids:** phrase-m04-005 · phrase-m04-010 · phrase-m04-011 · phrase-m04-012 · vocab-m04-009 · vocab-m04-010 · vocab-m04-011 · vocab-m04-012 · vocab-m04-016 · vocab-m04-018 · vocab-m04-020
+- **target_item_ids:** phrase-m04-010 · phrase-m04-011 · phrase-m04-012 · vocab-m04-009 · vocab-m04-010 · vocab-m04-011 · vocab-m04-012 · vocab-m04-016 · vocab-m04-018 · vocab-m04-020
 - **follow_up:** Maybe you could tell me what happens after that.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -1060,16 +1161,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** questions
 - **formality:** neutral
-- **tags:** questions · common-error · literal-translation
+- **tags:** questions · common-error · verb-complement
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** verb-complement
 - **wrong:** Explain me this.
 - **correct:** Explain this to me.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Explain this to me.
-- **evidence_scope:** writing
+- **explanation_ar:** الفعل explain لا يأخذ مفعولًا غير مباشر بلا حرف جر. يأتي الشيء المشروح أولًا ثم الشخص بعد to: explain this to me.
+- **corrective_feedback:** قدّم الشيء ثم أضف to قبل الشخص: Explain this to me.
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m04-005 · phrase-m04-006
+- **grounding_note:** كلاهما يضع الشيء المشروح مفعولًا مباشرًا بعد explain بلا مفعول غير مباشر (explain this rule / explain that).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -1084,17 +1188,21 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** understand
 - **ipa_en_us:** /ˌʌn.dɚˈstænd/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** AH2 N D ER0 S T AE1 N D
-- **sound_focus:** word stress
+- **sound_focus:** word stress on the third syllable
 - **drill_type:** stress-placement
 - **target_words:** understand
 - **minimal_pairs:** —
 - **contrast_drills:** —
-- **stress_drills:** present noun / present verb
-- **saudi_learner_challenge:** قد يقع الضغط على المقطع غير الصحيح.
-- **coaching_tip_ar:** حدد المقطع المشدد ثم خفف المقاطع الأخرى.
+- **stress_drills:** un-der-STAND — الضغط الرئيسي على المقطع الثالث · understand — ˌʌn · dɚ · ˈstænd بضغط ثانوي على الأول
+- **saudi_learner_challenge:** قد يقع الضغط الرئيسي على المقطع الأول بتأثير الكتابة، فتفقد الكلمة إيقاعها الأمريكي.
+- **coaching_tip_ar:** شدد /ˈstænd/ في النهاية، واجعل الأول ضغطًا ثانويًا خفيفًا والثاني مخففًا تمامًا.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/understand
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 

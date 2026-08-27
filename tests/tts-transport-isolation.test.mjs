@@ -7,8 +7,13 @@ import { promisify } from "node:util";
 const run = promisify(execFile);
 const repoRoot = new URL("../", import.meta.url);
 
-/** The EXP-06E commit this integration branch is built on. */
-const BASE_SHA = "dca53f032e065b11bb935f1c4b8e550fdaa30a8a";
+/**
+ * The commit this branch's voice track is measured against. On INT-P02 the voice
+ * work sits on top of the EXP-08A content gate, so EXP-08A is the base that
+ * isolates the INT-P01 contribution; diffing against EXP-06E would also sweep in
+ * EXP-08A's knowledge files and report them as voice-track changes.
+ */
+const BASE_SHA = "e84f0524dec190813674490efe67873471522cf0";
 
 /** The one module allowed to perform an HTTP request against Fish TTS. */
 const CANONICAL_TRANSPORT = "lib/voice/fish.ts";

@@ -8,12 +8,13 @@ const run = promisify(execFile);
 const repoRoot = new URL("../", import.meta.url);
 
 /**
- * The commit this branch's voice track is measured against. On INT-P02 the voice
- * work sits on top of the EXP-08A content gate, so EXP-08A is the base that
- * isolates the INT-P01 contribution; diffing against EXP-06E would also sweep in
- * EXP-08A's knowledge files and report them as voice-track changes.
+ * The commit this branch's voice track is measured against. On INT-P02A the voice
+ * work sits on top of the EXP-08A.2 content gate, so EXP-08A.2 is the base that
+ * isolates the INT-P01 contribution; diffing against an older content base would
+ * also sweep in the EXP-08A.1/08A.2 knowledge files and report them as
+ * voice-track changes.
  */
-const BASE_SHA = "e84f0524dec190813674490efe67873471522cf0";
+const BASE_SHA = "dd97dc2dad206e80426cf4d9abcebf1d18c5d4de";
 
 /** The one module allowed to perform an HTTP request against Fish TTS. */
 const CANONICAL_TRANSPORT = "lib/voice/fish.ts";

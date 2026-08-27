@@ -1118,8 +1118,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** نعم، التقينا في يوم التدريب في مارس. أنا فيصل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** I do. You made a good first impression that day.
-    - **tts_text:** I do. You made a good first impression that day.
+    - **display_text:** I do remember. You made a good first impression that day.
+    - **tts_text:** I do remember. You made a good first impression that day.
     - **meaning_ar:** أتذكر. تركت انطباعًا أوليًا جيدًا ذلك اليوم.
   - **4**
     - **speaker:** learner

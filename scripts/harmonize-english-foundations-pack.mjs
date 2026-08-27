@@ -611,7 +611,7 @@ const dialogueDefinitions = {
       turns: [
         T("teacher", "Good evening. Have we met before?", "مساء الخير. هل سبق أن التقينا؟"),
         T("learner", "Yes, we met at the training day in March. I'm Faisal.", "نعم، التقينا في يوم التدريب في مارس. أنا فيصل."),
-        T("teacher", "I do. You made a good first impression that day.", "أتذكر. تركت انطباعًا أوليًا جيدًا ذلك اليوم."),
+        T("teacher", "I do remember. You made a good first impression that day.", "أتذكر. تركت انطباعًا أوليًا جيدًا ذلك اليوم."),
         T("learner", "Thanks. I remember your talk. It was really clear.", "شكرًا. أتذكر حديثك. كان واضحًا جدًا."),
         T("teacher", "That's kind of you. Are you still working with the same colleague?", "هذا لطف منك. هل ما زلت تعمل مع الزميل نفسه؟"),
         T("learner", "Yes, Nasser and I still work together. He says hello.", "نعم، ما زلت أعمل مع ناصر. يبلغك السلام."),

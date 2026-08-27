@@ -1,0 +1,18 @@
+# EXP-08A.1 — declared newline policy for generated and generator-owned text.
+#
+# QA-02 / INT-P02 found an inherited EXP-08A defect: on a fresh Windows checkout with
+# core.autocrlf=true, the knowledge pack JSON arrived as CRLF while
+# scripts/harmonize-english-foundations-pack.mjs always writes LF. The regeneration
+# determinism test therefore failed on the FIRST `npm test` of a clean worktree, rewrote the
+# files as LF, and passed on the second run — while leaving the working tree modified.
+#
+# The generator's newline policy is LF. Declaring it here makes the checkout match the
+# generator on every platform, so first-run determinism no longer depends on a local
+# core.autocrlf setting. The stored blobs are already LF, so this changes checkout behaviour
+# only, not file content.
+knowledge/**            text eol=lf
+scripts/*.mjs           text eol=lf
+tests/*.mjs             text eol=lf
+lib/knowledge/*.ts      text eol=lf
+docs/handoffs/*.md      text eol=lf
+.gitattributes          text eol=lf

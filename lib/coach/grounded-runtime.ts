@@ -1,7 +1,8 @@
-import type { CommonErrorItem } from "../knowledge/contracts.ts";
+import type { CommonErrorItem, DialogueTurn } from "../knowledge/contracts.ts";
 import type {
   CoachGroundingContext,
   CoachGroundingItem,
+  LessonContentType,
   PedagogicalLessonPlan,
   SelectedLessonItem,
 } from "../knowledge/pedagogy-contracts.ts";
@@ -34,12 +35,25 @@ export function executeKnowledgeGroundedCoach(request: KnowledgeGroundedCoachReq
   return { plan, grounding, response };
 }
 
+/**
+ * EXP-08A.2 (QA-03 H-3) — a fixed rotation of content types, one reserved slot per 6-turn cycle.
+ * `dialogues` sits first so the primary dialogue is never starved out by vocabulary; `phrases`
+ * sits second so an exact-level phrase is spoken at least once per cycle whenever one exists.
+ * When the reserved type for a turn has no primary-target items in this context (e.g. M08/B1 has
+ * zero exact-level phrases), the same turn falls through to the next type in the list instead of
+ * silently landing on an empty selection — so the rotation degrades gracefully in sparse contexts
+ * without ever inventing content or promoting a supporting_review item to primary.
+ */
+const FOCUS_ROTATION: LessonContentType[] = ["dialogues", "phrases", "vocabulary", "common_errors", "pronunciation", "expressions"];
+
 function generateLocalResponse(
   request: KnowledgeGroundedCoachRequest,
   grounding: CoachGroundingContext,
   correction: GroundedCoachCorrection | null,
 ): GroundedCoachResponse {
-  const primary = choose(grounding.primary_targets, request.turn_number - 1);
+  const focusType = resolveFocusType(grounding, request.turn_number);
+  const primary = focusType === "dialogues" ? undefined : pickFocusItem(grounding, focusType, request.turn_number);
+  const dialogueTurn = focusType === "dialogues" ? chooseDialogueTeacherTurn(grounding, request.turn_number) : undefined;
   const supporting = request.turn_number > 1
     ? choose(grounding.supporting_review, request.turn_number - 2)
     : undefined;
@@ -63,20 +77,25 @@ function generateLocalResponse(
     ...grounding.primary_dialogue.source_ids,
     ...[...targetIds, ...supportIds].flatMap((id) => itemById.get(id)?.source_ids ?? []),
   ]).sort();
-  const dialogueFocus = grounding.primary_dialogue.turns[0]?.display_text ?? "Practice the dialogue.";
+  const dialogueLabel = dialogueTurn?.display_text ?? grounding.primary_dialogue.turns[0]?.display_text ?? "الحوار الأساسي";
   const focusInstruction = primary?.content_type === "common_errors"
     ? `راجع التصحيح المعتمد: ${primary.teaching_text}`
-    : `تدرب على ${primary?.teaching_text ?? dialogueFocus}`;
+    : primary
+      ? `تدرب على ${primary.teaching_text}`
+      : `تدرب على الحوار: ${dialogueLabel}`;
   const reviewNote = supporting ? ` مراجعة مساندة: ${sentence(supporting.teaching_text)}` : "";
   const correctionNote = correction && correction.evidence_item_id !== primary?.id
     ? ` التصحيح: ${sentence(correction.corrected_text)}`
     : "";
   const completed = request.session_state === "complete";
   const followUp = completed ? null : chooseTeacherTurn(grounding, request.turn_number);
+  const spoken = primary
+    ? primary.spoken_text
+    : (dialogueTurn?.tts_text ?? grounding.primary_dialogue.turns[0]?.tts_text ?? "Let's continue.");
 
   return {
     coach_text: `الدور ${request.turn_number}: ${sentence(focusInstruction)}${reviewNote}${correctionNote}`,
-    tts_text: `Practice turn ${request.turn_number}. ${sentence(spokenFocus(primary, dialogueFocus))}`,
+    tts_text: sentence(spoken),
     follow_up_question: followUp,
     correction,
     used_target_item_ids: targetIds,
@@ -173,10 +192,25 @@ function chooseTeacherTurn(context: CoachGroundingContext, turnNumber: number): 
   return chosen ?? "What do you say next?";
 }
 
-function spokenFocus(item: CoachGroundingItem | undefined, fallback: string): string {
-  if (!item) return fallback;
-  if (item.content_type !== "common_errors") return item.teaching_text;
-  return item.teaching_text.split(" → ").at(-1) ?? item.teaching_text;
+function resolveFocusType(context: CoachGroundingContext, turnNumber: number): LessonContentType {
+  const hasContent = (type: LessonContentType) =>
+    type === "dialogues" || context.primary_targets.some((item) => item.content_type === type);
+  const startIndex = (turnNumber - 1) % FOCUS_ROTATION.length;
+  for (let offset = 0; offset < FOCUS_ROTATION.length; offset += 1) {
+    const candidate = FOCUS_ROTATION[(startIndex + offset) % FOCUS_ROTATION.length];
+    if (hasContent(candidate)) return candidate;
+  }
+  return "dialogues";
+}
+
+function pickFocusItem(context: CoachGroundingContext, type: LessonContentType, turnNumber: number): CoachGroundingItem | undefined {
+  const items = context.primary_targets.filter((item) => item.content_type === type);
+  return choose(items, turnNumber - 1);
+}
+
+function chooseDialogueTeacherTurn(context: CoachGroundingContext, turnNumber: number): DialogueTurn | undefined {
+  const teacherTurns = context.primary_dialogue.turns.filter((turn) => turn.speaker === "teacher");
+  return choose(teacherTurns, turnNumber - 1);
 }
 
 function sentence(value: string): string {

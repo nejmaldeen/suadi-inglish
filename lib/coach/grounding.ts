@@ -64,6 +64,7 @@ function ground<T extends KnowledgeItem>(selected: SelectedLessonItem<T>, type: 
     cefr_level: selected.item.cefr_level,
     content_type: type,
     teaching_text: teachingText(selected.item, type),
+    spoken_text: spokenText(selected.item, type),
     meaning_or_guidance_ar: guidanceText(selected.item, type),
     source_ids: selected.item.source_ids,
     selection_reason: selected.selection_reason,
@@ -77,6 +78,15 @@ function teachingText(item: KnowledgeItem, type: LessonContentType): string {
   if (type === "common_errors") return `${String(value.wrong)} → ${String(value.correct)}`;
   if (type === "pronunciation") return `${String(value.word)} ${String(value.ipa_en_us)}`;
   return String(value.expression_en);
+}
+
+function spokenText(item: KnowledgeItem, type: LessonContentType): string {
+  const value = item as unknown as Record<string, unknown>;
+  if (type === "vocabulary") return String(value.example_en);
+  if (type === "phrases") return String(value.display_text);
+  if (type === "common_errors") return String(value.correct);
+  if (type === "pronunciation") return String(value.word);
+  return String(value.example_en ?? value.expression_en);
 }
 
 function guidanceText(item: KnowledgeItem, type: LessonContentType): string {

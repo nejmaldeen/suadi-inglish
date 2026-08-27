@@ -22,6 +22,8 @@
     "runtime_status": "approved",
     "word": "please",
     "ipa_en_us": "/pliːz/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P L IY1 Z",
     "sound_focus": "/p/ and /b/",
     "drill_type": "minimal-pair",
@@ -36,7 +38,9 @@
     "saudi_learner_challenge": "/p/ ليس فونيمًا أصليًا في معظم الأنظمة الصوتية العربية؛ راقب خروج الهواء.",
     "coaching_tip_ar": "ضع ورقة أمام الفم؛ يجب أن تتحرك مع /p/ أكثر من /b/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/please"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/please",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m01-002",
@@ -61,6 +65,8 @@
     "runtime_status": "approved",
     "word": "people",
     "ipa_en_us": "/ˈpiː.pəl/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P IY1 P AH0 L",
     "sound_focus": "/p/ and /b/",
     "drill_type": "minimal-pair",
@@ -75,7 +81,9 @@
     "saudi_learner_challenge": "قد يتحول /p/ إلى /b/ عند بعض المتعلمين.",
     "coaching_tip_ar": "ابدأ بـ /p/ مهموسة ثم أضف بقية الكلمة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/people"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/people",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m01-003",
@@ -100,6 +108,8 @@
     "runtime_status": "approved",
     "word": "very",
     "ipa_en_us": "/ˈver.i/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "V EH1 R IY0",
     "sound_focus": "/v/ and /f/",
     "drill_type": "minimal-pair",
@@ -114,7 +124,9 @@
     "saudi_learner_challenge": "قد يتداخل /v/ و/f/ عند بعض المتعلمين السعوديين.",
     "coaching_tip_ar": "المس الأسنان السفلى بالشفة العليا؛ شغّل الصوت في /v/ وأوقفه في /f/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/very"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/very",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m01-004",
@@ -139,6 +151,8 @@
     "runtime_status": "approved",
     "word": "three",
     "ipa_en_us": "/θriː/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "TH R IY1",
     "sound_focus": "/θ/",
     "drill_type": "minimal-pair",
@@ -153,7 +167,9 @@
     "saudi_learner_challenge": "قد يُستبدل /θ/ بصوت أقرب في العربية أو الإنجليزية.",
     "coaching_tip_ar": "أظهر طرف اللسان قليلًا ومرر الهواء بلا اهتزاز.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/three"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/three",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m01-005",
@@ -178,6 +194,8 @@
     "runtime_status": "approved",
     "word": "this",
     "ipa_en_us": "/ðɪs/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "DH IH1 S",
     "sound_focus": "/ð/",
     "drill_type": "minimal-pair",
@@ -192,7 +210,9 @@
     "saudi_learner_challenge": "قد يُستبدل /ð/ بـ /d/ أو /z/.",
     "coaching_tip_ar": "ضع اللسان كما في /θ/ لكن أضف اهتزاز الحنجرة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/this"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/this",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m02-001",
@@ -217,6 +237,8 @@
     "runtime_status": "approved",
     "word": "family",
     "ipa_en_us": "/ˈfæm.əl.i/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "F AE1 M AH0 L IY0",
     "sound_focus": "/æ/ and /e/",
     "drill_type": "minimal-pair",
@@ -231,7 +253,9 @@
     "saudi_learner_challenge": "قد يضيق الفرق بين /æ/ و/e/.",
     "coaching_tip_ar": "افتح الفك أكثر في /æ/ وقارن التسجيلين.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/family"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/family",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m02-002",
@@ -256,6 +280,8 @@
     "runtime_status": "approved",
     "word": "brother",
     "ipa_en_us": "/ˈbrʌð.ɚ/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "B R AH1 DH ER0",
     "sound_focus": "/ð/",
     "drill_type": "minimal-pair",
@@ -270,7 +296,9 @@
     "saudi_learner_challenge": "يحتاج /ð/ إلى موضع لسان واضح وصوت مجهور.",
     "coaching_tip_ar": "ثبت اللسان بين الأسنان ثم شغّل الصوت.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/brother"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/brother",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m02-003",
@@ -295,6 +323,8 @@
     "runtime_status": "approved",
     "word": "wife",
     "ipa_en_us": "/waɪf/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "W AY1 F",
     "sound_focus": "/v/ and /f/",
     "drill_type": "minimal-pair",
@@ -309,7 +339,9 @@
     "saudi_learner_challenge": "قد يضعف الفرق بين الصوت المجهور والمهموس.",
     "coaching_tip_ar": "المس الحنجرة؛ ستشعر بالاهتزاز في /v/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/wife"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/wife",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m02-004",
@@ -334,6 +366,8 @@
     "runtime_status": "approved",
     "word": "parent",
     "ipa_en_us": "/ˈper.ənt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P EH1 R AH0 N T",
     "sound_focus": "/æ/ and /e/",
     "drill_type": "minimal-pair",
@@ -348,7 +382,9 @@
     "saudi_learner_challenge": "قد تُرفع /æ/ فتقترب من /e/.",
     "coaching_tip_ar": "افتح الفم أكثر في /æ/ وحافظ على قصر الحركة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/parent"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/parent",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m02-005",
@@ -373,6 +409,8 @@
     "runtime_status": "approved",
     "word": "children",
     "ipa_en_us": "/ˈtʃɪl.drən/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "CH IH1 L D R AH0 N",
     "sound_focus": "/ɪ/ and /iː/",
     "drill_type": "minimal-pair",
@@ -387,7 +425,9 @@
     "saudi_learner_challenge": "قد يندمج الصوتان في حركة واحدة.",
     "coaching_tip_ar": "اجعل /iː/ أطول وأكثر شدًا من /ɪ/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/children"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/children",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m03-001",
@@ -412,6 +452,8 @@
     "runtime_status": "approved",
     "word": "breakfast",
     "ipa_en_us": "/ˈbrek.fəst/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "B R EH1 K F AH0 S T",
     "sound_focus": "consonant clusters: /kf/ juncture and final /st/",
     "drill_type": "contrast-buildup",
@@ -427,7 +469,9 @@
     "saudi_learner_challenge": "التحدي الأساسي ليس /br/ في البداية، بل التقاء /k/ و/f/ في وسط الكلمة والتجمع النهائي /st/؛ قد تُضاف حركة داخلهما أو يُحذف صوت من النهاية.",
     "coaching_tip_ar": "قل brek ثم fəst ببطء، ثم صِلهما بلا حركة فاصلة، وحافظ على /st/ كاملة في النهاية.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/breakfast"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/breakfast",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m03-002",
@@ -451,9 +495,14 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "usually",
-    "ipa_en_us": "/ˈjuː.ʒu.ə.li/",
+    "ipa_en_us": "/ˈjuː.ʒə.wə.li/",
+    "ipa_variants": [
+      "/ˈjuː.ʒu.ə.li/",
+      "/ˈjuːʒ.li/"
+    ],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "Y UW1 ZH AH0 W AH0 L IY0",
-    "sound_focus": "word stress",
+    "sound_focus": "word stress on the first syllable with reduction",
     "drill_type": "stress-placement",
     "target_words": [
       "usually"
@@ -461,12 +510,15 @@
     "minimal_pairs": [],
     "contrast_drills": [],
     "stress_drills": [
-      "record noun / record verb"
+      "USU-al-ly — الضغط على المقطع الأول",
+      "usually / usual — المقطع المشدد نفسه مع اختلاف النهاية"
     ],
-    "saudi_learner_challenge": "قد يتساوى ضغط المقاطع.",
-    "coaching_tip_ar": "صفّق مع المقطع المشدد فقط ثم أعد الكلمة طبيعيًا.",
+    "saudi_learner_challenge": "قد يُنقل الضغط إلى مقطع لاحق، وقد تُنطق المقاطع الأربعة بوضوح متساوٍ بدل تخفيف ما بعد الأول.",
+    "coaching_tip_ar": "شدد /ˈjuː/ ثم خفّف ما بعده: ˈjuː · ʒə · wə · li.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/usually"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/usually",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m03-003",
@@ -490,22 +542,26 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "work",
-    "ipa_en_us": "/wɝk/",
+    "ipa_en_us": "/wɝːk/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "W ER1 K",
-    "sound_focus": "General American /r/",
-    "drill_type": "contrast-buildup",
+    "sound_focus": "the r-colored vowel /ɝː/",
+    "drill_type": "minimal-pair",
     "target_words": [
       "work"
     ],
-    "minimal_pairs": [],
-    "contrast_drills": [
+    "minimal_pairs": [
       "work / woke"
     ],
+    "contrast_drills": [],
     "stress_drills": [],
-    "saudi_learner_challenge": "يتطلب /r/ الأمريكي بقاء اللسان بعيدًا عن سقف الفم.",
-    "coaching_tip_ar": "لا تدحرج الراء؛ اسحب اللسان للخلف قليلًا.",
+    "saudi_learner_challenge": "الحركة الملونة بالراء /ɝː/ ليست في العربية، وقد تُستبدل بحركة عادية أو براء مدحرجة.",
+    "coaching_tip_ar": "لا تدحرج الراء؛ اسحب اللسان للخلف وأبقِه بعيدًا عن سقف الفم طوال الحركة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/work"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/work",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m03-004",
@@ -530,6 +586,8 @@
     "runtime_status": "approved",
     "word": "asked",
     "ipa_en_us": "/æskt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "AE1 S K T",
     "sound_focus": "-ed ending and final cluster",
     "drill_type": "contrast-buildup",
@@ -544,7 +602,9 @@
     "saudi_learner_challenge": "قد تُضاف حركة قبل /t/ أو يُحذف صوت نهائي.",
     "coaching_tip_ar": "قل /ask/ ثم أضف /t/ مباشرة بلا مقطع إضافي.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/asked"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/asked",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m03-005",
@@ -569,6 +629,8 @@
     "runtime_status": "approved",
     "word": "world",
     "ipa_en_us": "/wɝːld/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "W ER1 L D",
     "sound_focus": "final consonant cluster",
     "drill_type": "minimal-pair",
@@ -583,7 +645,9 @@
     "saudi_learner_challenge": "قد يُحذف صوت من نهاية التجمع.",
     "coaching_tip_ar": "ابنِ النهاية تدريجيًا: /wɝ/ ثم /wɝl/ ثم /wɝld/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/world"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/world",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m04-001",
@@ -608,8 +672,10 @@
     "runtime_status": "approved",
     "word": "question",
     "ipa_en_us": "/ˈkwes.tʃən/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "K W EH1 S CH AH0 N",
-    "sound_focus": "initial cluster",
+    "sound_focus": "the initial /kw/ cluster",
     "drill_type": "minimal-pair",
     "target_words": [
       "question"
@@ -622,7 +688,9 @@
     "saudi_learner_challenge": "قد تُحذف /w/ من /kw/.",
     "coaching_tip_ar": "قل /k/ ثم انزلق فورًا إلى /w/ من دون حركة فاصلة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/question"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/question",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m04-002",
@@ -647,6 +715,8 @@
     "runtime_status": "approved",
     "word": "answer",
     "ipa_en_us": "/ˈæn.sɚ/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "AE1 N S ER0",
     "sound_focus": "silent w and the medial /ns/ sequence",
     "drill_type": "contrast-buildup",
@@ -662,7 +732,9 @@
     "saudi_learner_challenge": "الحرف w في answer لا يُنطق، وقد يُقحم صوت /w/ أو تُضاف حركة داخل تتابع /ns/ في وسط الكلمة.",
     "coaching_tip_ar": "انطقها مقطعين: /ˈæn/ ثم /sɚ/، بلا صوت /w/ وبلا حركة بين /n/ و/s/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/answer"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/answer",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m04-003",
@@ -678,30 +750,35 @@
     "source_ids": [
       "SRC-CAMBRIDGE-US-DICTIONARY",
       "SRC-CMU-PRONOUNCING-DICTIONARY",
-      "SRC-ALYAMI-ALATHWARY-2021-CLUSTERS"
+      "SRC-ELMAHDI-KHAN-2015-PRON"
     ],
     "evidence_status": "peer_reviewed",
-    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.",
+    "evidence_note": "Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.",
     "needs_native_review": false,
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "explain",
     "ipa_en_us": "/ɪkˈspleɪn/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "IH0 K S P L EY1 N",
-    "sound_focus": "vowel insertion",
-    "drill_type": "minimal-pair",
+    "sound_focus": "the /kspl/ juncture inside the word",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "explain"
     ],
-    "minimal_pairs": [
-      "play / pay"
+    "minimal_pairs": [],
+    "contrast_drills": [
+      "ex + plain → explain",
+      "ɪk · spleɪn — بلا حركة بين /k/ و/s/ ولا داخل /spl/"
     ],
-    "contrast_drills": [],
     "stress_drills": [],
-    "saudi_learner_challenge": "قد تُضاف حركة داخل /spl/ أو /pl/.",
-    "coaching_tip_ar": "ابدأ من آخر صوت في التجمع ثم أضف الأصوات قبله.",
+    "saudi_learner_challenge": "قد تُضاف حركة قصيرة بين /k/ و/s/ أو داخل تجمع /spl/، فتصير الكلمة أربعة مقاطع بدل مقطعين.",
+    "coaching_tip_ar": "قل /ɪk/ ثم /spleɪn/ ببطء، ثم صِلهما بلا حركة فاصلة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/explain"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/explain",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m04-004",
@@ -726,6 +803,8 @@
     "runtime_status": "approved",
     "word": "repeat",
     "ipa_en_us": "/rɪˈpiːt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "R IH0 P IY1 T",
     "sound_focus": "/ɪ/ and /iː/",
     "drill_type": "minimal-pair",
@@ -740,7 +819,9 @@
     "saudi_learner_challenge": "قد يقصر /iː/ أو يطول /ɪ/.",
     "coaching_tip_ar": "قارن الطول وشكل الفم، لا الطول وحده.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/repeat"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/repeat",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m04-005",
@@ -765,8 +846,10 @@
     "runtime_status": "approved",
     "word": "understand",
     "ipa_en_us": "/ˌʌn.dɚˈstænd/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "AH2 N D ER0 S T AE1 N D",
-    "sound_focus": "word stress",
+    "sound_focus": "word stress on the third syllable",
     "drill_type": "stress-placement",
     "target_words": [
       "understand"
@@ -774,12 +857,15 @@
     "minimal_pairs": [],
     "contrast_drills": [],
     "stress_drills": [
-      "present noun / present verb"
+      "un-der-STAND — الضغط الرئيسي على المقطع الثالث",
+      "understand — ˌʌn · dɚ · ˈstænd بضغط ثانوي على الأول"
     ],
-    "saudi_learner_challenge": "قد يقع الضغط على المقطع غير الصحيح.",
-    "coaching_tip_ar": "حدد المقطع المشدد ثم خفف المقاطع الأخرى.",
+    "saudi_learner_challenge": "قد يقع الضغط الرئيسي على المقطع الأول بتأثير الكتابة، فتفقد الكلمة إيقاعها الأمريكي.",
+    "coaching_tip_ar": "شدد /ˈstænd/ في النهاية، واجعل الأول ضغطًا ثانويًا خفيفًا والثاني مخففًا تمامًا.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/understand"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/understand",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m05-001",
@@ -804,21 +890,28 @@
     "runtime_status": "approved",
     "word": "Wednesday",
     "ipa_en_us": "/ˈwenz.deɪ/",
-    "arpabet": "W EH1 N Z D IY0",
-    "sound_focus": "word stress",
-    "drill_type": "stress-placement",
+    "ipa_variants": [
+      "/ˈwenz.di/"
+    ],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
+    "arpabet": "W EH1 N Z D EY2",
+    "sound_focus": "silent d and the two-syllable reduction",
+    "drill_type": "contrast-buildup",
     "target_words": [
       "Wednesday"
     ],
     "minimal_pairs": [],
-    "contrast_drills": [],
-    "stress_drills": [
-      "weekday / weekend"
+    "contrast_drills": [
+      "Wednes + day → Wednesday بلا صوت /d/ أول",
+      "WENZ-day — مقطعان لا ثلاثة"
     ],
-    "saudi_learner_challenge": "قد تُنطق المقاطع بالضغط نفسه.",
-    "coaching_tip_ar": "شدد المقطع الأول وخفف الثاني.",
+    "stress_drills": [],
+    "saudi_learner_challenge": "الكتابة توحي بثلاثة مقاطع وبصوت /d/ بعد /n/، والصواب مقطعان بلا ذلك الصوت.",
+    "coaching_tip_ar": "انطقها /ˈwenz/ ثم /deɪ/ مباشرة، ولا تنطق الحرف d الأول.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/wednesday"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/wednesday",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m05-002",
@@ -842,9 +935,13 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "hour",
-    "ipa_en_us": "/aʊr/",
+    "ipa_en_us": "/ˈaʊ.ɚ/",
+    "ipa_variants": [
+      "/aʊr/"
+    ],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "AW1 ER0",
-    "sound_focus": "General American /r/",
+    "sound_focus": "the final r-colored vowel /ɚ/",
     "drill_type": "minimal-pair",
     "target_words": [
       "hour"
@@ -854,10 +951,12 @@
     ],
     "contrast_drills": [],
     "stress_drills": [],
-    "saudi_learner_challenge": "قد تُحذف /r/ النهائية في الهدف الأمريكي.",
-    "coaching_tip_ar": "حافظ على الراء الرخوة في نهاية الكلمة.",
+    "saudi_learner_challenge": "قد تُحذف الحركة الملونة بالراء في النهاية، وقد يُنطق الحرف h رغم أنه صامت في هذه الكلمة.",
+    "coaching_tip_ar": "ابدأ بالحركة /aʊ/ بلا صوت h، ثم أنهِ الكلمة بحركة /ɚ/ رخوة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/hour"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/hour",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m05-003",
@@ -881,7 +980,11 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "minute",
-    "ipa_en_us": "/ˈmɪn.ɪt/",
+    "ipa_en_us": "/ˈmɪn.ət/",
+    "ipa_variants": [
+      "/ˈmɪn.ɪt/"
+    ],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "M IH1 N AH0 T",
     "sound_focus": "/ɪ/ and /iː/",
     "drill_type": "minimal-pair",
@@ -896,7 +999,9 @@
     "saudi_learner_challenge": "قد يطول /ɪ/ فيصبح قريبًا من /iː/.",
     "coaching_tip_ar": "اجعل /ɪ/ أقصر والفك أكثر ارتخاءً.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/minute"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/minute",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m05-004",
@@ -921,6 +1026,8 @@
     "runtime_status": "approved",
     "word": "appointment",
     "ipa_en_us": "/əˈpɔɪnt.mənt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "AH0 P OY1 N T M AH0 N T",
     "sound_focus": "word stress on the second syllable",
     "drill_type": "stress-placement",
@@ -936,7 +1043,9 @@
     "saudi_learner_challenge": "قد ينتقل الضغط إلى المقطع الأول، وقد تُخلط الكلمة بـ apartment رغم أن الفرق بينهما ليس فونيمًا واحدًا.",
     "coaching_tip_ar": "شدد المقطع الثاني /ˈpɔɪnt/ وخفف المقطع الأول والأخير: a-POINT-ment.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/appointment"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/appointment",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m05-005",
@@ -961,6 +1070,8 @@
     "runtime_status": "approved",
     "word": "available",
     "ipa_en_us": "/əˈveɪ.lə.bəl/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "AH0 V EY1 L AH0 B AH0 L",
     "sound_focus": "/v/ and /f/",
     "drill_type": "minimal-pair",
@@ -975,7 +1086,9 @@
     "saudi_learner_challenge": "قد يتحول /v/ إلى /f/.",
     "coaching_tip_ar": "شغّل اهتزاز الحنجرة طوال /v/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/available"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/available",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m06-001",
@@ -1000,6 +1113,8 @@
     "runtime_status": "approved",
     "word": "price",
     "ipa_en_us": "/praɪs/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P R AY1 S",
     "sound_focus": "/p/ and /b/",
     "drill_type": "minimal-pair",
@@ -1014,7 +1129,9 @@
     "saudi_learner_challenge": "قد تتحول /p/ إلى /b/.",
     "coaching_tip_ar": "أخرج دفعة هواء قصيرة مع /p/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/price"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/price",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m06-002",
@@ -1039,6 +1156,8 @@
     "runtime_status": "approved",
     "word": "receipt",
     "ipa_en_us": "/rɪˈsiːt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "R IH0 S IY1 T",
     "sound_focus": "/ɪ/ and /iː/",
     "drill_type": "minimal-pair",
@@ -1053,7 +1172,9 @@
     "saudi_learner_challenge": "قد لا يظهر فرق الحركة بوضوح.",
     "coaching_tip_ar": "درّب على الزوج ثم أدخله في جملة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/receipt"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/receipt",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m06-003",
@@ -1078,6 +1199,8 @@
     "runtime_status": "approved",
     "word": "clothes",
     "ipa_en_us": "/kloʊðz/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "K L OW1 DH Z",
     "sound_focus": "final consonant cluster",
     "drill_type": "contrast-buildup",
@@ -1092,7 +1215,9 @@
     "saudi_learner_challenge": "قد يُحذف /z/ أو يتغير /ð/.",
     "coaching_tip_ar": "ابنِ النهاية /ðz/ ببطء ثم صلها بالكلمة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/clothes"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/clothes",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m06-004",
@@ -1117,6 +1242,8 @@
     "runtime_status": "approved",
     "word": "vegetable",
     "ipa_en_us": "/ˈvedʒ.tə.bəl/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "V EH1 JH T AH0 B AH0 L",
     "sound_focus": "word stress and reduction",
     "drill_type": "stress-placement",
@@ -1131,7 +1258,9 @@
     "saudi_learner_challenge": "قد تُنطق كل المقاطع بوضوح زائد.",
     "coaching_tip_ar": "شدد المقطع الأول واختصر المقاطع الوسطى.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/vegetable"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/vegetable",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m06-005",
@@ -1155,7 +1284,11 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "service",
-    "ipa_en_us": "/ˈsɝ.vɪs/",
+    "ipa_en_us": "/ˈsɝː.vəs/",
+    "ipa_variants": [
+      "/ˈsɝː.vɪs/"
+    ],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "S ER1 V AH0 S",
     "sound_focus": "/v/ and /f/",
     "drill_type": "minimal-pair",
@@ -1170,7 +1303,9 @@
     "saudi_learner_challenge": "قد يتداخل /v/ و/f/.",
     "coaching_tip_ar": "قارن الاهتزاز في /v/ مع الهواء فقط في /f/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/service"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/service",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m07-001",
@@ -1194,7 +1329,9 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "passport",
-    "ipa_en_us": "/ˈpæs.pɔrt/",
+    "ipa_en_us": "/ˈpæs.pɔːrt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P AE1 S P AO2 R T",
     "sound_focus": "/p/ and /b/",
     "drill_type": "minimal-pair",
@@ -1209,7 +1346,9 @@
     "saudi_learner_challenge": "قد يضعف الفرق في نهاية الكلمة.",
     "coaching_tip_ar": "استخدم دفعة هواء في /p/ من دون جهر.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/passport"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/passport",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m07-002",
@@ -1234,6 +1373,8 @@
     "runtime_status": "approved",
     "word": "flight",
     "ipa_en_us": "/flaɪt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "F L AY1 T",
     "sound_focus": "/v/ and /f/",
     "drill_type": "minimal-pair",
@@ -1248,7 +1389,9 @@
     "saudi_learner_challenge": "قد يتغير /f/ أو /v/ في بداية الكلمة.",
     "coaching_tip_ar": "حافظ على موضع الشفة والأسنان وبدّل الجهر فقط.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/flight"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/flight",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m07-003",
@@ -1273,6 +1416,8 @@
     "runtime_status": "approved",
     "word": "street",
     "ipa_en_us": "/striːt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "S T R IY1 T",
     "sound_focus": "initial consonant cluster",
     "drill_type": "contrast-buildup",
@@ -1287,7 +1432,9 @@
     "saudi_learner_challenge": "قد تُضاف حركة قبل /str/ أو داخله.",
     "coaching_tip_ar": "ابدأ بـ /s/ ثم صِل /tr/ بلا حركة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/street"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/street",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m07-004",
@@ -1312,6 +1459,8 @@
     "runtime_status": "approved",
     "word": "left",
     "ipa_en_us": "/left/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "L EH1 F T",
     "sound_focus": "final consonant cluster",
     "drill_type": "minimal-pair",
@@ -1326,7 +1475,9 @@
     "saudi_learner_challenge": "قد يُحذف /f/ من النهاية.",
     "coaching_tip_ar": "قل /lef/ ثم أضف /t/ من دون حركة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/left"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/left",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m07-005",
@@ -1351,6 +1502,8 @@
     "runtime_status": "approved",
     "word": "next",
     "ipa_en_us": "/nekst/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "N EH1 K S T",
     "sound_focus": "final consonant cluster",
     "drill_type": "minimal-pair",
@@ -1365,7 +1518,9 @@
     "saudi_learner_challenge": "قد يُحذف /k/ من التجمع.",
     "coaching_tip_ar": "ابنِ النهاية /ks/ ثم أضف /t/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/next"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/next",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m08-001",
@@ -1389,7 +1544,9 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "project",
-    "ipa_en_us": "/ˈprɑ.dʒekt/",
+    "ipa_en_us": "/ˈprɑː.dʒekt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P R AA1 JH EH0 K T",
     "sound_focus": "word stress",
     "drill_type": "stress-placement",
@@ -1404,7 +1561,9 @@
     "saudi_learner_challenge": "يختلف الضغط باختلاف الاستعمال الاسمي والفعلي.",
     "coaching_tip_ar": "في الاسم شدد المقطع الأول كما في المثال.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/project"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/project",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m08-002",
@@ -1428,7 +1587,9 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "word": "colleague",
-    "ipa_en_us": "/ˈkɑ.liɡ/",
+    "ipa_en_us": "/ˈkɑː.liːɡ/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "K AA1 L IY0 G",
     "sound_focus": "word stress and the reduced second syllable",
     "drill_type": "stress-placement",
@@ -1444,7 +1605,9 @@
     "saudi_learner_challenge": "قد يُشدد المقطع الثاني أو يُنطق كاملًا دون تخفيف؛ الصواب تشديد الأول وتخفيف الثاني.",
     "coaching_tip_ar": "شدد /ˈkɑ/ ثم خفف /liɡ/، ولا تطل المقطع الثاني.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/colleague"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/colleague",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m08-003",
@@ -1469,8 +1632,10 @@
     "runtime_status": "approved",
     "word": "comfortable",
     "ipa_en_us": "/ˈkʌm.fɚ.t̬ə.bəl/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "K AH1 M F ER0 T AH0 B AH0 L",
-    "sound_focus": "word stress and reduction",
+    "sound_focus": "word stress on the first syllable with the rest reduced",
     "drill_type": "stress-placement",
     "target_words": [
       "comfortable"
@@ -1478,12 +1643,15 @@
     "minimal_pairs": [],
     "contrast_drills": [],
     "stress_drills": [
-      "comfortable / comfort"
+      "COM-fort-a-ble — الضغط على المقطع الأول وحده",
+      "comfortable — ˈkʌm · fɚ · t̬ə · bəl بمقاطع لاحقة مخففة"
     ],
-    "saudi_learner_challenge": "قد تُنطق الكلمة مقطعًا مقطعًا بوضوح زائد.",
-    "coaching_tip_ar": "حافظ على الضغط الأول وخفف المقاطع الوسطى.",
+    "saudi_learner_challenge": "قد تُنطق المقاطع الأربعة بوضوح متساوٍ كما تُكتب، فتفقد الكلمة إيقاعها الأمريكي.",
+    "coaching_tip_ar": "شدد /ˈkʌm/ وحده، ومرّ سريعًا على /fɚ/ و/t̬ə/ و/bəl/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/comfortable"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/comfortable",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m08-004",
@@ -1508,6 +1676,8 @@
     "runtime_status": "approved",
     "word": "development",
     "ipa_en_us": "/dɪˈvel.əp.mənt/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "D IH0 V EH1 L AH0 P M AH0 N T",
     "sound_focus": "/v/ and /f/",
     "drill_type": "minimal-pair",
@@ -1522,7 +1692,9 @@
     "saudi_learner_challenge": "قد تتحول /v/ إلى /f/.",
     "coaching_tip_ar": "شغّل الصوت في الحنجرة مع /v/.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/development"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/development",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "pronunciation-m08-005",
@@ -1547,6 +1719,8 @@
     "runtime_status": "approved",
     "word": "presentation",
     "ipa_en_us": "/ˌprez.ənˈteɪ.ʃən/",
+    "ipa_variants": [],
+    "ipa_convention": "General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.",
     "arpabet": "P R EH2 Z AH0 N T EY1 SH AH0 N",
     "sound_focus": "word stress",
     "drill_type": "stress-placement",
@@ -1561,6 +1735,8 @@
     "saudi_learner_challenge": "قد يقع الضغط على المقطع الأول.",
     "coaching_tip_ar": "شدد /teɪ/ وخفف المقاطع السابقة.",
     "evidence_scope": "speech",
-    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/presentation"
+    "pronunciation_source_url": "https://dictionary.cambridge.org/dictionary/english/presentation",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   }
 ]

@@ -5,6 +5,20 @@ export type ModuleId = (typeof MODULE_IDS)[number];
 export type CefrLevel = (typeof CEFR_LEVELS)[number];
 export type RuntimeStatus = "approved" | "review_required";
 
+/**
+ * EXP-08A.1 — the native-signoff gate, kept separate from {@link RuntimeStatus} on purpose.
+ *
+ * `runtime_status` answers "may the internal deterministic runtime use this item?".
+ * It has never meant "a native speaker approved this wording", but QA-02 found it being read
+ * that way: all 24 dialogues EXP-08A rewrote were `approved` with `needs_native_review: false`,
+ * while the handoff still listed a native en-US read as an outstanding condition.
+ *
+ * `live_tutor_review_status` answers the other question. Live tutoring requires
+ * `runtime_status === "approved"` AND `live_tutor_review_status === "signed_off"`, so a gate
+ * built on it fails closed while content is pending — which is the state of the whole pack today.
+ */
+export type LiveTutorReviewStatus = "signed_off" | "pending_native_review" | "blocked";
+
 export interface ModuleInfo {
   id: ModuleId;
   slug: string;
@@ -34,6 +48,10 @@ export interface KnowledgeItem {
   needs_native_review: boolean;
   native_review_note: string | null;
   runtime_status: RuntimeStatus;
+  /** Whether a native en-US reviewer has cleared this item for live tutoring. */
+  live_tutor_review_status: LiveTutorReviewStatus;
+  /** Why the item carries that status, written down so the debt is followable from the data. */
+  live_tutor_review_note: string;
   target_item_ids?: string[];
 }
 
@@ -132,6 +150,19 @@ export interface LessonContext {
   excluded_review_item_ids: string[];
   total_review_excluded_count: number;
   total_review_excluded_item_ids: string[];
+  /** Approved items in this context that a native en-US reviewer has signed off for live use. */
+  live_tutor_eligible_item_ids: string[];
+  /** Approved items usable by the internal deterministic runtime but not yet cleared for live use. */
+  live_tutor_pending_item_ids: string[];
+}
+
+export interface LiveTutorGateSummary {
+  /** True only when every approved item carries a native signoff. */
+  live_tutor_enabled: boolean;
+  signed_off_count: number;
+  pending_native_review_count: number;
+  blocked_count: number;
+  pending_native_review_item_ids: string[];
 }
 
 export interface KnowledgeRuntimeSummary {
@@ -144,6 +175,7 @@ export interface KnowledgeRuntimeSummary {
   approved_count: number;
   review_excluded_count: number;
   review_excluded_item_ids: string[];
+  live_tutor_gate: LiveTutorGateSummary;
 }
 
 

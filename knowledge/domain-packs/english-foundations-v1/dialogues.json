@@ -60,14 +60,14 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Welcome. It's a big city.",
-        "tts_text": "Welcome. It's a big city.",
-        "meaning_ar": "أهلًا بك. إنها مدينة كبيرة."
+        "display_text": "Welcome to Riyadh, then. It's a big city, but you'll like it.",
+        "tts_text": "Welcome to Riyadh, then. It's a big city, but you'll like it.",
+        "meaning_ar": "أهلًا بك في الرياض إذًا. إنها مدينة كبيرة، لكنها ستعجبك."
       },
       {
         "speaker": "teacher",
-        "display_text": "Thank you. See you in class tomorrow.",
-        "tts_text": "Thank you. See you in class tomorrow.",
+        "display_text": "Thanks. See you in class tomorrow.",
+        "tts_text": "Thanks. See you in class tomorrow.",
         "meaning_ar": "شكرًا. أراك في الحصة غدًا."
       },
       {
@@ -91,7 +91,9 @@
       "vocab-m01-011",
       "vocab-m01-012"
     ],
-    "follow_up": "See you in class tomorrow."
+    "follow_up": "See you in class tomorrow.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m01-002",
@@ -115,42 +117,42 @@
     "native_review_note": null,
     "runtime_status": "approved",
     "learning_outcomes": [
-      "يقدّم المتعلم شخصًا ثالثًا بصيغة مهذبة بمستوى A2.",
-      "يتهجى المتعلم اسم العائلة عند الطلب."
+      "يعرّف المتعلم بنفسه في موقف عمل ويستجيب لطلب تهجئة اسم العائلة بمستوى A2.",
+      "يعرض المتعلم تقديم شخص ثالث في وقت لاحق بصيغة مهذبة."
     ],
-    "situation": "تقديم زميل في المكتب: المتعلم يعرّف زميله ثم يتهجى اسم العائلة.",
-    "teacher_role": "تستقبل الزميل الجديد وتطلب تهجئة اسم العائلة.",
-    "learner_role": "يقدّم زميله، يتهجى الاسم، ويوضح من أين هو.",
+    "situation": "اليوم الأول في المكتب: الموظف الجديد يعرّف بنفسه، يتهجى اسم عائلته، ثم يتفق على تعريف زميله لاحقًا.",
+    "teacher_role": "تستقبل الموظف الجديد وتطلب تهجئة اسم العائلة للبطاقة.",
+    "learner_role": "يعرّف بنفسه، يتهجى اسم عائلته، يوضح من أين هو، ويعرض تعريف زميله لاحقًا.",
     "turns": [
       {
         "speaker": "teacher",
-        "display_text": "Good afternoon, Faisal. Is this your colleague?",
-        "tts_text": "Good afternoon, Faisal. Is this your colleague?",
-        "meaning_ar": "مساء الخير يا فيصل. هل هذا زميلك؟"
+        "display_text": "Good afternoon. You must be the new engineer.",
+        "tts_text": "Good afternoon. You must be the new engineer.",
+        "meaning_ar": "مساء الخير. لا بد أنك المهندس الجديد."
       },
       {
         "speaker": "learner",
-        "display_text": "Yes. Let me introduce my colleague, Nasser.",
-        "tts_text": "Yes. Let me introduce my colleague, Nasser.",
-        "meaning_ar": "نعم. دعيني أعرّفك بزميلي ناصر."
+        "display_text": "Yes, I'm Faisal. Nice to meet you.",
+        "tts_text": "Yes, I'm Faisal. Nice to meet you.",
+        "meaning_ar": "نعم، أنا فيصل. سعيد بلقائك."
       },
       {
         "speaker": "teacher",
-        "display_text": "Nice to meet you, Nasser. Could you spell your last name?",
-        "tts_text": "Nice to meet you, Nasser. Could you spell your last name?",
-        "meaning_ar": "سعيدة بلقائك يا ناصر. هل يمكنك تهجئة اسم عائلتك؟"
+        "display_text": "Nice to meet you too. Could you spell your last name for the badge?",
+        "tts_text": "Nice to meet you too. Could you spell your last name for the badge?",
+        "meaning_ar": "وأنا سعيدة بلقائك. هل يمكنك تهجئة اسم عائلتك للبطاقة؟"
       },
       {
         "speaker": "learner",
-        "display_text": "My last name is Alharbi. A-L-H-A-R-B-I.",
-        "tts_text": "My last name is Alharbi. A-L-H-A-R-B-I.",
-        "meaning_ar": "اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي."
+        "display_text": "Sure. My last name is Alharbi. A-L-H-A-R-B-I.",
+        "tts_text": "Sure. My last name is Alharbi. A-L-H-A-R-B-I.",
+        "meaning_ar": "بالتأكيد. اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي."
       },
       {
         "speaker": "teacher",
-        "display_text": "Thank you. Are you from Riyadh too?",
-        "tts_text": "Thank you. Are you from Riyadh too?",
-        "meaning_ar": "شكرًا. هل أنت من الرياض أيضًا؟"
+        "display_text": "Thanks. Are you from Riyadh?",
+        "tts_text": "Thanks. Are you from Riyadh?",
+        "meaning_ar": "شكرًا. هل أنت من الرياض؟"
       },
       {
         "speaker": "learner",
@@ -163,6 +165,12 @@
         "display_text": "Welcome. I hope you like the city.",
         "tts_text": "Welcome. I hope you like the city.",
         "meaning_ar": "أهلًا بك. أتمنى أن تحب المدينة."
+      },
+      {
+        "speaker": "learner",
+        "display_text": "Thanks. Let me introduce my colleague Nasser after the meeting. He starts today too.",
+        "tts_text": "Thanks. Let me introduce my colleague Nasser after the meeting. He starts today too.",
+        "meaning_ar": "شكرًا. دعيني أعرّفك بزميلي ناصر بعد الاجتماع. هو أيضًا يبدأ اليوم."
       }
     ],
     "target_item_ids": [
@@ -180,7 +188,9 @@
       "vocab-m01-017",
       "vocab-m01-020"
     ],
-    "follow_up": "I hope you like the city."
+    "follow_up": "I hope you like the city.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m01-003",
@@ -225,20 +235,20 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Of course. You made a good first impression that day.",
-        "tts_text": "Of course. You made a good first impression that day.",
-        "meaning_ar": "بالطبع. تركت انطباعًا أوليًا جيدًا ذلك اليوم."
+        "display_text": "I do. You made a good first impression that day.",
+        "tts_text": "I do. You made a good first impression that day.",
+        "meaning_ar": "أتذكر. تركت انطباعًا أوليًا جيدًا ذلك اليوم."
       },
       {
         "speaker": "learner",
-        "display_text": "Thank you. I remember your talk was very clear.",
-        "tts_text": "Thank you. I remember your talk was very clear.",
-        "meaning_ar": "شكرًا. أتذكر أن حديثك كان واضحًا جدًا."
+        "display_text": "Thanks. I remember your talk. It was really clear.",
+        "tts_text": "Thanks. I remember your talk. It was really clear.",
+        "meaning_ar": "شكرًا. أتذكر حديثك. كان واضحًا جدًا."
       },
       {
         "speaker": "teacher",
-        "display_text": "That's kind. Are you still working with the same colleague?",
-        "tts_text": "That's kind. Are you still working with the same colleague?",
+        "display_text": "That's kind of you. Are you still working with the same colleague?",
+        "tts_text": "That's kind of you. Are you still working with the same colleague?",
         "meaning_ar": "هذا لطف منك. هل ما زلت تعمل مع الزميل نفسه؟"
       },
       {
@@ -249,15 +259,15 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Please say hello back. Before you go, could you spell your name?",
-        "tts_text": "Please say hello back. Before you go, could you spell your name?",
+        "display_text": "Say hello back for me. Before you go, could you spell your name?",
+        "tts_text": "Say hello back for me. Before you go, could you spell your name?",
         "meaning_ar": "أبلغه سلامي. قبل أن تذهب، هل يمكنك تهجئة اسمك؟"
       },
       {
         "speaker": "learner",
-        "display_text": "Of course. F-A-I-S-A-L.",
-        "tts_text": "Of course. F-A-I-S-A-L.",
-        "meaning_ar": "بالطبع. ف-ي-ص-ل."
+        "display_text": "Sure. F-A-I-S-A-L.",
+        "tts_text": "Sure. F-A-I-S-A-L.",
+        "meaning_ar": "بالتأكيد. ف-ي-ص-ل."
       }
     ],
     "target_item_ids": [
@@ -272,7 +282,9 @@
       "vocab-m01-017",
       "vocab-m01-018"
     ],
-    "follow_up": "Could you spell your name?"
+    "follow_up": "Could you spell your name?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m02-001",
@@ -341,9 +353,9 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "That's a nice family.",
-        "tts_text": "That's a nice family.",
-        "meaning_ar": "عائلة جميلة."
+        "display_text": "That sounds like a nice family.",
+        "tts_text": "That sounds like a nice family.",
+        "meaning_ar": "تبدو عائلة جميلة."
       }
     ],
     "target_item_ids": [
@@ -357,7 +369,9 @@
       "vocab-m02-005",
       "vocab-m02-006"
     ],
-    "follow_up": "Do your parents visit you often?"
+    "follow_up": "Do your parents visit you often?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m02-002",
@@ -408,8 +422,8 @@
       },
       {
         "speaker": "learner",
-        "display_text": "She is six years old. She is our only child.",
-        "tts_text": "She is six years old. She is our only child.",
+        "display_text": "She's six. She's our only child.",
+        "tts_text": "She's six. She's our only child.",
         "meaning_ar": "عمرها ست سنوات. هي طفلتنا الوحيدة."
       },
       {
@@ -434,17 +448,17 @@
     "target_item_ids": [
       "phrase-m02-004",
       "phrase-m02-005",
-      "phrase-m02-007",
       "phrase-m02-009",
       "vocab-m02-001",
       "vocab-m02-007",
       "vocab-m02-009",
       "vocab-m02-011",
-      "vocab-m02-014",
       "vocab-m02-015",
       "vocab-m02-017"
     ],
-    "follow_up": "Which book are you reading now?"
+    "follow_up": "Which book are you reading now?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m02-003",
@@ -495,9 +509,9 @@
       },
       {
         "speaker": "learner",
-        "display_text": "I'm a nurse. My parents asked about my educational background before I chose it.",
-        "tts_text": "I'm a nurse. My parents asked about my educational background before I chose it.",
-        "meaning_ar": "أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أختارها."
+        "display_text": "I'm a nurse. My parents asked about my educational background before I started.",
+        "tts_text": "I'm a nurse. My parents asked about my educational background before I started.",
+        "meaning_ar": "أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أبدأ."
       },
       {
         "speaker": "teacher",
@@ -519,14 +533,13 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Yes, I enjoy it. It is difficult, but it matters.",
-        "tts_text": "Yes, I enjoy it. It is difficult, but it matters.",
+        "display_text": "Yes, I do. It's hard, but it matters.",
+        "tts_text": "Yes, I do. It's hard, but it matters.",
         "meaning_ar": "نعم، أستمتع به. إنه صعب، لكنه مهم."
       }
     ],
     "target_item_ids": [
       "phrase-m02-010",
-      "phrase-m02-011",
       "phrase-m02-012",
       "vocab-m02-002",
       "vocab-m02-016",
@@ -534,7 +547,9 @@
       "vocab-m02-019",
       "vocab-m02-020"
     ],
-    "follow_up": "Would you go back to Abha one day?"
+    "follow_up": "Would you go back to Abha one day?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m03-001",
@@ -603,8 +618,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "That is a good start to the day.",
-        "tts_text": "That is a good start to the day.",
+        "display_text": "That's a good start to the day.",
+        "tts_text": "That's a good start to the day.",
         "meaning_ar": "بداية جيدة لليوم."
       }
     ],
@@ -618,7 +633,9 @@
       "vocab-m03-004",
       "vocab-m03-005"
     ],
-    "follow_up": "What do you eat for breakfast?"
+    "follow_up": "What do you eat for breakfast?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m03-002",
@@ -712,7 +729,9 @@
       "vocab-m03-012",
       "vocab-m03-013"
     ],
-    "follow_up": "Is the bus faster than driving?"
+    "follow_up": "Is the bus faster than driving?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m03-003",
@@ -751,9 +770,9 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Yes. My weekday routine changes on the weekend.",
-        "tts_text": "Yes. My weekday routine changes on the weekend.",
-        "meaning_ar": "نعم. يتغير روتين أيام العمل في نهاية الأسبوع."
+        "display_text": "It does. My weekday routine changes on the weekend.",
+        "tts_text": "It does. My weekday routine changes on the weekend.",
+        "meaning_ar": "نعم يتغير. يتغير روتين أيام العمل في نهاية الأسبوع."
       },
       {
         "speaker": "teacher",
@@ -806,7 +825,9 @@
       "vocab-m03-019",
       "vocab-m03-020"
     ],
-    "follow_up": "How long is the drive to Taif?"
+    "follow_up": "How long is the drive to Taif?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m04-001",
@@ -839,8 +860,8 @@
     "turns": [
       {
         "speaker": "teacher",
-        "display_text": "Today we will practice new words.",
-        "tts_text": "Today we will practice new words.",
+        "display_text": "Today we'll practice new words.",
+        "tts_text": "Today we'll practice new words.",
         "meaning_ar": "اليوم سنتدرب على كلمات جديدة."
       },
       {
@@ -875,15 +896,15 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "There is one on page ten. Can you answer this question now?",
-        "tts_text": "There is one on page ten. Can you answer this question now?",
+        "display_text": "There's one on page ten. Can you answer this question now?",
+        "tts_text": "There's one on page ten. Can you answer this question now?",
         "meaning_ar": "يوجد مثال في صفحة عشرة. هل يمكنك الإجابة عن هذا السؤال الآن؟"
       },
       {
         "speaker": "learner",
-        "display_text": "Yes. 'I am busy this morning.'",
-        "tts_text": "Yes. 'I am busy this morning.'",
-        "meaning_ar": "نعم. «أنا مشغول هذا الصباح.»"
+        "display_text": "Sure. 'I'm busy this morning.'",
+        "tts_text": "Sure. 'I'm busy this morning.'",
+        "meaning_ar": "بالتأكيد. «أنا مشغول هذا الصباح.»"
       }
     ],
     "target_item_ids": [
@@ -899,7 +920,9 @@
       "vocab-m04-013",
       "vocab-m04-019"
     ],
-    "follow_up": "Can you answer this question now?"
+    "follow_up": "Can you answer this question now?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m04-002",
@@ -968,9 +991,9 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Ask me after class, or send a message any time.",
-        "tts_text": "Ask me after class, or send a message any time.",
-        "meaning_ar": "اسألني بعد الحصة، أو أرسل رسالة في أي وقت."
+        "display_text": "Ask me after class, or send me a message anytime.",
+        "tts_text": "Ask me after class, or send me a message anytime.",
+        "meaning_ar": "اسألني بعد الحصة، أو أرسل لي رسالة في أي وقت."
       }
     ],
     "target_item_ids": [
@@ -986,7 +1009,9 @@
       "vocab-m04-015",
       "vocab-m04-017"
     ],
-    "follow_up": "Who should I ask, and when?"
+    "follow_up": "Who should I ask, and when?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m04-003",
@@ -1043,9 +1068,9 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "We meet online on Sunday and in class on Tuesday.",
-        "tts_text": "We meet online on Sunday and in class on Tuesday.",
-        "meaning_ar": "نلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء."
+        "display_text": "We'll meet online on Sunday and in class on Tuesday.",
+        "tts_text": "We'll meet online on Sunday and in class on Tuesday.",
+        "meaning_ar": "سنلتقي عبر الإنترنت يوم الأحد وفي الحصة يوم الثلاثاء."
       },
       {
         "speaker": "learner",
@@ -1055,8 +1080,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Yes, every week until the repairs finish.",
-        "tts_text": "Yes, every week until the repairs finish.",
+        "display_text": "Yes, every week until the repairs are done.",
+        "tts_text": "Yes, every week until the repairs are done.",
         "meaning_ar": "نعم، كل أسبوع حتى تنتهي الصيانة."
       },
       {
@@ -1067,13 +1092,12 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "I will send the new schedule as soon as it is ready.",
-        "tts_text": "I will send the new schedule as soon as it is ready.",
+        "display_text": "I'll send the new schedule as soon as it's ready.",
+        "tts_text": "I'll send the new schedule as soon as it's ready.",
         "meaning_ar": "سأرسل الجدول الجديد فور جهوزه."
       }
     ],
     "target_item_ids": [
-      "phrase-m04-005",
       "phrase-m04-010",
       "phrase-m04-011",
       "phrase-m04-012",
@@ -1085,7 +1109,9 @@
       "vocab-m04-018",
       "vocab-m04-020"
     ],
-    "follow_up": "Maybe you could tell me what happens after that."
+    "follow_up": "Maybe you could tell me what happens after that.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m05-001",
@@ -1124,9 +1150,9 @@
       },
       {
         "speaker": "learner",
-        "display_text": "The clock says ten.",
-        "tts_text": "The clock says ten.",
-        "meaning_ar": "تشير الساعة إلى العاشرة."
+        "display_text": "Let me check. The clock says ten.",
+        "tts_text": "Let me check. The clock says ten.",
+        "meaning_ar": "دعني أتحقق. تشير الساعة إلى العاشرة."
       },
       {
         "speaker": "teacher",
@@ -1136,8 +1162,8 @@
       },
       {
         "speaker": "learner",
-        "display_text": "It is today, at noon.",
-        "tts_text": "It is today, at noon.",
+        "display_text": "It's today, at noon.",
+        "tts_text": "It's today, at noon.",
         "meaning_ar": "اليوم، عند الظهر."
       },
       {
@@ -1154,8 +1180,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Then we finish early.",
-        "tts_text": "Then we finish early.",
+        "display_text": "Then we'll finish early.",
+        "tts_text": "Then we'll finish early.",
         "meaning_ar": "إذًا سننتهي مبكرًا."
       }
     ],
@@ -1173,7 +1199,9 @@
       "vocab-m05-011",
       "vocab-m05-019"
     ],
-    "follow_up": "Should we start now?"
+    "follow_up": "Should we start now?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m05-002",
@@ -1212,8 +1240,8 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Not today, I am busy. I have an appointment on Tuesday too.",
-        "tts_text": "Not today, I am busy. I have an appointment on Tuesday too.",
+        "display_text": "Not today, I'm busy. I have an appointment on Tuesday too.",
+        "tts_text": "Not today, I'm busy. I have an appointment on Tuesday too.",
         "meaning_ar": "ليس اليوم، أنا مشغول. لدي موعد يوم الثلاثاء أيضًا."
       },
       {
@@ -1236,14 +1264,14 @@
       },
       {
         "speaker": "learner",
-        "display_text": "That works for me. I am free tomorrow as well, if you prefer.",
-        "tts_text": "That works for me. I am free tomorrow as well, if you prefer.",
+        "display_text": "That works for me. I'm free tomorrow too, if you prefer.",
+        "tts_text": "That works for me. I'm free tomorrow too, if you prefer.",
         "meaning_ar": "هذا يناسبني. أنا متفرغ غدًا أيضًا إن كنت تفضل."
       },
       {
         "speaker": "teacher",
-        "display_text": "Wednesday is better. I will put it in the schedule.",
-        "tts_text": "Wednesday is better. I will put it in the schedule.",
+        "display_text": "Wednesday is better. I'll put it in the schedule.",
+        "tts_text": "Wednesday is better. I'll put it in the schedule.",
         "meaning_ar": "الأربعاء أفضل. سأضعه في الجدول."
       }
     ],
@@ -1258,7 +1286,9 @@
       "vocab-m05-015",
       "vocab-m05-016"
     ],
-    "follow_up": "I will put it in the schedule."
+    "follow_up": "I will put it in the schedule.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m05-003",
@@ -1309,26 +1339,26 @@
       },
       {
         "speaker": "learner",
-        "display_text": "That is fine. Should I confirm the appointment or arrange another time?",
-        "tts_text": "That is fine. Should I confirm the appointment or arrange another time?",
+        "display_text": "That's fine. Should I confirm the appointment or arrange another time?",
+        "tts_text": "That's fine. Should I confirm the appointment or arrange another time?",
         "meaning_ar": "لا بأس. هل أؤكد الموعد أم أرتب وقتًا آخر؟"
       },
       {
         "speaker": "teacher",
-        "display_text": "Please confirm it. Twenty minutes will not change the plan.",
-        "tts_text": "Please confirm it. Twenty minutes will not change the plan.",
+        "display_text": "Please confirm it. Twenty minutes won't change the plan.",
+        "tts_text": "Please confirm it. Twenty minutes won't change the plan.",
         "meaning_ar": "أكّده من فضلك. عشرون دقيقة لن تغير الخطة."
       },
       {
         "speaker": "learner",
-        "display_text": "Then that arrangement works for me. I will wait in the office.",
-        "tts_text": "Then that arrangement works for me. I will wait in the office.",
+        "display_text": "Then that arrangement works for me. I'll wait in the office.",
+        "tts_text": "Then that arrangement works for me. I'll wait in the office.",
         "meaning_ar": "إذًا هذا الترتيب يناسبني. سأنتظر في المكتب."
       },
       {
         "speaker": "teacher",
-        "display_text": "Thank you. I will send an update if anything changes.",
-        "tts_text": "Thank you. I will send an update if anything changes.",
+        "display_text": "Thanks. I'll send an update if anything changes.",
+        "tts_text": "Thanks. I'll send an update if anything changes.",
         "meaning_ar": "شكرًا. سأرسل تحديثًا إذا تغير شيء."
       }
     ],
@@ -1344,7 +1374,9 @@
       "vocab-m05-018",
       "vocab-m05-020"
     ],
-    "follow_up": "I will send an update if anything changes."
+    "follow_up": "I will send an update if anything changes.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m06-001",
@@ -1407,14 +1439,14 @@
       },
       {
         "speaker": "learner",
-        "display_text": "I will pay in cash. Could I have a receipt?",
-        "tts_text": "I will pay in cash. Could I have a receipt?",
+        "display_text": "I'll pay in cash. Could I have a receipt?",
+        "tts_text": "I'll pay in cash. Could I have a receipt?",
         "meaning_ar": "سأدفع نقدًا. هل يمكنني الحصول على إيصال؟"
       },
       {
         "speaker": "teacher",
-        "display_text": "Here is your receipt, and here is your change.",
-        "tts_text": "Here is your receipt, and here is your change.",
+        "display_text": "Here's your receipt, and here's your change.",
+        "tts_text": "Here's your receipt, and here's your change.",
         "meaning_ar": "تفضل إيصالك، وهذا الباقي."
       }
     ],
@@ -1429,7 +1461,9 @@
       "vocab-m06-005",
       "vocab-m06-010"
     ],
-    "follow_up": "Do you need a bag?"
+    "follow_up": "Do you need a bag?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m06-002",
@@ -1474,26 +1508,26 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "We do. This one is blue, and it is the same size.",
-        "tts_text": "We do. This one is blue, and it is the same size.",
+        "display_text": "We do. This one's blue, and it's the same size.",
+        "tts_text": "We do. This one's blue, and it's the same size.",
         "meaning_ar": "نعم لدينا. هذا أزرق، وبالمقاس نفسه."
       },
       {
         "speaker": "learner",
-        "display_text": "This one is cheap, but that one is expensive. Why?",
-        "tts_text": "This one is cheap, but that one is expensive. Why?",
-        "meaning_ar": "هذا رخيص، لكن ذاك غالٍ. لماذا؟"
+        "display_text": "This one is cheap, but that one is expensive. What's the difference?",
+        "tts_text": "This one is cheap, but that one is expensive. What's the difference?",
+        "meaning_ar": "هذا رخيص، لكن ذاك غالٍ. ما الفرق بينهما؟"
       },
       {
         "speaker": "teacher",
-        "display_text": "The second one is a different material.",
-        "tts_text": "The second one is a different material.",
+        "display_text": "The second one's a different material.",
+        "tts_text": "The second one's a different material.",
         "meaning_ar": "الثاني من خامة مختلفة."
       },
       {
         "speaker": "learner",
-        "display_text": "I understand. I would like to order the blue one.",
-        "tts_text": "I understand. I would like to order the blue one.",
+        "display_text": "I see. I would like to order the blue one.",
+        "tts_text": "I see. I would like to order the blue one.",
         "meaning_ar": "فهمت. أود طلب الأزرق."
       },
       {
@@ -1508,14 +1542,15 @@
       "phrase-m06-005",
       "phrase-m06-007",
       "vocab-m06-006",
-      "vocab-m06-007",
       "vocab-m06-008",
       "vocab-m06-009",
       "vocab-m06-013",
       "vocab-m06-014",
       "vocab-m06-020"
     ],
-    "follow_up": "The cashier will tell you the total."
+    "follow_up": "The cashier will tell you the total.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m06-003",
@@ -1578,15 +1613,15 @@
       },
       {
         "speaker": "learner",
-        "display_text": "I would prefer a refund, please.",
-        "tts_text": "I would prefer a refund, please.",
+        "display_text": "I'd prefer a refund, please.",
+        "tts_text": "I'd prefer a refund, please.",
         "meaning_ar": "أفضل استرداد المبلغ من فضلك."
       },
       {
         "speaker": "teacher",
-        "display_text": "No problem. I will process it now.",
-        "tts_text": "No problem. I will process it now.",
-        "meaning_ar": "لا مشكلة. سأنفذه الآن."
+        "display_text": "No problem. I'll take care of it now.",
+        "tts_text": "No problem. I'll take care of it now.",
+        "meaning_ar": "لا مشكلة. سأتولى ذلك الآن."
       },
       {
         "speaker": "learner",
@@ -1605,7 +1640,9 @@
       "vocab-m06-018",
       "vocab-m06-019"
     ],
-    "follow_up": "The service was fast and friendly."
+    "follow_up": "The service was fast and friendly.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m07-001",
@@ -1656,8 +1693,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "It is near. It is about five minutes on foot.",
-        "tts_text": "It is near. It is about five minutes on foot.",
+        "display_text": "It's near. It's about a five-minute walk.",
+        "tts_text": "It's near. It's about a five-minute walk.",
         "meaning_ar": "قريبة. حوالي خمس دقائق مشيًا."
       },
       {
@@ -1696,7 +1733,9 @@
       "vocab-m07-014",
       "vocab-m07-020"
     ],
-    "follow_up": "Is it near or far?"
+    "follow_up": "Is it near or far?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m07-002",
@@ -1753,8 +1792,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "That is fine. Your gate is near the exit on the left.",
-        "tts_text": "That is fine. Your gate is near the exit on the left.",
+        "display_text": "That's fine. Your gate is near the exit on the left.",
+        "tts_text": "That's fine. Your gate is near the exit on the left.",
         "meaning_ar": "لا بأس. بوابتك قرب المخرج على اليسار."
       },
       {
@@ -1771,13 +1810,12 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Thank you. I will go there now.",
-        "tts_text": "Thank you. I will go there now.",
-        "meaning_ar": "شكرًا. سأذهب إلى هناك الآن."
+        "display_text": "Thanks. I'll head there now.",
+        "tts_text": "Thanks. I'll head there now.",
+        "meaning_ar": "شكرًا. سأتوجه إلى هناك الآن."
       }
     ],
     "target_item_ids": [
-      "phrase-m07-006",
       "vocab-m07-001",
       "vocab-m07-003",
       "vocab-m07-006",
@@ -1788,7 +1826,9 @@
       "vocab-m07-018",
       "vocab-m07-019"
     ],
-    "follow_up": "Where is the entrance to the gate area?"
+    "follow_up": "Where is the entrance to the gate area?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m07-003",
@@ -1851,20 +1891,20 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Then I will take it. Where is the hotel entrance from that side?",
-        "tts_text": "Then I will take it. Where is the hotel entrance from that side?",
+        "display_text": "Then I'll take it. Where is the hotel entrance from that side?",
+        "tts_text": "Then I'll take it. Where is the hotel entrance from that side?",
         "meaning_ar": "إذًا سآخذه. أين مدخل الفندق من تلك الجهة؟"
       },
       {
         "speaker": "teacher",
-        "display_text": "It is near the corner, on the right.",
-        "tts_text": "It is near the corner, on the right.",
+        "display_text": "It's near the corner, on the right.",
+        "tts_text": "It's near the corner, on the right.",
         "meaning_ar": "قرب الزاوية، على اليمين."
       },
       {
         "speaker": "learner",
-        "display_text": "Thank you. That is much clearer now.",
-        "tts_text": "Thank you. That is much clearer now.",
+        "display_text": "Thanks. That's much clearer now.",
+        "tts_text": "Thanks. That's much clearer now.",
         "meaning_ar": "شكرًا. صار الأمر أوضح بكثير."
       }
     ],
@@ -1883,7 +1923,9 @@
       "vocab-m07-018",
       "vocab-m07-019"
     ],
-    "follow_up": "Where is the hotel entrance from that side?"
+    "follow_up": "Where is the hotel entrance from that side?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m08-001",
@@ -1928,8 +1970,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Welcome. I am the teacher for this class.",
-        "tts_text": "Welcome. I am the teacher for this class.",
+        "display_text": "Welcome. I'm the teacher for this class.",
+        "tts_text": "Welcome. I'm the teacher for this class.",
         "meaning_ar": "أهلًا بك. أنا معلم هذه الحصة."
       },
       {
@@ -1946,8 +1988,8 @@
       },
       {
         "speaker": "learner",
-        "display_text": "Thank you. I have a project and a task for this week.",
-        "tts_text": "Thank you. I have a project and a task for this week.",
+        "display_text": "Thanks. I have a project and a task for this week.",
+        "tts_text": "Thanks. I have a project and a task for this week.",
         "meaning_ar": "شكرًا. لدي مشروع ومهمة لهذا الأسبوع."
       },
       {
@@ -1958,7 +2000,6 @@
       }
     ],
     "target_item_ids": [
-      "phrase-m08-001",
       "phrase-m08-002",
       "phrase-m08-003",
       "phrase-m08-004",
@@ -1970,7 +2011,9 @@
       "vocab-m08-007",
       "vocab-m08-008"
     ],
-    "follow_up": "Come to my office if you need help."
+    "follow_up": "Come to my office if you need help.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m08-002",
@@ -2009,14 +2052,14 @@
       },
       {
         "speaker": "learner",
-        "display_text": "It is going well. I've already finished the first task.",
-        "tts_text": "It is going well. I've already finished the first task.",
+        "display_text": "It's going well. I've already finished the first task.",
+        "tts_text": "It's going well. I've already finished the first task.",
         "meaning_ar": "يسير جيدًا. لقد أنهيت المهمة الأولى بالفعل."
       },
       {
         "speaker": "teacher",
-        "display_text": "That is fast. The project is due Friday.",
-        "tts_text": "That is fast. The project is due Friday.",
+        "display_text": "That's fast. The project is due Friday.",
+        "tts_text": "That's fast. The project is due Friday.",
         "meaning_ar": "هذا سريع. المشروع مستحق يوم الجمعة."
       },
       {
@@ -2027,20 +2070,20 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "Yes, ten works. The discussion starts after lunch, so we will have time before it.",
-        "tts_text": "Yes, ten works. The discussion starts after lunch, so we will have time before it.",
+        "display_text": "Yes, ten works. The discussion starts after lunch, so we'll have time before it.",
+        "tts_text": "Yes, ten works. The discussion starts after lunch, so we'll have time before it.",
         "meaning_ar": "نعم، العاشرة مناسبة. النقاش يبدأ بعد الغداء، لذا سيكون لدينا وقت قبله."
       },
       {
         "speaker": "learner",
-        "display_text": "Good. Your feedback was helpful and interesting last time.",
-        "tts_text": "Good. Your feedback was helpful and interesting last time.",
-        "meaning_ar": "جيد. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية."
+        "display_text": "Sounds good. Your feedback was helpful and interesting last time.",
+        "tts_text": "Sounds good. Your feedback was helpful and interesting last time.",
+        "meaning_ar": "يبدو جيدًا. كانت ملاحظاتك مفيدة وممتعة في المرة الماضية."
       },
       {
         "speaker": "teacher",
-        "display_text": "Thank you. Bring your notes at ten.",
-        "tts_text": "Thank you. Bring your notes at ten.",
+        "display_text": "Thanks. Bring your notes at ten.",
+        "tts_text": "Thanks. Bring your notes at ten.",
         "meaning_ar": "شكرًا. أحضر ملاحظاتك الساعة العاشرة."
       }
     ],
@@ -2055,7 +2098,9 @@
       "vocab-m08-013",
       "vocab-m08-014"
     ],
-    "follow_up": "Can we meet at ten tomorrow to check the rest?"
+    "follow_up": "Can we meet at ten tomorrow to check the rest?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "dialogue-m08-003",
@@ -2088,8 +2133,8 @@
     "turns": [
       {
         "speaker": "teacher",
-        "display_text": "You have been working since eight. Let's take a break.",
-        "tts_text": "You have been working since eight. Let's take a break.",
+        "display_text": "You've been working since eight. Let's take a break.",
+        "tts_text": "You've been working since eight. Let's take a break.",
         "meaning_ar": "أنت تعمل منذ الثامنة. لنأخذ استراحة."
       },
       {
@@ -2124,8 +2169,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "That was sensible. What is your plan for next week?",
-        "tts_text": "That was sensible. What is your plan for next week?",
+        "display_text": "That was smart. What's your plan for next week?",
+        "tts_text": "That was smart. What's your plan for next week?",
         "meaning_ar": "كان تصرفًا حكيمًا. ما خطتك للأسبوع القادم؟"
       },
       {
@@ -2136,8 +2181,8 @@
       },
       {
         "speaker": "teacher",
-        "display_text": "That is a practical idea.",
-        "tts_text": "That is a practical idea.",
+        "display_text": "That's a practical idea.",
+        "tts_text": "That's a practical idea.",
         "meaning_ar": "هذه فكرة عملية."
       }
     ],
@@ -2155,6 +2200,8 @@
       "vocab-m08-019",
       "vocab-m08-020"
     ],
-    "follow_up": "What is your plan for next week?"
+    "follow_up": "What is your plan for next week?",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   }
 ]

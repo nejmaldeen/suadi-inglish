@@ -1,6 +1,6 @@
 # M02 — الحديث عن النفس والعائلة
 
-> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+> Generated deterministically from `english-foundations-v1` v1.2.0. Local knowledge export only.
 
 ## A1
 
@@ -20,12 +20,14 @@
 - **meaning_ar:** عائلة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: عائلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My family lives in Taif.
-- **example_ar:** مثال يوضح استعمال «عائلة» في سياق الوحدة.
+- **example_ar:** عائلتي تسكن في الطائف.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-001 · dialogue-m02-002 · phrase-m02-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-002`
 
@@ -41,12 +43,14 @@
 - **meaning_ar:** أحد الوالدين
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أحد الوالدين. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** One parent is waiting outside.
-- **example_ar:** مثال يوضح استعمال «أحد الوالدين» في سياق الوحدة.
+- **example_ar:** أحد الوالدين ينتظر في الخارج.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-001 · dialogue-m02-003 · phrase-m02-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-003`
 
@@ -62,12 +66,14 @@
 - **meaning_ar:** أب
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My father enjoys gardening.
-- **example_ar:** مثال يوضح استعمال «أب» في سياق الوحدة.
+- **example_ar:** والدي يستمتع بالبستنة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-001 · phrase-m02-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-004`
 
@@ -83,12 +89,14 @@
 - **meaning_ar:** أم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Her mother is a teacher.
-- **example_ar:** مثال يوضح استعمال «أم» في سياق الوحدة.
+- **example_ar:** والدتها معلمة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-001 · phrase-m02-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-005`
 
@@ -104,12 +112,14 @@
 - **meaning_ar:** أخ
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أخ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I have one older brother.
-- **example_ar:** مثال يوضح استعمال «أخ» في سياق الوحدة.
+- **example_ar:** لدي أخ أكبر واحد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-001 · phrase-m02-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-006`
 
@@ -125,12 +135,14 @@
 - **meaning_ar:** أخت
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أخت. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My sister studies medicine.
-- **example_ar:** مثال يوضح استعمال «أخت» في سياق الوحدة.
+- **example_ar:** أختي تدرس الطب.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-001 · phrase-m02-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-007`
 
@@ -146,12 +158,14 @@
 - **meaning_ar:** زوج
 - **explanation_ar_saudi:** المعنى المستخدم هنا: زوج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Her husband works nearby.
-- **example_ar:** مثال يوضح استعمال «زوج» في سياق الوحدة.
+- **example_ar:** زوجها يعمل قريبًا من هنا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-002 · phrase-m02-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-008`
 
@@ -167,12 +181,14 @@
 - **meaning_ar:** زوجة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: زوجة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** His wife is from Abha.
-- **example_ar:** مثال يوضح استعمال «زوجة» في سياق الوحدة.
+- **example_ar:** زوجته من أبها.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** phrase-m02-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-009`
 
@@ -188,12 +204,14 @@
 - **meaning_ar:** طفل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: طفل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** They have one child.
-- **example_ar:** مثال يوضح استعمال «طفل» في سياق الوحدة.
+- **example_ar:** لديهما طفل واحد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-002 · phrase-m02-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-010`
 
@@ -209,12 +227,14 @@
 - **meaning_ar:** ابن
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ابن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Their son is six years old.
-- **example_ar:** مثال يوضح استعمال «ابن» في سياق الوحدة.
+- **example_ar:** ابنهما عمره ست سنوات.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** phrase-m02-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-011`
 
@@ -230,12 +250,14 @@
 - **meaning_ar:** ابنة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ابنة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My daughter likes drawing.
-- **example_ar:** مثال يوضح استعمال «ابنة» في سياق الوحدة.
+- **example_ar:** ابنتي تحب الرسم.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-002 · phrase-m02-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-012`
 
@@ -251,12 +273,14 @@
 - **meaning_ar:** متزوج
 - **explanation_ar_saudi:** المعنى المستخدم هنا: متزوج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I am married to Reem.
-- **example_ar:** مثال يوضح استعمال «متزوج» في سياق الوحدة.
+- **example_ar:** أنا متزوج من ريم.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** phrase-m02-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-014`
 
@@ -272,12 +296,14 @@
 - **meaning_ar:** عمر
 - **explanation_ar_saudi:** المعنى المستخدم هنا: عمر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** We are the same age.
-- **example_ar:** مثال يوضح استعمال «عمر» في سياق الوحدة.
+- **example_ar:** نحن في العمر نفسه.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** phrase-m02-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-015`
 
@@ -293,12 +319,14 @@
 - **meaning_ar:** هواية
 - **explanation_ar_saudi:** المعنى المستخدم هنا: هواية. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Photography is my main hobby.
-- **example_ar:** مثال يوضح استعمال «هواية» في سياق الوحدة.
+- **example_ar:** التصوير هوايتي الأساسية.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-002 · phrase-m02-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-016`
 
@@ -314,12 +342,14 @@
 - **meaning_ar:** يستمتع
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يستمتع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I enjoy cooking at home.
-- **example_ar:** مثال يوضح استعمال «يستمتع» في سياق الوحدة.
+- **example_ar:** أستمتع بالطبخ في البيت.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-003 · phrase-m02-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-017`
 
@@ -335,12 +365,14 @@
 - **meaning_ar:** مفضّل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مفضّل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Blue is my favorite color.
-- **example_ar:** مثال يوضح استعمال «مفضّل» في سياق الوحدة.
+- **example_ar:** الأزرق لوني المفضل.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-002 · phrase-m02-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -361,8 +393,10 @@
 - **target_item_ids:** vocab-m02-001
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-002`
 
@@ -381,8 +415,10 @@
 - **target_item_ids:** vocab-m02-003 · vocab-m02-004
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-003`
 
@@ -401,8 +437,10 @@
 - **target_item_ids:** vocab-m02-005 · vocab-m02-006
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-004`
 
@@ -421,8 +459,10 @@
 - **target_item_ids:** vocab-m02-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-005`
 
@@ -441,8 +481,10 @@
 - **target_item_ids:** vocab-m02-009 · vocab-m02-011
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -492,11 +534,13 @@
     - **meaning_ar:** والدي ووالدتي في جدة. أخي يسكن في الرياض.
   - **7**
     - **speaker:** teacher
-    - **display_text:** That's a nice family.
-    - **tts_text:** That's a nice family.
-    - **meaning_ar:** عائلة جميلة.
+    - **display_text:** That sounds like a nice family.
+    - **tts_text:** That sounds like a nice family.
+    - **meaning_ar:** تبدو عائلة جميلة.
 - **target_item_ids:** phrase-m02-001 · phrase-m02-002 · phrase-m02-003 · vocab-m02-001 · vocab-m02-002 · vocab-m02-003 · vocab-m02-004 · vocab-m02-005 · vocab-m02-006
 - **follow_up:** Do your parents visit you often?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -506,16 +550,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** self-family
 - **formality:** neutral
-- **tags:** self-family · common-error · grammar
+- **tags:** self-family · common-error · literal-translation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** literal-translation
 - **wrong:** I have 25 years.
 - **correct:** I am 25 years old.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I am 25 years old.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m02-014 · phrase-m02-007
+- **explanation_ar:** العربية تقول «عندي ٢٥ سنة»، لكن الإنجليزية تعبّر عن العمر بفعل الكينونة: be + العدد + years old، لا بالفعل have.
+- **corrective_feedback:** استبدل have بـ am وأضف old: I am 25 years old.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m02-010 · phrase-m02-007
+- **grounding_note:** كلاهما يذكر العمر بالصيغة نفسها: is + العدد + years old.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m02-002`
 
@@ -523,16 +570,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** self-family
 - **formality:** neutral
-- **tags:** self-family · common-error · literal-translation
+- **tags:** self-family · common-error · subject-verb-agreement
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** subject-verb-agreement
 - **wrong:** He have brothers.
 - **correct:** He has brothers.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: He has brothers.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m02-005 · phrase-m02-003
+- **explanation_ar:** مع He/She/It في المضارع البسيط يتحول have إلى has. الخطأ في مطابقة الفعل للفاعل المفرد الغائب، لا في معنى الجملة.
+- **corrective_feedback:** حوّل have إلى has مع He: He has brothers.
+- **evidence_scope:** both
+- **target_item_ids:** phrase-m02-006 · phrase-m02-003
+- **grounding_note:** phrase-m02-006 يمارس مطابقة الفعل للمفرد الغائب (My wife works)، وphrase-m02-003 يقابله بصيغة المتكلم (I have) ليتضح أن الفرق في المطابقة وحدها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m02-003`
 
@@ -540,16 +590,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** self-family
 - **formality:** neutral
-- **tags:** self-family · common-error · grammar
+- **tags:** self-family · common-error · existential-there
 - **evidence_status:** peer_reviewed
 - **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **error_type:** existential-there
 - **wrong:** My family is five people.
 - **correct:** There are five people in my family.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: There are five people in my family.
+- **explanation_ar:** الإنجليزية لا تجعل العائلة نفسها مساوية للعدد. عدد الأفراد يُذكر بصيغة الوجود There are + العدد + الاسم، ثم يُذكر الانتماء بـ in my family.
+- **corrective_feedback:** ابدأ بـ There are ثم العدد، واجعل my family بعد in: There are five people in my family.
 - **evidence_scope:** writing
-- **target_item_ids:** vocab-m02-001 · phrase-m02-001
+- **target_item_ids:** phrase-m02-003 · phrase-m02-005
+- **grounding_note:** العنصران يمارسان الطريقة الإنجليزية لذكر عدد أفراد الأسرة بجعل الشخص فاعلًا (I have one brother and one sister / We have one child)، وهو البديل الوظيفي المباشر لصيغة There are. لا يوجد داخل M02 عنصر معتمد يمارس There are نفسها، وهذا دَين مسجل.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -564,6 +617,8 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** family
 - **ipa_en_us:** /ˈfæm.əl.i/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** F AE1 M AH0 L IY0
 - **sound_focus:** /æ/ and /e/
 - **drill_type:** minimal-pair
@@ -575,6 +630,8 @@
 - **coaching_tip_ar:** افتح الفك أكثر في /æ/ وقارن التسجيلين.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/family
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m02-002`
 
@@ -587,6 +644,8 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** brother
 - **ipa_en_us:** /ˈbrʌð.ɚ/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** B R AH1 DH ER0
 - **sound_focus:** /ð/
 - **drill_type:** minimal-pair
@@ -598,6 +657,8 @@
 - **coaching_tip_ar:** ثبت اللسان بين الأسنان ثم شغّل الصوت.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/brother
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -621,12 +682,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** غير متزوج
 - **explanation_ar_saudi:** المعنى المستخدم هنا: غير متزوج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** He is single.
-- **example_ar:** مثال يوضح استعمال «غير متزوج» في سياق الوحدة.
+- **example_ar:** هو غير متزوج.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** phrase-m02-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-018`
 
@@ -642,12 +705,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** مدينة النشأة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مدينة النشأة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Al Hofuf is my hometown.
-- **example_ar:** مثال يوضح استعمال «مدينة النشأة» في سياق الوحدة.
+- **example_ar:** الهفوف مدينة نشأتي.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-003 · phrase-m02-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m02-020`
 
@@ -663,12 +728,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** خلفية
 - **explanation_ar_saudi:** المعنى المستخدم هنا: خلفية. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Tell me about your educational background.
-- **example_ar:** مثال يوضح استعمال «خلفية» في سياق الوحدة.
+- **example_ar:** حدثني عن خلفيتك التعليمية.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-003 · phrase-m02-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -689,8 +756,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-008
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-007`
 
@@ -709,8 +778,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-010 · vocab-m02-014
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-008`
 
@@ -729,8 +800,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-012 · vocab-m02-013
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-009`
 
@@ -749,8 +822,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-017 · vocab-m02-015
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -785,8 +860,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** كم عمر ابنتك؟
   - **4**
     - **speaker:** learner
-    - **display_text:** She is six years old. She is our only child.
-    - **tts_text:** She is six years old. She is our only child.
+    - **display_text:** She's six. She's our only child.
+    - **tts_text:** She's six. She's our only child.
     - **meaning_ar:** عمرها ست سنوات. هي طفلتنا الوحيدة.
   - **5**
     - **speaker:** teacher
@@ -803,8 +878,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **display_text:** Reading is a good hobby for the whole family.
     - **tts_text:** Reading is a good hobby for the whole family.
     - **meaning_ar:** القراءة هواية جيدة للعائلة كلها.
-- **target_item_ids:** phrase-m02-004 · phrase-m02-005 · phrase-m02-007 · phrase-m02-009 · vocab-m02-001 · vocab-m02-007 · vocab-m02-009 · vocab-m02-011 · vocab-m02-014 · vocab-m02-015 · vocab-m02-017
+- **target_item_ids:** phrase-m02-004 · phrase-m02-005 · phrase-m02-009 · vocab-m02-001 · vocab-m02-007 · vocab-m02-009 · vocab-m02-011 · vocab-m02-015 · vocab-m02-017
 - **follow_up:** Which book are you reading now?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -820,10 +897,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **error_type:** preposition
 - **wrong:** I am married with Sara.
 - **correct:** I am married to Sara.
-- **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I am married to Sara.
+- **explanation_ar:** الصفة married تُتبع بـ to لا with عند ذكر الشريك. حرف الجر هنا جزء من التعبير الثابت وليس ترجمة لـ«مع».
+- **corrective_feedback:** بدّل with بـ to: I am married to Sara.
 - **evidence_scope:** both
-- **target_item_ids:** vocab-m02-012 · phrase-m02-008
+- **target_item_ids:** vocab-m02-012
+- **grounding_note:** مثال vocab-m02-012 هو الصيغة المصححة نفسها: I am married to Reem.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m02-005`
 
@@ -831,16 +911,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** self-family
 - **formality:** neutral
-- **tags:** self-family · common-error · grammar
+- **tags:** self-family · common-error · redundant-be
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** redundant-be
 - **wrong:** She is study.
 - **correct:** She studies.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: She studies.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m02-008 · phrase-m02-006
+- **explanation_ar:** study فعل رئيسي، فلا يسبقه is في المضارع البسيط. ومع She يأخذ الفعل النهاية -es: She studies.
+- **corrective_feedback:** احذف is وأضف -es إلى الفعل: She studies.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m02-006 · phrase-m02-006
+- **grounding_note:** مثال vocab-m02-006 يمارس studies نفسها بلا is (My sister studies medicine)، وphrase-m02-006 يمارس النمط ذاته بفعل آخر.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -855,6 +938,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.
 - **word:** wife
 - **ipa_en_us:** /waɪf/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** W AY1 F
 - **sound_focus:** /v/ and /f/
 - **drill_type:** minimal-pair
@@ -866,6 +951,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** المس الحنجرة؛ ستشعر بالاهتزاز في /v/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/wife
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m02-004`
 
@@ -878,6 +965,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** parent
 - **ipa_en_us:** /ˈper.ənt/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** P EH1 R AH0 N T
 - **sound_focus:** /æ/ and /e/
 - **drill_type:** minimal-pair
@@ -889,6 +978,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** افتح الفم أكثر في /æ/ وحافظ على قصر الحركة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/parent
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -912,12 +1003,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** مهنة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مهنة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** What is your occupation?
-- **example_ar:** مثال يوضح استعمال «مهنة» في سياق الوحدة.
+- **example_ar:** ما مهنتك؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M02
-- **recycled_in:** phrase-m02 · dialogue-m02
+- **recycled_in:** dialogue-m02-003 · phrase-m02-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -938,8 +1031,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-019
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-011`
 
@@ -958,8 +1053,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-016 · vocab-m02-018
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m02-012`
 
@@ -978,8 +1075,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m02-002 · vocab-m02-020
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M02
-- **recycled_in:** dialogue-m02
+- **recycled_in:** dialogue-m02-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -1014,9 +1113,9 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** ما مهنتك الآن؟
   - **4**
     - **speaker:** learner
-    - **display_text:** I'm a nurse. My parents asked about my educational background before I chose it.
-    - **tts_text:** I'm a nurse. My parents asked about my educational background before I chose it.
-    - **meaning_ar:** أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أختارها.
+    - **display_text:** I'm a nurse. My parents asked about my educational background before I started.
+    - **tts_text:** I'm a nurse. My parents asked about my educational background before I started.
+    - **meaning_ar:** أنا ممرضة. سألني والداي عن خلفيتي التعليمية قبل أن أبدأ.
   - **5**
     - **speaker:** teacher
     - **display_text:** Why did they ask about that?
@@ -1034,11 +1133,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** وهل تستمتعين بالعمل؟
   - **8**
     - **speaker:** learner
-    - **display_text:** Yes, I enjoy it. It is difficult, but it matters.
-    - **tts_text:** Yes, I enjoy it. It is difficult, but it matters.
+    - **display_text:** Yes, I do. It's hard, but it matters.
+    - **tts_text:** Yes, I do. It's hard, but it matters.
     - **meaning_ar:** نعم، أستمتع به. إنه صعب، لكنه مهم.
-- **target_item_ids:** phrase-m02-010 · phrase-m02-011 · phrase-m02-012 · vocab-m02-002 · vocab-m02-016 · vocab-m02-018 · vocab-m02-019 · vocab-m02-020
+- **target_item_ids:** phrase-m02-010 · phrase-m02-012 · vocab-m02-002 · vocab-m02-016 · vocab-m02-018 · vocab-m02-019 · vocab-m02-020
 - **follow_up:** Would you go back to Abha one day?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -1048,16 +1149,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** self-family
 - **formality:** neutral
-- **tags:** self-family · common-error · literal-translation
+- **tags:** self-family · common-error · verb-complement
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** verb-complement
 - **wrong:** I enjoy to read.
 - **correct:** I enjoy reading.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I enjoy reading.
-- **evidence_scope:** writing
+- **explanation_ar:** بعد الفعل enjoy يأتي الفعل بصيغة -ing لا بصيغة to + مصدر. الخطأ في نوع مكمّل الفعل، لا في المعنى.
+- **corrective_feedback:** حوّل to read إلى reading: I enjoy reading.
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m02-016 · phrase-m02-011
+- **grounding_note:** كلاهما يمارس enjoy + فعل بصيغة -ing (enjoy cooking / enjoy talking).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -1072,6 +1176,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** children
 - **ipa_en_us:** /ˈtʃɪl.drən/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** CH IH1 L D R AH0 N
 - **sound_focus:** /ɪ/ and /iː/
 - **drill_type:** minimal-pair
@@ -1083,6 +1189,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** اجعل /iː/ أطول وأكثر شدًا من /ɪ/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/children
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 

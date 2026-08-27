@@ -1,11 +1,26 @@
 {
   "id": "english-foundations-v1",
-  "version": "1.1.0",
-  "stage": "EXP-06A.1",
-  "scope": "evidence-harmonization-content-schema-validation-only",
+  "version": "1.2.0",
+  "stage": "EXP-08A.1",
+  "scope": "pre-human-review-content-remediation",
+  "stage_history": [
+    {
+      "stage": "EXP-06A.1",
+      "scope": "evidence-harmonization-content-schema-validation-only"
+    },
+    {
+      "stage": "EXP-08A",
+      "scope": "live-tutor-content-remediation-gate"
+    },
+    {
+      "stage": "EXP-08A.1",
+      "scope": "pre-human-review-content-remediation"
+    }
+  ],
   "audience": "متحدث سعودي، A1-B1",
   "english_variant": "en-US",
   "pronunciation_target": "General American",
+  "pronunciation_convention": "Long vowels carry ː; IPA syllable count and primary-stress position match the CMUdict ARPAbet line; documented General American alternatives live in ipa_variants.",
   "level_policy": {
     "performance": "CEFR Companion Volume 2020 supplies can-do performance descriptors.",
     "words": "American Oxford 3000 and Cambridge A2 Key/B1 Preliminary supply lexical levels; CEFR itself is not claimed to level individual words.",
@@ -192,7 +207,35 @@
     "review_required",
     "excluded"
   ],
+  "live_tutor_review_status_values": [
+    "signed_off",
+    "pending_native_review",
+    "blocked"
+  ],
   "review_policy": "Any needs_native_review=true item must be review_required and is not approved-by-default runtime content.",
+  "review_gate": {
+    "runtime_status_meaning": "May the internal deterministic runtime use this item? It is NOT a claim that a native speaker approved the wording.",
+    "needs_native_review_meaning": "Is the item withheld from the approved runtime pending a human decision?",
+    "live_tutor_review_status_meaning": "Has a native en-US reviewer signed this item off for live tutoring? Live eligibility requires runtime_status=approved AND live_tutor_review_status=signed_off.",
+    "native_signoff_complete": false,
+    "live_tutor_enabled": false,
+    "signed_off_count": 0,
+    "pending_native_review_count": 363,
+    "blocked_count": 21,
+    "rewritten_in_remediation_count": 44,
+    "outstanding_human_decisions": [
+      "قراءة ناطق أصلي en-US للحوارات الـ24 وللعبارات الست المعدّلة في EXP-08A.",
+      "قرار بشري في error-m06-004 و error-m08-006 و idiom-m08-002 والـ19 الأصلية.",
+      "قرار في ندرة M08/B1: العبارات 0/4 والأخطاء الشائعة 0/2 على المستوى الدقيق.",
+      "مراجعة خبير نطق لاتفاقية IPA/ARPAbet المعلنة في pronunciation_convention."
+    ]
+  },
+  "not_claimed": [
+    "native-reviewed",
+    "live-tutor-approved",
+    "pronunciation-expert-approved",
+    "production-ready"
+  ],
   "prohibitions": [
     "application-changes",
     "database",

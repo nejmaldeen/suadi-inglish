@@ -80,6 +80,13 @@ export interface CoverageAuditRow {
   lower_support_item_count: number;
   is_sparse: boolean;
   scarcity_reasons: string[];
+  /**
+   * EXP-08A.1 — whether this module/level could be taught by a live tutor today. It is false
+   * everywhere while the pack has no native en-US signoff, and it carries the extra, separate
+   * reason when the context has too little exact-level content of its own (M08/B1).
+   */
+  live_tutor_eligible: boolean;
+  live_tutor_block_reasons: string[];
 }
 
 export interface CoachGroundingItem {

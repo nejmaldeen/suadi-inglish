@@ -27,7 +27,9 @@
     "when_to_use": "استخدمه للانتقال الطبيعي إلى نقطة جانبية.",
     "when_not_to_use": "لا تستخدمه لقطع موضوع حساس فجأة.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "By the way, how is your new course?"
+    "example_en": "By the way, how is your new course?",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m01-002",
@@ -57,7 +59,9 @@
     "when_to_use": "استخدمه للحديث عن نشاط اجتماعي.",
     "when_not_to_use": "لا تفسره دائمًا بالمغادرة فقط؛ المعنى يعتمد على السياق.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "We sometimes go out after work."
+    "example_en": "We sometimes go out after work.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m02-001",
@@ -87,7 +91,9 @@
     "when_to_use": "استخدمه للحديث عن مكان أو تجربة النشأة.",
     "when_not_to_use": "لا تستخدمه بدل become older في كل سياق رسمي.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "I grew up in Madinah."
+    "example_en": "I grew up in Madinah.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m02-002",
@@ -117,7 +123,9 @@
     "when_to_use": "استخدمه لوصف علاقة جيدة.",
     "when_not_to_use": "لا يدّعي قربًا شديدًا أو اتفاقًا في كل شيء.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "I get along with my cousins."
+    "example_en": "I get along with my cousins.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m03-001",
@@ -147,7 +155,9 @@
     "when_to_use": "استخدمه لطلب الاستمرار أو وصفه.",
     "when_not_to_use": "قد يبدو أمرًا مباشرًا؛ استخدم نبرة مناسبة.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "Please carry on with your work."
+    "example_en": "Please carry on with your work.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m03-002",
@@ -177,7 +187,9 @@
     "when_to_use": "استخدمه عند نفاد الوقت أو شيء محدد.",
     "when_not_to_use": "اذكر الشيء بعد of عندما يحتاج السياق.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "We ran out of time before lunch."
+    "example_en": "We ran out of time before lunch.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m04-001",
@@ -207,7 +219,9 @@
     "when_to_use": "استخدمه عندما تصل إلى معلومة جديدة.",
     "when_not_to_use": "لا يساوي know؛ هو عملية الوصول إلى المعرفة.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "I will find out when the meeting starts."
+    "example_en": "I will find out when the meeting starts.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m04-002",
@@ -237,7 +251,9 @@
     "when_to_use": "استخدمه قبل قرار أو خطوة تحتاج تحققًا.",
     "when_not_to_use": "لا تستخدمه بوصفه ضمانًا مطلقًا لما لا تتحكم فيه.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "Let me make sure I understood."
+    "example_en": "Let me make sure I understood.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m05-001",
@@ -267,7 +283,9 @@
     "when_to_use": "استخدمه مع المواعيد والرحلات.",
     "when_not_to_use": "لا تخلطه مع in time الذي يعني قبل فوات الأوان.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "The meeting started on time."
+    "example_en": "The meeting started on time.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m05-002",
@@ -297,7 +315,9 @@
     "when_to_use": "استخدمه للحجز أو الإبلاغ المبكر.",
     "when_not_to_use": "لا تستخدمه عندما حدث الفعل بعد الموعد.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "Please book the appointment in advance."
+    "example_en": "Please book the appointment in advance.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m06-001",
@@ -327,7 +347,9 @@
     "when_to_use": "استخدمه للملابس والأشياء التي تُرتدى.",
     "when_not_to_use": "لا تستخدمه للأطعمة أو الأجهزة.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "Can I try this jacket on?"
+    "example_en": "Can I try this jacket on?",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m06-002",
@@ -357,7 +379,9 @@
     "when_to_use": "استخدمه لاستلام طلب أو غرض.",
     "when_not_to_use": "له معانٍ أخرى؛ وضّح الشيء المستلم.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "I will pick up the order at six."
+    "example_en": "I will pick up the order at six.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m07-001",
@@ -387,7 +411,9 @@
     "when_to_use": "استخدمه عند الفندق أو الرحلة.",
     "when_not_to_use": "لا تخلطه مع check on الذي يعني الاطمئنان أو الفحص.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "We need to check in two hours before the flight."
+    "example_en": "We need to check in two hours before the flight.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m07-002",
@@ -417,7 +443,9 @@
     "when_to_use": "استخدمه لوصف إقلاع الطائرة.",
     "when_not_to_use": "له معنى نزع الملابس أيضًا؛ يحدده السياق.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "The plane will take off at noon."
+    "example_en": "The plane will take off at noon.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m08-001",
@@ -447,7 +475,9 @@
     "when_to_use": "استخدمه في الرسائل والعمل والمواعيد القادمة.",
     "when_not_to_use": "يأتي بعده اسم أو فعل منتهي بـ-ing.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "I look forward to working with you."
+    "example_en": "I look forward to working with you.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   },
   {
     "id": "idiom-m08-002",
@@ -477,6 +507,8 @@
     "when_to_use": "استخدمه عندما تتوصل إلى حل أو خطة بعد تفكير أو نقاش، ويأتي بعده مفعول به مثل a plan أو the details.",
     "when_not_to_use": "لا تستخدمه بهذا المعنى بلا مفعول به؛ فجملة It worked out تعني «انتهى الأمر على خير» وهو معنى مختلف، كما أن work out تعني ممارسة الرياضة في سياق آخر.",
     "cultural_difference": "المقابل العربي يشرح الوظيفة التواصلية ولا يدّعي تطابقًا حرفيًا أو ثقافيًا.",
-    "example_en": "We can work out a better plan."
+    "example_en": "We can work out a better plan.",
+    "live_tutor_review_status": "blocked",
+    "live_tutor_review_note": "محجوب عن Live Tutor: العنصر review_required ولا يُعرض حتى يبتّ فيه مراجع بشري."
   }
 ]

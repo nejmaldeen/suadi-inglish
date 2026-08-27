@@ -23,15 +23,18 @@
     "meaning_ar": "مرحبًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مرحبًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Hello, I am Noura.",
-    "example_ar": "مثال يوضح استعمال «مرحبًا» في سياق الوحدة.",
+    "example_ar": "مرحبًا، أنا نورة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-003",
+      "phrase-m01-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-002",
@@ -57,15 +60,17 @@
     "meaning_ar": "أهلًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أهلًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Hi, my name is Saad.",
-    "example_ar": "مثال يوضح استعمال «أهلًا» في سياق الوحدة.",
+    "example_ar": "أهلًا، اسمي سعد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "phrase-m01-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-003",
@@ -91,15 +96,16 @@
     "meaning_ar": "صباح",
     "explanation_ar_saudi": "المعنى المستخدم هنا: صباح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Good morning, Mr Lee.",
-    "example_ar": "مثال يوضح استعمال «صباح» في سياق الوحدة.",
+    "example_ar": "صباح الخير يا سيد لي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "phrase-m01-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-004",
@@ -125,15 +131,17 @@
     "meaning_ar": "بعد الظهر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: بعد الظهر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Good afternoon, everyone.",
-    "example_ar": "مثال يوضح استعمال «بعد الظهر» في سياق الوحدة.",
+    "example_ar": "مساء الخير للجميع.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-002",
+      "phrase-m01-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-005",
@@ -159,15 +167,17 @@
     "meaning_ar": "مساء",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مساء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Good evening, welcome to Riyadh.",
-    "example_ar": "مثال يوضح استعمال «مساء» في سياق الوحدة.",
+    "example_ar": "مساء الخير، أهلًا بك في الرياض.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-003",
+      "phrase-m01-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-006",
@@ -193,15 +203,16 @@
     "meaning_ar": "مع السلامة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مع السلامة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Goodbye, see you tomorrow.",
-    "example_ar": "مثال يوضح استعمال «مع السلامة» في سياق الوحدة.",
+    "example_ar": "مع السلامة، أراك غدًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-007",
@@ -227,15 +238,20 @@
     "meaning_ar": "اسم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: اسم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "What is your name?",
-    "example_ar": "مثال يوضح استعمال «اسم» في سياق الوحدة.",
+    "example_ar": "ما اسمك؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-003",
+      "phrase-m01-001",
+      "phrase-m01-005",
+      "phrase-m01-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-008",
@@ -261,15 +277,20 @@
     "meaning_ar": "يتعرّف",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يتعرّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "It is nice to meet you.",
-    "example_ar": "مثال يوضح استعمال «يتعرّف» في سياق الوحدة.",
+    "example_ar": "سعيد بلقائك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-002",
+      "dialogue-m01-003",
+      "phrase-m01-002",
+      "phrase-m01-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-009",
@@ -295,15 +316,18 @@
     "meaning_ar": "أهلًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أهلًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Welcome to our office.",
-    "example_ar": "مثال يوضح استعمال «أهلًا» في سياق الوحدة.",
+    "example_ar": "أهلًا بك في مكتبنا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-002",
+      "phrase-m01-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-010",
@@ -329,15 +353,18 @@
     "meaning_ar": "من",
     "explanation_ar_saudi": "المعنى المستخدم هنا: من. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I am from Jeddah.",
-    "example_ar": "مثال يوضح استعمال «من» في سياق الوحدة.",
+    "example_ar": "أنا من جدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-002",
+      "phrase-m01-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-011",
@@ -363,15 +390,18 @@
     "meaning_ar": "يسكن",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يسكن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I live in Dammam.",
-    "example_ar": "مثال يوضح استعمال «يسكن» في سياق الوحدة.",
+    "example_ar": "أسكن في الدمام.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-002",
+      "phrase-m01-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-012",
@@ -397,15 +427,18 @@
     "meaning_ar": "مدينة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مدينة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Riyadh is a large city.",
-    "example_ar": "مثال يوضح استعمال «مدينة» في سياق الوحدة.",
+    "example_ar": "الرياض مدينة كبيرة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-001",
+      "dialogue-m01-002",
+      "phrase-m01-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-013",
@@ -431,15 +464,16 @@
     "meaning_ar": "دولة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: دولة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Which country are you from?",
-    "example_ar": "مثال يوضح استعمال «دولة» في سياق الوحدة.",
+    "example_ar": "من أي دولة أنت؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "phrase-m01-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-014",
@@ -465,15 +499,16 @@
     "meaning_ar": "الاسم الأول",
     "explanation_ar_saudi": "المعنى المستخدم هنا: الاسم الأول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My first name is Faisal.",
-    "example_ar": "مثال يوضح استعمال «الاسم الأول» في سياق الوحدة.",
+    "example_ar": "اسمي الأول فيصل.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "phrase-m01-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-015",
@@ -499,15 +534,17 @@
     "meaning_ar": "اسم العائلة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: اسم العائلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My last name is Alqahtani.",
-    "example_ar": "مثال يوضح استعمال «اسم العائلة» في سياق الوحدة.",
+    "example_ar": "اسم عائلتي القحطاني.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-002",
+      "phrase-m01-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-016",
@@ -533,15 +570,18 @@
     "meaning_ar": "يتهجّى",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يتهجّى. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Could you spell that, please?",
-    "example_ar": "مثال يوضح استعمال «يتهجّى» في سياق الوحدة.",
+    "example_ar": "هل يمكنك تهجئة ذلك من فضلك؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-002",
+      "dialogue-m01-003",
+      "phrase-m01-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-017",
@@ -567,15 +607,18 @@
     "meaning_ar": "زميل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: زميل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Maha is my colleague.",
-    "example_ar": "مثال يوضح استعمال «زميل» في سياق الوحدة.",
+    "example_ar": "مها زميلتي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-002",
+      "dialogue-m01-003",
+      "phrase-m01-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-018",
@@ -601,15 +644,17 @@
     "meaning_ar": "انطباع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: انطباع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "A good first impression helps a conversation start well.",
-    "example_ar": "مثال يوضح استعمال «انطباع» في سياق الوحدة.",
+    "example_ar": "الانطباع الأول الجيد يساعد على بدء الحديث بشكل جيد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-003",
+      "phrase-m01-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-019",
@@ -635,15 +680,16 @@
     "meaning_ar": "صديق",
     "explanation_ar_saudi": "المعنى المستخدم هنا: صديق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "This is my friend Omar.",
-    "example_ar": "مثال يوضح استعمال «صديق» في سياق الوحدة.",
+    "example_ar": "هذا صديقي عمر.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "phrase-m01-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m01-020",
@@ -669,15 +715,17 @@
     "meaning_ar": "يعرّف",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يعرّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Let me introduce my sister.",
-    "example_ar": "مثال يوضح استعمال «يعرّف» في سياق الوحدة.",
+    "example_ar": "دعني أعرّفك بأختي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M01",
     "recycled_in": [
-      "phrase-m01",
-      "dialogue-m01"
+      "dialogue-m01-002",
+      "phrase-m01-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-001",
@@ -703,15 +751,18 @@
     "meaning_ar": "عائلة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: عائلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My family lives in Taif.",
-    "example_ar": "مثال يوضح استعمال «عائلة» في سياق الوحدة.",
+    "example_ar": "عائلتي تسكن في الطائف.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-001",
+      "dialogue-m02-002",
+      "phrase-m02-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-002",
@@ -737,15 +788,18 @@
     "meaning_ar": "أحد الوالدين",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أحد الوالدين. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "One parent is waiting outside.",
-    "example_ar": "مثال يوضح استعمال «أحد الوالدين» في سياق الوحدة.",
+    "example_ar": "أحد الوالدين ينتظر في الخارج.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-001",
+      "dialogue-m02-003",
+      "phrase-m02-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-003",
@@ -771,15 +825,17 @@
     "meaning_ar": "أب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My father enjoys gardening.",
-    "example_ar": "مثال يوضح استعمال «أب» في سياق الوحدة.",
+    "example_ar": "والدي يستمتع بالبستنة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-001",
+      "phrase-m02-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-004",
@@ -805,15 +861,17 @@
     "meaning_ar": "أم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Her mother is a teacher.",
-    "example_ar": "مثال يوضح استعمال «أم» في سياق الوحدة.",
+    "example_ar": "والدتها معلمة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-001",
+      "phrase-m02-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-005",
@@ -839,15 +897,17 @@
     "meaning_ar": "أخ",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أخ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I have one older brother.",
-    "example_ar": "مثال يوضح استعمال «أخ» في سياق الوحدة.",
+    "example_ar": "لدي أخ أكبر واحد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-001",
+      "phrase-m02-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-006",
@@ -873,15 +933,17 @@
     "meaning_ar": "أخت",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أخت. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My sister studies medicine.",
-    "example_ar": "مثال يوضح استعمال «أخت» في سياق الوحدة.",
+    "example_ar": "أختي تدرس الطب.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-001",
+      "phrase-m02-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-007",
@@ -907,15 +969,17 @@
     "meaning_ar": "زوج",
     "explanation_ar_saudi": "المعنى المستخدم هنا: زوج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Her husband works nearby.",
-    "example_ar": "مثال يوضح استعمال «زوج» في سياق الوحدة.",
+    "example_ar": "زوجها يعمل قريبًا من هنا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-002",
+      "phrase-m02-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-008",
@@ -941,15 +1005,16 @@
     "meaning_ar": "زوجة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: زوجة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "His wife is from Abha.",
-    "example_ar": "مثال يوضح استعمال «زوجة» في سياق الوحدة.",
+    "example_ar": "زوجته من أبها.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "phrase-m02-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-009",
@@ -975,15 +1040,17 @@
     "meaning_ar": "طفل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: طفل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "They have one child.",
-    "example_ar": "مثال يوضح استعمال «طفل» في سياق الوحدة.",
+    "example_ar": "لديهما طفل واحد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-002",
+      "phrase-m02-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-010",
@@ -1009,15 +1076,16 @@
     "meaning_ar": "ابن",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ابن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Their son is six years old.",
-    "example_ar": "مثال يوضح استعمال «ابن» في سياق الوحدة.",
+    "example_ar": "ابنهما عمره ست سنوات.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "phrase-m02-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-011",
@@ -1043,15 +1111,17 @@
     "meaning_ar": "ابنة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ابنة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My daughter likes drawing.",
-    "example_ar": "مثال يوضح استعمال «ابنة» في سياق الوحدة.",
+    "example_ar": "ابنتي تحب الرسم.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-002",
+      "phrase-m02-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-012",
@@ -1077,15 +1147,16 @@
     "meaning_ar": "متزوج",
     "explanation_ar_saudi": "المعنى المستخدم هنا: متزوج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I am married to Reem.",
-    "example_ar": "مثال يوضح استعمال «متزوج» في سياق الوحدة.",
+    "example_ar": "أنا متزوج من ريم.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "phrase-m02-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-013",
@@ -1111,15 +1182,16 @@
     "meaning_ar": "غير متزوج",
     "explanation_ar_saudi": "المعنى المستخدم هنا: غير متزوج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "He is single.",
-    "example_ar": "مثال يوضح استعمال «غير متزوج» في سياق الوحدة.",
+    "example_ar": "هو غير متزوج.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "phrase-m02-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-014",
@@ -1145,15 +1217,16 @@
     "meaning_ar": "عمر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: عمر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We are the same age.",
-    "example_ar": "مثال يوضح استعمال «عمر» في سياق الوحدة.",
+    "example_ar": "نحن في العمر نفسه.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "phrase-m02-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-015",
@@ -1179,15 +1252,17 @@
     "meaning_ar": "هواية",
     "explanation_ar_saudi": "المعنى المستخدم هنا: هواية. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Photography is my main hobby.",
-    "example_ar": "مثال يوضح استعمال «هواية» في سياق الوحدة.",
+    "example_ar": "التصوير هوايتي الأساسية.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-002",
+      "phrase-m02-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-016",
@@ -1213,15 +1288,17 @@
     "meaning_ar": "يستمتع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يستمتع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I enjoy cooking at home.",
-    "example_ar": "مثال يوضح استعمال «يستمتع» في سياق الوحدة.",
+    "example_ar": "أستمتع بالطبخ في البيت.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-003",
+      "phrase-m02-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-017",
@@ -1247,15 +1324,17 @@
     "meaning_ar": "مفضّل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مفضّل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Blue is my favorite color.",
-    "example_ar": "مثال يوضح استعمال «مفضّل» في سياق الوحدة.",
+    "example_ar": "الأزرق لوني المفضل.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-002",
+      "phrase-m02-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-018",
@@ -1281,15 +1360,17 @@
     "meaning_ar": "مدينة النشأة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مدينة النشأة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Al Hofuf is my hometown.",
-    "example_ar": "مثال يوضح استعمال «مدينة النشأة» في سياق الوحدة.",
+    "example_ar": "الهفوف مدينة نشأتي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-003",
+      "phrase-m02-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-019",
@@ -1315,15 +1396,17 @@
     "meaning_ar": "مهنة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مهنة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "What is your occupation?",
-    "example_ar": "مثال يوضح استعمال «مهنة» في سياق الوحدة.",
+    "example_ar": "ما مهنتك؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-003",
+      "phrase-m02-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m02-020",
@@ -1349,15 +1432,17 @@
     "meaning_ar": "خلفية",
     "explanation_ar_saudi": "المعنى المستخدم هنا: خلفية. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Tell me about your educational background.",
-    "example_ar": "مثال يوضح استعمال «خلفية» في سياق الوحدة.",
+    "example_ar": "حدثني عن خلفيتك التعليمية.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M02",
     "recycled_in": [
-      "phrase-m02",
-      "dialogue-m02"
+      "dialogue-m02-003",
+      "phrase-m02-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-001",
@@ -1383,15 +1468,17 @@
     "meaning_ar": "يستيقظ",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يستيقظ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I wake up at six.",
-    "example_ar": "مثال يوضح استعمال «يستيقظ» في سياق الوحدة.",
+    "example_ar": "أستيقظ الساعة السادسة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-001",
+      "phrase-m03-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-002",
@@ -1417,15 +1504,17 @@
     "meaning_ar": "يقوم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يقوم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I get up ten minutes later.",
-    "example_ar": "مثال يوضح استعمال «يقوم» في سياق الوحدة.",
+    "example_ar": "أنهض بعد عشر دقائق.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-001",
+      "phrase-m03-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-003",
@@ -1451,15 +1540,18 @@
     "meaning_ar": "فطور",
     "explanation_ar_saudi": "المعنى المستخدم هنا: فطور. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I have breakfast at home.",
-    "example_ar": "مثال يوضح استعمال «فطور» في سياق الوحدة.",
+    "example_ar": "أتناول الفطور في البيت.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-001",
+      "phrase-m03-003",
+      "phrase-m03-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-004",
@@ -1485,15 +1577,17 @@
     "meaning_ar": "استحمام",
     "explanation_ar_saudi": "المعنى المستخدم هنا: استحمام. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I take a quick shower.",
-    "example_ar": "مثال يوضح استعمال «استحمام» في سياق الوحدة.",
+    "example_ar": "أستحم استحمامًا سريعًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-001",
+      "phrase-m03-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-005",
@@ -1519,15 +1613,17 @@
     "meaning_ar": "يغادر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يغادر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We leave home at seven.",
-    "example_ar": "مثال يوضح استعمال «يغادر» في سياق الوحدة.",
+    "example_ar": "نغادر البيت الساعة السابعة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-001",
+      "phrase-m03-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-006",
@@ -1553,15 +1649,17 @@
     "meaning_ar": "يصل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يصل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "She arrives at work early.",
-    "example_ar": "مثال يوضح استعمال «يصل» في سياق الوحدة.",
+    "example_ar": "تصل إلى العمل مبكرًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-007",
@@ -1587,15 +1685,17 @@
     "meaning_ar": "يبدأ",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يبدأ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The class starts at eight.",
-    "example_ar": "مثال يوضح استعمال «يبدأ» في سياق الوحدة.",
+    "example_ar": "تبدأ الحصة الساعة الثامنة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-008",
@@ -1621,15 +1721,17 @@
     "meaning_ar": "ينتهي",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ينتهي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I finish work at four.",
-    "example_ar": "مثال يوضح استعمال «ينتهي» في سياق الوحدة.",
+    "example_ar": "أنتهي من العمل الساعة الرابعة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-009",
@@ -1655,15 +1757,17 @@
     "meaning_ar": "رحلة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: رحلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My journey to work is short.",
-    "example_ar": "مثال يوضح استعمال «رحلة» في سياق الوحدة.",
+    "example_ar": "رحلتي إلى العمل قصيرة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-010",
@@ -1689,15 +1793,17 @@
     "meaning_ar": "يقود",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يقود. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I drive to the office.",
-    "example_ar": "مثال يوضح استعمال «يقود» في سياق الوحدة.",
+    "example_ar": "أقود سيارتي إلى المكتب.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-011",
@@ -1723,15 +1829,17 @@
     "meaning_ar": "يمشي",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يمشي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We walk to the nearby café.",
-    "example_ar": "مثال يوضح استعمال «يمشي» في سياق الوحدة.",
+    "example_ar": "نمشي إلى المقهى القريب.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-012",
@@ -1757,15 +1865,17 @@
     "meaning_ar": "عادةً",
     "explanation_ar_saudi": "المعنى المستخدم هنا: عادةً. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I usually eat lunch at one.",
-    "example_ar": "مثال يوضح استعمال «عادةً» في سياق الوحدة.",
+    "example_ar": "أتناول الغداء عادةً الساعة الواحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-013",
@@ -1791,15 +1901,17 @@
     "meaning_ar": "أحيانًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أحيانًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Sometimes I work from home.",
-    "example_ar": "مثال يوضح استعمال «أحيانًا» في سياق الوحدة.",
+    "example_ar": "أحيانًا أعمل من البيت.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-002",
+      "phrase-m03-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-014",
@@ -1825,15 +1937,17 @@
     "meaning_ar": "دائمًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: دائمًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "She always arrives on time.",
-    "example_ar": "مثال يوضح استعمال «دائمًا» في سياق الوحدة.",
+    "example_ar": "تصل دائمًا في الوقت المحدد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-015",
@@ -1859,15 +1973,17 @@
     "meaning_ar": "أبدًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أبدًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I never skip breakfast.",
-    "example_ar": "مثال يوضح استعمال «أبدًا» في سياق الوحدة.",
+    "example_ar": "لا أفوّت الفطور أبدًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-016",
@@ -1893,15 +2009,17 @@
     "meaning_ar": "يوم عمل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يوم عمل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My weekday routine is simple.",
-    "example_ar": "مثال يوضح استعمال «يوم عمل» في سياق الوحدة.",
+    "example_ar": "روتيني في أيام العمل بسيط.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-017",
@@ -1927,15 +2045,17 @@
     "meaning_ar": "نهاية الأسبوع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: نهاية الأسبوع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We visit family on the weekend.",
-    "example_ar": "مثال يوضح استعمال «نهاية الأسبوع» في سياق الوحدة.",
+    "example_ar": "نزور العائلة في نهاية الأسبوع.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-018",
@@ -1961,15 +2081,17 @@
     "meaning_ar": "غداء",
     "explanation_ar_saudi": "المعنى المستخدم هنا: غداء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Lunch is at one thirty.",
-    "example_ar": "مثال يوضح استعمال «غداء» في سياق الوحدة.",
+    "example_ar": "الغداء الساعة الواحدة والنصف.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-019",
@@ -1995,15 +2117,17 @@
     "meaning_ar": "عشاء",
     "explanation_ar_saudi": "المعنى المستخدم هنا: عشاء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We have dinner together.",
-    "example_ar": "مثال يوضح استعمال «عشاء» في سياق الوحدة.",
+    "example_ar": "نتناول العشاء معًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m03-020",
@@ -2029,15 +2153,17 @@
     "meaning_ar": "ينام",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ينام. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I sleep for seven hours.",
-    "example_ar": "مثال يوضح استعمال «ينام» في سياق الوحدة.",
+    "example_ar": "أنام سبع ساعات.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M03",
     "recycled_in": [
-      "phrase-m03",
-      "dialogue-m03"
+      "dialogue-m03-003",
+      "phrase-m03-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-001",
@@ -2063,15 +2189,19 @@
     "meaning_ar": "يسأل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يسأل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "May I ask a question?",
-    "example_ar": "مثال يوضح استعمال «يسأل» في سياق الوحدة.",
+    "example_ar": "هل لي أن أطرح سؤالًا؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "dialogue-m04-002",
+      "phrase-m04-001",
+      "phrase-m04-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-002",
@@ -2097,15 +2227,17 @@
     "meaning_ar": "يجيب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يجيب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Please answer the last question.",
-    "example_ar": "مثال يوضح استعمال «يجيب» في سياق الوحدة.",
+    "example_ar": "أجب عن السؤال الأخير من فضلك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "phrase-m04-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-003",
@@ -2131,15 +2263,17 @@
     "meaning_ar": "سؤال",
     "explanation_ar_saudi": "المعنى المستخدم هنا: سؤال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "That is a useful question.",
-    "example_ar": "مثال يوضح استعمال «سؤال» في سياق الوحدة.",
+    "example_ar": "هذا سؤال مفيد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "phrase-m04-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-004",
@@ -2165,15 +2299,17 @@
     "meaning_ar": "يعيد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يعيد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Could you repeat the number?",
-    "example_ar": "مثال يوضح استعمال «يعيد» في سياق الوحدة.",
+    "example_ar": "هل يمكنك إعادة الرقم؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-005",
@@ -2199,15 +2335,17 @@
     "meaning_ar": "يشرح",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يشرح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Can you explain this rule?",
-    "example_ar": "مثال يوضح استعمال «يشرح» في سياق الوحدة.",
+    "example_ar": "هل يمكنك شرح هذه القاعدة؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-006",
@@ -2233,15 +2371,18 @@
     "meaning_ar": "يعني",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يعني. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "What does this word mean?",
-    "example_ar": "مثال يوضح استعمال «يعني» في سياق الوحدة.",
+    "example_ar": "ماذا تعني هذه الكلمة؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "phrase-m04-003",
+      "phrase-m04-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-007",
@@ -2267,15 +2408,17 @@
     "meaning_ar": "يفهم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يفهم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I understand the main idea.",
-    "example_ar": "مثال يوضح استعمال «يفهم» في سياق الوحدة.",
+    "example_ar": "أفهم الفكرة الرئيسية.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-008",
@@ -2301,15 +2444,17 @@
     "meaning_ar": "متأكد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: متأكد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Are you sure about the time?",
-    "example_ar": "مثال يوضح استعمال «متأكد» في سياق الوحدة.",
+    "example_ar": "هل أنت متأكد من الوقت؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-009",
@@ -2335,15 +2480,17 @@
     "meaning_ar": "ربما",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ربما. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Maybe the store is closed.",
-    "example_ar": "مثال يوضح استعمال «ربما» في سياق الوحدة.",
+    "example_ar": "ربما يكون المتجر مغلقًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-003",
+      "phrase-m04-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-010",
@@ -2369,15 +2516,17 @@
     "meaning_ar": "حقًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: حقًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Do you really like it?",
-    "example_ar": "مثال يوضح استعمال «حقًا» في سياق الوحدة.",
+    "example_ar": "هل يعجبك فعلًا؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-003",
+      "phrase-m04-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-011",
@@ -2403,15 +2552,17 @@
     "meaning_ar": "لماذا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: لماذا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Why are you learning English?",
-    "example_ar": "مثال يوضح استعمال «لماذا» في سياق الوحدة.",
+    "example_ar": "لماذا تتعلم الإنجليزية؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-003",
+      "phrase-m04-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-012",
@@ -2437,15 +2588,19 @@
     "meaning_ar": "ماذا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ماذا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "What do you need?",
-    "example_ar": "مثال يوضح استعمال «ماذا» في سياق الوحدة.",
+    "example_ar": "ماذا تحتاج؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "dialogue-m04-003",
+      "phrase-m04-003",
+      "phrase-m04-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-013",
@@ -2471,15 +2626,17 @@
     "meaning_ar": "أين",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أين. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Where does she work?",
-    "example_ar": "مثال يوضح استعمال «أين» في سياق الوحدة.",
+    "example_ar": "أين تعمل؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "phrase-m04-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-014",
@@ -2505,15 +2662,17 @@
     "meaning_ar": "متى",
     "explanation_ar_saudi": "المعنى المستخدم هنا: متى. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "When does the meeting start?",
-    "example_ar": "مثال يوضح استعمال «متى» في سياق الوحدة.",
+    "example_ar": "متى يبدأ الاجتماع؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-015",
@@ -2539,15 +2698,17 @@
     "meaning_ar": "من",
     "explanation_ar_saudi": "المعنى المستخدم هنا: من. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Who is your teacher?",
-    "example_ar": "مثال يوضح استعمال «من» في سياق الوحدة.",
+    "example_ar": "من معلمك؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-016",
@@ -2573,15 +2734,17 @@
     "meaning_ar": "كيف",
     "explanation_ar_saudi": "المعنى المستخدم هنا: كيف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "How do you get to work?",
-    "example_ar": "مثال يوضح استعمال «كيف» في سياق الوحدة.",
+    "example_ar": "كيف تصل إلى العمل؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-003",
+      "phrase-m04-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-017",
@@ -2607,15 +2770,17 @@
     "meaning_ar": "أيّ",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أيّ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Which option do you prefer?",
-    "example_ar": "مثال يوضح استعمال «أيّ» في سياق الوحدة.",
+    "example_ar": "أي خيار تفضل؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-002",
+      "phrase-m04-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-018",
@@ -2641,15 +2806,17 @@
     "meaning_ar": "لأن",
     "explanation_ar_saudi": "المعنى المستخدم هنا: لأن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I asked because I was unsure.",
-    "example_ar": "مثال يوضح استعمال «لأن» في سياق الوحدة.",
+    "example_ar": "سألت لأنني لم أكن متأكدًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-003",
+      "phrase-m04-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-019",
@@ -2675,15 +2842,17 @@
     "meaning_ar": "مثال",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مثال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Could you give me an example?",
-    "example_ar": "مثال يوضح استعمال «مثال» في سياق الوحدة.",
+    "example_ar": "هل يمكنك إعطائي مثالًا؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-001",
+      "phrase-m04-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m04-020",
@@ -2709,15 +2878,17 @@
     "meaning_ar": "ملخص",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ملخص. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Could you give me a short summary?",
-    "example_ar": "مثال يوضح استعمال «ملخص» في سياق الوحدة.",
+    "example_ar": "هل يمكنك إعطائي ملخصًا قصيرًا؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M04",
     "recycled_in": [
-      "phrase-m04",
-      "dialogue-m04"
+      "dialogue-m04-003",
+      "phrase-m04-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-001",
@@ -2743,15 +2914,17 @@
     "meaning_ar": "وقت",
     "explanation_ar_saudi": "المعنى المستخدم هنا: وقت. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "What time is the appointment?",
-    "example_ar": "مثال يوضح استعمال «وقت» في سياق الوحدة.",
+    "example_ar": "في أي ساعة الموعد؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-002",
@@ -2777,15 +2950,17 @@
     "meaning_ar": "ساعة جهاز",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ساعة جهاز. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The clock is five minutes fast.",
-    "example_ar": "مثال يوضح استعمال «ساعة جهاز» في سياق الوحدة.",
+    "example_ar": "الساعة متقدمة خمس دقائق.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-003",
@@ -2811,15 +2986,17 @@
     "meaning_ar": "ساعة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ساعة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The trip takes one hour.",
-    "example_ar": "مثال يوضح استعمال «ساعة» في سياق الوحدة.",
+    "example_ar": "تستغرق الرحلة ساعة واحدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-004",
@@ -2845,15 +3022,18 @@
     "meaning_ar": "دقيقة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: دقيقة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Please wait a minute.",
-    "example_ar": "مثال يوضح استعمال «دقيقة» في سياق الوحدة.",
+    "example_ar": "انتظر دقيقة من فضلك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "dialogue-m05-003",
+      "phrase-m05-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-005",
@@ -2879,15 +3059,17 @@
     "meaning_ar": "الظهر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: الظهر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Let's meet at noon.",
-    "example_ar": "مثال يوضح استعمال «الظهر» في سياق الوحدة.",
+    "example_ar": "لنلتقِ عند الظهر.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-006",
@@ -2913,15 +3095,16 @@
     "meaning_ar": "منتصف الليل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: منتصف الليل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The service ends at midnight.",
-    "example_ar": "مثال يوضح استعمال «منتصف الليل» في سياق الوحدة.",
+    "example_ar": "تنتهي الخدمة عند منتصف الليل.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "phrase-m05-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-007",
@@ -2947,15 +3130,17 @@
     "meaning_ar": "تقويم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: تقويم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The appointment is on my calendar.",
-    "example_ar": "مثال يوضح استعمال «تقويم» في سياق الوحدة.",
+    "example_ar": "الموعد مسجّل في تقويمي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-002",
+      "phrase-m05-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-008",
@@ -2981,15 +3166,17 @@
     "meaning_ar": "اليوم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: اليوم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I have two meetings today.",
-    "example_ar": "مثال يوضح استعمال «اليوم» في سياق الوحدة.",
+    "example_ar": "لدي اجتماعان اليوم.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-009",
@@ -3015,15 +3202,18 @@
     "meaning_ar": "غدًا",
     "explanation_ar_saudi": "المعنى المستخدم هنا: غدًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We can meet tomorrow.",
-    "example_ar": "مثال يوضح استعمال «غدًا» في سياق الوحدة.",
+    "example_ar": "يمكننا أن نلتقي غدًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "dialogue-m05-002",
+      "phrase-m05-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-010",
@@ -3049,15 +3239,16 @@
     "meaning_ar": "أمس",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أمس. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The office was closed yesterday.",
-    "example_ar": "مثال يوضح استعمال «أمس» في سياق الوحدة.",
+    "example_ar": "كان المكتب مغلقًا أمس.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "phrase-m05-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-011",
@@ -3083,15 +3274,17 @@
     "meaning_ar": "مبكر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مبكر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I arrived ten minutes early.",
-    "example_ar": "مثال يوضح استعمال «مبكر» في سياق الوحدة.",
+    "example_ar": "وصلت مبكرًا بعشر دقائق.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-012",
@@ -3117,15 +3310,17 @@
     "meaning_ar": "متأخر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: متأخر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Sorry, I am late.",
-    "example_ar": "مثال يوضح استعمال «متأخر» في سياق الوحدة.",
+    "example_ar": "آسف، أنا متأخر.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-003",
+      "phrase-m05-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-013",
@@ -3151,15 +3346,19 @@
     "meaning_ar": "موعد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: موعد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I have a dentist appointment.",
-    "example_ar": "مثال يوضح استعمال «موعد» في سياق الوحدة.",
+    "example_ar": "لدي موعد عند طبيب الأسنان.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-002",
+      "dialogue-m05-003",
+      "phrase-m05-007",
+      "phrase-m05-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-014",
@@ -3185,15 +3384,17 @@
     "meaning_ar": "متاح",
     "explanation_ar_saudi": "المعنى المستخدم هنا: متاح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Are you available after lunch?",
-    "example_ar": "مثال يوضح استعمال «متاح» في سياق الوحدة.",
+    "example_ar": "هل أنت متاح بعد الغداء؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-002",
+      "phrase-m05-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-015",
@@ -3219,15 +3420,17 @@
     "meaning_ar": "مشغول",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مشغول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "She is busy until three.",
-    "example_ar": "مثال يوضح استعمال «مشغول» في سياق الوحدة.",
+    "example_ar": "هي مشغولة حتى الثالثة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-002",
+      "phrase-m05-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-016",
@@ -3253,15 +3456,20 @@
     "meaning_ar": "جدول",
     "explanation_ar_saudi": "المعنى المستخدم هنا: جدول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My schedule is full today.",
-    "example_ar": "مثال يوضح استعمال «جدول» في سياق الوحدة.",
+    "example_ar": "جدولي ممتلئ اليوم.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-002",
+      "dialogue-m05-003",
+      "phrase-m05-008",
+      "phrase-m05-011",
+      "phrase-m05-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-017",
@@ -3287,15 +3495,17 @@
     "meaning_ar": "يرتب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يرتب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Let us arrange another appointment.",
-    "example_ar": "مثال يوضح استعمال «يرتب» في سياق الوحدة.",
+    "example_ar": "لنرتب موعدًا آخر.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-003",
+      "phrase-m05-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-018",
@@ -3321,15 +3531,17 @@
     "meaning_ar": "يؤكد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يؤكد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Please confirm the date by email.",
-    "example_ar": "مثال يوضح استعمال «يؤكد» في سياق الوحدة.",
+    "example_ar": "يرجى تأكيد التاريخ بالبريد الإلكتروني.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-003",
+      "phrase-m05-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-019",
@@ -3355,15 +3567,18 @@
     "meaning_ar": "اجتماع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: اجتماع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The meeting starts at nine.",
-    "example_ar": "مثال يوضح استعمال «اجتماع» في سياق الوحدة.",
+    "example_ar": "يبدأ الاجتماع الساعة التاسعة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-001",
+      "phrase-m05-003",
+      "phrase-m05-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m05-020",
@@ -3389,15 +3604,17 @@
     "meaning_ar": "تحديث",
     "explanation_ar_saudi": "المعنى المستخدم هنا: تحديث. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I received an update about the meeting.",
-    "example_ar": "مثال يوضح استعمال «تحديث» في سياق الوحدة.",
+    "example_ar": "وصلني تحديث بخصوص الاجتماع.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M05",
     "recycled_in": [
-      "phrase-m05",
-      "dialogue-m05"
+      "dialogue-m05-003",
+      "phrase-m05-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-001",
@@ -3423,15 +3640,17 @@
     "meaning_ar": "سعر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: سعر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The price includes tax.",
-    "example_ar": "مثال يوضح استعمال «سعر» في سياق الوحدة.",
+    "example_ar": "السعر يشمل الضريبة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-001",
+      "phrase-m06-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-002",
@@ -3457,15 +3676,17 @@
     "meaning_ar": "يكلّف",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يكلّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "How much does delivery cost?",
-    "example_ar": "مثال يوضح استعمال «يكلّف» في سياق الوحدة.",
+    "example_ar": "كم يكلف التوصيل؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-001",
+      "phrase-m06-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-003",
@@ -3491,15 +3712,17 @@
     "meaning_ar": "نقد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: نقد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Can I pay in cash?",
-    "example_ar": "مثال يوضح استعمال «نقد» في سياق الوحدة.",
+    "example_ar": "هل يمكنني الدفع نقدًا؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-001",
+      "phrase-m06-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-004",
@@ -3525,15 +3748,17 @@
     "meaning_ar": "بطاقة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: بطاقة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I will pay by card.",
-    "example_ar": "مثال يوضح استعمال «بطاقة» في سياق الوحدة.",
+    "example_ar": "سأدفع بالبطاقة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-001",
+      "phrase-m06-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-005",
@@ -3559,15 +3784,18 @@
     "meaning_ar": "إيصال",
     "explanation_ar_saudi": "المعنى المستخدم هنا: إيصال. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Could I have the receipt?",
-    "example_ar": "مثال يوضح استعمال «إيصال» في سياق الوحدة.",
+    "example_ar": "هل يمكنني الحصول على الإيصال؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-001",
+      "dialogue-m06-003",
+      "phrase-m06-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-006",
@@ -3593,15 +3821,18 @@
     "meaning_ar": "مقاس",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مقاس. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Do you have this in a larger size?",
-    "example_ar": "مثال يوضح استعمال «مقاس» في سياق الوحدة.",
+    "example_ar": "هل لديكم هذا بمقاس أكبر؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-002",
+      "dialogue-m06-003",
+      "phrase-m06-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-007",
@@ -3627,15 +3858,16 @@
     "meaning_ar": "لون",
     "explanation_ar_saudi": "المعنى المستخدم هنا: لون. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Which color would you like?",
-    "example_ar": "مثال يوضح استعمال «لون» في سياق الوحدة.",
+    "example_ar": "أي لون تريد؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "phrase-m06-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-008",
@@ -3661,15 +3893,17 @@
     "meaning_ar": "رخيص",
     "explanation_ar_saudi": "المعنى المستخدم هنا: رخيص. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "This option is cheaper.",
-    "example_ar": "مثال يوضح استعمال «رخيص» في سياق الوحدة.",
+    "example_ar": "هذا الخيار أرخص.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-002",
+      "phrase-m06-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-009",
@@ -3695,15 +3929,17 @@
     "meaning_ar": "غالي",
     "explanation_ar_saudi": "المعنى المستخدم هنا: غالي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "That jacket is too expensive.",
-    "example_ar": "مثال يوضح استعمال «غالي» في سياق الوحدة.",
+    "example_ar": "تلك السترة غالية جدًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-002",
+      "phrase-m06-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-010",
@@ -3729,15 +3965,17 @@
     "meaning_ar": "الباقي",
     "explanation_ar_saudi": "المعنى المستخدم هنا: الباقي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Here is your change.",
-    "example_ar": "مثال يوضح استعمال «الباقي» في سياق الوحدة.",
+    "example_ar": "تفضل الباقي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-001",
+      "phrase-m06-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-011",
@@ -3763,15 +4001,17 @@
     "meaning_ar": "متجر",
     "explanation_ar_saudi": "المعنى المستخدم هنا: متجر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The store closes at ten.",
-    "example_ar": "مثال يوضح استعمال «متجر» في سياق الوحدة.",
+    "example_ar": "يغلق المتجر الساعة العاشرة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "phrase-m06-006",
+      "phrase-m06-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-012",
@@ -3797,15 +4037,16 @@
     "meaning_ar": "عميل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: عميل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The customer needs help.",
-    "example_ar": "مثال يوضح استعمال «عميل» في سياق الوحدة.",
+    "example_ar": "العميل يحتاج مساعدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "phrase-m06-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-013",
@@ -3831,15 +4072,17 @@
     "meaning_ar": "موظف صندوق",
     "explanation_ar_saudi": "المعنى المستخدم هنا: موظف صندوق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Please ask the cashier.",
-    "example_ar": "مثال يوضح استعمال «موظف صندوق» في سياق الوحدة.",
+    "example_ar": "اسأل موظف الصندوق من فضلك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-002",
+      "phrase-m06-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-014",
@@ -3865,15 +4108,17 @@
     "meaning_ar": "يطلب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يطلب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I would like to order lunch.",
-    "example_ar": "مثال يوضح استعمال «يطلب» في سياق الوحدة.",
+    "example_ar": "أود أن أطلب الغداء.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-002",
+      "phrase-m06-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-015",
@@ -3899,15 +4144,16 @@
     "meaning_ar": "قائمة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: قائمة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "May I see the menu?",
-    "example_ar": "مثال يوضح استعمال «قائمة» في سياق الوحدة.",
+    "example_ar": "هل يمكنني رؤية القائمة؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "phrase-m06-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-016",
@@ -3933,15 +4179,17 @@
     "meaning_ar": "خدمة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: خدمة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The service was quick.",
-    "example_ar": "مثال يوضح استعمال «خدمة» في سياق الوحدة.",
+    "example_ar": "كانت الخدمة سريعة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-003",
+      "phrase-m06-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-017",
@@ -3967,15 +4215,17 @@
     "meaning_ar": "يرجع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يرجع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Can I return this item?",
-    "example_ar": "مثال يوضح استعمال «يرجع» في سياق الوحدة.",
+    "example_ar": "هل يمكنني إرجاع هذه القطعة؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-003",
+      "phrase-m06-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-018",
@@ -4001,15 +4251,17 @@
     "meaning_ar": "يستبدل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يستبدل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I need to exchange this shirt.",
-    "example_ar": "مثال يوضح استعمال «يستبدل» في سياق الوحدة.",
+    "example_ar": "أحتاج إلى استبدال هذا القميص.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-003",
+      "phrase-m06-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-019",
@@ -4035,15 +4287,17 @@
     "meaning_ar": "استرداد المبلغ",
     "explanation_ar_saudi": "المعنى المستخدم هنا: استرداد المبلغ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The store gave me a refund.",
-    "example_ar": "مثال يوضح استعمال «استرداد المبلغ» في سياق الوحدة.",
+    "example_ar": "أعاد لي المتجر المبلغ.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-003",
+      "phrase-m06-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m06-020",
@@ -4069,15 +4323,17 @@
     "meaning_ar": "المجموع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: المجموع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "What is the total, please?",
-    "example_ar": "مثال يوضح استعمال «المجموع» في سياق الوحدة.",
+    "example_ar": "كم المجموع من فضلك؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M06",
     "recycled_in": [
-      "phrase-m06",
-      "dialogue-m06"
+      "dialogue-m06-002",
+      "phrase-m06-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-001",
@@ -4103,15 +4359,18 @@
     "meaning_ar": "يسار",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يسار. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Turn left after the bank.",
-    "example_ar": "مثال يوضح استعمال «يسار» في سياق الوحدة.",
+    "example_ar": "انعطف يسارًا بعد البنك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "dialogue-m07-002",
+      "phrase-m07-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-002",
@@ -4137,15 +4396,19 @@
     "meaning_ar": "يمين",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يمين. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The hotel is on your right.",
-    "example_ar": "مثال يوضح استعمال «يمين» في سياق الوحدة.",
+    "example_ar": "الفندق على يمينك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "dialogue-m07-003",
+      "phrase-m07-001",
+      "phrase-m07-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-003",
@@ -4171,15 +4434,18 @@
     "meaning_ar": "على طول",
     "explanation_ar_saudi": "المعنى المستخدم هنا: على طول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Go straight for two blocks.",
-    "example_ar": "مثال يوضح استعمال «على طول» في سياق الوحدة.",
+    "example_ar": "امشِ على طول مسافة شارعين.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "dialogue-m07-002",
+      "phrase-m07-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-004",
@@ -4205,15 +4471,18 @@
     "meaning_ar": "قريب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: قريب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The station is near the mall.",
-    "example_ar": "مثال يوضح استعمال «قريب» في سياق الوحدة.",
+    "example_ar": "المحطة قريبة من المركز التجاري.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "dialogue-m07-003",
+      "phrase-m07-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-005",
@@ -4239,15 +4508,17 @@
     "meaning_ar": "بعيد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: بعيد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Is the airport far from here?",
-    "example_ar": "مثال يوضح استعمال «بعيد» في سياق الوحدة.",
+    "example_ar": "هل المطار بعيد من هنا؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "phrase-m07-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-006",
@@ -4273,15 +4544,19 @@
     "meaning_ar": "زاوية",
     "explanation_ar_saudi": "المعنى المستخدم هنا: زاوية. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The café is on the corner.",
-    "example_ar": "مثال يوضح استعمال «زاوية» في سياق الوحدة.",
+    "example_ar": "المقهى عند الزاوية.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "dialogue-m07-002",
+      "dialogue-m07-003",
+      "phrase-m07-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-007",
@@ -4307,15 +4582,17 @@
     "meaning_ar": "إشارة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: إشارة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Turn right at the traffic light.",
-    "example_ar": "مثال يوضح استعمال «إشارة» في سياق الوحدة.",
+    "example_ar": "انعطف يمينًا عند إشارة المرور.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "phrase-m07-004"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-008",
@@ -4341,15 +4618,19 @@
     "meaning_ar": "محطة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: محطة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Which bus goes to the station?",
-    "example_ar": "مثال يوضح استعمال «محطة» في سياق الوحدة.",
+    "example_ar": "أي حافلة تذهب إلى المحطة؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "dialogue-m07-003",
+      "phrase-m07-005",
+      "phrase-m07-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-009",
@@ -4375,15 +4656,17 @@
     "meaning_ar": "مطار",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مطار. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "How long does it take to get to the airport?",
-    "example_ar": "مثال يوضح استعمال «مطار» في سياق الوحدة.",
+    "example_ar": "كم يستغرق الوصول إلى المطار؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-002",
+      "phrase-m07-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-010",
@@ -4409,15 +4692,17 @@
     "meaning_ar": "فندق",
     "explanation_ar_saudi": "المعنى المستخدم هنا: فندق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Our hotel is near the metro.",
-    "example_ar": "مثال يوضح استعمال «فندق» في سياق الوحدة.",
+    "example_ar": "فندقنا قريب من المترو.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-003",
+      "phrase-m07-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-011",
@@ -4443,15 +4728,17 @@
     "meaning_ar": "تذكرة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: تذكرة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I need a round-trip ticket.",
-    "example_ar": "مثال يوضح استعمال «تذكرة» في سياق الوحدة.",
+    "example_ar": "أحتاج تذكرة ذهاب وعودة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-002",
+      "phrase-m07-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-012",
@@ -4477,15 +4764,17 @@
     "meaning_ar": "جواز",
     "explanation_ar_saudi": "المعنى المستخدم هنا: جواز. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Keep your passport with you.",
-    "example_ar": "مثال يوضح استعمال «جواز» في سياق الوحدة.",
+    "example_ar": "احتفظ بجواز سفرك معك.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-002",
+      "phrase-m07-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-013",
@@ -4511,15 +4800,17 @@
     "meaning_ar": "أمتعة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: أمتعة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "My luggage is heavy.",
-    "example_ar": "مثال يوضح استعمال «أمتعة» في سياق الوحدة.",
+    "example_ar": "أمتعتي ثقيلة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-002",
+      "phrase-m07-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-014",
@@ -4545,15 +4836,17 @@
     "meaning_ar": "حافلة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: حافلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "We can take the bus.",
-    "example_ar": "مثال يوضح استعمال «حافلة» في سياق الوحدة.",
+    "example_ar": "يمكننا أن نأخذ الحافلة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "phrase-m07-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-015",
@@ -4579,15 +4872,17 @@
     "meaning_ar": "قطار",
     "explanation_ar_saudi": "المعنى المستخدم هنا: قطار. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The train leaves at six.",
-    "example_ar": "مثال يوضح استعمال «قطار» في سياق الوحدة.",
+    "example_ar": "يغادر القطار الساعة السادسة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "phrase-m07-008",
+      "phrase-m07-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-016",
@@ -4613,15 +4908,18 @@
     "meaning_ar": "مسار",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مسار. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "This route goes to the airport.",
-    "example_ar": "مثال يوضح استعمال «مسار» في سياق الوحدة.",
+    "example_ar": "هذا المسار يؤدي إلى المطار.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-003",
+      "phrase-m07-010",
+      "phrase-m07-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-017",
@@ -4647,15 +4945,17 @@
     "meaning_ar": "خريطة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: خريطة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Can you show me on the map?",
-    "example_ar": "مثال يوضح استعمال «خريطة» في سياق الوحدة.",
+    "example_ar": "هل يمكنك أن تريني على الخريطة؟",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-003",
+      "phrase-m07-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-018",
@@ -4681,15 +4981,18 @@
     "meaning_ar": "مدخل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مدخل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The entrance is around the corner.",
-    "example_ar": "مثال يوضح استعمال «مدخل» في سياق الوحدة.",
+    "example_ar": "المدخل بعد الزاوية.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-002",
+      "dialogue-m07-003",
+      "phrase-m07-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-019",
@@ -4715,15 +5018,18 @@
     "meaning_ar": "مخرج",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مخرج. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Use the next exit.",
-    "example_ar": "مثال يوضح استعمال «مخرج» في سياق الوحدة.",
+    "example_ar": "استخدم المخرج التالي.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-002",
+      "dialogue-m07-003",
+      "phrase-m07-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m07-020",
@@ -4749,15 +5055,18 @@
     "meaning_ar": "يلف",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يلف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Turn right at the roundabout.",
-    "example_ar": "مثال يوضح استعمال «يلف» في سياق الوحدة.",
+    "example_ar": "انعطف يمينًا عند الدوار.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M07",
     "recycled_in": [
-      "phrase-m07",
-      "dialogue-m07"
+      "dialogue-m07-001",
+      "phrase-m07-001",
+      "phrase-m07-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-001",
@@ -4783,15 +5092,17 @@
     "meaning_ar": "حصة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: حصة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Our English class starts soon.",
-    "example_ar": "مثال يوضح استعمال «حصة» في سياق الوحدة.",
+    "example_ar": "تبدأ حصة الإنجليزية قريبًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "phrase-m08-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-002",
@@ -4817,15 +5128,17 @@
     "meaning_ar": "دورة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: دورة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I am taking an online course.",
-    "example_ar": "مثال يوضح استعمال «دورة» في سياق الوحدة.",
+    "example_ar": "أدرس دورة عبر الإنترنت.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "phrase-m08-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-003",
@@ -4851,15 +5164,17 @@
     "meaning_ar": "معلم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: معلم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The teacher explained the task.",
-    "example_ar": "مثال يوضح استعمال «معلم» في سياق الوحدة.",
+    "example_ar": "شرح المعلم المهمة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "phrase-m08-001"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-004",
@@ -4885,15 +5200,17 @@
     "meaning_ar": "طالب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: طالب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Each student has a workbook.",
-    "example_ar": "مثال يوضح استعمال «طالب» في سياق الوحدة.",
+    "example_ar": "لكل طالب كتاب تدريبات.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "phrase-m08-002"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-005",
@@ -4919,15 +5236,17 @@
     "meaning_ar": "مكتب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مكتب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Her office is on the second floor.",
-    "example_ar": "مثال يوضح استعمال «مكتب» في سياق الوحدة.",
+    "example_ar": "مكتبها في الطابق الثاني.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "phrase-m08-003"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-006",
@@ -4953,15 +5272,17 @@
     "meaning_ar": "نقاش",
     "explanation_ar_saudi": "المعنى المستخدم هنا: نقاش. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The discussion starts after the break.",
-    "example_ar": "مثال يوضح استعمال «نقاش» في سياق الوحدة.",
+    "example_ar": "يبدأ النقاش بعد الاستراحة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-002",
+      "phrase-m08-006"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-007",
@@ -4987,15 +5308,20 @@
     "meaning_ar": "مشروع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مشروع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I am working on a new project.",
-    "example_ar": "مثال يوضح استعمال «مشروع» في سياق الوحدة.",
+    "example_ar": "أعمل على مشروع جديد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "dialogue-m08-002",
+      "phrase-m08-004",
+      "phrase-m08-007",
+      "phrase-m08-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-008",
@@ -5021,15 +5347,20 @@
     "meaning_ar": "مهمة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مهمة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "This task takes twenty minutes.",
-    "example_ar": "مثال يوضح استعمال «مهمة» في سياق الوحدة.",
+    "example_ar": "تستغرق هذه المهمة عشرين دقيقة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-001",
+      "dialogue-m08-002",
+      "dialogue-m08-003",
+      "phrase-m08-004",
+      "phrase-m08-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-009",
@@ -5055,15 +5386,17 @@
     "meaning_ar": "مستحق",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مستحق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The project is due Friday.",
-    "example_ar": "مثال يوضح استعمال «مستحق» في سياق الوحدة.",
+    "example_ar": "موعد تسليم المشروع يوم الجمعة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-002",
+      "phrase-m08-007"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-010",
@@ -5089,15 +5422,17 @@
     "meaning_ar": "استراحة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: استراحة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Let us take a short break.",
-    "example_ar": "مثال يوضح استعمال «استراحة» في سياق الوحدة.",
+    "example_ar": "لنأخذ استراحة قصيرة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-011",
@@ -5123,15 +5458,17 @@
     "meaning_ar": "طقس",
     "explanation_ar_saudi": "المعنى المستخدم هنا: طقس. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The weather is pleasant today.",
-    "example_ar": "مثال يوضح استعمال «طقس» في سياق الوحدة.",
+    "example_ar": "الطقس لطيف اليوم.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-005"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-012",
@@ -5157,15 +5494,17 @@
     "meaning_ar": "خطة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: خطة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Our plan is clear.",
-    "example_ar": "مثال يوضح استعمال «خطة» في سياق الوحدة.",
+    "example_ar": "خطتنا واضحة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-012"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-013",
@@ -5191,15 +5530,17 @@
     "meaning_ar": "مفيد",
     "explanation_ar_saudi": "المعنى المستخدم هنا: مفيد. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Your feedback was helpful.",
-    "example_ar": "مثال يوضح استعمال «مفيد» في سياق الوحدة.",
+    "example_ar": "كانت ملاحظاتك مفيدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-002",
+      "phrase-m08-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-014",
@@ -5225,15 +5566,17 @@
     "meaning_ar": "ممتع",
     "explanation_ar_saudi": "المعنى المستخدم هنا: ممتع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The talk was interesting.",
-    "example_ar": "مثال يوضح استعمال «ممتع» في سياق الوحدة.",
+    "example_ar": "كان الحديث ممتعًا.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-002",
+      "phrase-m08-008"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-015",
@@ -5259,15 +5602,17 @@
     "meaning_ar": "صعب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: صعب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "This exercise is difficult.",
-    "example_ar": "مثال يوضح استعمال «صعب» في سياق الوحدة.",
+    "example_ar": "هذا التمرين صعب.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-016",
@@ -5293,15 +5638,17 @@
     "meaning_ar": "سهل",
     "explanation_ar_saudi": "المعنى المستخدم هنا: سهل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "The instructions are easy to follow.",
-    "example_ar": "مثال يوضح استعمال «سهل» في سياق الوحدة.",
+    "example_ar": "التعليمات سهلة الاتباع.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-009"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-017",
@@ -5327,15 +5674,17 @@
     "meaning_ar": "فكرة",
     "explanation_ar_saudi": "المعنى المستخدم هنا: فكرة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "That sounds like a good idea.",
-    "example_ar": "مثال يوضح استعمال «فكرة» في سياق الوحدة.",
+    "example_ar": "تبدو فكرة جيدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-018",
@@ -5361,15 +5710,17 @@
     "meaning_ar": "فريق",
     "explanation_ar_saudi": "المعنى المستخدم هنا: فريق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "Our team works well together.",
-    "example_ar": "مثال يوضح استعمال «فريق» في سياق الوحدة.",
+    "example_ar": "فريقنا يعمل معًا بشكل جيد.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-010"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-019",
@@ -5395,15 +5746,17 @@
     "meaning_ar": "يتعلم",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يتعلم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I want to learn new phrases.",
-    "example_ar": "مثال يوضح استعمال «يتعلم» في سياق الوحدة.",
+    "example_ar": "أريد أن أتعلم عبارات جديدة.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   },
   {
     "id": "vocab-m08-020",
@@ -5429,14 +5782,16 @@
     "meaning_ar": "يتدرّب",
     "explanation_ar_saudi": "المعنى المستخدم هنا: يتدرّب. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.",
     "example_en": "I practice speaking every day.",
-    "example_ar": "مثال يوضح استعمال «يتدرّب» في سياق الوحدة.",
+    "example_ar": "أتدرب على التحدث كل يوم.",
     "usage_note": "يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.",
     "pronunciation_note": "الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.",
     "introduced_in": "M08",
     "recycled_in": [
-      "phrase-m08",
-      "dialogue-m08"
+      "dialogue-m08-003",
+      "phrase-m08-011"
     ],
-    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي."
+    "recycling_purpose": "إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.",
+    "live_tutor_review_status": "pending_native_review",
+    "live_tutor_review_note": "نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط."
   }
 ]

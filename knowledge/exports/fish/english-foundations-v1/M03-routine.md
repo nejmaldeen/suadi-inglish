@@ -1,6 +1,6 @@
 # M03 — الروتين اليومي
 
-> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+> Generated deterministically from `english-foundations-v1` v1.2.0. Local knowledge export only.
 
 ## A1
 
@@ -20,12 +20,14 @@
 - **meaning_ar:** يستيقظ
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يستيقظ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I wake up at six.
-- **example_ar:** مثال يوضح استعمال «يستيقظ» في سياق الوحدة.
+- **example_ar:** أستيقظ الساعة السادسة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-001 · phrase-m03-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-002`
 
@@ -41,12 +43,14 @@
 - **meaning_ar:** يقوم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يقوم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I get up ten minutes later.
-- **example_ar:** مثال يوضح استعمال «يقوم» في سياق الوحدة.
+- **example_ar:** أنهض بعد عشر دقائق.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-001 · phrase-m03-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-003`
 
@@ -62,12 +66,14 @@
 - **meaning_ar:** فطور
 - **explanation_ar_saudi:** المعنى المستخدم هنا: فطور. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I have breakfast at home.
-- **example_ar:** مثال يوضح استعمال «فطور» في سياق الوحدة.
+- **example_ar:** أتناول الفطور في البيت.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-001 · phrase-m03-003 · phrase-m03-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-004`
 
@@ -83,12 +89,14 @@
 - **meaning_ar:** استحمام
 - **explanation_ar_saudi:** المعنى المستخدم هنا: استحمام. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I take a quick shower.
-- **example_ar:** مثال يوضح استعمال «استحمام» في سياق الوحدة.
+- **example_ar:** أستحم استحمامًا سريعًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-001 · phrase-m03-002
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-005`
 
@@ -104,12 +112,14 @@
 - **meaning_ar:** يغادر
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يغادر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** We leave home at seven.
-- **example_ar:** مثال يوضح استعمال «يغادر» في سياق الوحدة.
+- **example_ar:** نغادر البيت الساعة السابعة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-001 · phrase-m03-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-006`
 
@@ -125,12 +135,14 @@
 - **meaning_ar:** يصل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يصل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** She arrives at work early.
-- **example_ar:** مثال يوضح استعمال «يصل» في سياق الوحدة.
+- **example_ar:** تصل إلى العمل مبكرًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-007`
 
@@ -146,12 +158,14 @@
 - **meaning_ar:** يبدأ
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يبدأ. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** The class starts at eight.
-- **example_ar:** مثال يوضح استعمال «يبدأ» في سياق الوحدة.
+- **example_ar:** تبدأ الحصة الساعة الثامنة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-008`
 
@@ -167,12 +181,14 @@
 - **meaning_ar:** ينتهي
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ينتهي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I finish work at four.
-- **example_ar:** مثال يوضح استعمال «ينتهي» في سياق الوحدة.
+- **example_ar:** أنتهي من العمل الساعة الرابعة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-010`
 
@@ -188,12 +204,14 @@
 - **meaning_ar:** يقود
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يقود. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I drive to the office.
-- **example_ar:** مثال يوضح استعمال «يقود» في سياق الوحدة.
+- **example_ar:** أقود سيارتي إلى المكتب.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-011`
 
@@ -209,12 +227,14 @@
 - **meaning_ar:** يمشي
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يمشي. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** We walk to the nearby café.
-- **example_ar:** مثال يوضح استعمال «يمشي» في سياق الوحدة.
+- **example_ar:** نمشي إلى المقهى القريب.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-012`
 
@@ -230,12 +250,14 @@
 - **meaning_ar:** عادةً
 - **explanation_ar_saudi:** المعنى المستخدم هنا: عادةً. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I usually eat lunch at one.
-- **example_ar:** مثال يوضح استعمال «عادةً» في سياق الوحدة.
+- **example_ar:** أتناول الغداء عادةً الساعة الواحدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-013`
 
@@ -251,12 +273,14 @@
 - **meaning_ar:** أحيانًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أحيانًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Sometimes I work from home.
-- **example_ar:** مثال يوضح استعمال «أحيانًا» في سياق الوحدة.
+- **example_ar:** أحيانًا أعمل من البيت.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-002 · phrase-m03-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-014`
 
@@ -272,12 +296,14 @@
 - **meaning_ar:** دائمًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: دائمًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** She always arrives on time.
-- **example_ar:** مثال يوضح استعمال «دائمًا» في سياق الوحدة.
+- **example_ar:** تصل دائمًا في الوقت المحدد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-015`
 
@@ -293,12 +319,14 @@
 - **meaning_ar:** أبدًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أبدًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I never skip breakfast.
-- **example_ar:** مثال يوضح استعمال «أبدًا» في سياق الوحدة.
+- **example_ar:** لا أفوّت الفطور أبدًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-017`
 
@@ -314,12 +342,14 @@
 - **meaning_ar:** نهاية الأسبوع
 - **explanation_ar_saudi:** المعنى المستخدم هنا: نهاية الأسبوع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** We visit family on the weekend.
-- **example_ar:** مثال يوضح استعمال «نهاية الأسبوع» في سياق الوحدة.
+- **example_ar:** نزور العائلة في نهاية الأسبوع.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-018`
 
@@ -335,12 +365,14 @@
 - **meaning_ar:** غداء
 - **explanation_ar_saudi:** المعنى المستخدم هنا: غداء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Lunch is at one thirty.
-- **example_ar:** مثال يوضح استعمال «غداء» في سياق الوحدة.
+- **example_ar:** الغداء الساعة الواحدة والنصف.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-019`
 
@@ -356,12 +388,14 @@
 - **meaning_ar:** عشاء
 - **explanation_ar_saudi:** المعنى المستخدم هنا: عشاء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** We have dinner together.
-- **example_ar:** مثال يوضح استعمال «عشاء» في سياق الوحدة.
+- **example_ar:** نتناول العشاء معًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-020`
 
@@ -377,12 +411,14 @@
 - **meaning_ar:** ينام
 - **explanation_ar_saudi:** المعنى المستخدم هنا: ينام. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I sleep for seven hours.
-- **example_ar:** مثال يوضح استعمال «ينام» في سياق الوحدة.
+- **example_ar:** أنام سبع ساعات.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -403,8 +439,10 @@
 - **target_item_ids:** vocab-m03-001
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-002`
 
@@ -423,8 +461,10 @@
 - **target_item_ids:** vocab-m03-002 · vocab-m03-004
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-003`
 
@@ -443,8 +483,10 @@
 - **target_item_ids:** vocab-m03-003 · vocab-m03-005
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-004`
 
@@ -463,8 +505,10 @@
 - **target_item_ids:** vocab-m03-010
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-005`
 
@@ -483,8 +527,10 @@
 - **target_item_ids:** vocab-m03-011
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -534,11 +580,13 @@
     - **meaning_ar:** نعم، أتناول الفطور قبل أن أغادر.
   - **7**
     - **speaker:** teacher
-    - **display_text:** That is a good start to the day.
-    - **tts_text:** That is a good start to the day.
+    - **display_text:** That's a good start to the day.
+    - **tts_text:** That's a good start to the day.
     - **meaning_ar:** بداية جيدة لليوم.
 - **target_item_ids:** phrase-m03-001 · phrase-m03-002 · phrase-m03-003 · vocab-m03-001 · vocab-m03-002 · vocab-m03-003 · vocab-m03-004 · vocab-m03-005
 - **follow_up:** What do you eat for breakfast?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -555,9 +603,12 @@
 - **wrong:** I have usually breakfast at seven.
 - **correct:** I usually have breakfast at seven.
 - **explanation_ar:** ظرف التكرار مثل usually يأتي قبل الفعل الرئيسي، ولا يُوضع بين الفعل ومفعوله. الموضع الأوسط هو المحايد في الجملة الخبرية العادية؛ ويبقى الموضع النهائي ممكنًا في سياق التوكيد أو المقابلة، فلا يوصف بأنه خطأ مطلق.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I usually have breakfast at seven.
+- **corrective_feedback:** انقل usually إلى ما قبل الفعل الرئيسي: I usually have breakfast at seven.
 - **evidence_scope:** both
-- **target_item_ids:** vocab-m03-012 · vocab-m03-003 · phrase-m03-006
+- **target_item_ids:** vocab-m03-012 · phrase-m03-006 · phrase-m03-009
+- **grounding_note:** phrase-m03-009 يمارس الموضع الصحيح تمامًا: ظرف التكرار قبل الفعل ومفعوله (always have lunch)، وهو التقابل المباشر مع حشر الظرف بين have وbreakfast؛ وvocab-m03-012 وphrase-m03-006 يمارسان الموضع الأوسط نفسه.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m03-002`
 
@@ -565,16 +616,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** routine
 - **formality:** neutral
-- **tags:** routine · common-error · literal-translation
+- **tags:** routine · common-error · subject-verb-agreement
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** subject-verb-agreement
 - **wrong:** He go to work.
 - **correct:** He goes to work.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: He goes to work.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m03-010 · phrase-m03-004
+- **explanation_ar:** مع He/She/It يأخذ الفعل في المضارع البسيط النهاية -es: goes. الخطأ في المطابقة، لا في اختيار الفعل.
+- **corrective_feedback:** أضف -es إلى go مع He: He goes to work.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m03-006 · phrase-m03-004
+- **grounding_note:** مثال vocab-m03-006 يمارس المطابقة نفسها بفاعل مفرد غائب وفي السياق نفسه (She arrives at work early)، وphrase-m03-004 يقابله بصيغة المتكلم (I drive to work).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m03-003`
 
@@ -582,16 +636,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** routine
 - **formality:** neutral
-- **tags:** routine · common-error · grammar
+- **tags:** routine · common-error · redundant-be
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** redundant-be
 - **wrong:** I am go daily.
 - **correct:** I go daily.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I go daily.
-- **evidence_scope:** writing
+- **explanation_ar:** لا يسبق فعل الكينونة am الفعل الرئيسي في المضارع البسيط. الصواب I go، أو I am going إذا أردت المضارع المستمر.
+- **corrective_feedback:** احذف am: I go daily.
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m03-001 · phrase-m03-001
+- **grounding_note:** كلاهما يمارس المضارع البسيط للمتكلم بلا am (I wake up at six).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -606,6 +663,8 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
 - **word:** breakfast
 - **ipa_en_us:** /ˈbrek.fəst/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** B R EH1 K F AH0 S T
 - **sound_focus:** consonant clusters: /kf/ juncture and final /st/
 - **drill_type:** contrast-buildup
@@ -617,6 +676,8 @@
 - **coaching_tip_ar:** قل brek ثم fəst ببطء، ثم صِلهما بلا حركة فاصلة، وحافظ على /st/ كاملة في النهاية.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/breakfast
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m03-002`
 
@@ -628,18 +689,22 @@
 - **evidence_status:** peer_reviewed
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** usually
-- **ipa_en_us:** /ˈjuː.ʒu.ə.li/
+- **ipa_en_us:** /ˈjuː.ʒə.wə.li/
+- **ipa_variants:** /ˈjuː.ʒu.ə.li/ · /ˈjuːʒ.li/
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** Y UW1 ZH AH0 W AH0 L IY0
-- **sound_focus:** word stress
+- **sound_focus:** word stress on the first syllable with reduction
 - **drill_type:** stress-placement
 - **target_words:** usually
 - **minimal_pairs:** —
 - **contrast_drills:** —
-- **stress_drills:** record noun / record verb
-- **saudi_learner_challenge:** قد يتساوى ضغط المقاطع.
-- **coaching_tip_ar:** صفّق مع المقطع المشدد فقط ثم أعد الكلمة طبيعيًا.
+- **stress_drills:** USU-al-ly — الضغط على المقطع الأول · usually / usual — المقطع المشدد نفسه مع اختلاف النهاية
+- **saudi_learner_challenge:** قد يُنقل الضغط إلى مقطع لاحق، وقد تُنطق المقاطع الأربعة بوضوح متساوٍ بدل تخفيف ما بعد الأول.
+- **coaching_tip_ar:** شدد /ˈjuː/ ثم خفّف ما بعده: ˈjuː · ʒə · wə · li.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/usually
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -663,12 +728,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** رحلة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: رحلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My journey to work is short.
-- **example_ar:** مثال يوضح استعمال «رحلة» في سياق الوحدة.
+- **example_ar:** رحلتي إلى العمل قصيرة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m03-016`
 
@@ -684,12 +751,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** يوم عمل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يوم عمل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My weekday routine is simple.
-- **example_ar:** مثال يوضح استعمال «يوم عمل» في سياق الوحدة.
+- **example_ar:** روتيني في أيام العمل بسيط.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M03
-- **recycled_in:** phrase-m03 · dialogue-m03
+- **recycled_in:** dialogue-m03-003 · phrase-m03-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -710,8 +779,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-012 · vocab-m03-006
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-007`
 
@@ -730,8 +801,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-007 · vocab-m03-003 · vocab-m03-008
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-008`
 
@@ -750,8 +823,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-013
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-009`
 
@@ -770,8 +845,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-014 · vocab-m03-018
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -831,42 +908,50 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** أمشي إلى المنزل بعد العمل.
 - **target_item_ids:** phrase-m03-004 · phrase-m03-005 · phrase-m03-006 · phrase-m03-007 · phrase-m03-008 · vocab-m03-006 · vocab-m03-007 · vocab-m03-008 · vocab-m03-010 · vocab-m03-011 · vocab-m03-012 · vocab-m03-013
 - **follow_up:** Is the bus faster than driving?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
 #### `error-m03-004`
 
 - **id:** `error-m03-004`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
 - **intent:** routine
 - **formality:** neutral
-- **tags:** routine · common-error · grammar
+- **tags:** routine · common-error · collocation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** collocation
 - **wrong:** I take breakfast.
 - **correct:** I have breakfast.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I have breakfast.
-- **evidence_scope:** writing
+- **explanation_ar:** الوجبات في الإنجليزية الأمريكية تقترن بالفعل have (أو eat) لا بالفعل take. التركيب سليم نحويًا لكنه غير مستعمل.
+- **corrective_feedback:** استبدل take بـ have: I have breakfast.
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m03-003 · phrase-m03-003
+- **grounding_note:** كلاهما يمارس الاقتران الصحيح have + breakfast.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m03-005`
 
 - **id:** `error-m03-005`
-- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
+- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
 - **intent:** routine
 - **formality:** neutral
-- **tags:** routine · common-error · grammar
+- **tags:** routine · common-error · preposition
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** preposition
 - **wrong:** I return to home.
 - **correct:** I return home.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I return home.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m03-011 · phrase-m03-005
+- **explanation_ar:** كلمة home بعد أفعال الحركة تعمل عمل الظرف، فلا يسبقها to. قارن: go home، come home، walk home.
+- **corrective_feedback:** احذف to قبل home: I return home.
+- **evidence_scope:** both
+- **target_item_ids:** vocab-m03-005 · phrase-m03-005
+- **grounding_note:** كلاهما يستعمل home بلا حرف جر بعد فعل الحركة (leave home / walk home).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -880,18 +965,22 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_status:** peer_reviewed
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** work
-- **ipa_en_us:** /wɝk/
+- **ipa_en_us:** /wɝːk/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** W ER1 K
-- **sound_focus:** General American /r/
-- **drill_type:** contrast-buildup
+- **sound_focus:** the r-colored vowel /ɝː/
+- **drill_type:** minimal-pair
 - **target_words:** work
-- **minimal_pairs:** —
-- **contrast_drills:** work / woke
+- **minimal_pairs:** work / woke
+- **contrast_drills:** —
 - **stress_drills:** —
-- **saudi_learner_challenge:** يتطلب /r/ الأمريكي بقاء اللسان بعيدًا عن سقف الفم.
-- **coaching_tip_ar:** لا تدحرج الراء؛ اسحب اللسان للخلف قليلًا.
+- **saudi_learner_challenge:** الحركة الملونة بالراء /ɝː/ ليست في العربية، وقد تُستبدل بحركة عادية أو براء مدحرجة.
+- **coaching_tip_ar:** لا تدحرج الراء؛ اسحب اللسان للخلف وأبقِه بعيدًا عن سقف الفم طوال الحركة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/work
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m03-004`
 
@@ -904,6 +993,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
 - **word:** asked
 - **ipa_en_us:** /æskt/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** AE1 S K T
 - **sound_focus:** -ed ending and final cluster
 - **drill_type:** contrast-buildup
@@ -915,6 +1006,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** قل /ask/ ثم أضف /t/ مباشرة بلا مقطع إضافي.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/asked
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -945,8 +1038,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-016 · vocab-m03-017
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-011`
 
@@ -965,8 +1060,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-015 · vocab-m03-019
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m03-012`
 
@@ -985,8 +1082,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m03-020 · vocab-m03-009
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M03
-- **recycled_in:** dialogue-m03
+- **recycled_in:** dialogue-m03-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -1011,9 +1110,9 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** هل يتغير روتينك في نهاية الأسبوع؟
   - **2**
     - **speaker:** learner
-    - **display_text:** Yes. My weekday routine changes on the weekend.
-    - **tts_text:** Yes. My weekday routine changes on the weekend.
-    - **meaning_ar:** نعم. يتغير روتين أيام العمل في نهاية الأسبوع.
+    - **display_text:** It does. My weekday routine changes on the weekend.
+    - **tts_text:** It does. My weekday routine changes on the weekend.
+    - **meaning_ar:** نعم يتغير. يتغير روتين أيام العمل في نهاية الأسبوع.
   - **3**
     - **speaker:** teacher
     - **display_text:** In what way?
@@ -1046,6 +1145,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** لأنني أحتاج نومًا كافيًا قبل رحلة طويلة. غالبًا نقود إلى الطائف يوم الجمعة.
 - **target_item_ids:** phrase-m03-009 · phrase-m03-010 · phrase-m03-011 · phrase-m03-012 · vocab-m03-009 · vocab-m03-014 · vocab-m03-015 · vocab-m03-016 · vocab-m03-017 · vocab-m03-018 · vocab-m03-019 · vocab-m03-020
 - **follow_up:** How long is the drive to Taif?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -1061,10 +1162,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **error_type:** past-tense
 - **wrong:** Yesterday I go to bed at eleven.
 - **correct:** Yesterday I went to bed at eleven.
-- **explanation_ar:** وجود yesterday يضع الحدث في الماضي، لذلك استخدم صيغة الماضي.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Yesterday I went to bed at eleven.
+- **explanation_ar:** كلمة Yesterday تضع الحدث في الماضي، فيجب أن يتحول go إلى went. المشكلة في زمن الفعل لا في ترتيب الجملة.
+- **corrective_feedback:** حوّل go إلى went مع Yesterday: Yesterday I went to bed at eleven.
 - **evidence_scope:** both
-- **target_item_ids:** vocab-m03-020 · phrase-m03-012
+- **target_item_ids:** dialogue-m03-003
+- **grounding_note:** dialogue-m03-003 يمارس التعبير نفسه go to bed في المضارع ضمن حديث عن العادة، فالتقابل بينه وبين المثال المصحح يبيّن أن Yesterday وحدها هي التي تفرض went. لا يوجد داخل M03 عنصر معتمد يمارس الماضي البسيط، وهذا دَين مسجل.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -1079,6 +1183,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALYAMI-ALATHWARY-2021-CLUSTERS supports the Saudi-learner challenge category.
 - **word:** world
 - **ipa_en_us:** /wɝːld/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** W ER1 L D
 - **sound_focus:** final consonant cluster
 - **drill_type:** minimal-pair
@@ -1090,6 +1196,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** ابنِ النهاية تدريجيًا: /wɝ/ ثم /wɝl/ ثم /wɝld/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/world
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 

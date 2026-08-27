@@ -1,6 +1,6 @@
 # M01 — التحية والتعارف
 
-> Generated deterministically from `english-foundations-v1` v1.1.0. Local knowledge export only.
+> Generated deterministically from `english-foundations-v1` v1.2.0. Local knowledge export only.
 
 ## A1
 
@@ -20,12 +20,14 @@
 - **meaning_ar:** مرحبًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مرحبًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Hello, I am Noura.
-- **example_ar:** مثال يوضح استعمال «مرحبًا» في سياق الوحدة.
+- **example_ar:** مرحبًا، أنا نورة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-003 · phrase-m01-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-002`
 
@@ -41,12 +43,14 @@
 - **meaning_ar:** أهلًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أهلًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Hi, my name is Saad.
-- **example_ar:** مثال يوضح استعمال «أهلًا» في سياق الوحدة.
+- **example_ar:** أهلًا، اسمي سعد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · phrase-m01-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-003`
 
@@ -62,12 +66,14 @@
 - **meaning_ar:** صباح
 - **explanation_ar_saudi:** المعنى المستخدم هنا: صباح. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Good morning, Mr Lee.
-- **example_ar:** مثال يوضح استعمال «صباح» في سياق الوحدة.
+- **example_ar:** صباح الخير يا سيد لي.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** phrase-m01-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-004`
 
@@ -83,12 +89,14 @@
 - **meaning_ar:** بعد الظهر
 - **explanation_ar_saudi:** المعنى المستخدم هنا: بعد الظهر. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Good afternoon, everyone.
-- **example_ar:** مثال يوضح استعمال «بعد الظهر» في سياق الوحدة.
+- **example_ar:** مساء الخير للجميع.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-002 · phrase-m01-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-005`
 
@@ -104,12 +112,14 @@
 - **meaning_ar:** مساء
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مساء. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Good evening, welcome to Riyadh.
-- **example_ar:** مثال يوضح استعمال «مساء» في سياق الوحدة.
+- **example_ar:** مساء الخير، أهلًا بك في الرياض.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-003 · phrase-m01-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-006`
 
@@ -125,12 +135,14 @@
 - **meaning_ar:** مع السلامة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مع السلامة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Goodbye, see you tomorrow.
-- **example_ar:** مثال يوضح استعمال «مع السلامة» في سياق الوحدة.
+- **example_ar:** مع السلامة، أراك غدًا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-007`
 
@@ -146,12 +158,14 @@
 - **meaning_ar:** اسم
 - **explanation_ar_saudi:** المعنى المستخدم هنا: اسم. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** What is your name?
-- **example_ar:** مثال يوضح استعمال «اسم» في سياق الوحدة.
+- **example_ar:** ما اسمك؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-003 · phrase-m01-001 · phrase-m01-005 · phrase-m01-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-008`
 
@@ -167,12 +181,14 @@
 - **meaning_ar:** يتعرّف
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يتعرّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** It is nice to meet you.
-- **example_ar:** مثال يوضح استعمال «يتعرّف» في سياق الوحدة.
+- **example_ar:** سعيد بلقائك.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-002 · dialogue-m01-003 · phrase-m01-002 · phrase-m01-010
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-009`
 
@@ -188,12 +204,14 @@
 - **meaning_ar:** أهلًا
 - **explanation_ar_saudi:** المعنى المستخدم هنا: أهلًا. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Welcome to our office.
-- **example_ar:** مثال يوضح استعمال «أهلًا» في سياق الوحدة.
+- **example_ar:** أهلًا بك في مكتبنا.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-002 · phrase-m01-009
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-010`
 
@@ -209,12 +227,14 @@
 - **meaning_ar:** من
 - **explanation_ar_saudi:** المعنى المستخدم هنا: من. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I am from Jeddah.
-- **example_ar:** مثال يوضح استعمال «من» في سياق الوحدة.
+- **example_ar:** أنا من جدة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-002 · phrase-m01-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-011`
 
@@ -230,12 +250,14 @@
 - **meaning_ar:** يسكن
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يسكن. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** I live in Dammam.
-- **example_ar:** مثال يوضح استعمال «يسكن» في سياق الوحدة.
+- **example_ar:** أسكن في الدمام.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-002 · phrase-m01-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-012`
 
@@ -251,12 +273,14 @@
 - **meaning_ar:** مدينة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: مدينة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Riyadh is a large city.
-- **example_ar:** مثال يوضح استعمال «مدينة» في سياق الوحدة.
+- **example_ar:** الرياض مدينة كبيرة.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-002 · phrase-m01-004
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-013`
 
@@ -272,12 +296,14 @@
 - **meaning_ar:** دولة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: دولة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Which country are you from?
-- **example_ar:** مثال يوضح استعمال «دولة» في سياق الوحدة.
+- **example_ar:** من أي دولة أنت؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** phrase-m01-003
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-014`
 
@@ -293,12 +319,14 @@
 - **meaning_ar:** الاسم الأول
 - **explanation_ar_saudi:** المعنى المستخدم هنا: الاسم الأول. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My first name is Faisal.
-- **example_ar:** مثال يوضح استعمال «الاسم الأول» في سياق الوحدة.
+- **example_ar:** اسمي الأول فيصل.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** phrase-m01-005
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-015`
 
@@ -314,12 +342,14 @@
 - **meaning_ar:** اسم العائلة
 - **explanation_ar_saudi:** المعنى المستخدم هنا: اسم العائلة. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** My last name is Alqahtani.
-- **example_ar:** مثال يوضح استعمال «اسم العائلة» في سياق الوحدة.
+- **example_ar:** اسم عائلتي القحطاني.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-002 · phrase-m01-006
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-016`
 
@@ -335,12 +365,14 @@
 - **meaning_ar:** يتهجّى
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يتهجّى. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Could you spell that, please?
-- **example_ar:** مثال يوضح استعمال «يتهجّى» في سياق الوحدة.
+- **example_ar:** هل يمكنك تهجئة ذلك من فضلك؟
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-002 · dialogue-m01-003 · phrase-m01-012
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-019`
 
@@ -356,12 +388,14 @@
 - **meaning_ar:** صديق
 - **explanation_ar_saudi:** المعنى المستخدم هنا: صديق. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** This is my friend Omar.
-- **example_ar:** مثال يوضح استعمال «صديق» في سياق الوحدة.
+- **example_ar:** هذا صديقي عمر.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** phrase-m01-008
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `vocab-m01-020`
 
@@ -377,12 +411,14 @@
 - **meaning_ar:** يعرّف
 - **explanation_ar_saudi:** المعنى المستخدم هنا: يعرّف. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Let me introduce my sister.
-- **example_ar:** مثال يوضح استعمال «يعرّف» في سياق الوحدة.
+- **example_ar:** دعني أعرّفك بأختي.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-002 · phrase-m01-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -403,8 +439,10 @@
 - **target_item_ids:** vocab-m01-001 · vocab-m01-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-002`
 
@@ -423,8 +461,10 @@
 - **target_item_ids:** vocab-m01-008
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-001 · dialogue-m01-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-003`
 
@@ -443,8 +483,10 @@
 - **target_item_ids:** vocab-m01-010 · vocab-m01-013
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-001
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-004`
 
@@ -463,8 +505,10 @@
 - **target_item_ids:** vocab-m01-003 · vocab-m01-011 · vocab-m01-012
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-005`
 
@@ -483,8 +527,10 @@
 - **target_item_ids:** vocab-m01-002 · vocab-m01-014 · vocab-m01-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -529,13 +575,13 @@
     - **meaning_ar:** أنا من جدة، لكنني أسكن في الرياض الآن.
   - **6**
     - **speaker:** learner
-    - **display_text:** Welcome. It's a big city.
-    - **tts_text:** Welcome. It's a big city.
-    - **meaning_ar:** أهلًا بك. إنها مدينة كبيرة.
+    - **display_text:** Welcome to Riyadh, then. It's a big city, but you'll like it.
+    - **tts_text:** Welcome to Riyadh, then. It's a big city, but you'll like it.
+    - **meaning_ar:** أهلًا بك في الرياض إذًا. إنها مدينة كبيرة، لكنها ستعجبك.
   - **7**
     - **speaker:** teacher
-    - **display_text:** Thank you. See you in class tomorrow.
-    - **tts_text:** Thank you. See you in class tomorrow.
+    - **display_text:** Thanks. See you in class tomorrow.
+    - **tts_text:** Thanks. See you in class tomorrow.
     - **meaning_ar:** شكرًا. أراك في الحصة غدًا.
   - **8**
     - **speaker:** learner
@@ -544,6 +590,8 @@
     - **meaning_ar:** إلى اللقاء يا أمل.
 - **target_item_ids:** phrase-m01-001 · phrase-m01-002 · phrase-m01-003 · vocab-m01-001 · vocab-m01-002 · vocab-m01-006 · vocab-m01-007 · vocab-m01-008 · vocab-m01-009 · vocab-m01-010 · vocab-m01-011 · vocab-m01-012
 - **follow_up:** See you in class tomorrow.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -553,16 +601,19 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** greetings
 - **formality:** neutral
-- **tags:** greetings · common-error · grammar
+- **tags:** greetings · common-error · copula-be
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** copula-be
 - **wrong:** My name Ahmed.
 - **correct:** My name is Ahmed.
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My name is Ahmed.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m01-007 · phrase-m01-001
+- **explanation_ar:** الجملة الاسمية تصح في العربية بلا فعل، لكن الإنجليزية تحتاج فعل الكينونة. هنا سقط is بين الفاعل My name والخبر Ahmed.
+- **corrective_feedback:** أضف is بين My name و Ahmed: My name is Ahmed.
+- **evidence_scope:** both
+- **target_item_ids:** phrase-m01-001 · dialogue-m01-001
+- **grounding_note:** phrase-m01-001 هو الجملة المصححة نفسها بصيغة أخرى (Hello, my name is Amal)، وdialogue-m01-001 ينطقها داخل تعارف حقيقي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m01-002`
 
@@ -570,33 +621,39 @@
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** greetings
 - **formality:** neutral
-- **tags:** greetings · common-error · literal-translation
+- **tags:** greetings · common-error · redundant-be
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** literal-translation
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** redundant-be
 - **wrong:** I am come from Riyadh.
 - **correct:** I come from Riyadh.
-- **explanation_ar:** الترجمة الحرفية تنقل تركيبًا عربيًا غير طبيعي إلى الإنجليزية؛ استخدم التعبير الإنجليزي المتعارف عليه.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: I come from Riyadh.
-- **evidence_scope:** writing
-- **target_item_ids:** vocab-m01-010 · phrase-m01-003
+- **explanation_ar:** لا يجتمع فعل الكينونة am مع فعل رئيسي في المضارع البسيط. إما I am from Riyadh وإما I come from Riyadh، ولا تُجمع الصيغتان.
+- **corrective_feedback:** احذف am واترك الفعل الرئيسي وحده: I come from Riyadh.
+- **evidence_scope:** both
+- **target_item_ids:** phrase-m01-004 · dialogue-m01-001
+- **grounding_note:** phrase-m01-004 يمارس المضارع البسيط بلا am (I live in Riyadh)، وdialogue-m01-001 يقابله بصيغة الكينونة وحدها (I'm from Riyadh)؛ التقابل يوضح أن الصيغتين لا تجتمعان.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m01-003`
 
 - **id:** `error-m01-003`
-- **source_ids:** `SRC-KSU-ARTICLES-PREPOSITIONS`
+- **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** greetings
 - **formality:** neutral
-- **tags:** greetings · common-error · preposition
+- **tags:** greetings · common-error · verb-complement
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-KSU-ARTICLES-PREPOSITIONS supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** preposition
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** verb-complement
 - **wrong:** Nice to meet with you.
 - **correct:** Nice to meet you.
-- **explanation_ar:** حرف الجر في الإنجليزية مرتبط بالتعبير والسياق، وليس ترجمةً ثابتة لحرف عربي.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: Nice to meet you.
+- **explanation_ar:** الفعل meet في معنى التعارف يأخذ مفعولًا مباشرًا بلا حرف جر. إضافة with تنقل تركيب «يتقابل مع» العربي حرفيًا.
+- **corrective_feedback:** احذف with بعد meet: Nice to meet you.
 - **evidence_scope:** both
 - **target_item_ids:** vocab-m01-008 · phrase-m01-002
+- **grounding_note:** مثال vocab-m01-008 وphrase-m01-002 كلاهما ينطق meet you بلا حرف جر.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -611,6 +668,8 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** please
 - **ipa_en_us:** /pliːz/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** P L IY1 Z
 - **sound_focus:** /p/ and /b/
 - **drill_type:** minimal-pair
@@ -622,6 +681,8 @@
 - **coaching_tip_ar:** ضع ورقة أمام الفم؛ يجب أن تتحرك مع /p/ أكثر من /b/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/please
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m01-002`
 
@@ -634,6 +695,8 @@
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** people
 - **ipa_en_us:** /ˈpiː.pəl/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** P IY1 P AH0 L
 - **sound_focus:** /p/ and /b/
 - **drill_type:** minimal-pair
@@ -645,6 +708,8 @@
 - **coaching_tip_ar:** ابدأ بـ /p/ مهموسة ثم أضف بقية الكلمة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/people
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -668,12 +733,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** زميل
 - **explanation_ar_saudi:** المعنى المستخدم هنا: زميل. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** Maha is my colleague.
-- **example_ar:** مثال يوضح استعمال «زميل» في سياق الوحدة.
+- **example_ar:** مها زميلتي.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-002 · dialogue-m01-003 · phrase-m01-007
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -694,8 +761,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-015
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-007`
 
@@ -714,8 +783,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-020 · vocab-m01-017
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-002
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-008`
 
@@ -734,8 +805,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-004 · vocab-m01-019
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-009`
 
@@ -754,8 +827,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-005 · vocab-m01-009
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** —
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -768,36 +843,36 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **tags:** greetings · dialogue · en-US · A2
 - **evidence_status:** authored_and_checked
 - **evidence_note:** Project-authored A2 dialogue; CEFR supports the interaction complexity and Cambridge supports the vocabulary/functional range. Turns are authored as one coherent situation, not assembled from unrelated module phrases.
-- **learning_outcomes:** يقدّم المتعلم شخصًا ثالثًا بصيغة مهذبة بمستوى A2. · يتهجى المتعلم اسم العائلة عند الطلب.
-- **situation:** تقديم زميل في المكتب: المتعلم يعرّف زميله ثم يتهجى اسم العائلة.
-- **teacher_role:** تستقبل الزميل الجديد وتطلب تهجئة اسم العائلة.
-- **learner_role:** يقدّم زميله، يتهجى الاسم، ويوضح من أين هو.
+- **learning_outcomes:** يعرّف المتعلم بنفسه في موقف عمل ويستجيب لطلب تهجئة اسم العائلة بمستوى A2. · يعرض المتعلم تقديم شخص ثالث في وقت لاحق بصيغة مهذبة.
+- **situation:** اليوم الأول في المكتب: الموظف الجديد يعرّف بنفسه، يتهجى اسم عائلته، ثم يتفق على تعريف زميله لاحقًا.
+- **teacher_role:** تستقبل الموظف الجديد وتطلب تهجئة اسم العائلة للبطاقة.
+- **learner_role:** يعرّف بنفسه، يتهجى اسم عائلته، يوضح من أين هو، ويعرض تعريف زميله لاحقًا.
 - **turns:**
   - **1**
     - **speaker:** teacher
-    - **display_text:** Good afternoon, Faisal. Is this your colleague?
-    - **tts_text:** Good afternoon, Faisal. Is this your colleague?
-    - **meaning_ar:** مساء الخير يا فيصل. هل هذا زميلك؟
+    - **display_text:** Good afternoon. You must be the new engineer.
+    - **tts_text:** Good afternoon. You must be the new engineer.
+    - **meaning_ar:** مساء الخير. لا بد أنك المهندس الجديد.
   - **2**
     - **speaker:** learner
-    - **display_text:** Yes. Let me introduce my colleague, Nasser.
-    - **tts_text:** Yes. Let me introduce my colleague, Nasser.
-    - **meaning_ar:** نعم. دعيني أعرّفك بزميلي ناصر.
+    - **display_text:** Yes, I'm Faisal. Nice to meet you.
+    - **tts_text:** Yes, I'm Faisal. Nice to meet you.
+    - **meaning_ar:** نعم، أنا فيصل. سعيد بلقائك.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Nice to meet you, Nasser. Could you spell your last name?
-    - **tts_text:** Nice to meet you, Nasser. Could you spell your last name?
-    - **meaning_ar:** سعيدة بلقائك يا ناصر. هل يمكنك تهجئة اسم عائلتك؟
+    - **display_text:** Nice to meet you too. Could you spell your last name for the badge?
+    - **tts_text:** Nice to meet you too. Could you spell your last name for the badge?
+    - **meaning_ar:** وأنا سعيدة بلقائك. هل يمكنك تهجئة اسم عائلتك للبطاقة؟
   - **4**
     - **speaker:** learner
-    - **display_text:** My last name is Alharbi. A-L-H-A-R-B-I.
-    - **tts_text:** My last name is Alharbi. A-L-H-A-R-B-I.
-    - **meaning_ar:** اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي.
+    - **display_text:** Sure. My last name is Alharbi. A-L-H-A-R-B-I.
+    - **tts_text:** Sure. My last name is Alharbi. A-L-H-A-R-B-I.
+    - **meaning_ar:** بالتأكيد. اسم عائلتي الحربي. أ-ل-ح-ر-ب-ي.
   - **5**
     - **speaker:** teacher
-    - **display_text:** Thank you. Are you from Riyadh too?
-    - **tts_text:** Thank you. Are you from Riyadh too?
-    - **meaning_ar:** شكرًا. هل أنت من الرياض أيضًا؟
+    - **display_text:** Thanks. Are you from Riyadh?
+    - **tts_text:** Thanks. Are you from Riyadh?
+    - **meaning_ar:** شكرًا. هل أنت من الرياض؟
   - **6**
     - **speaker:** learner
     - **display_text:** No, I'm from Dammam, but I live in Riyadh now.
@@ -808,8 +883,15 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **display_text:** Welcome. I hope you like the city.
     - **tts_text:** Welcome. I hope you like the city.
     - **meaning_ar:** أهلًا بك. أتمنى أن تحب المدينة.
+  - **8**
+    - **speaker:** learner
+    - **display_text:** Thanks. Let me introduce my colleague Nasser after the meeting. He starts today too.
+    - **tts_text:** Thanks. Let me introduce my colleague Nasser after the meeting. He starts today too.
+    - **meaning_ar:** شكرًا. دعيني أعرّفك بزميلي ناصر بعد الاجتماع. هو أيضًا يبدأ اليوم.
 - **target_item_ids:** phrase-m01-002 · phrase-m01-006 · phrase-m01-007 · vocab-m01-004 · vocab-m01-008 · vocab-m01-009 · vocab-m01-010 · vocab-m01-011 · vocab-m01-012 · vocab-m01-015 · vocab-m01-016 · vocab-m01-017 · vocab-m01-020
 - **follow_up:** I hope you like the city.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -819,16 +901,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** greetings
 - **formality:** neutral
-- **tags:** greetings · common-error · grammar
+- **tags:** greetings · common-error · question-formation
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** question-formation
 - **wrong:** How you are?
 - **correct:** How are you?
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: How are you?
-- **evidence_scope:** writing
+- **explanation_ar:** في السؤال المباشر بأداة استفهام يتقدم فعل الكينونة على الفاعل: How + are + you. ترتيب الجملة الخبرية (you are) لا يصلح للسؤال.
+- **corrective_feedback:** قدّم are على you: How are you?
+- **evidence_scope:** both
 - **target_item_ids:** phrase-m01-003 · phrase-m01-010
+- **grounding_note:** phrase-m01-003 يمارس تقديم are على الفاعل بعد أداة الاستفهام، وphrase-m01-010 يمارس التقديم نفسه مع فعل مساعد (Have we met before?).
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `error-m01-005`
 
@@ -836,16 +921,19 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **source_ids:** `SRC-ALSOFI-2022-SYNTAX`
 - **intent:** greetings
 - **formality:** neutral
-- **tags:** greetings · common-error · grammar
+- **tags:** greetings · common-error · copula-be
 - **evidence_status:** peer_reviewed
-- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and writing scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
-- **error_type:** grammar
+- **evidence_note:** SRC-ALSOFI-2022-SYNTAX supports the error category and both scope; the exact wrong/correct pair is project-authored and is not a frequency claim.
+- **error_type:** copula-be
 - **wrong:** What your name?
 - **correct:** What is your name?
-- **explanation_ar:** استخدم الفعل المساعد أو صيغة الفعل التي يتطلبها التركيب.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: What is your name?
-- **evidence_scope:** writing
+- **explanation_ar:** سقط فعل الكينونة is من السؤال. أداة الاستفهام وحدها لا تكفي؛ التركيب هو What + is + your name.
+- **corrective_feedback:** أضف is بعد What: What is your name?
+- **evidence_scope:** both
 - **target_item_ids:** vocab-m01-007 · phrase-m01-005
+- **grounding_note:** مثال vocab-m01-007 هو الجملة المصححة نفسها، وphrase-m01-005 يمارسها بالصيغة المختصرة what's.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -860,6 +948,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ALQAHTANI-2016-VF supports the Saudi-learner challenge category.
 - **word:** very
 - **ipa_en_us:** /ˈver.i/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** V EH1 R IY0
 - **sound_focus:** /v/ and /f/
 - **drill_type:** minimal-pair
@@ -871,6 +961,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** المس الأسنان السفلى بالشفة العليا؛ شغّل الصوت في /v/ وأوقفه في /f/.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/very
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `pronunciation-m01-004`
 
@@ -883,6 +975,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** three
 - **ipa_en_us:** /θriː/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** TH R IY1
 - **sound_focus:** /θ/
 - **drill_type:** minimal-pair
@@ -894,6 +988,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** أظهر طرف اللسان قليلًا ومرر الهواء بلا اهتزاز.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/three
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 
@@ -917,12 +1013,14 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **meaning_ar:** انطباع
 - **explanation_ar_saudi:** المعنى المستخدم هنا: انطباع. الصياغة عربية واضحة وليست ادعاءً بلهجة منطقة بعينها.
 - **example_en:** A good first impression helps a conversation start well.
-- **example_ar:** مثال يوضح استعمال «انطباع» في سياق الوحدة.
+- **example_ar:** الانطباع الأول الجيد يساعد على بدء الحديث بشكل جيد.
 - **usage_note:** يُدرّس داخل عبارة أو حوار، لا بوصفه ترجمة منفردة فقط.
 - **pronunciation_note:** الهدف الصوتي General American؛ راجع مدخل النطق المنفصل عند توفره.
 - **introduced_in:** M01
-- **recycled_in:** phrase-m01 · dialogue-m01
+- **recycled_in:** dialogue-m01-003 · phrase-m01-011
 - **recycling_purpose:** إعادة استخدام مقصودة من الكلمة إلى عبارة ثم إلى حوار وظيفي.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### العبارات
 
@@ -943,8 +1041,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-008
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-011`
 
@@ -963,8 +1063,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-018
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 #### `phrase-m01-012`
 
@@ -983,8 +1085,10 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **target_item_ids:** vocab-m01-016 · vocab-m01-007
 - **errors_to_avoid:** لا تترجم ترتيب الكلمات حرفيًا من العربية. · استخدم العبارة كاملةً مع النبرة المناسبة للموقف.
 - **introduced_in:** M01
-- **recycled_in:** dialogue-m01
+- **recycled_in:** dialogue-m01-003
 - **recycling_purpose:** تنتقل العبارة إلى حوار قصير في الوحدة نفسها.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الحوارات
 
@@ -1014,18 +1118,18 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** نعم، التقينا في يوم التدريب في مارس. أنا فيصل.
   - **3**
     - **speaker:** teacher
-    - **display_text:** Of course. You made a good first impression that day.
-    - **tts_text:** Of course. You made a good first impression that day.
-    - **meaning_ar:** بالطبع. تركت انطباعًا أوليًا جيدًا ذلك اليوم.
+    - **display_text:** I do. You made a good first impression that day.
+    - **tts_text:** I do. You made a good first impression that day.
+    - **meaning_ar:** أتذكر. تركت انطباعًا أوليًا جيدًا ذلك اليوم.
   - **4**
     - **speaker:** learner
-    - **display_text:** Thank you. I remember your talk was very clear.
-    - **tts_text:** Thank you. I remember your talk was very clear.
-    - **meaning_ar:** شكرًا. أتذكر أن حديثك كان واضحًا جدًا.
+    - **display_text:** Thanks. I remember your talk. It was really clear.
+    - **tts_text:** Thanks. I remember your talk. It was really clear.
+    - **meaning_ar:** شكرًا. أتذكر حديثك. كان واضحًا جدًا.
   - **5**
     - **speaker:** teacher
-    - **display_text:** That's kind. Are you still working with the same colleague?
-    - **tts_text:** That's kind. Are you still working with the same colleague?
+    - **display_text:** That's kind of you. Are you still working with the same colleague?
+    - **tts_text:** That's kind of you. Are you still working with the same colleague?
     - **meaning_ar:** هذا لطف منك. هل ما زلت تعمل مع الزميل نفسه؟
   - **6**
     - **speaker:** learner
@@ -1034,16 +1138,18 @@ _لا توجد عناصر معتمدة في هذا القسم._
     - **meaning_ar:** نعم، ما زلت أعمل مع ناصر. يبلغك السلام.
   - **7**
     - **speaker:** teacher
-    - **display_text:** Please say hello back. Before you go, could you spell your name?
-    - **tts_text:** Please say hello back. Before you go, could you spell your name?
+    - **display_text:** Say hello back for me. Before you go, could you spell your name?
+    - **tts_text:** Say hello back for me. Before you go, could you spell your name?
     - **meaning_ar:** أبلغه سلامي. قبل أن تذهب، هل يمكنك تهجئة اسمك؟
   - **8**
     - **speaker:** learner
-    - **display_text:** Of course. F-A-I-S-A-L.
-    - **tts_text:** Of course. F-A-I-S-A-L.
-    - **meaning_ar:** بالطبع. ف-ي-ص-ل.
+    - **display_text:** Sure. F-A-I-S-A-L.
+    - **tts_text:** Sure. F-A-I-S-A-L.
+    - **meaning_ar:** بالتأكيد. ف-ي-ص-ل.
 - **target_item_ids:** phrase-m01-010 · phrase-m01-011 · phrase-m01-012 · vocab-m01-001 · vocab-m01-005 · vocab-m01-007 · vocab-m01-008 · vocab-m01-016 · vocab-m01-017 · vocab-m01-018
 - **follow_up:** Could you spell your name?
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** أُعيدت كتابة نصه في مرحلة إصلاح آلية (EXP-08A / EXP-08A.1) ولم يقرأه ناطق أصلي en-US بعد؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### الأخطاء الشائعة
 
@@ -1059,10 +1165,13 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **error_type:** subject-repetition
 - **wrong:** My friend he lives in Jeddah.
 - **correct:** My friend lives in Jeddah.
-- **explanation_ar:** لا تكرر الفاعل باسم ثم ضمير داخل الجملة البسيطة نفسها.
-- **corrective_feedback:** جرّب مرة أخرى باستخدام هذا النموذج: My friend lives in Jeddah.
+- **explanation_ar:** ذُكر الفاعل مرتين: اسمًا (My friend) ثم ضميرًا (he) داخل الجملة نفسها. الإنجليزية تذكر الفاعل مرة واحدة في الجملة البسيطة.
+- **corrective_feedback:** احذف الضمير he واترك الاسم فاعلًا وحيدًا: My friend lives in Jeddah.
 - **evidence_scope:** contrastive
-- **target_item_ids:** vocab-m01-011 · vocab-m01-019
+- **target_item_ids:** phrase-m01-006 · dialogue-m01-002
+- **grounding_note:** phrase-m01-006 جملة بفاعل اسمي واحد بلا ضمير مكرر (My last name is Alharbi)، وdialogue-m01-002 يسمّي الشخص في جملة ثم يستعمل الضمير في جملة جديدة (He starts today too)، وهو التقابل المباشر مع تكرار الفاعل داخل الجملة الواحدة.
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### تدريبات النطق
 
@@ -1077,6 +1186,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **evidence_note:** Cambridge supports the US IPA, CMUdict supports ARPAbet, and SRC-ELMAHDI-KHAN-2015-PRON supports the Saudi-learner challenge category.
 - **word:** this
 - **ipa_en_us:** /ðɪs/
+- **ipa_variants:** —
+- **ipa_convention:** General American; long vowels carry ː, and the IPA syllable count and primary stress match the CMUdict ARPAbet line.
 - **arpabet:** DH IH1 S
 - **sound_focus:** /ð/
 - **drill_type:** minimal-pair
@@ -1088,6 +1199,8 @@ _لا توجد عناصر معتمدة في هذا القسم._
 - **coaching_tip_ar:** ضع اللسان كما في /θ/ لكن أضف اهتزاز الحنجرة.
 - **evidence_scope:** speech
 - **pronunciation_source_url:** https://dictionary.cambridge.org/dictionary/english/this
+- **live_tutor_review_status:** pending_native_review
+- **live_tutor_review_note:** نص مؤلَّف داخل المشروع ولم يوقّع عليه ناطق أصلي en-US؛ متاح للتشغيل الداخلي الحتمي فقط.
 
 ### التعبيرات المعتمدة
 

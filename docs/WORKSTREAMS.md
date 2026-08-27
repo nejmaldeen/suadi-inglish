@@ -1,6 +1,6 @@
 # غرف عمل مشروع سوالف
 
-آخر تحديث: 20 أغسطس 2026
+آخر تحديث: 27 أغسطس 2026
 
 ## قواعد التشغيل
 
@@ -21,6 +21,29 @@
 | `WS-03` | تحليل كلام المتعلم والتصحيح والشرح والرد الديناميكي وprompts واختبارات التقييم | `ws/03-coach-engine` | `C:\najm\suadi-inglish-worktrees\ws-03-coach-engine` | `لم يبدأ` |
 | `WS-04` | تجربة الجلسة والواجهة والحالات والانتقالات والجوال والوصول | `ws/04-session-ui` | `C:\najm\suadi-inglish-worktrees\ws-04-session-ui` | `لم يبدأ` |
 | `WS-05` | التكامل وE2E وCI والبناء والنشر والأمن والأداء | `ws/05-quality-release` | `C:\najm\suadi-inglish-worktrees\ws-05-quality-release` | `لم يبدأ` |
+
+## مسارات التجارب والتكامل
+
+هذه المسارات نُفذت تحت إشراف `WS-00` في فروع وworktrees مستقلة، ودخلت `main` جميعًا داخل القاعدة البنيوية الواحدة في 27 أغسطس 2026.
+
+| المسار | المهمة | الفرع | الحالة |
+| --- | --- | --- | --- |
+| `EXP-04B` | مختبر صوت تعبيري آمن بلا Fish Agent | `exp/04b-safe-expressive-voice-lab` | `مدمج` |
+| `EXP-05` | مقارنة أصوات ثنائية اللغة بأسماء عمياء | `exp/05-bilingual-voice-audition` | `مدمج` |
+| `EXP-06A` | حزمة `English Foundations` بـ384 عنصرًا | `exp/06a-english-foundations-domain-pack` | `مدمج` |
+| `EXP-06A.1` | harmonization الأدلة وبوابة جودة المحتوى | `exp/06a1-evidence-harmonization` | `مدمج` |
+| `EXP-06B` | runtime المعرفة وتصدير Markdown الحتمي | `exp/06b-knowledge-runtime-integration` | `مدمج` |
+| `EXP-06C` | مؤلف الدروس التربوي وgrounding المدرب | `exp/06c-pedagogical-lesson-composer` | `مدمج` |
+| `EXP-06D` | runtime المدرب المؤسَّس الحتمي | `exp/06d-grounded-coach-runtime` | `مدمج` |
+| `EXP-06E` | تنسيق الجلسة المؤسَّسة ومصالحة الملخص | `exp/06e-grounded-session-orchestration` | `مدمج` |
+| `EXP-07A` | تكامل مزود Fish TTS | `exp/07a-fish-tts-provider-integration` | `مدمج` |
+| `EXP-08A` | بوابة إصلاح محتوى المدرّس الحي | `exp/08a-live-tutor-content-remediation` | `مدمج` |
+| `EXP-08A.1` | إصلاح صنفي قبل المراجعة البشرية | `exp/08a1-pre-human-review-remediation` | `مدمج` |
+| `EXP-08A.2` | تصحيح الأسطح المنطوقة قبل المراجعة | `exp/08a2-pre-native-voice-surface-corrections` | `مدمج` |
+| `INT-P01` | تكامل Fish TTS البنيوي بفشل مغلق | `int/p01-fish-tts-structural-integration` | `مدمج` |
+| `INT-P02` | تركيب بوابة المحتوى مع Fish TTS | `int/p02-content-voice-structural-combination` | `مدمج` |
+| `INT-P02A` | تحديث بوابة المحتوى على `EXP-08A.2` | `int/p02a-content-gate-refresh` | `مدمج` |
+| `INT-P03` | `Grounded Dynamic TTS Bridge` | — | `لم يبدأ` |
 
 ## ملكية الملفات
 
@@ -63,6 +86,26 @@
 
 - اختبارات التكامل وE2E وملفات CI والنشر وفحوصات الأمن والأداء.
 - لا تغيّر إعدادًا عامًا أو ملف قفل دون موافقة `WS-00`.
+
+### الطبقات البنيوية — ملكية `WS-00` حتى تُسند صراحةً
+
+دخلت هذه المسارات `main` مع القاعدة البنيوية، ولا تعدّلها أي غرفة دون تكليف مكتوب من `WS-00`:
+
+- `knowledge/**` — حزمة المحتوى وتصديراتها. تُولَّد من `scripts/harmonize-english-foundations-pack.mjs`؛ لا تُحرَّر ملفات الحزمة يدويًا، لأن أول تشغيل للمولّد يمحو التحرير.
+- `lib/knowledge/**` — runtime المعرفة، ومؤلف الدروس، وبوابة `isLiveTutorEligible()`.
+- `lib/coach/**` — عقود المدرب المؤسَّس وruntime الحتمي وgrounding.
+- `lib/session/**` — عقود الجلسة المؤسَّسة وruntime المصالحة.
+- `lib/voice/**` و`lib/fish/**` — طبقة المزود وtransport الـFish الوحيد.
+- `app/api/knowledge/**` و`app/api/session/**` و`app/api/fish/**` و`app/api/tts/**`.
+- `scripts/**` — المولّد والمدقق وسكربتات البناء.
+- `app/exp-*/**` — صفحات المختبر المعزولة؛ ليست جزءًا من العرض الأساسي.
+
+قواعد ملزمة على هذه الطبقات:
+
+- عقد `POST /api/tts` هو `{ scriptId }` فقط؛ لا يُوسَّع دون قرار في `docs/DECISIONS.md`.
+- لا تستورد وحدة تحت `lib/coach/` أو `lib/knowledge/` أو `lib/session/` أو `app/api/session/` أو `app/api/coach/` مزود الصوت أو transport الـFish. الفصل محروس باختبار.
+- لا تُنشأ بوابة أهلية منافسة لـ`isLiveTutorEligible()`.
+- لا تُعدَّل `.gitattributes`؛ سياسة نهايات الأسطر جزء من القاعدة المحققة.
 
 ## بروتوكول المهمة والتسليم
 

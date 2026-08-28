@@ -16,3 +16,8 @@ tests/*.mjs             text eol=lf
 lib/knowledge/*.ts      text eol=lf
 docs/handoffs/*.md      text eol=lf
 .gitattributes          text eol=lf
+
+# HR-UI-01 — the human-review console tool is generator-owned. generate-console.mjs
+# writes LF; the committed HTML and its determinism test must not depend on a local
+# core.autocrlf setting (same first-run-on-clean-Windows issue as the knowledge pack above).
+tools/human-review/**   text eol=lf

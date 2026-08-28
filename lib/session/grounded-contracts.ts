@@ -163,6 +163,15 @@ export function parseGroundedSessionAction(value: unknown): GroundedSessionActio
   fail("Unknown grounded session action.");
 }
 
+/**
+ * Safe entry point for callers outside this module (INT-P03's TTS bridge) that
+ * need to parse a client-supplied session snapshot without duplicating the
+ * validation this file already owns.
+ */
+export function parseGroundedSessionSnapshot(value: unknown): GroundedLearningSession {
+  return parseSessionSnapshot(value);
+}
+
 function parseSessionSnapshot(value: unknown): GroundedLearningSession {
   if (!isRecord(value)) fail("Invalid session snapshot.", "invalid_session_snapshot");
   onlyKeys(value, SESSION_KEYS, "invalid_session_snapshot");

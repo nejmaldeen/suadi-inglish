@@ -1,0 +1,1743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>M01 · A1 — Human Review Console</title>
+<style>
+  /* HR-UI-01 — offline human review console. System fonts only, no external assets. */
+  :root {
+    --bg: #f6f6f4;
+    --surface: #ffffff;
+    --surface-2: #fbfbf9;
+    --ink: #1f2632;
+    --ink-soft: #55606f;
+    --ink-faint: #7b8593;
+    --line: #e4e6ea;
+    --line-strong: #cdd2da;
+    --accent: #2f6b9a;
+    --accent-ink: #ffffff;
+    --focus: #1b74d1;
+    --good-ink: #1a6b39;
+    --good-bg: #eaf6ee;
+    --good-line: #a7d8ba;
+    --edit-ink: #8a5300;
+    --edit-bg: #fdf3e0;
+    --edit-line: #e8c98c;
+    --block-ink: #a4282a;
+    --block-bg: #fbecec;
+    --block-line: #e4a9aa;
+    --ar-bg: #f2f4f7;
+    --radius: 10px;
+    --shadow: 0 1px 2px rgba(19, 26, 38, 0.06), 0 4px 14px rgba(19, 26, 38, 0.05);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    --font-ar: "Segoe UI", "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171a1f;
+      --surface: #1f242c;
+      --surface-2: #232932;
+      --ink: #e8ebef;
+      --ink-soft: #b3bcc7;
+      --ink-faint: #8a94a1;
+      --line: #333a44;
+      --line-strong: #454e5a;
+      --accent: #4d92c6;
+      --accent-ink: #0e1116;
+      --focus: #6db2ec;
+      --good-ink: #8fdca8;
+      --good-bg: #1c2f24;
+      --good-line: #2f5c3f;
+      --edit-ink: #efc580;
+      --edit-bg: #322915;
+      --edit-line: #5f4c23;
+      --block-ink: #efa3a4;
+      --block-bg: #35201f;
+      --block-line: #653b3b;
+      --ar-bg: #262c35;
+      --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 14px rgba(0, 0, 0, 0.25);
+    }
+  }
+
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  h1, h2, h3, h4 { line-height: 1.3; margin: 0 0 .4em; font-weight: 650; }
+  h1 { font-size: 1.4rem; }
+  h2 { font-size: 1.2rem; }
+  h3 { font-size: 1.05rem; }
+  p { margin: 0 0 .8em; }
+  a { color: var(--accent); }
+  code, .mono { font-family: "SFMono-Regular", "Consolas", "Liberation Mono", Menlo, monospace; font-size: .92em; }
+
+  .skip-link {
+    position: absolute; left: -999px; top: 0;
+    background: var(--surface); color: var(--ink); padding: 10px 16px; z-index: 20; border-radius: 0 0 8px 0;
+  }
+  .skip-link:focus { left: 0; }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  .wrap { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+  header.app {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; z-index: 10;
+  }
+  header.app .wrap { padding-top: 14px; padding-bottom: 14px; }
+  .headline-row { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .headline-row .sub { color: var(--ink-faint); font-size: .85rem; }
+
+  .progress-strip { margin-top: 12px; }
+  .progress-bar {
+    height: 10px; background: var(--line); border-radius: 999px; overflow: hidden;
+  }
+  .progress-bar > span { display: block; height: 100%; background: var(--accent); width: 0%; transition: width .2s ease; }
+  .progress-meta { display: flex; gap: 16px; flex-wrap: wrap; font-size: .85rem; color: var(--ink-soft); margin-top: 6px; }
+  .progress-meta b { color: var(--ink); font-weight: 650; }
+
+  nav.tabs { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 12px; }
+  nav.tabs button {
+    appearance: none; border: 1px solid transparent; background: transparent;
+    color: var(--ink-soft); font: inherit; font-weight: 600;
+    padding: 9px 14px; border-radius: 8px 8px 0 0; cursor: pointer;
+  }
+  nav.tabs button[aria-selected="true"] {
+    color: var(--ink); background: var(--bg); border-color: var(--line); border-bottom-color: var(--bg);
+  }
+  nav.tabs button:hover { color: var(--ink); }
+
+  main { padding: 26px 0 140px; }
+  section[role="tabpanel"] { animation: none; }
+  section[hidden] { display: none; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px 22px;
+    margin: 0 0 18px;
+  }
+  .card.compact { padding: 16px 18px; }
+  .card > :last-child { margin-bottom: 0; }
+
+  .lede { color: var(--ink-soft); }
+  .callout {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 0 0 16px;
+  }
+  .callout.strong { border-left-color: var(--edit-ink); }
+  .banner-quote { font-size: 1.15rem; font-weight: 650; margin-bottom: .5em; }
+
+  ul.plain { margin: 0; padding-left: 1.2em; }
+  ul.plain li { margin: .25em 0; }
+
+  .field { margin: 0 0 14px; }
+  .field label, .field .label { display: block; font-weight: 600; margin-bottom: 5px; }
+  .field .hint { font-weight: 400; color: var(--ink-faint); font-size: .85rem; }
+  input[type="text"], textarea, select {
+    width: 100%; font: inherit; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--line-strong); border-radius: 8px;
+    padding: 10px 12px;
+  }
+  textarea { min-height: 74px; resize: vertical; }
+  input[type="text"]:focus, textarea:focus, select:focus { border-color: var(--focus); }
+
+  .req-star { color: var(--block-ink); }
+
+  /* Reviewer + surface text */
+  .surface-text {
+    font-size: 1.3rem; font-weight: 600; letter-spacing: .1px;
+    margin: 4px 0 10px; color: var(--ink);
+  }
+  .surface-text.small { font-size: 1.12rem; }
+  .meta-line { font-size: .82rem; color: var(--ink-faint); margin: 2px 0; }
+  .tag {
+    display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .3px;
+    text-transform: uppercase; padding: 3px 8px; border-radius: 999px;
+    background: var(--surface-2); border: 1px solid var(--line); color: var(--ink-soft);
+  }
+  .tag.info { border-color: var(--accent); color: var(--accent); }
+
+  /* Arabic blocks */
+  .ar {
+    direction: rtl; text-align: right; font-family: var(--font-ar);
+    background: var(--ar-bg); border-radius: 8px; padding: 8px 12px; margin: 6px 0;
+  }
+  .ar .ar-label { display: block; font-size: .75rem; color: var(--ink-faint); margin-bottom: 2px; }
+
+  /* Chat bubbles */
+  .chat { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+  .bubble { max-width: 82%; padding: 9px 14px; border-radius: 14px; border: 1px solid var(--line); }
+  .bubble.placeholder { padding: 7px 14px; }
+  .bubble .who { font-size: .72rem; text-transform: uppercase; letter-spacing: .4px; color: var(--ink-faint); margin-bottom: 3px; }
+  .bubble .en { font-size: 1.05rem; }
+  .bubble .ar { font-size: .95rem; background: transparent; padding: 4px 0 0; }
+  .bubble.tutor { align-self: flex-start; background: var(--surface-2); }
+  .bubble.learner { align-self: flex-end; background: var(--good-bg); border-color: var(--good-line); }
+  .bubble.placeholder { align-self: flex-end; background: transparent; border-style: dashed; color: var(--ink-faint); font-style: italic; }
+  .bubble .line-note-btn {
+    margin-top: 6px; font-size: .78rem; padding: 4px 8px; background: transparent;
+    border: 1px solid var(--line-strong); border-radius: 6px; cursor: pointer; color: var(--ink-soft);
+  }
+  .bubble .line-note { margin-top: 6px; }
+
+  /* Decision controls */
+  .decision { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .decision > .label { font-weight: 600; margin-bottom: 8px; display: block; }
+  .decision-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+  .decision-buttons button {
+    appearance: none; cursor: pointer; font: inherit; font-weight: 600;
+    min-height: 44px; padding: 10px 16px; border-radius: 9px;
+    border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-soft);
+    display: inline-flex; align-items: center; gap: 7px;
+  }
+  .decision-buttons button .ico { font-size: 1rem; line-height: 1; }
+  .decision-buttons button:hover { border-color: var(--ink-faint); color: var(--ink); }
+  .decision-buttons button[aria-pressed="true"][data-decision="SIGNED_OFF"] {
+    background: var(--good-bg); border-color: var(--good-line); color: var(--good-ink);
+  }
+  .decision-buttons button[aria-pressed="true"][data-decision="NEEDS_EDIT"] {
+    background: var(--edit-bg); border-color: var(--edit-line); color: var(--edit-ink);
+  }
+  .decision-buttons button[aria-pressed="true"][data-decision="BLOCKED"] {
+    background: var(--block-bg); border-color: var(--block-line); color: var(--block-ink);
+  }
+  .decision-state { margin-top: 8px; font-size: .85rem; font-weight: 600; }
+  .decision-state[data-decision="SIGNED_OFF"] { color: var(--good-ink); }
+  .decision-state[data-decision="NEEDS_EDIT"] { color: var(--edit-ink); }
+  .decision-state[data-decision="BLOCKED"] { color: var(--block-ink); }
+  .decision-followup { margin-top: 12px; }
+  .decision-followup[hidden] { display: none; }
+
+  /* sub-questions */
+  .subq { margin: 10px 0; }
+  .subq > .q { font-weight: 600; margin-bottom: 5px; }
+  .choice-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .choice-row label {
+    display: inline-flex; align-items: center; gap: 6px;
+    border: 1px solid var(--line-strong); border-radius: 8px; padding: 7px 12px; cursor: pointer;
+    font-size: .92rem;
+  }
+  .choice-row label:hover { border-color: var(--ink-faint); }
+  .choice-row input { accent-color: var(--accent); }
+  .choice-row label:has(input:checked) { border-color: var(--accent); background: var(--surface-2); font-weight: 600; }
+
+  /* Tabs inside Content */
+  .subtabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 16px; }
+  .subtabs button {
+    appearance: none; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-soft);
+    font: inherit; font-weight: 600; padding: 8px 13px; border-radius: 999px; cursor: pointer;
+  }
+  .subtabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+  details.tech {
+    margin-top: 12px; border-top: 1px dashed var(--line-strong); padding-top: 8px;
+  }
+  details.tech > summary {
+    cursor: pointer; font-size: .82rem; color: var(--ink-faint); list-style: none;
+  }
+  details.tech > summary::-webkit-details-marker { display: none; }
+  details.tech > summary::before { content: "▸ "; }
+  details.tech[open] > summary::before { content: "▾ "; }
+  details.tech .tech-body { margin-top: 8px; font-size: .82rem; color: var(--ink-soft); }
+  details.tech dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 12px; margin: 0; }
+  details.tech dt { color: var(--ink-faint); }
+  details.tech dd { margin: 0; word-break: break-word; }
+
+  /* Sticky footer nav */
+  footer.nav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    background: var(--surface); border-top: 1px solid var(--line);
+    padding: 10px 0;
+  }
+  footer.nav .wrap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  footer.nav .mini-progress { font-size: .85rem; color: var(--ink-soft); font-weight: 600; }
+  footer.nav .spacer { flex: 1 1 auto; }
+  .btn {
+    appearance: none; cursor: pointer; font: inherit; font-weight: 600;
+    min-height: 40px; padding: 8px 16px; border-radius: 9px;
+    border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink);
+  }
+  .btn:hover { border-color: var(--ink-faint); }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .btn.primary[disabled] { opacity: .5; cursor: not-allowed; }
+  .btn.ghost { border-color: transparent; }
+  footer.nav select { width: auto; min-width: 150px; padding: 8px 10px; }
+
+  .pill-count { display: inline-block; min-width: 20px; text-align: center; }
+
+  .hidden { display: none !important; }
+  .warn {
+    background: var(--edit-bg); border: 1px solid var(--edit-line); color: var(--edit-ink);
+    border-radius: 8px; padding: 12px 14px; margin: 0 0 14px;
+  }
+  .ok-note {
+    background: var(--good-bg); border: 1px solid var(--good-line); color: var(--good-ink);
+    border-radius: 8px; padding: 12px 14px; margin: 0 0 14px;
+  }
+
+  .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+  .summary-grid .box { background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  .summary-grid .box .n { font-size: 1.6rem; font-weight: 700; }
+  .summary-grid .box .k { font-size: .8rem; color: var(--ink-faint); }
+
+  .list-tight { margin: 6px 0; padding-left: 1.2em; }
+  .list-tight li { margin: 4px 0; }
+
+  @media (max-width: 620px) {
+    .surface-text { font-size: 1.15rem; }
+    .bubble { max-width: 92%; }
+    header.app { position: static; }
+  }
+  @media print {
+    header.app, footer.nav, nav.tabs, .decision-buttons, .subtabs { display: none; }
+    section[hidden] { display: block !important; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to review content</a>
+
+<header class="app">
+  <div class="wrap">
+    <div class="headline-row">
+      <h1>M01 · A1 — Human Review Console</h1>
+      <span class="sub" id="build-sub">offline · language review only</span>
+    </div>
+    <div class="progress-strip" id="progress-strip" hidden>
+      <div class="progress-bar"><span id="progress-fill"></span></div>
+      <div class="progress-meta">
+        <span>Review progress: <b id="progress-count">0 / 0</b> completed</span>
+        <span>Remaining: <b id="progress-remaining">0</b></span>
+        <span>Needs change: <b id="progress-edit">0</b></span>
+        <span>Do not use: <b id="progress-block">0</b></span>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs" role="tablist" hidden>
+      <button role="tab" id="tab-btn-experience" aria-controls="tab-experience" aria-selected="true">A · Experience</button>
+      <button role="tab" id="tab-btn-content" aria-controls="tab-content" aria-selected="false">B · Content</button>
+      <button role="tab" id="tab-btn-special" aria-controls="tab-special" aria-selected="false">C · Special attention</button>
+      <button role="tab" id="tab-btn-summary" aria-controls="tab-summary" aria-selected="false">D · Summary &amp; export</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- INTRO / REVIEWER PROFILE GATE -->
+    <section id="intro" aria-label="Introduction and reviewer profile">
+      <div class="card">
+        <div class="callout strong">
+          <p class="banner-quote">You are reviewing the learner experience, not the code.</p>
+          <ul class="plain">
+            <li>Read what the learner will see or hear.</li>
+            <li>Judge whether it sounds natural in American English.</li>
+            <li>Judge whether it is appropriate for a beginner (A1).</li>
+            <li>Suggest a rewrite when something sounds wrong or awkward.</li>
+            <li>You do not need any technical knowledge.</li>
+          </ul>
+        </div>
+        <p class="lede">This tool collects your opinion only. It changes nothing in the product and signs nothing
+          off. Voice quality will be reviewed in a separate live-audio step.</p>
+
+        <h2>Reviewer profile</h2>
+        <div class="field">
+          <label for="rv-name">Reviewer name <span class="req-star" aria-hidden="true">*</span></label>
+          <input type="text" id="rv-name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="rv-role">Role / experience <span class="hint">(optional)</span></label>
+          <input type="text" id="rv-role" placeholder="e.g. ESL teacher, US English editor">
+        </div>
+        <div class="field">
+          <span class="label" id="rv-arabic-label">Can you review Arabic translations accurately?</span>
+          <div class="choice-row" role="radiogroup" aria-labelledby="rv-arabic-label">
+            <label><input type="radio" name="rv-arabic" value="yes"> Yes</label>
+            <label><input type="radio" name="rv-arabic" value="no"> No</label>
+          </div>
+          <p class="hint" id="rv-arabic-hint">If you choose “No”, the Arabic-accuracy questions become optional and are
+            recorded as <span class="mono">NOT_QUALIFIED_TO_REVIEW_ARABIC</span>. You can still finish the English review.</p>
+        </div>
+        <button class="btn primary" id="start-review">Start review</button>
+        <button class="btn ghost" id="resume-hint" hidden></button>
+      </div>
+    </section>
+
+    <!-- A · EXPERIENCE -->
+    <section id="tab-experience" role="tabpanel" aria-labelledby="tab-btn-experience" hidden>
+      <div class="card">
+        <h2>A · The lesson as the learner experiences it</h2>
+        <p class="lede">This is the seeded practice session (<span class="mono" id="exp-seed"></span>). The tutor speaks the
+          lines below in order. The learner speaks freely between them, so their exact words are not fixed here.</p>
+      </div>
+
+      <div class="card">
+        <h3>The conversation</h3>
+        <div class="chat" id="exp-session-chat"></div>
+      </div>
+
+      <div id="exp-spoken-list"></div>
+
+      <div class="card compact">
+        <h3>Tutor follow-up questions</h3>
+        <p class="lede">After a turn, the tutor may ask one of these. <span class="tag info">Please check naturalness</span></p>
+      </div>
+      <div id="exp-followup-list"></div>
+
+      <div class="card compact">
+        <h3>Spoken correction surfaces</h3>
+        <p class="lede">If the learner makes one of these mistakes, this is the exact sentence the tutor says back.</p>
+      </div>
+      <div id="exp-correction-list"></div>
+
+      <div class="card compact">
+        <h3>Spoken pronunciation surfaces</h3>
+        <p class="lede">When a pronunciation drill runs, this is the exact thing the learner hears.
+          Actual product voice rendering will be reviewed separately.</p>
+      </div>
+      <div id="exp-pron-list"></div>
+    </section>
+
+    <!-- B · CONTENT -->
+    <section id="tab-content" role="tabpanel" aria-labelledby="tab-btn-content" hidden>
+      <div class="card">
+        <h2>B · The lesson content</h2>
+        <p class="lede">The pieces the lesson is built from. Pick a group and review each card.</p>
+        <div class="subtabs" id="content-subtabs" role="tablist">
+          <button role="tab" data-sub="dialogue" aria-selected="true">Dialogue</button>
+          <button role="tab" data-sub="words" aria-selected="false">Words</button>
+          <button role="tab" data-sub="phrases" aria-selected="false">Useful phrases</button>
+          <button role="tab" data-sub="corrections" aria-selected="false">Corrections</button>
+          <button role="tab" data-sub="pronunciation" aria-selected="false">Pronunciation</button>
+        </div>
+      </div>
+      <div id="content-panel-dialogue" class="content-panel"></div>
+      <div id="content-panel-words" class="content-panel" hidden></div>
+      <div id="content-panel-phrases" class="content-panel" hidden></div>
+      <div id="content-panel-corrections" class="content-panel" hidden></div>
+      <div id="content-panel-pronunciation" class="content-panel" hidden></div>
+    </section>
+
+    <!-- C · SPECIAL ATTENTION -->
+    <section id="tab-special" role="tabpanel" aria-labelledby="tab-btn-special" hidden>
+      <div class="card">
+        <h2>C · Items that deserve an extra look</h2>
+        <p class="lede">None of these is assumed to be a mistake. We would just like your judgement.</p>
+      </div>
+      <div id="special-list"></div>
+    </section>
+
+    <!-- D · SUMMARY & EXPORT -->
+    <section id="tab-summary" role="tabpanel" aria-labelledby="tab-btn-summary" hidden>
+      <div class="card">
+        <h2>D · Summary &amp; export</h2>
+        <div id="summary-live"></div>
+      </div>
+
+      <div class="card">
+        <h3>Overall</h3>
+        <p>Overall, is this M01 / A1 slice ready from a language perspective?</p>
+        <div class="choice-row" role="radiogroup" aria-label="Overall slice decision" id="overall-decision">
+          <label><input type="radio" name="overall" value="READY_AS_WRITTEN"> Ready as written</label>
+          <label><input type="radio" name="overall" value="READY_AFTER_LISTED_EDITS"> Ready after the listed edits</label>
+          <label><input type="radio" name="overall" value="NOT_READY"> Not ready</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Finish &amp; export</h3>
+        <p id="finish-status" class="lede"></p>
+        <div class="choice-row" style="gap:10px">
+          <button class="btn primary" id="btn-export-json" disabled>Export Review Results (JSON)</button>
+          <button class="btn" id="btn-export-md" disabled>Export Readable Summary (Markdown)</button>
+        </div>
+        <p class="hint">The JSON file is the record we use later. It keeps the technical item IDs so each decision can be
+          linked back. Nothing is uploaded — the files download to this computer only.</p>
+      </div>
+
+      <div class="card">
+        <h3>Continue on another computer</h3>
+        <div class="field">
+          <label for="import-file">Import a previous <span class="mono">M01-A1-HUMAN-REVIEW-RESULTS.json</span></label>
+          <input type="file" id="import-file" accept="application/json,.json">
+        </div>
+        <div id="import-message"></div>
+      </div>
+
+      <div class="card">
+        <h3>Start over</h3>
+        <p class="lede">Clears every answer on this computer. It cannot change anything in the product.</p>
+        <button class="btn" id="btn-reset">Reset review</button>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="nav" id="footer-nav" hidden>
+  <div class="wrap">
+    <span class="mini-progress"><span id="mini-progress-count">0 / 0</span></span>
+    <button class="btn ghost" id="nav-prev">‹ Previous</button>
+    <button class="btn ghost" id="nav-next">Next ›</button>
+    <button class="btn" id="nav-unresolved">Jump to unresolved</button>
+    <span class="spacer"></span>
+    <label for="nav-filter" class="hidden">Filter</label>
+    <select id="nav-filter">
+      <option value="all">Show: all</option>
+      <option value="unreviewed">Show: unreviewed</option>
+      <option value="NEEDS_EDIT">Show: needs change</option>
+      <option value="BLOCKED">Show: do not use</option>
+    </select>
+  </div>
+</footer>
+
+<script type="application/json" id="hr-review-data">__HR_REVIEW_DATA__</script>
+<script>
+/* HR-UI-01 offline console — vanilla classic script, no modules, no network. */
+(function () {
+  "use strict";
+
+  var DATA;
+  try {
+    DATA = JSON.parse(document.getElementById("hr-review-data").textContent);
+  } catch (err) {
+    document.getElementById("main").innerHTML =
+      '<div class="wrap"><div class="card"><h2>This file is damaged</h2>' +
+      '<p>The embedded review data could not be read. Please ask for a fresh copy of this console.</p></div></div>';
+    return;
+  }
+
+  var STORAGE_KEY = "hr-ui01:" + DATA.module.id + ":" + DATA.level + ":" +
+    DATA.source_sha.slice(0, 12) + ":" + DATA.console_version;
+  var DECISIONS = ["SIGNED_OFF", "NEEDS_EDIT", "BLOCKED"];
+  var DECISION_LABEL = { SIGNED_OFF: "Looks good", NEEDS_EDIT: "Needs change", BLOCKED: "Do not use" };
+  var DECISION_ICON = { SIGNED_OFF: "✓", NEEDS_EDIT: "✎", BLOCKED: "✕" };
+
+  var UNIT_INDEX = {};
+  (DATA.review_units.knowledge_items).forEach(function (u) { UNIT_INDEX[u.key] = u; });
+  (DATA.review_units.generated_surfaces).forEach(function (u) { UNIT_INDEX[u.key] = u; });
+  var UNIT_ORDER = Object.keys(UNIT_INDEX);
+
+  /* ---------- state ---------- */
+  var state = loadState();
+
+  function freshState() {
+    return {
+      schema_version: "hr-ui01-review-results-v1",
+      started: false,
+      reviewer: { name: "", role: "", can_review_arabic: null },
+      units: {},            // key -> { decision, rewrite, why, note, subq:{} }
+      dialogue_line_notes: {}, // index -> note text
+      special: {},          // qKey -> answer object
+      overall_slice_decision: null,
+      updated_at: null
+    };
+  }
+
+  function loadState() {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        var base = freshState();
+        for (var k in parsed) if (Object.prototype.hasOwnProperty.call(parsed, k)) base[k] = parsed[k];
+        return base;
+      }
+    } catch (e) { /* storage unavailable — continue with fresh state */ }
+    return freshState();
+  }
+
+  var saveTimer = null;
+  function writeNow() {
+    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); return true; }
+    catch (e) { return false; } /* ignore quota / disabled storage */
+  }
+  function save() {
+    state.updated_at = new Date().toISOString();
+    if (saveTimer) window.clearTimeout(saveTimer);
+    saveTimer = window.setTimeout(writeNow, 200);
+  }
+
+  function unit(key) {
+    if (!state.units[key]) state.units[key] = { decision: null, rewrite: "", why: "", note: "", subq: {} };
+    return state.units[key];
+  }
+
+  /* ---------- helpers ---------- */
+  function el(tag, attrs, children) {
+    var node = document.createElement(tag);
+    if (attrs) for (var a in attrs) {
+      if (!Object.prototype.hasOwnProperty.call(attrs, a)) continue;
+      if (a === "class") node.className = attrs[a];
+      else if (a === "text") node.textContent = attrs[a];
+      else if (a === "html") node.innerHTML = attrs[a];
+      else if (a.slice(0, 2) === "on" && typeof attrs[a] === "function") node.addEventListener(a.slice(2), attrs[a]);
+      else if (attrs[a] === true) node.setAttribute(a, "");
+      else if (attrs[a] !== false && attrs[a] != null) node.setAttribute(a, attrs[a]);
+    }
+    (children || []).forEach(function (c) {
+      if (c == null) return;
+      node.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+    });
+    return node;
+  }
+  function arBlock(label, text) {
+    if (!text) return null;
+    return el("div", { class: "ar", lang: "ar", dir: "rtl" }, [
+      label ? el("span", { class: "ar-label", text: label }) : null,
+      document.createTextNode(text)
+    ]);
+  }
+  function techDetails(rows) {
+    var dl = el("dl");
+    rows.forEach(function (r) {
+      if (r[1] == null || r[1] === "") return;
+      dl.appendChild(el("dt", { text: r[0] }));
+      dl.appendChild(el("dd", { class: "mono", text: String(r[1]) }));
+    });
+    return el("details", { class: "tech" }, [
+      el("summary", { text: "Technical details" }),
+      el("div", { class: "tech-body" }, [dl])
+    ]);
+  }
+
+  /* ---------- decision control ---------- */
+  function decisionBlock(key, opts) {
+    opts = opts || {};
+    var u = unit(key);
+    var wrap = el("div", { class: "decision" });
+    wrap.appendChild(el("span", { class: "label", text: "Your decision" }));
+
+    var row = el("div", { class: "decision-buttons", role: "group", "aria-label": "Decision for this item" });
+    DECISIONS.forEach(function (d) {
+      var btn = el("button", {
+        type: "button",
+        "data-decision": d,
+        "aria-pressed": u.decision === d ? "true" : "false"
+      }, [
+        el("span", { class: "ico", "aria-hidden": "true", text: DECISION_ICON[d] }),
+        document.createTextNode(DECISION_LABEL[d])
+      ]);
+      btn.addEventListener("click", function () {
+        u.decision = (u.decision === d) ? null : d;
+        save();
+        syncDecision(wrap, key, opts);
+        refreshProgress();
+        refreshFinish();
+      });
+      row.appendChild(btn);
+    });
+    wrap.appendChild(row);
+
+    wrap.appendChild(el("div", { class: "decision-state", "aria-live": "polite" }));
+
+    var follow = el("div", { class: "decision-followup", hidden: true });
+    var rewriteField = el("div", { class: "field" }, [
+      el("label", { text: "How would you rewrite it? ", for: "rw-" + key }, [el("span", { class: "req-star", text: "*" })]),
+      el("textarea", { id: "rw-" + key, "data-role": "rewrite" })
+    ]);
+    var whyField = el("div", { class: "field" }, [
+      el("label", { text: "Why? (optional)", for: "why-" + key }),
+      el("textarea", { id: "why-" + key, "data-role": "why" })
+    ]);
+    var noteField = el("div", { class: "field" }, [
+      el("label", { text: "Reviewer note ", for: "nt-" + key }, [el("span", { class: "req-star", text: "*" })]),
+      el("textarea", { id: "nt-" + key, "data-role": "note" })
+    ]);
+    follow.appendChild(rewriteField);
+    follow.appendChild(whyField);
+    follow.appendChild(noteField);
+    wrap.appendChild(follow);
+
+    follow.querySelectorAll("textarea").forEach(function (ta) {
+      ta.value = u[ta.getAttribute("data-role")] || "";
+      ta.addEventListener("input", function () {
+        u[ta.getAttribute("data-role")] = ta.value;
+        save();
+        syncDecision(wrap, key, opts, true);
+        refreshProgress();
+        refreshFinish();
+      });
+    });
+
+    syncDecision(wrap, key, opts);
+    return wrap;
+  }
+
+  function syncDecision(wrap, key, opts, skipFocus) {
+    var u = unit(key);
+    wrap.querySelectorAll(".decision-buttons button").forEach(function (b) {
+      b.setAttribute("aria-pressed", u.decision === b.getAttribute("data-decision") ? "true" : "false");
+    });
+    var stateEl = wrap.querySelector(".decision-state");
+    var follow = wrap.querySelector(".decision-followup");
+    var rewriteField = follow.children[0];
+    var whyField = follow.children[1];
+    var noteField = follow.children[2];
+
+    rewriteField.hidden = u.decision !== "NEEDS_EDIT";
+    whyField.hidden = u.decision !== "NEEDS_EDIT";
+    noteField.hidden = u.decision !== "BLOCKED";
+    follow.hidden = !(u.decision === "NEEDS_EDIT" || u.decision === "BLOCKED");
+
+    var valid = unitValid(key);
+    if (!u.decision) {
+      stateEl.textContent = "";
+      stateEl.removeAttribute("data-decision");
+    } else {
+      stateEl.setAttribute("data-decision", u.decision);
+      stateEl.textContent = "Decision: " + DECISION_LABEL[u.decision] +
+        " → " + u.decision + (valid ? "" : "  — needs " + (u.decision === "NEEDS_EDIT" ? "a rewrite" : "a note"));
+    }
+    var card = wrap.closest("[data-unit-key]");
+    if (card) card.setAttribute("data-decision", u.decision || "");
+  }
+
+  function unitValid(key) {
+    var u = state.units[key];
+    if (!u || !u.decision) return false;
+    if (u.decision === "NEEDS_EDIT") return (u.rewrite || "").trim().length > 0;
+    if (u.decision === "BLOCKED") return (u.note || "").trim().length > 0;
+    return true;
+  }
+
+  /* ---------- sub-questions (advisory only) ---------- */
+  function subQuestion(key, id, question, options) {
+    var u = unit(key);
+    var box = el("div", { class: "subq" });
+    box.appendChild(el("div", { class: "q", text: question }));
+    var row = el("div", { class: "choice-row" });
+    options.forEach(function (opt) {
+      var input = el("input", { type: "radio", name: "sq-" + key + "-" + id, value: opt });
+      if (u.subq[id] === opt) input.checked = true;
+      input.addEventListener("change", function () { u.subq[id] = opt; save(); });
+      row.appendChild(el("label", {}, [input, document.createTextNode(" " + opt)]));
+    });
+    box.appendChild(row);
+    return box;
+  }
+
+  /* ---------- generic reviewed card ---------- */
+  function reviewCard(key, opts) {
+    var card = el("div", { class: "card", "data-unit-key": key, id: "unit-" + key });
+    (opts.head || []).forEach(function (n) { if (n) card.appendChild(n); });
+    if (opts.subquestions) opts.subquestions.forEach(function (n) { card.appendChild(n); });
+    card.appendChild(decisionBlock(key, opts.decisionOpts || {}));
+    if (opts.tech) card.appendChild(opts.tech);
+    return card;
+  }
+
+  /* ============ RENDER: EXPERIENCE ============ */
+  function renderExperience() {
+    document.getElementById("exp-seed").textContent = DATA.session_seed;
+
+    var chat = document.getElementById("exp-session-chat");
+    chat.innerHTML = "";
+    DATA.experience.spoken_outputs.forEach(function (s) {
+      chat.appendChild(el("div", { class: "bubble tutor" }, [
+        el("div", { class: "who", text: "Tutor · turn " + s.turn_number }),
+        el("div", { class: "en", text: s.text })
+      ]));
+      if (s.turn_number < 6) {
+        chat.appendChild(el("div", { class: "bubble placeholder" }, [
+          el("div", { class: "who", text: "Learner" }),
+          document.createTextNode("Learner response happens here")
+        ]));
+      }
+    });
+
+    var list = document.getElementById("exp-spoken-list");
+    list.innerHTML = "";
+    DATA.experience.spoken_outputs.forEach(function (s) {
+      var head = [
+        el("div", {}, [el("span", { class: "tag", text: s.type_label })]),
+        el("p", { class: "surface-text", text: s.text }),
+        el("p", { class: "meta-line", text: "Turn " + s.turn_number + " of 6" +
+          (s.session_state === "completed" ? " · final turn" : "") }),
+        arBlock("What the learner reads on screen (Arabic)", s.coach_text_ar)
+      ];
+      if (s.follow_up_shown) {
+        head.push(el("p", { class: "meta-line", text: "Then the tutor may ask: " + s.follow_up_shown }));
+      }
+      list.appendChild(reviewCard(s.key, {
+        head: head,
+        tech: techDetails([
+          ["review unit", s.key], ["surface id", s.technical_key], ["item id", s.item_id],
+          ["content type", s.content_type], ["turn", s.turn_number], ["source ids", s.source_ids.join(", ")],
+          ["source sha", DATA.source_sha]
+        ])
+      }));
+    });
+
+    renderSurfaceGroup("exp-followup-list", DATA.experience.follow_ups, function (f) {
+      var head = [
+        el("p", { class: "surface-text small", text: f.text })
+      ];
+      if (f.ends_with_double_question_mark) {
+        head.push(el("p", { class: "meta-line", text:
+          'Shown to the learner exactly like this, including the "?" before the closing quote. It is not auto-corrected.' }));
+      }
+      return {
+        head: head,
+        tech: techDetails([
+          ["review unit", f.key], ["surface id", f.technical_key],
+          ["quoted dialogue turn", f.quoted_turn], ["double question mark", String(f.ends_with_double_question_mark)],
+          ["derivation", "grounded-runtime.ts groundedFollowUps()"], ["source sha", DATA.source_sha]
+        ])
+      };
+    });
+
+    renderSurfaceGroup("exp-correction-list", DATA.experience.correction_surfaces, function (c) {
+      return {
+        head: [
+          el("p", { class: "meta-line", text: "Learner says:" }),
+          el("p", { class: "surface-text small", text: c.learner_says }),
+          el("p", { class: "meta-line", text: "Tutor says back:" }),
+          el("p", { class: "surface-text", text: c.spoken_corrected_surface }),
+          arBlock("Why (Arabic explanation)", c.explanation_ar),
+          el("p", { class: "meta-line", text: c.reached_tts_in_six_turn_session
+            ? "This one is spoken during the seeded session (turn " + c.reached_on_turn + ")."
+            : "Only spoken if the learner actually makes this mistake." })
+        ],
+        tech: techDetails([
+          ["review unit", c.key], ["surface id", c.technical_key], ["item id", c.item_id],
+          ["error type", c.error_type], ["trigger", c.trigger_note], ["source ids", c.source_ids.join(", ")],
+          ["source sha", DATA.source_sha]
+        ])
+      };
+    });
+
+    renderSurfaceGroup("exp-pron-list", DATA.experience.pronunciation_surfaces, function (p) {
+      return {
+        head: [
+          el("p", { class: "meta-line", text: "Target word: " + p.target_word }),
+          el("p", { class: "meta-line", text: "What the learner hears:" }),
+          el("p", { class: "surface-text", text: p.what_learner_hears }),
+          el("p", { class: "meta-line", text: p.reached_tts_in_six_turn_session
+            ? "Spoken during the seeded session (turn " + p.reached_on_turn + ")."
+            : "Spoken only when this drill is chosen." })
+        ],
+        tech: (function () {
+          var d = el("details", { class: "tech" }, [
+            el("summary", { text: "Pronunciation detail (IPA / drill)" }),
+            el("div", { class: "tech-body" }, [
+              techDetails([
+                ["review unit", p.key], ["surface id", p.technical_key], ["item id", p.item_id],
+                ["IPA (US)", p.ipa_en_us], ["ARPAbet", p.arpabet], ["drill type", p.drill_type],
+                ["minimal pairs", (p.minimal_pairs || []).join(", ")], ["source sha", DATA.source_sha]
+              ])
+            ])
+          ]);
+          return d;
+        })()
+      };
+    });
+  }
+
+  function renderSurfaceGroup(containerId, items, build) {
+    var container = document.getElementById(containerId);
+    container.innerHTML = "";
+    items.forEach(function (it) {
+      var cfg = build(it);
+      container.appendChild(reviewCard(it.key, cfg));
+    });
+  }
+
+  /* ============ RENDER: CONTENT ============ */
+  function renderContent() {
+    renderDialoguePanel();
+    renderWordsPanel();
+    renderPhrasesPanel();
+    renderCorrectionsPanel();
+    renderPronunciationPanel();
+  }
+
+  function renderDialoguePanel() {
+    var d = DATA.content.dialogue;
+    var panel = document.getElementById("content-panel-dialogue");
+    panel.innerHTML = "";
+
+    var card = el("div", { class: "card", "data-unit-key": d.key, id: "unit-" + d.key });
+    card.appendChild(el("h3", { text: "First-introduction dialogue" }));
+    card.appendChild(arBlock("Situation", d.situation_ar));
+    card.appendChild(el("p", { class: "lede", text: "Read the whole conversation first. You can add a note to any single line, then give one decision for the whole dialogue." }));
+
+    var chat = el("div", { class: "chat" });
+    d.turns.forEach(function (t) {
+      var bubble = el("div", { class: "bubble " + (t.speaker === "teacher" ? "tutor" : "learner") }, [
+        el("div", { class: "who", text: t.speaker === "teacher" ? "Tutor" : "Learner" }),
+        el("div", { class: "en", text: t.english }),
+        arBlock(null, t.arabic)
+      ]);
+      var noteWrap = el("div", { class: "line-note" });
+      var btn = el("button", { type: "button", class: "line-note-btn",
+        text: state.dialogue_line_notes[t.index] ? "Edit note on this line" : "Add a note to this line" });
+      var ta = el("textarea", { hidden: !state.dialogue_line_notes[t.index], "aria-label": "Note on line " + (t.index + 1) });
+      ta.value = state.dialogue_line_notes[t.index] || "";
+      btn.addEventListener("click", function () { ta.hidden = !ta.hidden; if (!ta.hidden) ta.focus(); });
+      ta.addEventListener("input", function () {
+        if (ta.value.trim()) state.dialogue_line_notes[t.index] = ta.value;
+        else delete state.dialogue_line_notes[t.index];
+        btn.textContent = ta.value.trim() ? "Edit note on this line" : "Add a note to this line";
+        save();
+      });
+      noteWrap.appendChild(btn);
+      noteWrap.appendChild(ta);
+      bubble.appendChild(noteWrap);
+      chat.appendChild(bubble);
+    });
+    card.appendChild(chat);
+
+    card.appendChild(decisionBlock(d.key, {}));
+    card.appendChild(techDetails([
+      ["review unit", d.key], ["item id", d.item_id], ["evidence status", d.evidence_status],
+      ["live tutor review status", d.live_tutor_review_status], ["source ids", d.source_ids.join(", ")],
+      ["source sha", DATA.source_sha]
+    ]));
+    panel.appendChild(card);
+  }
+
+  function renderWordsPanel() {
+    var panel = document.getElementById("content-panel-words");
+    panel.innerHTML = "";
+    DATA.content.words.forEach(function (w) {
+      var head = [
+        el("h3", { text: "Word: " + w.word }),
+        arBlock("Meaning", w.meaning_ar),
+        el("p", { class: "meta-line", text: "Example:" }),
+        el("p", { class: "surface-text small", text: w.example_en }),
+        arBlock("Arabic example", w.example_ar)
+      ];
+      var subs = [
+        subQuestion(w.key, "natural", "Does this sound natural in American English?", ["Yes", "Needs change", "Unsure"]),
+        subQuestion(w.key, "a1", "Is this reasonable for an A1 beginner?", ["Yes", "Too difficult", "Unsure"]),
+        subQuestion(w.key, "arabic", "Arabic translation accurate?", ["Yes", "Needs change", "Not qualified"])
+      ];
+      panel.appendChild(reviewCard(w.key, {
+        head: head,
+        subquestions: subs,
+        tech: techDetails([
+          ["review unit", w.key], ["item id", w.item_id], ["part of speech", w.part_of_speech],
+          ["source ids", w.source_ids.join(", ")], ["source sha", DATA.source_sha]
+        ])
+      }));
+    });
+  }
+
+  function renderPhrasesPanel() {
+    var panel = document.getElementById("content-panel-phrases");
+    panel.innerHTML = "";
+    DATA.content.phrases.forEach(function (p) {
+      var head = [
+        el("h3", { text: "Phrase" }),
+        el("p", { class: "surface-text small", text: p.phrase }),
+        arBlock("Meaning", p.meaning_ar),
+        arBlock("Where / when it is used (from the lesson)", p.situation_ar),
+        el("p", { class: "meta-line", text: "What the learner may hear: " + p.what_learner_may_hear })
+      ];
+      panel.appendChild(reviewCard(p.key, {
+        head: head,
+        tech: techDetails([
+          ["review unit", p.key], ["item id", p.item_id], ["formality", p.formality],
+          ["source ids", p.source_ids.join(", ")], ["source sha", DATA.source_sha]
+        ])
+      }));
+    });
+  }
+
+  function renderCorrectionsPanel() {
+    var panel = document.getElementById("content-panel-corrections");
+    panel.innerHTML = "";
+    DATA.content.corrections.forEach(function (c) {
+      var head = [
+        el("h3", { text: "Correction" }),
+        el("p", { class: "meta-line", text: "Learner says:" }),
+        el("p", { class: "surface-text small", text: c.learner_says }),
+        el("p", { class: "meta-line", text: "Tutor corrects:" }),
+        el("p", { class: "surface-text small", text: c.tutor_corrects }),
+        arBlock("Arabic explanation", c.explanation_ar),
+        arBlock("Corrective feedback (Arabic)", c.corrective_feedback_ar),
+        el("p", { class: "meta-line", text: "Spoken correction the learner hears: " + c.spoken_correction })
+      ];
+      var subs = [
+        subQuestion(c.key, "correct", "Is the correction correct?", ["Yes", "No", "Unsure"]),
+        subQuestion(c.key, "meaning", "Does it preserve the learner's meaning?", ["Yes", "No", "Unsure"]),
+        subQuestion(c.key, "explanation", "Is the explanation useful?", ["Yes", "No", "Unsure"]),
+        subQuestion(c.key, "spoken", "Does the spoken correction sound natural?", ["Yes", "Needs change", "Unsure"])
+      ];
+      panel.appendChild(reviewCard(c.key, {
+        head: head,
+        subquestions: subs,
+        tech: techDetails([
+          ["review unit", c.key], ["item id", c.item_id], ["error type", c.error_type],
+          ["source ids", c.source_ids.join(", ")], ["source sha", DATA.source_sha]
+        ])
+      }));
+    });
+  }
+
+  function renderPronunciationPanel() {
+    var panel = document.getElementById("content-panel-pronunciation");
+    panel.innerHTML = "";
+    DATA.content.pronunciation.forEach(function (p) {
+      var head = [
+        el("h3", { text: "Pronunciation: " + p.target_word }),
+        el("p", { class: "meta-line", text: "What the learner will hear:" }),
+        el("p", { class: "surface-text", text: p.what_learner_hears }),
+        arBlock("Coaching tip (Arabic)", p.coaching_tip_ar),
+        arBlock("Why it is hard for Saudi learners (Arabic)", p.saudi_learner_challenge_ar)
+      ];
+      var detail = el("details", { class: "tech" }, [
+        el("summary", { text: "Pronunciation detail (IPA / drill)" }),
+        el("div", { class: "tech-body" }, [
+          techDetails([
+            ["IPA (US)", p.ipa_en_us], ["ARPAbet", p.arpabet], ["sound focus", p.sound_focus],
+            ["drill type", p.drill_type], ["minimal pairs", (p.minimal_pairs || []).join(", ")]
+          ])
+        ])
+      ]);
+      var subs = [
+        subQuestion(p.key, "useful", "Is this a useful spoken pronunciation exercise for a beginner?",
+          ["Yes", "Needs better framing", "Needs a better drill", "Do not use"])
+      ];
+      panel.appendChild(reviewCard(p.key, {
+        head: head.concat([detail]),
+        subquestions: subs,
+        tech: techDetails([
+          ["review unit", p.key], ["item id", p.item_id],
+          ["source ids", p.source_ids.join(", ")], ["source sha", DATA.source_sha]
+        ])
+      }));
+    });
+  }
+
+  /* ============ RENDER: SPECIAL ATTENTION ============ */
+  function specialAnswer(qKey) {
+    if (!state.special[qKey]) state.special[qKey] = {};
+    return state.special[qKey];
+  }
+
+  function renderSpecial() {
+    var host = document.getElementById("special-list");
+    host.innerHTML = "";
+    DATA.special_attention.forEach(function (q) {
+      var card = el("div", { class: "card", "data-special-key": q.key, id: "special-" + q.key });
+      card.appendChild(el("h3", { text: q.title }));
+      var ans = specialAnswer(q.key);
+
+      if (q.answer_kind === "pass_or_rewrite" || q.answer_kind === "framing" || q.answer_kind === "naturalness") {
+        if (q.lines) {
+          var chat = el("div", { class: "chat" });
+          q.lines.forEach(function (ln) {
+            chat.appendChild(el("div", { class: "bubble " + (ln.speaker === "Tutor" ? "tutor" : "learner") }, [
+              el("div", { class: "who", text: ln.speaker }),
+              el("div", { class: "en", text: ln.text }),
+              arBlock(null, ln.arabic)
+            ]));
+          });
+          card.appendChild(chat);
+        }
+        if (q.body) card.appendChild(el("p", { class: "surface-text small", text: q.body }));
+        if (q.note) card.appendChild(el("p", { class: "meta-line", text: q.note }));
+        card.appendChild(el("p", { text: q.question }));
+        var row = el("div", { class: "choice-row" });
+        q.options.forEach(function (opt) {
+          var input = el("input", { type: "radio", name: "sp-" + q.key, value: opt });
+          if (ans.choice === opt) input.checked = true;
+          input.addEventListener("change", function () {
+            ans.choice = opt; save(); syncSpecialFollow(card, q); refreshFinish();
+          });
+          row.appendChild(el("label", {}, [input, document.createTextNode(" " + opt)]));
+        });
+        card.appendChild(row);
+        var follow = el("div", { class: "field decision-followup", "data-follow": "1", hidden: true }, [
+          el("label", { text: "Suggested rewrite ", for: "spr-" + q.key }, [el("span", { class: "req-star", text: "*" })]),
+          el("textarea", { id: "spr-" + q.key })
+        ]);
+        var ta = follow.querySelector("textarea");
+        ta.value = ans.rewrite || "";
+        ta.addEventListener("input", function () { ans.rewrite = ta.value; save(); refreshFinish(); });
+        card.appendChild(follow);
+        card.appendChild(techDetails([["special question", q.key], ["source sha", DATA.source_sha]]));
+        host.appendChild(card);
+        syncSpecialFollow(card, q);
+
+      } else if (q.answer_kind === "arabic_examples") {
+        if (!ans.entries) ans.entries = {};
+        q.entries.forEach(function (entry) {
+          card.appendChild(el("p", { class: "meta-line", text: entry.label + " — English example:" }));
+          card.appendChild(el("p", { class: "surface-text small", text: entry.example_en }));
+          card.appendChild(arBlock("Meaning", entry.meaning_ar));
+          card.appendChild(arBlock("Arabic example", entry.example_ar));
+          var row2 = el("div", { class: "choice-row" });
+          q.options.forEach(function (opt) {
+            var input = el("input", { type: "radio", name: "sp-" + q.key + "-" + entry.label, value: opt });
+            if (ans.entries[entry.label] === opt) input.checked = true;
+            input.addEventListener("change", function () { ans.entries[entry.label] = opt; save(); refreshFinish(); });
+            row2.appendChild(el("label", {}, [input, document.createTextNode(" " + opt)]));
+          });
+          card.appendChild(el("p", { text: q.question }));
+          card.appendChild(row2);
+        });
+        card.appendChild(el("p", { class: "hint", text: "If you told us you cannot review Arabic, choose “Not qualified to judge Arabic”." }));
+        card.appendChild(techDetails([["special question", q.key], ["source sha", DATA.source_sha]]));
+        host.appendChild(card);
+
+      } else if (q.answer_kind === "multi_naturalness") {
+        if (!ans.items) ans.items = {};
+        if (q.note) card.appendChild(el("p", { class: "meta-line", text: q.note }));
+        q.items.forEach(function (sub) {
+          card.appendChild(el("p", { class: "surface-text small", text: sub.prompt }));
+          card.appendChild(el("p", { text: sub.ask }));
+          var row3 = el("div", { class: "choice-row" });
+          sub.options.forEach(function (opt) {
+            var input = el("input", { type: "radio", name: "sp-" + q.key + "-" + sub.id, value: opt });
+            if (ans.items[sub.id] === opt) input.checked = true;
+            input.addEventListener("change", function () { ans.items[sub.id] = opt; save(); refreshFinish(); });
+            row3.appendChild(el("label", {}, [input, document.createTextNode(" " + opt)]));
+          });
+          card.appendChild(row3);
+        });
+        card.appendChild(techDetails([["special question", q.key], ["source sha", DATA.source_sha]]));
+        host.appendChild(card);
+      }
+    });
+  }
+
+  function syncSpecialFollow(card, q) {
+    var ans = specialAnswer(q.key);
+    var follow = card.querySelector('[data-follow="1"]');
+    if (!follow) return;
+    var need = q.needs_rewrite_value && ans.choice === q.needs_rewrite_value;
+    follow.hidden = !need;
+  }
+
+  /* ---------- special completeness ---------- */
+  function specialComplete() {
+    var missing = [];
+    DATA.special_attention.forEach(function (q) {
+      var ans = state.special[q.key] || {};
+      if (q.answer_kind === "arabic_examples") {
+        var entries = ans.entries || {};
+        q.entries.forEach(function (e) {
+          if (!entries[e.label]) missing.push(q.key + " (" + e.label + ")");
+        });
+      } else if (q.answer_kind === "multi_naturalness") {
+        var items = ans.items || {};
+        q.items.forEach(function (s) { if (!items[s.id]) missing.push(q.key + " (" + s.id + ")"); });
+      } else {
+        if (!ans.choice) missing.push(q.key);
+        else if (q.needs_rewrite_value && ans.choice === q.needs_rewrite_value && !(ans.rewrite || "").trim()) {
+          missing.push(q.key + " (rewrite)");
+        }
+      }
+    });
+    return missing;
+  }
+
+  /* ============ PROGRESS + FINISH ============ */
+  function counts() {
+    var done = 0, edit = 0, block = 0, invalid = 0;
+    UNIT_ORDER.forEach(function (key) {
+      var u = state.units[key];
+      if (u && u.decision) {
+        if (unitValid(key)) done++;
+        else invalid++;
+        if (u.decision === "NEEDS_EDIT") edit++;
+        if (u.decision === "BLOCKED") block++;
+      }
+    });
+    var total = UNIT_ORDER.length;
+    return { done: done, edit: edit, block: block, invalid: invalid, total: total, remaining: total - done };
+  }
+
+  function refreshProgress() {
+    var c = counts();
+    var pct = c.total ? Math.round((c.done / c.total) * 100) : 0;
+    document.getElementById("progress-fill").style.width = pct + "%";
+    document.getElementById("progress-count").textContent = c.done + " / " + c.total;
+    document.getElementById("progress-remaining").textContent = String(c.remaining + c.invalid);
+    document.getElementById("progress-edit").textContent = String(c.edit);
+    document.getElementById("progress-block").textContent = String(c.block);
+    document.getElementById("mini-progress-count").textContent = c.done + " / " + c.total + " items";
+    var strip = document.getElementById("progress-strip");
+    strip.querySelector(".progress-bar").setAttribute("role", "progressbar");
+    strip.querySelector(".progress-bar").setAttribute("aria-valuenow", String(pct));
+    strip.querySelector(".progress-bar").setAttribute("aria-valuemin", "0");
+    strip.querySelector(".progress-bar").setAttribute("aria-valuemax", "100");
+    renderSummaryLive();
+  }
+
+  function finishBlockers() {
+    var b = [];
+    if (!state.reviewer.name.trim()) b.push("Enter a reviewer name.");
+    var c = counts();
+    if (c.done < c.total) b.push((c.total - c.done) + " review item(s) still need a decision.");
+    if (c.invalid > 0) b.push(c.invalid + " item(s) marked “Needs change” or “Do not use” are missing the required rewrite or note.");
+    var sp = specialComplete();
+    if (sp.length) b.push(sp.length + " special-attention answer(s) still needed.");
+    if (!state.overall_slice_decision) b.push("Choose the overall slice decision.");
+    return b;
+  }
+
+  function refreshFinish() {
+    var blockers = finishBlockers();
+    var ok = blockers.length === 0;
+    document.getElementById("btn-export-json").disabled = !ok;
+    document.getElementById("btn-export-md").disabled = !ok;
+    var status = document.getElementById("finish-status");
+    if (ok) {
+      status.textContent = "Everything is answered. You can export the results.";
+      status.className = "";
+    } else {
+      status.className = "lede";
+      status.innerHTML = "Before you can export:<ul class='list-tight'>" +
+        blockers.map(function (x) { return "<li>" + escapeHtml(x) + "</li>"; }).join("") + "</ul>";
+    }
+    renderSummaryLive();
+  }
+
+  /* ============ SUMMARY ============ */
+  function renderSummaryLive() {
+    var host = document.getElementById("summary-live");
+    if (!host) return;
+    var c = counts();
+    var needEdits = [], blocked = [];
+    UNIT_ORDER.forEach(function (key) {
+      var u = state.units[key];
+      if (!u || !u.decision) return;
+      if (u.decision === "NEEDS_EDIT") needEdits.push({ key: key, text: (u.rewrite || "").trim() });
+      if (u.decision === "BLOCKED") blocked.push({ key: key, text: (u.note || "").trim() });
+    });
+    host.innerHTML = "";
+    host.appendChild(el("div", { class: "summary-grid" }, [
+      box(c.done, "decided / " + c.total),
+      box(c.total - c.edit - c.block - (c.remaining + c.invalid - c.invalid), "looks good"),
+      box(c.edit, "needs change"),
+      box(c.block, "do not use")
+    ]));
+    host.appendChild(el("p", { class: "meta-line", text:
+      "Content items: " + DATA.review_units.knowledge_items.length +
+      " · Experience surfaces: " + DATA.review_units.generated_surfaces.length +
+      " · Special-attention questions: " + DATA.special_attention.length }));
+
+    if (needEdits.length) {
+      host.appendChild(el("h4", { text: "Items needing changes" }));
+      host.appendChild(listOf(needEdits));
+    }
+    if (blocked.length) {
+      host.appendChild(el("h4", { text: "Blocked items" }));
+      host.appendChild(listOf(blocked));
+    }
+
+    function box(n, k) {
+      return el("div", { class: "box" }, [el("div", { class: "n", text: String(n) }), el("div", { class: "k", text: k })]);
+    }
+    function listOf(rows) {
+      var ul = el("ul", { class: "list-tight" });
+      rows.forEach(function (r) {
+        ul.appendChild(el("li", {}, [
+          el("span", { class: "mono", text: label(r.key) }),
+          document.createTextNode(r.text ? " — " + r.text : " — (no text yet)")
+        ]));
+      });
+      return ul;
+    }
+  }
+  function label(key) {
+    var u = UNIT_INDEX[key];
+    return u ? u.technical_key : key;
+  }
+
+  /* ============ EXPORT ============ */
+  function buildResults() {
+    var knowledgeReviews = DATA.review_units.knowledge_items.map(function (u) { return unitExport(u); });
+    var surfaceReviews = DATA.review_units.generated_surfaces.map(function (u) { return unitExport(u); });
+    var specialReviews = DATA.special_attention.map(function (q) {
+      var ans = state.special[q.key] || {};
+      var out = { question_key: q.key, answer_kind: q.answer_kind };
+      if (q.answer_kind === "arabic_examples") out.entries = ans.entries || {};
+      else if (q.answer_kind === "multi_naturalness") out.items = ans.items || {};
+      else { out.choice = ans.choice || null; if (ans.rewrite) out.suggested_rewrite = ans.rewrite; }
+      if (state.reviewer.can_review_arabic === false && q.answer_kind === "arabic_examples") {
+        out.arabic_status = "NOT_QUALIFIED_TO_REVIEW_ARABIC";
+      }
+      return out;
+    });
+
+    var c = counts();
+    return {
+      schema_version: "hr-ui01-human-review-results-v1",
+      console_version: DATA.console_version,
+      model_schema_version: DATA.schema_version,
+      exported_at: new Date().toISOString(),
+      source_branch: DATA.source_branch,
+      source_sha: DATA.source_sha,
+      module: DATA.module.id,
+      level: DATA.level,
+      session_seed: DATA.session_seed,
+      plan_id: DATA.plan_id,
+      grounding_id: DATA.grounding_id,
+      decision_mapping: DATA.decision_mapping,
+      reviewer: {
+        name: state.reviewer.name.trim(),
+        role: state.reviewer.role.trim(),
+        can_review_arabic: state.reviewer.can_review_arabic
+      },
+      knowledge_item_reviews: knowledgeReviews,
+      generated_surface_reviews: surfaceReviews,
+      special_attention_reviews: specialReviews,
+      dialogue_line_notes: Object.keys(state.dialogue_line_notes).map(function (i) {
+        return { line_index: Number(i), text: DATA.content.dialogue.turns[Number(i)].english, note: state.dialogue_line_notes[i] };
+      }),
+      summary: {
+        review_units_total: c.total,
+        looks_good: c.total - c.edit - c.block,
+        needs_change: c.edit,
+        do_not_use: c.block,
+        content_items_reviewed: DATA.review_units.knowledge_items.length,
+        experience_surfaces_reviewed: DATA.review_units.generated_surfaces.length,
+        special_attention_questions: DATA.special_attention.length
+      },
+      overall_slice_decision: state.overall_slice_decision
+    };
+  }
+
+  function unitExport(u) {
+    var s = state.units[u.key] || {};
+    var row = {
+      review_unit_key: u.key,
+      technical_key: u.technical_key,
+      kind: u.kind,
+      decision: s.decision || null
+    };
+    if (s.decision === "NEEDS_EDIT") { row.suggested_rewrite = (s.rewrite || "").trim(); if ((s.why || "").trim()) row.why = s.why.trim(); }
+    if (s.decision === "BLOCKED") row.reviewer_note = (s.note || "").trim();
+    if (s.subq && Object.keys(s.subq).length) {
+      row.sub_questions = {};
+      for (var k in s.subq) if (Object.prototype.hasOwnProperty.call(s.subq, k)) {
+        var v = s.subq[k];
+        if (k === "arabic" && v === "Not qualified") v = "NOT_QUALIFIED_TO_REVIEW_ARABIC";
+        row.sub_questions[k] = v;
+      }
+    }
+    return row;
+  }
+
+  function download(filename, text, mime) {
+    var blob = new Blob([text], { type: mime });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+  }
+
+  function buildMarkdown(results) {
+    var L = [];
+    L.push("# M01 / A1 — Human Review Summary");
+    L.push("");
+    L.push("- Reviewer: " + (results.reviewer.name || "(unnamed)") + (results.reviewer.role ? " — " + results.reviewer.role : ""));
+    L.push("- Can review Arabic: " + (results.reviewer.can_review_arabic === true ? "yes" : results.reviewer.can_review_arabic === false ? "no" : "not stated"));
+    L.push("- Source: " + results.source_branch + " @ " + results.source_sha);
+    L.push("- Exported: " + results.exported_at);
+    L.push("");
+    L.push("## Counts");
+    L.push("");
+    L.push("| Decision | Count |");
+    L.push("| --- | --- |");
+    L.push("| Looks good | " + results.summary.looks_good + " |");
+    L.push("| Needs change | " + results.summary.needs_change + " |");
+    L.push("| Do not use | " + results.summary.do_not_use + " |");
+    L.push("| Total review units | " + results.summary.review_units_total + " |");
+    L.push("");
+    var edits = results.knowledge_item_reviews.concat(results.generated_surface_reviews)
+      .filter(function (r) { return r.decision === "NEEDS_EDIT"; });
+    var blocks = results.knowledge_item_reviews.concat(results.generated_surface_reviews)
+      .filter(function (r) { return r.decision === "BLOCKED"; });
+    L.push("## Items needing changes (" + edits.length + ")");
+    L.push("");
+    if (!edits.length) L.push("_none_");
+    edits.forEach(function (r) { L.push("- **" + r.technical_key + "** — " + (r.suggested_rewrite || "(no rewrite)") + (r.why ? "  \n  _why:_ " + r.why : "")); });
+    L.push("");
+    L.push("## Blocked items (" + blocks.length + ")");
+    L.push("");
+    if (!blocks.length) L.push("_none_");
+    blocks.forEach(function (r) { L.push("- **" + r.technical_key + "** — " + (r.reviewer_note || "(no note)")); });
+    L.push("");
+    L.push("## Special-attention answers");
+    L.push("");
+    results.special_attention_reviews.forEach(function (r) {
+      L.push("### " + r.question_key);
+      if (r.choice) L.push("- Answer: " + r.choice + (r.suggested_rewrite ? "  \n  rewrite: " + r.suggested_rewrite : ""));
+      if (r.entries) for (var k in r.entries) L.push("- " + k + ": " + r.entries[k]);
+      if (r.items) for (var j in r.items) L.push("- " + j + ": " + r.items[j]);
+      if (r.arabic_status) L.push("- " + r.arabic_status);
+      L.push("");
+    });
+    if (results.dialogue_line_notes.length) {
+      L.push("## Dialogue line notes");
+      L.push("");
+      results.dialogue_line_notes.forEach(function (n) { L.push("- Line " + (n.line_index + 1) + " “" + n.text + "” — " + n.note); });
+      L.push("");
+    }
+    L.push("## Overall slice decision");
+    L.push("");
+    L.push("**" + (results.overall_slice_decision || "(not chosen)") + "**");
+    L.push("");
+    return L.join("\n");
+  }
+
+  /* ============ IMPORT ============ */
+  function handleImport(file) {
+    var msg = document.getElementById("import-message");
+    var reader = new FileReader();
+    reader.onload = function () {
+      var incoming;
+      try { incoming = JSON.parse(String(reader.result)); }
+      catch (e) { msg.innerHTML = '<div class="warn">That file is not valid JSON.</div>'; return; }
+
+      var shaMatch = incoming.source_sha === DATA.source_sha;
+      var schemaOk = typeof incoming.schema_version === "string" && incoming.schema_version.indexOf("hr-ui01") === 0;
+      if (!schemaOk) { msg.innerHTML = '<div class="warn">This does not look like an HR-UI-01 results file. Not imported.</div>'; return; }
+      if (!shaMatch) {
+        msg.innerHTML = '<div class="warn"><strong>Different source version.</strong> This file was made for ' +
+          escapeHtml(String(incoming.source_sha || "an unknown commit")) +
+          ', but this console is ' + escapeHtml(DATA.source_sha) +
+          '. Importing it could mix up items. It was <strong>not</strong> imported automatically.' +
+          '<br><button class="btn" id="force-import">Import anyway</button></div>';
+        document.getElementById("force-import").addEventListener("click", function () { applyImport(incoming, msg); });
+        return;
+      }
+      applyImport(incoming, msg);
+    };
+    reader.readAsText(file);
+  }
+
+  function applyImport(incoming, msg) {
+    if (incoming.reviewer) {
+      state.reviewer.name = incoming.reviewer.name || "";
+      state.reviewer.role = incoming.reviewer.role || "";
+      state.reviewer.can_review_arabic = typeof incoming.reviewer.can_review_arabic === "boolean" ? incoming.reviewer.can_review_arabic : null;
+    }
+    state.units = {};
+    (incoming.knowledge_item_reviews || []).concat(incoming.generated_surface_reviews || []).forEach(function (r) {
+      var key = r.review_unit_key;
+      if (!UNIT_INDEX[key]) return;
+      var u = unit(key);
+      u.decision = r.decision || null;
+      u.rewrite = r.suggested_rewrite || "";
+      u.why = r.why || "";
+      u.note = r.reviewer_note || "";
+      u.subq = {};
+      if (r.sub_questions) for (var k in r.sub_questions) {
+        var v = r.sub_questions[k];
+        if (v === "NOT_QUALIFIED_TO_REVIEW_ARABIC") v = "Not qualified";
+        u.subq[k] = v;
+      }
+    });
+    state.special = {};
+    (incoming.special_attention_reviews || []).forEach(function (r) {
+      var a = specialAnswer(r.question_key);
+      if (r.choice) a.choice = r.choice;
+      if (r.suggested_rewrite) a.rewrite = r.suggested_rewrite;
+      if (r.entries) a.entries = r.entries;
+      if (r.items) a.items = r.items;
+    });
+    state.dialogue_line_notes = {};
+    (incoming.dialogue_line_notes || []).forEach(function (n) {
+      if (typeof n.line_index === "number" && n.note) state.dialogue_line_notes[n.line_index] = n.note;
+    });
+    state.overall_slice_decision = incoming.overall_slice_decision || null;
+    state.started = true;
+    save();
+    msg.innerHTML = '<div class="ok-note">Imported. Your previous answers are loaded.</div>';
+    bootIntoReview();
+    renderAll();
+  }
+
+  /* ============ NAVIGATION ============ */
+  function visibleUnitCards() {
+    var filter = document.getElementById("nav-filter").value;
+    var cards = Array.prototype.slice.call(document.querySelectorAll("[data-unit-key]"));
+    return cards.filter(function (card) {
+      if (card.offsetParent === null) return false; // hidden tab/panel
+      var key = card.getAttribute("data-unit-key");
+      var u = state.units[key];
+      if (filter === "all") return true;
+      if (filter === "unreviewed") return !u || !u.decision;
+      return u && u.decision === filter;
+    });
+  }
+
+  function applyFilter() {
+    var filter = document.getElementById("nav-filter").value;
+    document.querySelectorAll("[data-unit-key]").forEach(function (card) {
+      var key = card.getAttribute("data-unit-key");
+      var u = state.units[key];
+      var show = filter === "all" ||
+        (filter === "unreviewed" && (!u || !u.decision)) ||
+        (u && u.decision === filter);
+      card.classList.toggle("hidden", !show);
+    });
+  }
+
+  function gotoUnit(dir) {
+    var cards = Array.prototype.slice.call(document.querySelectorAll("[data-unit-key]"))
+      .filter(function (c) { return !c.classList.contains("hidden") && c.offsetParent !== null; });
+    if (!cards.length) return;
+    var mid = window.scrollY + window.innerHeight / 2;
+    var idx = 0;
+    for (var i = 0; i < cards.length; i++) {
+      if (cards[i].offsetTop <= mid) idx = i;
+    }
+    idx = Math.max(0, Math.min(cards.length - 1, idx + dir));
+    cards[idx].scrollIntoView({ behavior: "smooth", block: "center" });
+    focusCard(cards[idx]);
+  }
+
+  function jumpUnresolved() {
+    var current = activeTab();
+    var order = ["experience", "content", "special", "summary"];
+    for (var t = 0; t < order.length; t++) {
+      var tab = order[t];
+      selectTab(tab);
+      var target = null;
+      if (tab === "special") {
+        target = firstIncompleteSpecial();
+      } else {
+        var cards = Array.prototype.slice.call(document.querySelectorAll("#tab-" + tab + " [data-unit-key]"));
+        for (var i = 0; i < cards.length; i++) {
+          var key = cards[i].getAttribute("data-unit-key");
+          if (!unitValid(key)) { target = cards[i]; break; }
+        }
+      }
+      if (target) { target.scrollIntoView({ behavior: "smooth", block: "center" }); focusCard(target); return; }
+    }
+    selectTab(current);
+    alert("Every item has a decision. Check the Summary tab.");
+  }
+
+  function firstIncompleteSpecial() {
+    var missing = specialComplete();
+    if (!missing.length) return null;
+    var qKey = missing[0].split(" ")[0];
+    return document.getElementById("special-" + qKey);
+  }
+
+  function focusCard(card) {
+    card.setAttribute("tabindex", "-1");
+    card.focus({ preventScroll: true });
+  }
+
+  /* ============ TABS ============ */
+  function activeTab() {
+    var sel = document.querySelector('nav.tabs button[aria-selected="true"]');
+    return sel ? sel.id.replace("tab-btn-", "") : "experience";
+  }
+  function selectTab(name) {
+    ["experience", "content", "special", "summary"].forEach(function (t) {
+      var btn = document.getElementById("tab-btn-" + t);
+      var panel = document.getElementById("tab-" + t);
+      var on = t === name;
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+      panel.hidden = !on;
+    });
+    applyFilter();
+  }
+  function selectSubtab(name) {
+    ["dialogue", "words", "phrases", "corrections", "pronunciation"].forEach(function (t) {
+      var btn = document.querySelector('#content-subtabs button[data-sub="' + t + '"]');
+      var panel = document.getElementById("content-panel-" + t);
+      var on = t === name;
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+      panel.hidden = !on;
+    });
+    applyFilter();
+  }
+
+  /* ============ BOOT ============ */
+  function renderAll() {
+    renderExperience();
+    renderContent();
+    renderSpecial();
+    // reflect reviewer + overall in the form
+    document.getElementById("rv-name").value = state.reviewer.name;
+    document.getElementById("rv-role").value = state.reviewer.role;
+    if (state.reviewer.can_review_arabic === true) setRadio("rv-arabic", "yes");
+    if (state.reviewer.can_review_arabic === false) setRadio("rv-arabic", "no");
+    if (state.overall_slice_decision) setRadio("overall", state.overall_slice_decision);
+    refreshProgress();
+    refreshFinish();
+    applyFilter();
+  }
+
+  function setRadio(name, value) {
+    var input = document.querySelector('input[name="' + name + '"][value="' + value + '"]');
+    if (input) input.checked = true;
+  }
+
+  function bootIntoReview() {
+    document.getElementById("intro").hidden = true;
+    document.getElementById("tabs").hidden = false;
+    document.getElementById("progress-strip").hidden = false;
+    document.getElementById("footer-nav").hidden = false;
+    selectTab("experience");
+  }
+
+  function wire() {
+    // Header stays plain-language; provenance (branch/SHA) lives in Technical details and the export.
+    document.getElementById("build-sub").textContent = "Offline · language review only";
+
+    document.getElementById("rv-name").addEventListener("input", function (e) {
+      state.reviewer.name = e.target.value; save(); refreshFinish();
+    });
+    document.getElementById("rv-role").addEventListener("input", function (e) {
+      state.reviewer.role = e.target.value; save();
+    });
+    document.querySelectorAll('input[name="rv-arabic"]').forEach(function (r) {
+      r.addEventListener("change", function () {
+        state.reviewer.can_review_arabic = r.value === "yes";
+        save();
+      });
+    });
+
+    document.getElementById("start-review").addEventListener("click", function () {
+      if (!state.reviewer.name.trim()) {
+        document.getElementById("rv-name").focus();
+        document.getElementById("rv-name").setAttribute("aria-invalid", "true");
+        return;
+      }
+      state.started = true;
+      save();
+      bootIntoReview();
+      renderAll();
+    });
+
+    document.querySelectorAll("nav.tabs button").forEach(function (b) {
+      b.addEventListener("click", function () { selectTab(b.id.replace("tab-btn-", "")); });
+    });
+    document.querySelectorAll("#content-subtabs button").forEach(function (b) {
+      b.addEventListener("click", function () { selectSubtab(b.getAttribute("data-sub")); });
+    });
+
+    document.querySelectorAll('input[name="overall"]').forEach(function (r) {
+      r.addEventListener("change", function () {
+        state.overall_slice_decision = r.value; save(); refreshFinish();
+      });
+    });
+
+    document.getElementById("nav-prev").addEventListener("click", function () { gotoUnit(-1); });
+    document.getElementById("nav-next").addEventListener("click", function () { gotoUnit(1); });
+    document.getElementById("nav-unresolved").addEventListener("click", jumpUnresolved);
+    document.getElementById("nav-filter").addEventListener("change", applyFilter);
+
+    document.getElementById("btn-export-json").addEventListener("click", function () {
+      if (finishBlockers().length) return;
+      download("M01-A1-HUMAN-REVIEW-RESULTS.json", JSON.stringify(buildResults(), null, 2), "application/json");
+    });
+    document.getElementById("btn-export-md").addEventListener("click", function () {
+      if (finishBlockers().length) return;
+      download("M01-A1-HUMAN-REVIEW-SUMMARY.md", buildMarkdown(buildResults()), "text/markdown");
+    });
+
+    document.getElementById("import-file").addEventListener("change", function (e) {
+      if (e.target.files && e.target.files[0]) handleImport(e.target.files[0]);
+    });
+
+    document.getElementById("btn-reset").addEventListener("click", function () {
+      if (!window.confirm("Clear every answer on this computer? This cannot be undone.")) return;
+      try { window.localStorage.removeItem(STORAGE_KEY); } catch (e) { /* ignore */ }
+      state = freshState();
+      document.getElementById("intro").hidden = false;
+      document.getElementById("tabs").hidden = true;
+      document.getElementById("progress-strip").hidden = true;
+      document.getElementById("footer-nav").hidden = true;
+      document.getElementById("rv-name").value = "";
+      document.getElementById("rv-role").value = "";
+      document.querySelectorAll('input[name="rv-arabic"], input[name="overall"]').forEach(function (r) { r.checked = false; });
+      window.scrollTo(0, 0);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+      if (["1", "2", "3"].indexOf(e.key) === -1) return;
+      var card = document.elementFromPoint(window.innerWidth / 2, window.innerHeight / 2);
+      while (card && !card.getAttribute("data-unit-key")) card = card.parentElement;
+      if (!card) return;
+      var map = { "1": "SIGNED_OFF", "2": "NEEDS_EDIT", "3": "BLOCKED" };
+      var btn = card.querySelector('.decision-buttons button[data-decision="' + map[e.key] + '"]');
+      if (btn) { btn.click(); e.preventDefault(); }
+    });
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/[&<>"']/g, function (m) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[m];
+    });
+  }
+
+  /* Deliberate test seam — used by the HR-UI-01 browser smoke check. Harmless in normal use. */
+  window.__HR_UI01_TEST__ = {
+    get state() { return state; },
+    get data() { return DATA; },
+    counts: counts,
+    finishBlockers: finishBlockers,
+    specialComplete: specialComplete,
+    buildResults: buildResults,
+    buildMarkdown: buildMarkdown,
+    storageKey: STORAGE_KEY,
+    save: save,
+    saveNow: function () { if (saveTimer) window.clearTimeout(saveTimer); return writeNow(); }
+  };
+
+  /* go */
+  wire();
+  if (state.started && state.reviewer.name.trim()) {
+    bootIntoReview();
+    renderAll();
+    var hint = document.getElementById("resume-hint");
+    hint.hidden = false;
+  } else {
+    renderAll();
+    document.getElementById("intro").hidden = false;
+    document.getElementById("tabs").hidden = true;
+    document.getElementById("progress-strip").hidden = true;
+    document.getElementById("footer-nav").hidden = true;
+    if (state.updated_at) {
+      var h = document.getElementById("resume-hint");
+      h.hidden = false;
+      h.textContent = "A saved draft from " + new Date(state.updated_at).toLocaleString() + " is on this computer.";
+      h.disabled = true;
+    }
+  }
+})();
+</script>
+</body>
+</html>

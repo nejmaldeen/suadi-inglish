@@ -19,14 +19,23 @@ speech, provider call, or repo sign-off was implemented or wired.
 | Branch | `tool/hr-ui01-m01-a1-review-console` |
 | Worktree | `C:\najm\suadi-inglish-worktrees\tool-hr-ui01-m01-a1-review-console` |
 | Base | `9325f1ff4a80bc3b134005967ee055c7db6b00ee` (`int/p03-grounded-dynamic-tts-bridge`, `INT_P03_SECURITY_QA_PASS`) |
-| Implementation commit | `cd879e134adf5e415d08a8072c18ab98f3a9c547` |
-| Newline-policy commit | `.gitattributes` — `tools/human-review/** text eol=lf` |
 | Final SHA | this handoff commit (recording it inline would be self-referential) |
 | GitHub | `https://github.com/nejmaldeen/suadi-inglish.git` |
 
+### Commit chain (base to HEAD)
+
+```
+<this commit>  docs(hr-ui01): hand off the M01/A1 offline human-review console  (amended with the chain)
+c036e2f  tool(hr-ui01): nudge pronunciation "needs framing/drill" toward Needs change
+5ad558d  docs(hr-ui01): hand off the M01/A1 offline human-review console
+764f2a3  chore(hr-ui01): pin LF for the human-review tool tree
+cd879e1  tool(hr-ui01): offline M01/A1 human-review console
+9325f1f  docs(int-p03): hand off the grounded dynamic TTS bridge   (base)
+```
+
 No branch or worktree of this name existed beforehand. Created with
 `git worktree add -b` from the exact base SHA. No `main` change, no
-merge / rebase / cherry-pick / force, no PR.
+merge / rebase / cherry-pick / squash / force, no PR.
 
 `node_modules` in the worktree is a Windows junction to the identical-commit
 `int-p03` worktree's install — no `npm install`, no network, no new dependency.

@@ -724,19 +724,30 @@
     return true;
   }
 
-  /* ---------- sub-questions (advisory only) ---------- */
-  function subQuestion(key, id, question, options) {
+  /* ---------- sub-questions (advisory only — never auto-change the overall decision) ---------- */
+  function subQuestion(key, id, question, options, opts) {
+    opts = opts || {};
     var u = unit(key);
     var box = el("div", { class: "subq" });
     box.appendChild(el("div", { class: "q", text: question }));
     var row = el("div", { class: "choice-row" });
+    var hint = el("p", { class: "meta-line", hidden: true });
+    if (opts.hintFor) hint.textContent = opts.hintText || "";
     options.forEach(function (opt) {
       var input = el("input", { type: "radio", name: "sq-" + key + "-" + id, value: opt });
       if (u.subq[id] === opt) input.checked = true;
-      input.addEventListener("change", function () { u.subq[id] = opt; save(); });
+      input.addEventListener("change", function () {
+        u.subq[id] = opt;
+        save();
+        if (opts.hintFor) hint.hidden = opts.hintFor.indexOf(opt) === -1;
+      });
       row.appendChild(el("label", {}, [input, document.createTextNode(" " + opt)]));
     });
     box.appendChild(row);
+    if (opts.hintFor) {
+      hint.hidden = opts.hintFor.indexOf(u.subq[id]) === -1;
+      box.appendChild(hint);
+    }
     return box;
   }
 
@@ -1021,7 +1032,10 @@
       ]);
       var subs = [
         subQuestion(p.key, "useful", "Is this a useful spoken pronunciation exercise for a beginner?",
-          ["Yes", "Needs better framing", "Needs a better drill", "Do not use"])
+          ["Yes", "Needs better framing", "Needs a better drill", "Do not use"], {
+            hintFor: ["Needs better framing", "Needs a better drill"],
+            hintText: "If you picked one of these, please mark this “Needs change” below and say what would improve it."
+          })
       ];
       panel.appendChild(reviewCard(p.key, {
         head: head.concat([detail]),

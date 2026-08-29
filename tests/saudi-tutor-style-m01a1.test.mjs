@@ -23,6 +23,17 @@ const EXP09_BASE_SHA = "9325f1ff4a80bc3b134005967ee055c7db6b00ee";
  * in `tests/tts-route-grounded.test.mjs`).
  */
 const EXP09_HEAD_SHA = "bafccdb2c836635da6890346ab8ccbf8bb4498a1";
+/**
+ * The commit EXP-09A ended at — its final `docs(exp-09a)` handoff commit. The EXP-09A isolation
+ * check below used to diff `EXP09_HEAD_SHA` against the *working tree*, which is correct only
+ * while EXP-09A is the tip. On any descendant branch (INTERNAL-TEST-GATE-01 is the first) it
+ * measured EXP-09A plus that branch's own changes, so a stage legitimately allowed to touch
+ * `lib/voice/` was reported as an EXP-09A violation. Pinning both ends is the same fix EXP-09
+ * applied to `tests/tts-route-grounded.test.mjs` and EXP-09A applied to the EXP-09 check above:
+ * the guarantee becomes permanently true instead of true-only-right-now. The forbidden path list
+ * and the allowed-scope list are unchanged — the range is pinned, nothing is weakened.
+ */
+const EXP09A_HEAD_SHA = "cc45078ec9a3aff4256ae83cc8846f40b680b988";
 
 const ARABIC = /[؀-ۿ]/;
 
@@ -482,8 +493,9 @@ test("EXP-09 touches no content pack, knowledge runtime, voice layer, or shared 
 });
 
 test("EXP-09A touches only lib/coach, tests, and docs", async () => {
-  // This branch's own working tree against the EXP-09 head it was cut from.
-  const { stdout } = await run("git", ["diff", "--name-only", EXP09_HEAD_SHA], { cwd: repoRoot });
+  // Closed BASE..HEAD range: measures EXP-09A as a finished unit, unaffected by any descendant
+  // branch's working tree.
+  const { stdout } = await run("git", ["diff", "--name-only", EXP09_HEAD_SHA, EXP09A_HEAD_SHA], { cwd: repoRoot });
   const changed = stdout.split("\n").map((line) => line.trim()).filter(Boolean);
   assert.ok(changed.length > 0, "the isolation check must actually see the EXP-09A changes");
   assertNoForbiddenPaths(changed, "EXP-09A");

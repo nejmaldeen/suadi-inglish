@@ -12,8 +12,15 @@ import { executeGroundedSessionAction } from "../lib/session/grounded-runtime.ts
 const run = promisify(execFile);
 const repoRoot = new URL("../", import.meta.url);
 
-/** The commit this branch (INT-P03) started from. */
+/** The commit INT-P03 started from. */
 const BASE_SHA = "64454745774f3f8448c7b25659231cb35aaa6e6a";
+/**
+ * The commit INT-P03 ended at. EXP-09 pins the isolation check to the closed `BASE..HEAD` range of
+ * the stage it describes. Diffing the working tree instead made the assertion drift onto every
+ * later branch, so a stage that is *allowed* to touch `lib/coach/` would have been reported as an
+ * INT-P03 violation. Pinning both ends keeps the INT-P03 guarantee permanently true and checkable.
+ */
+const P03_HEAD_SHA = "9325f1ff4a80bc3b134005967ee055c7db6b00ee";
 
 const ELEVEN = {
   ELEVENLABS_API_KEY: "eleven-key",
@@ -425,7 +432,7 @@ test("no session, coach, or knowledge module imports the voice layer", async () 
 });
 
 test("INT-P03 touches no coach, knowledge, or session-runtime file besides the one permitted export", async () => {
-  const { stdout } = await run("git", ["diff", "--name-only", BASE_SHA], { cwd: repoRoot });
+  const { stdout } = await run("git", ["diff", "--name-only", BASE_SHA, P03_HEAD_SHA], { cwd: repoRoot });
   const changed = stdout.split("\n").map((line) => line.trim()).filter(Boolean);
   assert.ok(changed.length > 0, "the isolation check must actually see the INT-P03 changes");
 

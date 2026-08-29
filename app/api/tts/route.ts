@@ -33,15 +33,21 @@ function errorResponse(status: number, message: string) {
   return Response.json({ error: message }, { status });
 }
 
-function audioResponse(audio: Uint8Array) {
+/**
+ * `internalTestRender` marks audio produced under the INTERNAL-TEST-GATE-01
+ * allowance. It adds a provenance header so an internal render is never
+ * mistaken for approved output, and it never appears on a production or legacy
+ * response. `Cache-Control: no-store` already applied to every voice response
+ * and is kept for both.
+ */
+function audioResponse(audio: Uint8Array, internalTestRender = false) {
   const body = audio.slice().buffer;
-  return new Response(body, {
-    status: 200,
-    headers: {
-      "Content-Type": "audio/mpeg",
-      "Cache-Control": "no-store",
-    },
-  });
+  const headers: Record<string, string> = {
+    "Content-Type": "audio/mpeg",
+    "Cache-Control": "no-store",
+  };
+  if (internalTestRender) headers["X-Internal-Test-Render"] = "1";
+  return new Response(body, { status: 200, headers });
 }
 
 type TtsHandlerDependencies = {
@@ -63,10 +69,10 @@ async function synthesize(
   identity: string,
   text: string,
   cache: Map<string, Uint8Array>,
-  environment: () => Promise<VoiceEnvironment>,
+  voiceEnvironment: VoiceEnvironment,
   fetcher: Fetcher | undefined,
+  internalTestRender = false,
 ) {
-  const voiceEnvironment = await environment();
   const provider = resolveTtsProvider(voiceEnvironment);
 
   // An unrecognised TTS_PROVIDER stops here: no cache read, no upstream call,
@@ -76,12 +82,12 @@ async function synthesize(
   const cacheKey = buildVoiceCacheKey(identity, text, provider, voiceEnvironment);
 
   const cached = cache.get(cacheKey);
-  if (cached) return audioResponse(cached);
+  if (cached) return audioResponse(cached, internalTestRender);
 
   try {
     const audio = await generateSpeech(text, voiceEnvironment, fetcher);
     cache.set(cacheKey, audio);
-    return audioResponse(audio);
+    return audioResponse(audio, internalTestRender);
   } catch (error) {
     if (error instanceof VoiceGenerationError && error.kind === "unconfigured") {
       return errorResponse(503, "Voice service is unavailable.");
@@ -129,23 +135,39 @@ export function createTtsPostHandler(dependencies: TtsHandlerDependencies = {}) 
       const scriptId = record.scriptId;
       const script = getVoiceScript(scriptId);
       if (!script) return errorResponse(400, "Unknown voice script.");
-      return synthesize(scriptId, script, cache, environment, dependencies.fetcher);
+      // Unchanged ordering: the environment is still read only after the
+      // script is known to exist, and never marks an internal render.
+      return synthesize(scriptId, script, cache, await environment(), dependencies.fetcher);
     }
 
     // Grounded contract: exactly `{ mode: "grounded-session-turn", session, turn_number }`.
     // No client text of any kind is ever accepted here.
     if (record.mode === GROUNDED_TTS_MODE) {
+      // The environment is read here only to supply the server-side
+      // internal-test flag to the resolver. It is a local read: no cache is
+      // consulted and no provider is contacted until the gate has ruled.
+      const voiceEnvironment = await environment();
       let resolved;
       try {
         const shaped = parseGroundedTtsRequestShape(record);
-        resolved = resolveGroundedTtsTurn(shaped, dependencies.itemEligibility);
+        resolved = resolveGroundedTtsTurn(shaped, {
+          itemEligibility: dependencies.itemEligibility,
+          internalTestEnvironment: voiceEnvironment,
+        });
       } catch (error) {
         if (error instanceof GroundedTtsError && error.kind === "ineligible") {
           return errorResponse(409, "Voice content is not approved for live tutoring.");
         }
         return errorResponse(400, "Invalid voice request.");
       }
-      return synthesize(resolved.cacheIdentity, resolved.text, cache, environment, dependencies.fetcher);
+      return synthesize(
+        resolved.cacheIdentity,
+        resolved.text,
+        cache,
+        voiceEnvironment,
+        dependencies.fetcher,
+        resolved.internalTestRender,
+      );
     }
 
     return errorResponse(400, "Invalid voice request.");

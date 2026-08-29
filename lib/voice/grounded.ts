@@ -12,6 +12,11 @@
  */
 import { getItemById, isLiveTutorEligible } from "../knowledge/runtime.ts";
 import {
+  internalTestCacheIdentity,
+  isInternalTestRenderAllowed,
+  type InternalTestGateEnvironment,
+} from "./internal-test-gate.ts";
+import {
   parseGroundedSessionSnapshot,
   MAX_GROUNDED_SESSION_TURNS,
 } from "../session/grounded-contracts.ts";
@@ -55,6 +60,23 @@ const defaultItemEligibility: ItemEligibilityResolver = (id) => {
 export interface ResolvedGroundedTts {
   text: string;
   cacheIdentity: string;
+  /**
+   * True only when canonical eligibility failed and the server-side
+   * internal-test allowance covered this reconciled scope. Never a claim that
+   * the content is approved — it marks audio the caller must namespace and
+   * label as an internal render.
+   */
+  internalTestRender: boolean;
+}
+
+export interface GroundedTtsResolutionOptions {
+  /** Test-only override; production always defaults to the live-tutor gate. */
+  itemEligibility?: ItemEligibilityResolver;
+  /**
+   * Server environment carrying `INTERNAL_TEST_GATE`. Absent means the gate is
+   * closed, so omitting it keeps the historical fail-closed behaviour exactly.
+   */
+  internalTestEnvironment?: InternalTestGateEnvironment;
 }
 
 /** Strict shape check for the discriminated union's grounded branch. */
@@ -85,12 +107,20 @@ export function parseGroundedTtsRequestShape(value: Record<string, unknown>): Gr
  * it server-side, locate the requested turn, take its `tts_text` verbatim,
  * and gate every knowledge id that turn used behind the live-tutor policy.
  * Eligibility is checked before any cache or provider work happens — the
- * caller (`/api/tts`) must not read environment/provider until this returns.
+ * caller (`/api/tts`) must not read the cache or call the provider until this
+ * returns.
+ *
+ * INTERNAL-TEST-GATE-01 adds exactly one narrow exception, after that verdict
+ * and before any provider work: if the content is ineligible AND a server-side
+ * internal-test allowance covers the reconciled `{module_id, cefr_level}`, the
+ * render is permitted under a separate cache namespace and flagged as an
+ * internal render. Nothing about eligibility itself changes.
  */
 export function resolveGroundedTtsTurn(
   request: GroundedTtsRequestShape,
-  itemEligibility: ItemEligibilityResolver = defaultItemEligibility,
+  options: GroundedTtsResolutionOptions = {},
 ): ResolvedGroundedTts {
+  const itemEligibility = options.itemEligibility ?? defaultItemEligibility;
   let rebuilt;
   try {
     const session = parseGroundedSessionSnapshot(request.session);
@@ -111,15 +141,36 @@ export function resolveGroundedTtsTurn(
     ...turn.coach_response.used_target_item_ids,
     ...turn.coach_response.used_supporting_review_item_ids,
   ]);
-  for (const id of usedIds) {
-    if (!itemEligibility(id)) {
-      throw new GroundedTtsError("ineligible", "Voice content is not approved for live tutoring.");
-    }
+
+  // Canonical eligibility, evaluated exactly as before: every id this turn
+  // speaks must pass `isLiveTutorEligible`. This remains the only production
+  // truth, and the internal-test allowance below cannot change its verdict.
+  const eligible = usedIds.every((id) => itemEligibility(id));
+  const identity = `grounded:${rebuilt.plan_id}:turn:${request.turn_number}`;
+
+  if (eligible) {
+    // Production path, untouched. The internal-test gate is not even consulted.
+    return { text, cacheIdentity: identity, internalTestRender: false };
+  }
+
+  // Ineligible content. The answer is 409 — unless an explicit server-side
+  // internal-test allowance covers this reconciled scope. The module/level
+  // come from `rebuilt`, the server's own reconstruction, never from the
+  // client's claim: a tampered snapshot has already failed above.
+  const internalTestAllowed = isInternalTestRenderAllowed(
+    { module_id: rebuilt.module_id, cefr_level: rebuilt.cefr_level },
+    options.internalTestEnvironment,
+  );
+  if (!internalTestAllowed) {
+    throw new GroundedTtsError("ineligible", "Voice content is not approved for live tutoring.");
   }
 
   return {
     text,
-    cacheIdentity: `grounded:${rebuilt.plan_id}:turn:${request.turn_number}`,
+    // Namespaced so internal-test bytes can never be served to, or reused by,
+    // a production-eligible request.
+    cacheIdentity: internalTestCacheIdentity(identity),
+    internalTestRender: true,
   };
 }
 

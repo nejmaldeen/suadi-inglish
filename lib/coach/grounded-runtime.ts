@@ -51,9 +51,7 @@ function generateLocalResponse(
   grounding: CoachGroundingContext,
   correction: GroundedCoachCorrection | null,
 ): GroundedCoachResponse {
-  const focusType = resolveFocusType(grounding, request.turn_number);
-  const primary = focusType === "dialogues" ? undefined : pickFocusItem(grounding, focusType, request.turn_number);
-  const dialogueTurn = focusType === "dialogues" ? chooseDialogueTeacherTurn(grounding, request.turn_number) : undefined;
+  const { primary, dialogueTurn } = resolveTurnFocus(grounding, request.turn_number);
   const supporting = request.turn_number > 1
     ? choose(grounding.supporting_review, request.turn_number - 2)
     : undefined;
@@ -95,7 +93,7 @@ function generateLocalResponse(
     ? ` والصياغة الصح هنا: ${sentence(correction.corrected_text)}`
     : "";
   const completed = request.session_state === "complete";
-  const followUp = completed ? null : chooseTeacherTurn(grounding, request.turn_number);
+  const followUp = completed ? null : chooseFollowUp(primary, dialogueTurn, grounding);
   const spoken = primary
     ? primary.spoken_text
     : (dialogueTurn?.tts_text ?? grounding.primary_dialogue.turns[0]?.tts_text ?? "Let's continue.");
@@ -178,32 +176,78 @@ export function validateGroundedResponse(
   if (request.session_state === "complete") {
     assert(response.session_state === "completed" && response.follow_up_question === null, "Completed session must not continue.");
   } else {
-    const expectedFollowUps = groundedFollowUps(grounding);
+    const { primary, dialogueTurn } = resolveTurnFocus(grounding, request.turn_number);
     assert(response.session_state === "active", "Active session state changed unexpectedly.");
-    assert(Boolean(response.follow_up_question) && expectedFollowUps.includes(response.follow_up_question ?? ""), "Follow-up is not grounded.");
+    assert(
+      Boolean(response.follow_up_question)
+        && response.follow_up_question === chooseFollowUp(primary, dialogueTurn, grounding),
+      "Follow-up is not aligned to this turn's spoken surface.",
+    );
+    if (primary && primary.content_type !== "pronunciation") {
+      assert(
+        (response.follow_up_question ?? "").includes(response.tts_text),
+        "Follow-up must quote the sentence this turn spoke.",
+      );
+    }
   }
 }
 
 
-/**
- * EXP-09 — the learner-facing English prompt. `What do you say next after: "…."?` collided a
- * sentence-final period inside the quotation with the question mark outside it (`."?`), which is
- * not standard U.S. punctuation, and read as textbook instruction rather than a tutor turn.
- * Splitting it into a cue plus a short question keeps the quoted dialogue line byte-identical
- * (so the follow-up stays grounded in an actual teacher turn) and punctuates cleanly.
- */
-function groundedFollowUps(context: CoachGroundingContext): string[] {
-  return context.primary_dialogue.turns
-    .filter(({ speaker }) => speaker === "teacher")
-    .map(({ display_text }) => `You hear: "${display_text}" What do you say next?`);
-}
 function choose<T>(items: T[], index: number): T | undefined {
   return items.length ? items[index % items.length] : undefined;
 }
 
-function chooseTeacherTurn(context: CoachGroundingContext, turnNumber: number): string {
-  const chosen = choose(groundedFollowUps(context), turnNumber - 1);
-  return chosen ?? "What do you say next?";
+/**
+ * The single focus decision for a turn: either a rotating primary-target item (`primary`), or a
+ * teacher turn of the primary dialogue (`dialogueTurn`) when the rotation lands on `dialogues`.
+ * `tts_text` and `follow_up_question` are both derived from this one result, so they can never
+ * again rotate independently of each other.
+ */
+function resolveTurnFocus(
+  context: CoachGroundingContext,
+  turnNumber: number,
+): { focusType: LessonContentType; primary: CoachGroundingItem | undefined; dialogueTurn: DialogueTurn | undefined } {
+  const focusType = resolveFocusType(context, turnNumber);
+  return {
+    focusType,
+    primary: focusType === "dialogues" ? undefined : pickFocusItem(context, focusType, turnNumber),
+    dialogueTurn: focusType === "dialogues" ? chooseDialogueTeacherTurn(context, turnNumber) : undefined,
+  };
+}
+
+/**
+ * EXP-09A — the follow-up must rehearse the SAME surface this turn just spoke.
+ *
+ * It used to come from a `chooseTeacherTurn()` helper that indexed the primary dialogue's teacher
+ * turns by turn number — a selector that shared nothing with `tts_text`. On every turn whose focus
+ * type is not `dialogues` (turns 2–5 of a 6-turn cycle) `tts_text` is the focus item's
+ * `spoken_text`, so the learner heard one sentence and was then asked about an unrelated dialogue
+ * line. Deriving the follow-up from the same `{ primary, dialogueTurn }` decision that produces the
+ * spoken surface keeps the two in lockstep for every module and level, with no rotation to drift.
+ *
+ * A pronunciation turn models a single word in isolation (`please.`), not a dialogue reply, so its
+ * follow-up is an explicit say-it-again drill on that word, never a "what do you say next?".
+ *
+ * EXP-09 note kept: the dialogue prompt is a cue plus a short question (`You hear: "X" What do you
+ * say next?`) rather than the old `What do you say next after: "X."?`, whose `."?` was not standard
+ * U.S. punctuation and read as textbook instruction. The quoted line stays byte-identical to an
+ * actual teacher turn.
+ */
+function chooseFollowUp(
+  primary: CoachGroundingItem | undefined,
+  dialogueTurn: DialogueTurn | undefined,
+  context: CoachGroundingContext,
+): string {
+  if (primary) {
+    if (primary.content_type === "pronunciation") {
+      return `Now say "${primary.spoken_text}" again, clearly.`;
+    }
+    return `You hear: "${sentence(primary.spoken_text)}" Now say it back.`;
+  }
+  const teacherLine =
+    dialogueTurn?.display_text
+    ?? context.primary_dialogue.turns.find(({ speaker }) => speaker === "teacher")?.display_text;
+  return teacherLine ? `You hear: "${teacherLine}" What do you say next?` : "What do you say next?";
 }
 
 function resolveFocusType(context: CoachGroundingContext, turnNumber: number): LessonContentType {

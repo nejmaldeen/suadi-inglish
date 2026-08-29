@@ -4,7 +4,7 @@ import {
   type GroundedCoachCorrection,
   type GroundedConversationTurn,
 } from "../coach/grounded-contracts.ts";
-import { createCoachGroundingContext } from "../coach/grounding.ts";
+import { createCoachGroundingContext, describeGroundingItemAr } from "../coach/grounding.ts";
 import { executeKnowledgeGroundedCoach } from "../coach/grounded-runtime.ts";
 import type { PedagogicalLessonPlan } from "../knowledge/pedagogy-contracts.ts";
 import { createPedagogicalLessonPlan } from "../knowledge/pedagogy.ts";
@@ -189,12 +189,20 @@ export function createGroundedSessionSummary(
   const correctionCountAr = corrections.length === 0 ? "دون تصحيحات فعلية"
     : corrections.length === 1 ? "مع تصحيح فعلي واحد"
     : `مع ${corrections.length} تصحيحات فعلية`;
+  /**
+   * EXP-09 (Saudi Tutor Style Pack v1, §E) — the review card addresses the learner directly, and
+   * the previous second-person past forms (`أكملت`, `تدرّبت`, `استفدت`) are only gender-neutral
+   * because Arabic is written undiacritised — the moment any of this is spoken it commits to a
+   * gender the product never asked for. First-person-plural forms are gender-free in writing and
+   * in speech. `قانونية` also read as "legal" rather than "evidence-backed"; `معتمدة` is the
+   * word this pack already uses for a checked correction.
+   */
   const strengths = [
-    `أكملت ${session.turns.length} أدوار نصية مرتكزة على خطة الدرس.`,
-    `تدرّبت على ${practicedPrimaryIds.length} من الأهداف الأساسية المستخدمة في الجلسة.`,
+    `أكملنا ${session.turns.length} أدوار نصية مرتكزة على خطة الدرس.`,
+    `تدرّبنا على ${practicedPrimaryIds.length} من الأهداف الأساسية المستخدمة في الجلسة.`,
     corrections.length === 0
-      ? "لم تظهر في الأدوار أخطاء تطابق أدلة التصحيح القانونية المتاحة."
-      : corrections.length === 1 ? "استفدت من تصحيح قانوني واحد مرتبط بكلامك." : `استفدت من ${corrections.length} تصحيحات قانونية مرتبطة بكلامك.`,
+      ? "ما ظهرت في الأدوار أخطاء تطابق أدلة التصحيح المعتمدة المتاحة."
+      : corrections.length === 1 ? "استفدنا من تصحيح معتمد واحد مرتبط بما قلناه." : `استفدنا من ${corrections.length} تصحيحات معتمدة مرتبطة بما قلناه.`,
   ].slice(0, MAX_SESSION_SUMMARY_STRENGTHS);
   const grounding = createCoachGroundingContext(plan);
   const nextItem = grounding.primary_targets.find(({ id }) => !practicedPrimaryIds.includes(id));
@@ -204,13 +212,13 @@ export function createGroundedSessionSummary(
     score_basis: "textual-learning-evidence-only",
     pronunciation_score: null,
     score_note_ar: "هذه درجة تعليمية مبنية على التفاعل النصي وتغطية أهداف الدرس، وليست Pronunciation Score.",
-    summary_ar: `اكتملت جلسة نصية من ${session.turns.length} أدوار، ومورست ${practicedPrimaryIds.length} أهداف أساسية ${correctionCountAr}.`,
+    summary_ar: `خلّصنا جلسة نصية من ${session.turns.length} أدوار، وتدرّبنا على ${practicedPrimaryIds.length} أهداف أساسية ${correctionCountAr}.`,
     strengths,
     corrections,
     vocabulary,
     next_focus: nextItem
-      ? { item_ids: [nextItem.id], guidance_ar: `ركّز لاحقًا على: ${nextItem.teaching_text}` }
-      : { item_ids: [], guidance_ar: "راجع الأهداف الأساسية المستخدمة وثبّت الإجابات الصحيحة." },
+      ? { item_ids: [nextItem.id], guidance_ar: `خلنا نركز المرة الجاية على ${describeGroundingItemAr(nextItem)}.` }
+      : { item_ids: [], guidance_ar: "خلنا نراجع الأهداف الأساسية اللي استخدمناها ونثبّت الإجابات الصحيحة." },
     practiced_item_ids: practicedIds,
     practiced_primary_target_item_ids: practicedPrimaryIds,
     supporting_review_item_ids: [...session.used_supporting_review_item_ids],

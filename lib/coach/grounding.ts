@@ -57,6 +57,27 @@ export function runDeterministicMockCoach(context: CoachGroundingContext): MockC
   };
 }
 
+/**
+ * EXP-09 (Saudi Tutor Style Pack v1, §C/§D) — how an Arabic tutor line names this item.
+ * `teaching_text` on its own is a bare label ("from", "city", "please /pliːz/"), so the previous
+ * tutor line dropped an untranslated English token — or raw IPA — into an Arabic sentence and
+ * called it an explanation. The pack already carries a checked Arabic gloss for every content
+ * type in `meaning_or_guidance_ar`, so the tutor line reuses it instead of inventing one. Kept
+ * here, beside `teachingText`/`spokenText`/`guidanceText`, so the per-type switch lives in one
+ * place; `lib/session` reuses it for the session summary's next-focus line.
+ *
+ * `common_errors` is deliberately absent: its tutor line needs a softened correction frame
+ * ("خلنا ننتبه لنقطة بسيطة") rather than a "practise this" frame, so the caller supplies it.
+ */
+export function describeGroundingItemAr(item: CoachGroundingItem): string {
+  const gloss = item.meaning_or_guidance_ar.trim();
+  if (item.content_type === "vocabulary") return `كلمة ${item.teaching_text}، ومعناها ${gloss}`;
+  if (item.content_type === "phrases") return `العبارة: ${item.teaching_text} يعني ${gloss}`;
+  if (item.content_type === "pronunciation") return `نطق كلمة ${item.spoken_text}`;
+  if (item.content_type === "expressions") return `التعبير: ${item.teaching_text} يعني ${gloss}`;
+  return item.teaching_text;
+}
+
 function ground<T extends KnowledgeItem>(selected: SelectedLessonItem<T>, type: LessonContentType): CoachGroundingItem {
   return {
     id: selected.item.id,

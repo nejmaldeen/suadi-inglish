@@ -7,7 +7,7 @@ import type {
   SelectedLessonItem,
 } from "../knowledge/pedagogy-contracts.ts";
 import { createPedagogicalLessonPlan } from "../knowledge/pedagogy.ts";
-import { createCoachGroundingContext } from "./grounding.ts";
+import { createCoachGroundingContext, describeGroundingItemAr } from "./grounding.ts";
 import {
   GROUNDED_COACH_PROVIDER,
   type GroundedCoachCorrection,
@@ -78,14 +78,21 @@ function generateLocalResponse(
     ...[...targetIds, ...supportIds].flatMap((id) => itemById.get(id)?.source_ids ?? []),
   ]).sort();
   const dialogueLabel = dialogueTurn?.display_text ?? grounding.primary_dialogue.turns[0]?.display_text ?? "الحوار الأساسي";
+  /**
+   * EXP-09 (Saudi Tutor Style Pack v1) — the Arabic tutor frame. The previous frames
+   * (`تدرب على …`, `راجع التصحيح المعتمد: …`) were masculine-singular imperatives, so the tutor
+   * silently assumed a male learner on every turn, and `التصحيح المعتمد` framed a teaching
+   * moment as an administrative verdict. First-person-plural frames (`خلنا ن…`) route around
+   * learner gender without ever inferring it, and read as a tutor working with the learner.
+   */
   const focusInstruction = primary?.content_type === "common_errors"
-    ? `راجع التصحيح المعتمد: ${primary.teaching_text}`
+    ? `خلنا ننتبه لنقطة بسيطة: ${primary.teaching_text} ${primary.meaning_or_guidance_ar}`
     : primary
-      ? `تدرب على ${primary.teaching_text}`
-      : `تدرب على الحوار: ${dialogueLabel}`;
-  const reviewNote = supporting ? ` مراجعة مساندة: ${sentence(supporting.teaching_text)}` : "";
+      ? `خلنا نتدرب على ${describeGroundingItemAr(primary)}`
+      : `خلنا نتدرب على الحوار: ${dialogueLabel}`;
+  const reviewNote = supporting ? ` ومراجعة سريعة: ${sentence(describeGroundingItemAr(supporting))}` : "";
   const correctionNote = correction && correction.evidence_item_id !== primary?.id
-    ? ` التصحيح: ${sentence(correction.corrected_text)}`
+    ? ` والصياغة الصح هنا: ${sentence(correction.corrected_text)}`
     : "";
   const completed = request.session_state === "complete";
   const followUp = completed ? null : chooseTeacherTurn(grounding, request.turn_number);
@@ -178,10 +185,17 @@ export function validateGroundedResponse(
 }
 
 
+/**
+ * EXP-09 — the learner-facing English prompt. `What do you say next after: "…."?` collided a
+ * sentence-final period inside the quotation with the question mark outside it (`."?`), which is
+ * not standard U.S. punctuation, and read as textbook instruction rather than a tutor turn.
+ * Splitting it into a cue plus a short question keeps the quoted dialogue line byte-identical
+ * (so the follow-up stays grounded in an actual teacher turn) and punctuates cleanly.
+ */
 function groundedFollowUps(context: CoachGroundingContext): string[] {
   return context.primary_dialogue.turns
     .filter(({ speaker }) => speaker === "teacher")
-    .map(({ display_text }) => `What do you say next after: "${display_text}"?`);
+    .map(({ display_text }) => `You hear: "${display_text}" What do you say next?`);
 }
 function choose<T>(items: T[], index: number): T | undefined {
   return items.length ? items[index % items.length] : undefined;

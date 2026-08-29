@@ -4,6 +4,7 @@ import {
   type ElevenLabsEnvironment,
   type Fetcher,
 } from "./elevenlabs.ts";
+import type { InternalTestGateEnvironment } from "./internal-test-gate.ts";
 import {
   FISH_TTS_DEFAULT_VOICE_ALIAS,
   FishTtsConfigurationError,
@@ -30,7 +31,10 @@ export type TtsProviderSelection = TtsProvider | "invalid";
 export const MOCK_AUDIO = new Uint8Array([73, 68, 51]);
 
 export type VoiceEnvironment = ElevenLabsEnvironment &
-  FishTtsEnvironment & {
+  FishTtsEnvironment &
+  // INTERNAL-TEST-GATE-01 reads its server-side flag from the same environment
+  // object, rather than growing a second configuration mechanism.
+  InternalTestGateEnvironment & {
     TTS_PROVIDER?: string;
   };
 
